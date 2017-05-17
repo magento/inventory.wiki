@@ -38,6 +38,8 @@ Merchants need the ability to configure warehouses in Magento to match their phy
 - Possible to view warehouses and associated data in grid from admin panel with normal grid options (filter, sort, pagination, column select)
 - Ability to edit warehouses can be assigned/denied in user roles configuration
 
+# Wireframes
+
 ### MNI: No Warehouses
 [[MNI/admin-ui/Warehouse-01.png]]
 
