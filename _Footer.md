@@ -1,1 +1,1 @@
-MNI Custom Footer
+Multi-node Inventory developed by Magento 2 Community
