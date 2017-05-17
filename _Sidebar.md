@@ -9,7 +9,7 @@
     * Sub Document 5
     * Sub Document 6
 4. Admin UI
-    * [Order Management UI](https://github.com/magento-engcom/magento2/wiki/%5BMNI%5D-Order-Management-UI)
-    * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/%5BMNI%5D-Stock-Management-UI)
+    * [Order Management UI](https://github.com/magento-engcom/magento2/wiki/Order-Management-UI)
+    * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
 5. Import/Export
     * TBD
