@@ -24,7 +24,7 @@ Merchants need the ability to configure warehouses in Magento to match their phy
 - flag/status to indicate if warehouse is a physical store
 - flag/status to indicate if warehouse is a 3d party warehouse
 
-**_Acceptance Criteria**
+**Acceptance Criteria**
 
 - Possible to create warehouses in admin panel
 - Possible to manage (edit and disable) warehouse information in admin panel (Note: should not be possible to delete a warehouse with inventory assigned)
