@@ -11,6 +11,6 @@
 4. Admin UI
     * [Order Management UI](https://github.com/magento-engcom/magento2/wiki/Order-Management-UI)
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
-    * [Warehouse Management UI](https://github.com/magento-engcom/magento2/wiki/Warehouse-Management-UI)
+    * [Warehouse Management](https://github.com/magento-engcom/magento2/wiki/Warehouse-Management)
 5. Import/Export
     * TBD
