@@ -1,1 +1,1 @@
-MNI Footer
+MNI Custom Footer
