@@ -8,3 +8,6 @@
 3. [[HLD] Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * Sub Document 5
     * Sub Document 6
+4. Admin UI
+    * [Order Management UI](https://github.com/magento-engcom/magento2/wiki/%5BMNI%5D-Order-Management-UI)
+    * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/%5BMNI%5D-Stock-Management-UI)
