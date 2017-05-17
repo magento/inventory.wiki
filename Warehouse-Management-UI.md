@@ -13,6 +13,7 @@ Merchants need the ability to configure warehouses in Magento to match their phy
 6. Search warehouse by using filters in the grid
 
 **Feature list**
+
 **_Must have:_**
 - manage my warehouse: Create / Edit / Search / Disable/Enable
 - provide general information and contact information per warehouse
@@ -23,7 +24,7 @@ Merchants need the ability to configure warehouses in Magento to match their phy
 - flag/status to indicate if warehouse is a physical store
 - flag/status to indicate if warehouse is a 3d party warehouse
 
-AC:
+**_AC:_**
 
 - Possible to create warehouses in admin panel
 - Possible to manage (edit and disable) warehouse information in admin panel (Note: should not be possible to delete a warehouse with inventory assigned)
