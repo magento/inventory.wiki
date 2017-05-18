@@ -222,5 +222,6 @@ Following are the Acceptance Criteria for the Warehouse Selection Algorithm.
 4. There are default implementations of the source selection interface via base source selection algorithms
     1. By Priority
     1. By Minimal Delivery Cost. Uses proximity sorting for improved performance (proxy minimal cost option)
-5. Implement Delivery Cost Configuration
-    1. Delivery cost rules can be imported via CSV File
+5. Magento allows to perform Delivery Cost Configuration used by the Minimal Delivery Cost algorithm
+    1. Delivery costs for different source locations, different destinations and different carriers are stored in the database
+    2. Delivery costs can be imported via CSV File
