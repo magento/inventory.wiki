@@ -119,8 +119,8 @@ Warehouses Inventory:
 ##### Algorithm steps:
 
 1. Collect all common sources (with delivery cost) for all products in shopping cart
-    1. 2xA from X, 2xB from X = 10$
-    2. 2xA from Y, 2xB from Y = 15$
+    * 2xA from X, 2xB from X = 10$
+    * 2xA from Y, 2xB from Y = 15$
 2. We choose first combination with minimal cost
     * 2xA from X, 2xB from X = 10$
 
@@ -195,19 +195,32 @@ Warehouses Inventory:
 
 ## Delivery Cost Configuration
 
+In order to support Minimal Delivery Cost algorithm, Magento should have some source of information about the shipping prices. This information can be statically stored in the database. The source of information can be either import file or admin UI or background job which caches the shipping combinations. 
+
 Magento will allow creating rules of selecting the fulfillment warehouse based on following pieces of information:
 - warehouses addresses
 - customer shipping address
 - carrier
 
 The rules will be defined in the format: ``(Customer State, Carrier) -> Warehouse``
-The rules will be configured in the CSV file and imported to the Magento.
+By defaulr, Magento will provide the way to import the rules will be configured in the CSV file .
 
 ## Implementation Items
 
-Following items need to be implemented in order to make Warehouse selection work in Magento:
-- Create interface of the Warehouse resolution
-- Inject interface to the Magento framework and use it during shipping rate calculation. Implement it for complex cases such as Bundle or Grouped products.
-- Make information on selected warehouse reflected on the Order and be available during the fulfillment
-- Implement default algorithm which works based on configured rules
-- implement import of rules via CSV File
+Following are the Acceptance Criteria for the Warehouse Selection Algorithm.
+
+1. There is an interface of the Warehouse Selection which can be implemented by the extension to provide the logic of the warehouse selection
+2. Interface is used by the Magento framework during the shipping rate calculation. Shipping rate calculation which uses the interface:
+    1. is compatible with bundle products
+    2. is compatible with configurable products
+    3. is compatible with backorders
+    4. is compatible with multi-address shipping
+3. Information about selected warehouse reflected on the Order and be available during the fulfillment:
+    1. Merchant views and modifies sources selected for delivery after order is placed, before shipment is created
+    2. Merchant views relevant source data for all shipments from the order shipments list and detail page for each shipment
+    3. Merchant defines which sources are used for fulfillment for each website
+4. There is default implementations of the source selection interface via base source selection algorithms
+    1. By Priority
+    1. By Minimal Delivery Cost. Uses proximity sorting for improved performance (proxy minimal cost option)
+5. Implement Delivery Cost Configuration
+    1. Delivery cost rules can be imported via CSV File
