@@ -83,20 +83,20 @@ interface SourceResolverInterface
 
 ### By Priority
 
-Algorithm steps:
+#### Algorithm steps:
 
 1. Get list of sources sorted by priority (source attribute)
 2. Take all available products from 1st source by priority. If some of the products in the order couldn't be delivered from 1st source - get the rest of products from next by priority source.
-2.1. Repeat Step 2. until all the products from the order would be ready to shipping.
+3. Repeat Step 2. until all the products from the order would be ready to shipping.
 
 ### By Minimal Delivery Cost:
 
 #### Algorithm steps:
 
 Delivery to fulfill the order could be made from one or several (more than one) sources
-1.1 Evaluate each source for one product delivery
-1.2 Fulfill the order by minimal cost sources (result is sum of each value)
-1.3 Recalculate shipping cost based on previous step result. Obtained value is displayed for customer.
+1. Evaluate each source for one product delivery
+2. Fulfill the order by minimal cost sources (result is sum of each value)
+3. Recalculate shipping cost based on previous step result. Obtained value is displayed for customer.
 
 #### Example 1. Each product item delivered from a single Source:
 
@@ -145,10 +145,10 @@ Warehouses Inventory:
 ##### Algorithm steps:
 
 1. Collect one product delivery cost for each source:
-    1. (a) 1 Product A from Source X = 10$
-    2. (b) 1 Product A from Source Y = 15$
-    3. (c) 1 Product B from Source X = 10$
-    4. (d) 1 Product B from Source Y = 15$
+    * (a) 1 Product A from Source X = 10$
+    * (b) 1 Product A from Source Y = 15$
+    * (c) 1 Product B from Source X = 10$
+    * (d) 1 Product B from Source Y = 15$
 2. Fulfill the order by minimal cost sources:
     * (2 * a) + (1 * c) + (1 * d)
 3. Recalculation:
@@ -178,12 +178,12 @@ Warehouses Inventory:
 ##### Algorithm steps:
 
 1. Collect one product delivery cost for each source:
-    1. (a) 1 Product A from Source 1 = 10$
-    2. (b) 1 Product A from Source 2 = 15$
-    3. (c) 1 Product B from Source 1 = 10$
-    4. (d) 1 Product B from Source 2 = 15$
-    5. (e) 1 Product C from Source 1 = 10$
-    6. (f) 1 Product C from Source 2 = 15$
+    * (a) 1 Product A from Source 1 = 10$
+    * (b) 1 Product A from Source 2 = 15$
+    * (c) 1 Product B from Source 1 = 10$
+    * (d) 1 Product B from Source 2 = 15$
+    * (e) 1 Product C from Source 1 = 10$
+    * (f) 1 Product C from Source 2 = 15$
 2. Fulfill the order by minimal cost sources:
     * (2 * a) // Product A is fulfill
     * (2 * c) + (1 * d)
