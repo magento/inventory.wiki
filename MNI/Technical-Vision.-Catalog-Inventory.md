@@ -30,4 +30,4 @@ Our current idea is to provide two out of the box algorithms:
 * Minimal delivery cost algorithm 
 
 On the level of API we should provide an ability to support both Synchronous as well as Asynchronous calculation during the checkout process.
-You can read here more about our insight and requirements for Algorithm API and implementation - https://github.com/magento-engcom/magento2/issues/5
+You can read here more about our insight and requirements for [Algorithm API and implementation](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
