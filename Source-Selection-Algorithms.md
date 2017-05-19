@@ -20,7 +20,7 @@ To visualize the process of the warehouse selection let's describe the following
 
 Merchant has following stock quantities in warehouses X, Y and Z
 
-| Product | Warehouse | Qty |
+| Product | Source | Qty |
 |---------|-----------|-----|
 | A | X | 10 |
 | A | Y | 10 |
@@ -33,7 +33,7 @@ Merchant has following stock quantities in warehouses X, Y and Z
 | C | Z | 7 |
 
 There are multiple possible options on how to fulfill the order:
-1. Ship 10xA from the Warehouse X, 1xB from the X and 1xB from Z, 5xC from the X and 2xC from Y
+1. Ship 10xA from the Source X, 1xB from the X and 1xB from Z, 5xC from the X and 2xC from Y
 2. Ship 5xA from X and 5xA from Y, 1xB from the X and 1xB from Z, 7xC from the Z
 3. etc
 
@@ -58,7 +58,7 @@ Magento framework will provide the default, rule-based algorithm which allows co
 
 ## Interfaces
 
-Following interface will be called by the Magento framework at the point of shipment calculation. Changing the implementation of the interface allows affecting the algorithm of the Warehouse resolution.
+Following interface will be called by the Magento framework at the point of shipment calculation. Changing the implementation of the interface allows affecting the algorithm of the Source resolution.
 
 ```
 use Magento\Quote\Model\Quote\Address\RateRequest;
@@ -107,7 +107,7 @@ Shopping Cart:
 | A | 2 |
 | B | 2 |
 
-Warehouses Inventory:
+Sources Inventory:
 
 | Product | Source | Qty |
 |---------|--------|-----|
@@ -133,7 +133,7 @@ Shopping Cart:
 | A | 2 |
 | B | 2 |
 
-Warehouses Inventory:
+Sources Inventory:
 
 | Product | Source | Qty |
 |---------|--------|-----|
@@ -164,9 +164,9 @@ Shopping Cart:
 | B | 3 |
 | C | 4 |
 
-Warehouses Inventory:
+Sources Inventory:
 
-| Product | Warehouse | Qty |
+| Product | Source | Qty |
 |---------|-----------|-----|
 | A | X | 100 |
 | A | Y | 100 |
@@ -195,21 +195,21 @@ Warehouses Inventory:
 
 ## Delivery Cost Configuration
 
-To support Minimal Delivery Cost algorithm, Magento should have some source of information about the shipping prices. This information can be statically stored in the database. The source of information can be either import file or admin UI or background job which caches the shipping combinations. 
+To support Minimal Delivery Cost algorithm, Magento should have some source of information about the shipping prices. This information can be statically stored in the database. The source of information can be either import file or admin UI or background job which caches the shipping combinations. However, by default, just import from CSV should be supported.
 
 Magento will allow creating rules of selecting the fulfillment warehouse based on following pieces of information:
 - warehouses addresses
 - customer shipping address
 - carrier
 
-The rules will be defined in the format: ``(Customer State, Carrier) -> Warehouse.''
+The rules will be defined in the format: ``(Customer State, Carrier) -> Source.''
 By default, Magento will provide the way to import the rules will be configured in the CSV file.
 
 ## Acceptance Criteria
 
-Following are the Acceptance Criteria for the Warehouse Selection Algorithm.
+Following are the Acceptance Criteria for the Source Selection Algorithm.
 
-1. There is an interface of the Warehouse Selection which can be implemented by the extension to provide the logic of the warehouse selection
+1. There is an interface of the Source Selection which can be implemented by the extension to provide the logic of the warehouse selection
 2. The interface is used by the Magento framework during the shipping rate calculation. Shipping rate calculation which uses the interface:
     1. is compatible with bundle products
     2. is compatible with configurable products
