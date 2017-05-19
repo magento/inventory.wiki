@@ -10,7 +10,7 @@
         /**#@+
          * Constants for keys of data array. Identical to the name of the getter in snake case
          */
-        const STOCK_ID = 'source_id';
+        const SOURCE_ID = 'source_id';
         const NAME = 'name';
         const CONTACT_NAME = 'contact_name';
         const EMAIL = 'email';
