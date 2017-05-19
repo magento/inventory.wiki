@@ -471,19 +471,19 @@ class ProductOriginStockStatusChecker
 
 ### 10. Required integration tests
 #### 10.1. Create tests
-\Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductModel\ByQuantityAndStockStatusTest
-\Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductModel\ByStockDataTest
-\Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductModel\ByStockItemTest
-\Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductRepository\ByQuantityAndStockStatusTest
-\Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductRepository\ByStockDataTest
-\Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductRepository\ByStockItemTest
-\Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductModel\ByQuantityAndStockStatusTest
-\Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockDataTest
-\Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockItemTest
-\Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByQuantityAndStockStatusTest
-\Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockDataTest
-\Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockItemTest
-\Magento\CatalogInventory\StockItemSave\ByStockItemRepositoryTest
+- \Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductModel\ByQuantityAndStockStatusTest
+- \Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductModel\ByStockDataTest
+- \Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductModel\ByStockItemTest
+- \Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductRepository\ByQuantityAndStockStatusTest
+- \Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductRepository\ByStockDataTest
+- \Magento\CatalogInventory\StockItemSave\OnProductCreate\ByProductRepository\ByStockItemTest
+- \Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductModel\ByQuantityAndStockStatusTest
+- \Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockDataTest
+- \Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockItemTest
+- \Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByQuantityAndStockStatusTest
+- \Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockDataTest
+- \Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockItemTest
+- \Magento\CatalogInventory\StockItemSave\ByStockItemRepositoryTest
 
 **Important:** All tests have already been created. They are available in internal Magento team repository.
 
