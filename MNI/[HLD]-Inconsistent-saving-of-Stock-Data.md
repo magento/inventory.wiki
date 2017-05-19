@@ -27,7 +27,7 @@ And there are different ways of saving data via model or repository.
 
 ## Proposed solution
 1. Сreate a single point of data (source of truth) for write operations. A good point is **_StockItemRepositoryInterface_** and **_StockItemInterface_**
-2. Remove all logic based on **_quantity_and_stock_status_** and **_stock_data_**
+2. Remove **_quantity_and_stock_status_** attribute. Remove all logic based on **_quantity_and_stock_status_** and **_stock_data_**
 3. Code base refactoring (forms, fixtures)
 
 ## Implementation steps
