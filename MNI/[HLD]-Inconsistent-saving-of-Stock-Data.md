@@ -451,7 +451,7 @@ private function isStockStatusChanged()
 }
 ```
 We need to DELETE or REFACT this code. 
-So, we need to check the origin of the Stock Status value.We can solve in two ways:
+So, we need to check the origin of the Stock Status value. We can solve in several ways:
 1. [Recommended] Create a mechanism for tracking the origin entity data, based on _EntityStateInterface_. For this, a separate HLD is required.
 2. Use origin data from StockItem like as _$stockItem-&gt;getOriginData('status')_
 3. Create a simple model like this:
@@ -463,8 +463,8 @@ class ProductOriginStockStatusChecker
         // resolving from origin data or direct call to db or 
     } 
 }
-4. Using of private property in Product model for storing stock status data.
 ```
+4. Using of private property in Product model for storing stock status data.
 
 ### 10. Required integration tests
 #### 10.1. Create tests
@@ -485,4 +485,5 @@ class ProductOriginStockStatusChecker
 **Important:** All tests have already been created. They are available in internal Magento team repository.
 
 #### 10.2. Remove test \Magento\CatalogInventory\Api\StockItemSaveTest
-#### 10.3. Update all integration tests fixtures (optional, but recommended)
+
+### 11. Update all integration tests
