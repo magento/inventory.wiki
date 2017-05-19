@@ -3,31 +3,7 @@ Table of Contents
 * [Problem](#problem)
 * [Proposed solution](#proposed-solution)
 * [Implementation steps](#implementation-steps)
-  * 1.&nbsp;Update Product model
-  * 2.&nbsp;Remove the 'quantity_and_stock_status'  attribute backend model
-  * 3.&nbsp;Create a single point of stock data processing
-    * 3.1. Unite logic in a single processing point
-    * 3.2. Move validation logic from ProductRepositoryPlugin to a separate class. 
-  * 4.&nbsp; Refactor the Product form
-  * 5.&nbsp; Refactor the Configurable Product form
-  * 6.&nbsp; Refactor functional tests
-  * 7.&nbsp; Fix import and export
-    * 7.1. Skip attribute from import
-    * 7.2. [Important!] Check possibility to disable/enable the Out of Stock status when importing products
-  * 8.&nbsp; Fix Product model
-    * 8.1. Replace 'getExtensionAttributes' method
-    * 8.2. Fix 'toArray' and 'fromArray'
-    * 8.3. Remove reindexing from 'afteave'
-  * 9.&nbsp; Resolve problem with origidata
-  * 10.&nbsp; Required integration tests
-    * 10.1. Create tests
-    * 10.2. Remove test
-    * 10.3. Update all integration tests fixtures (optional, but recommded)
-  * 11.&nbsp; Fixes in EE
-    * 11.1. Update map in ElasticSearch
-    * 11.2 Support (magento2ee/app/code/Magento/Support/etc/report.xml)
-    * 11.3 VisualMerchandiser (magento2ee/app/code/Magento/VisualMerchandiser/etc/config.xml)
-    
+  
 ## Problem
 Incorrect and inconsistent behavior when creating or updating the stock data via model/repository.
 
