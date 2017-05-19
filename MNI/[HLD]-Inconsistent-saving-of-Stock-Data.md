@@ -172,12 +172,12 @@ The logic of the following classes:
 * _\Magento\CatalogInventory\Observer\SaveInventoryDataObserver_
 should be united in a single "processing" point. It could be a _SaveInventoryProcessor_ class, like in the example below.
 
-**PAY ATTENTION**: this logic is need ONLY for BI (saving stock item data on product save). In propel way we need to save _StockItem_ only via _StockItemRepositoryInterface_
-Also we now save via _stockregistry_ only for BI.
+**PAY ATTENTION**: this logic is needed ONLY for BI (saving stock item data on product save). In proper way, we need to save _StockItem_ only via _StockItemRepositoryInterface_
+Also, we now save via _stockregistry_ only for BI.
 
 ```php
 /**
- *  Dockblock like as "this logic is need ONLY for BI (saving stock item data on product save). In propel way we need to save StockItem only via StockItemRepository"
+ *  Dockblock like as "this logic is needed ONLY for BI (saving stock item data on product save). In propel way, we need to save StockItem only via StockItemRepository"
  */
 class SaveInventoryProcessor (NOT INTERFACE)
 {
@@ -307,7 +307,7 @@ Currently, the product form sends data to the server in two keys:
 2. _quantity_and_stock_status_
 After refactoring, the form should send data in a single field.
 
-he best way is to keep the data consistent with Magento WebAPI:
+The best way is to keep the data consistent with Magento WebAPI:
 ```php
 [
     ProductInterface::EXTENSION_ATTRIBUTES_KEY => [
@@ -485,15 +485,7 @@ class ProductOriginStockStatusChecker
 \Magento\CatalogInventory\StockItemSave\OnProductUpdate\ByProductRepository\ByStockItemTest
 \Magento\CatalogInventory\StockItemSave\ByStockItemRepositoryTest
 
-**Important:** All tests have already been created. They are available in internal magento team repository.
+**Important:** All tests have already been created. They are available in internal Magento team repository.
 
 #### 10.2. Remove test \Magento\CatalogInventory\Api\StockItemSaveTest
 #### 10.3. Update all integration tests fixtures (optional, but recommended)
-
-### **11. Fixes in EE**
-#### 11.1. Update map in ElasticSearch
-\Magento\Elasticsearch\Model\Adapter\DataMapper\ProductDataMapper
-\Magento\Elasticsearch\Model\Adapter\FieldMapper\ProductFieldMapper 
-
-#### 11.2 Support (magento2ee/app/code/Magento/Support/etc/report.xml)
-#### 11.3 VisualMerchandiser (magento2ee/app/code/Magento/VisualMerchandiser/etc/config.xml)
