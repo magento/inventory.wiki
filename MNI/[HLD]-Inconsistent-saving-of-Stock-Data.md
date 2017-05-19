@@ -336,9 +336,10 @@ if (!isset($postData['stock_data']['is_in_stock'])) {
 
 ### 6. Refactor functional tests
 The table below shows how many times the entities we're changing occur in functional tests.
+First of all, it is fixtures creating.
 
 Name | Occurrences in CE
------------- | ------------- | -------------
+------------ | -------------
 stock_data | 56
 quantity_and_stock_status | 264
 
