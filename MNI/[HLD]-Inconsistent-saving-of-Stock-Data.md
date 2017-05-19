@@ -320,10 +320,7 @@ The best way is to keep the data consistent with Magento WebAPI:
 ```
 
 You will also need to update:
-1. Form modification in _CatalogInventoryStaging_
-2. Form modification in _ScalableInventory_
-3. Staging integration tests (for example: _\Magento\CatalogStaging\Controller\Adminhtml\Product\BundleTest_)
-3. _**\Magento\CatalogInventory\Ui\DataProvider\Product\Form\Modifier\AdvancedInventory::modifyData**_
+* \Magento\CatalogInventory\Ui\DataProvider\Product\Form\Modifier\AdvancedInventory::modifyData
 
 ### 5. Refactor the Configurable Product form
 For this refactoring, you will need to:
@@ -340,10 +337,10 @@ if (!isset($postData['stock_data']['is_in_stock'])) {
 ### 6. Refactor functional tests
 The table below shows how many times the entities we're changing occur in functional tests.
 
-Name | Occurrences in CE | Occurrences in EE
+Name | Occurrences in CE
 ------------ | ------------- | -------------
-stock_data | 56 | 3
-quantity_and_stock_status | 264 | 28
+stock_data | 56
+quantity_and_stock_status | 264
 
 
 ### 7. Fix import and export
