@@ -3,6 +3,7 @@ Table of Contents
 * [Problem](#problem)
 * [Proposed solution](#proposed-solution)
 * [Implementation steps](#implementation-steps)
+* [Acceptance Criteria](#acceptance-criteria)
   
 ## Problem
 Incorrect and inconsistent behavior when creating or updating the stock data via model/repository.
@@ -487,3 +488,10 @@ class ProductOriginStockStatusChecker
 #### 10.2. Remove test \Magento\CatalogInventory\Api\StockItemSaveTest
 
 ### 11. Update all integration tests
+Integration tests should use the only eligible API for writing data using StockItem interface
+
+## Acceptance Criteria
+* Single point of data (source of truth) for write operations are created
+* 'quantity_and_stock_status' attribute is removed (related logic are removed)
+* The processing logic of saving data via model and via product repository is the same!
+* Required Integration tests are created
