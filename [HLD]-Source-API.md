@@ -334,7 +334,7 @@
         public function save(\Magento\InventoryApi\Api\Data\SourceInterface $source);
     
         /**
-         * Load Source data by given sourceId and parameters.
+         * Load Source data by given sourceId.
          *
          * @param int $sourceId
          * @return \Magento\InventoryApi\Api\Data\SourceInterface
