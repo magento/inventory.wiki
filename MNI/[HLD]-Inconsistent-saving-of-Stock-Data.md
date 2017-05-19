@@ -32,6 +32,7 @@ And there are different ways of saving data via model or repository.
 
 ## Implementation steps
 ### 1. Update Product model
+Proxy all methods with stock data manipulation to StockItem.
 ```php
 // \Magento\Catalog\Model\Product
 class Product 
@@ -59,7 +60,6 @@ class Product
      * status index)
      * Use \Magento\Catalog\Api\Data\ProductInterface for retrieving of product data
      *
-     * @deprecated
      */
     public function getData($key = '', $index = null)
     {
@@ -82,7 +82,6 @@ class Product
      * Use \Magento\Catalog\Api\Data\ProductExtensionInterface::setStockItem for updating of stock item data
      * Use \Magento\Catalog\Api\Data\ProductInterface for updating of product data
      *
-     * @deprecated
      */
     public function setData($key, $value = null)
     {
@@ -158,11 +157,10 @@ class Product
         return $stockItem;
     }
 ```
-Also we can resolve the logic above in plugins in the _CatalogInventory_ module.
 
-### 2. Remove the 'quantity_and_stock_status'  attribute backend model
-Remove the _\Magento\Catalog\Model\Product\Attribute\Backend\Stock_ attribute backend model.
-
+### 2. Deprecate the 'quantity_and_stock_status' attribute backend model
+Deprecate the _\Magento\Catalog\Model\Product\Attribute\Backend\Stock_ attribute backend model.
+Remove all logic.
 Taking into account proposed changes, it makes no sense to keep this logic.
 
 ### 3. Create a single point of stock data processing
@@ -356,10 +354,9 @@ abstract class AbstractType
      * stock_data and quantity_and_stock_status keys)
      * quantity_and_stock_status attribute will be deleted
      *
-     * @deprecated
      * @var array
      */
-    private $attributesToSkip = ['quantity_and_stock_status'];
+    private $attributesToSkip = ['quantity_and_stock_status']; // values must be configurable via DI
     ...
     public function prepareAttributesWithDefaultValueForSave(array $rowData, $withDefaultValue = true)
     {
@@ -389,6 +386,7 @@ abstract class AbstractProductExportImportTestCase extends \PHPUnit_Framework_Te
 ```
 
 #### 7.2. [Important!] Check possibility to disable/enable the Out of Stock status when importing products
+#### 7.3. Check and if needed replace 'quantity_and_stock_status' attribute with stock item data in Import/Export.
 
 ### 8. Fix Product model
 
@@ -456,7 +454,7 @@ We need to DELETE or REFACT this code.
 So, we need to check the origin of the Stock Status value.We can solve in two ways:
 1. [Recommended] Create a mechanism for tracking the origin entity data, based on _EntityStateInterface_. For this, a separate HLD is required.
 2. Use origin data from StockItem like as _$stockItem-&gt;getOriginData('status')_
-3. [Quick Ad Hoc] Create a simple model like this:
+3. Create a simple model like this:
 ```php
 class ProductOriginStockStatusChecker
 {
@@ -465,6 +463,7 @@ class ProductOriginStockStatusChecker
         // resolving from origin data or direct call to db or 
     } 
 }
+4. Using of private property in Product model for storing stock status data.
 ```
 
 ### 10. Required integration tests
