@@ -4,4 +4,4 @@ Multi-Node Inventory project is designed to enable manage stock in multiple loca
 
 This project is driven by Magento 2 Community developers and all results of this project will be added to Magento 2 Community Edition for free
 
-Checkout this repository to get the code: https://github.com/magento-engcom/magento2
+_**Checkout this repository to get the code**_: https://github.com/magento-engcom/magento2
