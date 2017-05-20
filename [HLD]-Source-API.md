@@ -1,4 +1,4 @@
-**Source Data Interface**: Magento\InventoryApi\Api\Data\SourceInterface
+## Source Data Interface: Magento\InventoryApi\Api\Data\SourceInterface
 
 ```php
     namespace Magento\InventoryApi\Api\Data;
@@ -316,7 +316,7 @@
     }
 ```
 
-**Source Repository Interface:** \Magento\InventoryApi\Api\SourceRepositoryInterface
+## Source Repository Interface: \Magento\InventoryApi\Api\SourceRepositoryInterface
 
 ```php
     namespace Magento\InventoryApi\Api;
@@ -354,7 +354,7 @@
     }
 ```
 
-**Source Carrier Link Interface Interface:** \Magento\InventoryApi\Api\SourceCarrierLinkInterface
+## Source Carrier Link Interface Interface: \Magento\InventoryApi\Api\SourceCarrierLinkInterface
 
     namespace Magento\InventoryApi\Api\Data;
     
