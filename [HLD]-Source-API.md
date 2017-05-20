@@ -1,6 +1,7 @@
-## Source Data Interface: Magento\InventoryApi\Api\Data\SourceInterface
+## Source Data Interface
+<details>
+    <summary>\Magento\InventoryApi\Api\Data\SourceInterface</summary>
 
-```php
     namespace Magento\InventoryApi\Api\Data;
     
     /**
@@ -314,11 +315,13 @@
             \Magento\InventoryApi\Api\Data\SourceExtensionInterface $extensionAttributes
         );
     }
-```
 
-## Source Repository Interface: \Magento\InventoryApi\Api\SourceRepositoryInterface
+</details>
 
-```php
+## Source Repository Interface
+<details>
+    <summary>\Magento\InventoryApi\Api\SourceRepositoryInterface</summary>
+
     namespace Magento\InventoryApi\Api;
     
     /**
@@ -352,9 +355,12 @@
          */
         public function getList(\Magento\Framework\Api\SearchCriteriaInterface $searchCriteria = null);
     }
-```
 
-## Source Carrier Link Data Interface: \Magento\InventoryApi\Api\SourceCarrierLinkInterface
+</details>
+
+## Source Carrier Link Data Interface
+<details>
+    <summary>\Magento\InventoryApi\Api\SourceCarrierLinkInterface</summary>
 
     namespace Magento\InventoryApi\Api\Data;
     
@@ -420,3 +426,4 @@
         );
     }
 
+</details>
