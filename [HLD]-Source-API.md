@@ -2,6 +2,7 @@
 <details>
     <summary>\Magento\InventoryApi\Api\Data\SourceInterface</summary>
 
+```php
     namespace Magento\InventoryApi\Api\Data;
     
     /**
@@ -316,12 +317,14 @@
         );
     }
 
+```
 </details>
 
 ## Source Repository Interface
 <details>
     <summary>\Magento\InventoryApi\Api\SourceRepositoryInterface</summary>
 
+```php
     namespace Magento\InventoryApi\Api;
     
     /**
@@ -355,13 +358,14 @@
          */
         public function getList(\Magento\Framework\Api\SearchCriteriaInterface $searchCriteria = null);
     }
-
+```
 </details>
 
 ## Source Carrier Link Data Interface
 <details>
     <summary>\Magento\InventoryApi\Api\SourceCarrierLinkInterface</summary>
 
+```php
     namespace Magento\InventoryApi\Api\Data;
     
     /**
@@ -425,5 +429,5 @@
             \Magento\InventoryApi\Api\Data\SourceCarrierLinkExtensionInterface $extensionAttributes
         );
     }
-
+```
 </details>
