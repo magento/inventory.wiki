@@ -1,5 +1,6 @@
 **Source Data Interface**: Magento\InventoryApi\Api\Data\SourceInterface
 
+```php
     namespace Magento\InventoryApi\Api\Data;
     
     /**
@@ -313,9 +314,11 @@
             \Magento\InventoryApi\Api\Data\SourceExtensionInterface $extensionAttributes
         );
     }
+```
 
 **Source Repository Interface:** \Magento\InventoryApi\Api\SourceRepositoryInterface
 
+```php
     namespace Magento\InventoryApi\Api;
     
     /**
@@ -349,4 +352,4 @@
          */
         public function getList(\Magento\Framework\Api\SearchCriteriaInterface $searchCriteria = null);
     }
-
+```
