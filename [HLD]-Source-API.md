@@ -354,7 +354,7 @@
     }
 ```
 
-## Source Carrier Link Interface Interface: \Magento\InventoryApi\Api\SourceCarrierLinkInterface
+## Source Carrier Link Data Interface: \Magento\InventoryApi\Api\SourceCarrierLinkInterface
 
     namespace Magento\InventoryApi\Api\Data;
     
