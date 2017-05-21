@@ -14,7 +14,7 @@ To visualize the process of the warehouse selection let's describe the following
 
 | Product | Qty |
 |---------|-----|
-| A | 5 |
+| A | 10 |
 | B | 2 |
 | C | 7 |
 
