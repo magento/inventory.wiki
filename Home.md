@@ -7,5 +7,4 @@ This project is driven by Magento 2 Community developers and all results of this
 _**Checkout this repository to get the code**_: https://github.com/magento-engcom/magento2
 
 **Multi-Source Inventory weekly Community Stand-up - each Friday at 15:00 UTC.**
-
 **Zoom Link - https://magento.zoom.us/j/355586473**
