@@ -1,16 +1,16 @@
 ## Overview
 
-Multiple Nodes Inventory (MNI) implies that the products will be stored in multiple locations. When Customer buys the product, it should be shipped from the particular location. A customer usually does not care what location product was shipped from, as soon as this is the cheapest option. For the Merchant, it is important to have minimal overhead for the inventory storage and shipping costs. An algorithm which assigns the particular inventory to the order item should take all these considerations into account and select the best possible options.
+Multiple Sources Inventory (MSI) implies that the products will be stored in multiple locations. When Customer buys the product, it should be shipped from the particular location. A customer usually does not care what location product was shipped from, as soon as this is the cheapest option. For the Merchant, it is important to have minimal overhead for the inventory storage and shipping costs. An algorithm which assigns the particular inventory to the order item should take all these considerations into account and select the best possible options.
 
 When multiple carriers and/or sources are used for delivery, there will be multiple possible shipping combinations that can fulfill the order. Merchants need to be able to present a consolidated shipping amount to the customer but need to be able to control which combination is selected. The merchant needs the ability to configure how the shipping amount is calculated in these scenarios, so they can choose the calculation algorithm that best matches their preferences.
 
 ### Thesaurus
-- Warehouse, Source - synonyms which are used to identify a single location of the inventory storage which has the physical address. The merchant may have multiple of those when using multi-node inventory.
+- Source - synonyms which are used to identify a single location of the inventory storage which has the physical address. The merchant may have multiple of those when using multi-source inventory.
 - Source selection algorithm - an algorithm which decides which source of the inventory should be used to fulfill the order.
 
 ## Use-Case
 
-To visualize the process of the warehouse selection let's describe the following use-case. Customers create an Order to buy products A, B and C:
+To visualize the process of the source selection let's describe the following use-case. Customers create an Order to buy products A, B and C:
 
 | Product | Qty |
 |---------|-----|
@@ -18,7 +18,7 @@ To visualize the process of the warehouse selection let's describe the following
 | B | 2 |
 | C | 7 |
 
-Merchant has following stock quantities in warehouses X, Y and Z
+Merchant has following stock quantities in sources X, Y and Z
 
 | Product | Source | Qty |
 |---------|-----------|-----|
@@ -38,23 +38,23 @@ There are multiple possible options on how to fulfill the order:
 3. etc
 
 As you can see there are multiple possible strategies on how to optimize order fulfillment:
-- Try to ship as much as possible from one warehouse. This minimizes packaging costs and possibly shipping cost
-- Try to distribute the load between warehouses. This minimizes storage cost 
-- select warehouse based on the cost of shipment to the merchant address for the particular Carrier
-- select warehouse based on the shipment time
+- Try to ship as much as possible from one source. This minimizes packaging costs and possibly shipping cost
+- Try to distribute the load between sources. This minimizes storage cost
+- select source based on the cost of shipment to the merchant address for the particular Carrier
+- select source based on the shipment time
 
 The order fulfillment algorithm should pick the location of the product and use it to calculate the shipping cost.
 
 ### Problem
 
-Earlier implementations of MNI identified the problems with the advanced algorithms of the warehouse selection. For example, if the warehouse selected based on the delivery cost, for every possible combination of warehouses system should perform the API call to the carrier to retrieve the shipping cost.
+Earlier implementations of MSI identified the problems with the advanced algorithms of the source selection. For example, if the source selected based on the delivery cost, for every possible combination of sources system should perform the API call to the carrier to retrieve the shipping cost.
 
 ### Approach
 
 It is impossible for the Magento platform to predict all the circumstances which affect inventory and shipping costs for the particular merchant. That's why instead of implementing all possible optimizations of the source selection algorithm, the framework will contain the interface which is used to resolve the Source for the order item. Different implementations of the algorithm will contain
-Implementations, provided by the 3-d party extensions will allow affecting the priorities of the warehouse selection depending on the particular case where Magento is used.
+Implementations, provided by the 3-d party extensions will allow affecting the priorities of the source selection depending on the particular case where Magento is used.
 
-Magento framework will provide the default, rule-based algorithm which allows configuring the priority of warehouses depending on the source origin, shipping address and the selected carrier.
+Magento framework will provide the default, rule-based algorithm which allows configuring the priority of sources depending on the source origin, shipping address and the selected carrier.
 
 ## Interfaces
 
@@ -197,8 +197,8 @@ Sources Inventory:
 
 To support Minimal Delivery Cost algorithm, Magento should have some source of information about the shipping prices. This information can be statically stored in the database. The source of information can be either import file or admin UI or background job which caches the shipping combinations. However, by default, just import from CSV should be supported.
 
-Magento will allow creating rules of selecting the fulfillment warehouse based on following pieces of information:
-- warehouses addresses
+Magento will allow creating rules of selecting the fulfillment source based on following pieces of information:
+- source addresses
 - customer shipping address
 - carrier
 
@@ -209,13 +209,13 @@ By default, Magento will provide the way to import the rules will be configured 
 
 Following are the Acceptance Criteria for the Source Selection Algorithm.
 
-1. There is an interface of the Source Selection which can be implemented by the extension to provide the logic of the warehouse selection
+1. There is an interface of the Source Selection which can be implemented by the extension to provide the logic of the source selection
 2. The interface is used by the Magento framework during the shipping rate calculation. Shipping rate calculation which uses the interface:
     1. is compatible with bundle products
     2. is compatible with configurable products
     3. is compatible with backorders
     4. is compatible with multi-address shipping
-3. Information about selected warehouse reflected on the Order and be available during the fulfillment:
+3. Information about selected source reflected on the Order and be available during the fulfillment:
     1. Merchant views and modifies sources selected for delivery after order is placed before shipment is created
     2. Merchant views relevant source data for all shipments from the order shipments list and detail page for each shipment
     3. Merchant defines which sources are used for fulfillment for each website

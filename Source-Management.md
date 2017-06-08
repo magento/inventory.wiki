@@ -37,17 +37,17 @@ Merchants need the ability to configure sources in Magento to match their physic
 
 # Wireframes
 
-### MNI: No Sources
-[[MNI/admin-ui/Warehouse-01.png]]
+### MSI: No Sources
+[[MSI/admin-ui/Source-01.png]]
 
-### MNI: Create a Source
-[[MNI/admin-ui/Warehouse-02.png]]
+### MSI: Create a Source
+[[MSI/admin-ui/Source-02.png]]
 
-### MNI: Source in Data-table
-[[MNI/admin-ui/Warehouse-03.png]]
+### MSI: Source in Data-table
+[[MSI/admin-ui/Source-03.png]]
 
-### MNI: View Details/Edit/Remove Source
-[[MNI/admin-ui/Warehouse-04.png]]
+### MSI: View Details/Edit/Remove Source
+[[MSI/admin-ui/Source-04.png]]
 
 
 
