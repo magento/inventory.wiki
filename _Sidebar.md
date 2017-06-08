@@ -11,4 +11,4 @@
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management
 4. Weekly MSI Stand Up
-    * Each Friday at 15:00 UTC - https://magento.zoom.us/j/355586473
+    * Meeting Minutes
