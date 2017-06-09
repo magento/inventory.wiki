@@ -9,6 +9,6 @@
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
 3. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
-    * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management
+    * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
 4. Weekly MSI Stand Up
     * Meeting Minutes
