@@ -12,5 +12,6 @@
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
 4. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
+    * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
 5. Weekly MSI Stand Up
     * Meeting Minutes
