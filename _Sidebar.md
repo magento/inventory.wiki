@@ -11,6 +11,6 @@
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
 4. User Stories
-    * Product list assignment per Source
+    * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
 5. Weekly MSI Stand Up
     * Meeting Minutes
