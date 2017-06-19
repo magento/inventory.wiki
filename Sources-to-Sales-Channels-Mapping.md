@@ -23,7 +23,7 @@ Thus we need to provide an ability on the level of API to make this kind of mapp
  **/
 interface Stock
 {
-	public function getStockId();
+    public function getStockId();
 
     public function getStockName();
 }
@@ -35,9 +35,9 @@ interface Stock
 **/
 interface StockSourceLink
 {
-	public function getStockId();
+    public function getStockId();
 
-	public function getSourceId();
+    public function getSourceId();
 }
 
 
@@ -51,7 +51,7 @@ interface SalesChannel
 
     public function getSalesChannelId(); // represents concrete Sales Channel Id, for example, website_id - 1
 
-	public function getType(); // "WEBSITE" | "COUNTRY" | "CUSTOMER_GROUP"
+    public function getType(); // "WEBSITE" | "COUNTRY" | "CUSTOMER_GROUP"
 }
 
 
@@ -60,9 +60,9 @@ interface SalesChannel
  **/
 interface StockSalesChannelLink
 {
-	public function getStockId();
+    public function getStockId();
 
-	public function getSalesChannelEntityId(); // there should not be more than ONE sales channel with particular ID value 
+    public function getSalesChannelEntityId(); // there should not be more than ONE sales channel with particular ID value 
 }
 ```
 
