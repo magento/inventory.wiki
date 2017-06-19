@@ -70,7 +70,8 @@ interface StockSalesChannelLink
 }
 ```
 
-<a name="single_stock_example"/>
+
+[](#single_stock_example)
 ##  Single Stock Example
 
 ```php
