@@ -1,4 +1,4 @@
-##### Table of Contents  
+## Table of Contents  
 * [Description](#description)  
 * [Reservation Example](#reservation)
 * [Diagram of Relationship](#diagram)
