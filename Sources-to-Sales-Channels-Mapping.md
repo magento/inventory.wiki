@@ -5,7 +5,7 @@ Thus we need to provide an ability on the level of API to make this kind of mapp
 
 ## Diagram of relationship
 
-[[MSI/admin-ui/sales_channel_diagram.jpeg]]
+[[MSI/admin-ui/sales_channel_diagram.png]]
 
 ##  Draft of Interfaces
 
