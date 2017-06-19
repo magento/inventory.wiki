@@ -5,19 +5,15 @@
 * [Draft of Interfaces](#interfaces_draft)
 * [Single Stock Example](#single_stock_example)
 
-[](#description)
 Merchant should have an ability to map existing physical sources to some particular sales channels. The most appropriate sales channel example in Magento is Website. But that's not the only option, for example, for B2B merchants Customer Group could be considered a sales channel, or Country/State etc.
 Thus we need to provide an ability on the level of API to make this kind of mapping.
 
-<a name="reservation"/>
 [[MSI/admin-ui/reserved-stock.jpeg]]
 
-<a name="deagram"/>
 ## Diagram of relationship
 
 [[MSI/admin-ui/sales_channel_diagram.png]]
 
-<a name="interfaces_draft"/>
 ##  Draft of Interfaces
 
 ```php
@@ -70,8 +66,6 @@ interface StockSalesChannelLink
 }
 ```
 
-
-[](#single_stock_example)
 ##  Single Stock Example
 
 ```php
