@@ -1,6 +1,5 @@
 ## Table of Contents  
-* [Description](#description)  
-* [Reservation Example](#reservation)
+* [Description](#description)
 * [Diagram of Relationship](#diagram-of-relationship)
 * [Draft of Interfaces](#interfaces-draft)
 * [Single Stock Example](#single-stock-example)
