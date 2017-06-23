@@ -15,3 +15,4 @@
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
 5. Weekly MSI Demos
     * [June 16, 2017](https://www.youtube.com/watch?v=GHI1eYM_bjY)
+    * [June 23, 2017](https://www.youtube.com/watch?v=C7XsrNCO5tM)
