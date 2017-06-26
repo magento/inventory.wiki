@@ -13,7 +13,7 @@ Thus we need to provide an ability on the level of API to implement this kind of
 
 ## Omni channel 
 
-[[MSI/admin-ui/omnichannel.jpg]]
+[[MSI/admin-ui/omnichannel.png]]
 
 ## Diagram of relationship
 
