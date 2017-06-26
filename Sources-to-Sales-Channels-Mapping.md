@@ -1,6 +1,6 @@
 ## Table of Contents  
 * [Description](#description)
-* [Omni channel](#omnichannel)
+* [Omni channel](#omni-channel)
 * [Diagram of Relationship](#diagram-of-relationship)
 * [Draft of Interfaces](#interfaces-draft)
 * [Single Stock Example](#single-stock-example)
