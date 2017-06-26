@@ -77,7 +77,7 @@ interface Stock
     public function getStockName(); // "Single Stock"
 }
 
-interface StockSourceLink
+interface SourceStockLink
 {
     public function getStockId();  // 1
 
