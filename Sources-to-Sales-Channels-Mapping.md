@@ -11,6 +11,10 @@ Thus we need to provide an ability on the level of API to implement this kind of
 
 [[MSI/admin-ui/reserved-stock.jpeg]]
 
+## Omni channel 
+
+[[MSI/admin-ui/omnichannel.jpg]]
+
 ## Diagram of relationship
 
 [[MSI/admin-ui/sales_channel_diagram.png]]
