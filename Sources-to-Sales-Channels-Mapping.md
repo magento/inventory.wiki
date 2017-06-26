@@ -13,7 +13,7 @@ Thus we need to provide an ability on the level of API to implement this kind of
 
 ## Diagram of relationship
 
-[[MSI/admin-ui/sales_channel_diagram.png]]
+[[MSI/admin-ui/sales_channel_diagram.jpg]]
 
 ## Interfaces Draft
 
