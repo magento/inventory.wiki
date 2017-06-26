@@ -34,7 +34,7 @@ interface Stock
  * Aggregation of physical sources and creation of virtual stock 
  * based on this aggregation
  **/
-interface StockSourceLink
+interface SourceStockLink
 {
     public function getStockId();
 
