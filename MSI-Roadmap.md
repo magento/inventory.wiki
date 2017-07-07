@@ -19,7 +19,39 @@ There are 3 tracks where we started investigation/design/coding:
 * Control Product Stock per source and per stock. Thresholds and Notifications.
 * Configuration of the Shipping Options per source
 * Import/Export of products aware about Sources.
-* Sale process (Order, Invoice)
+* Source Item Configuration Command API 
+* Stock Item Configuration Query API 
+* Indexation of StockItem Configuration (Aggregation)
+* Admin UI for Source/Stock Item configuration
+* Introduce Reservation API. Uppend only reservations
+* Implement runtime calculation of Stock Quantity taking into account the reservations happened
+* Default Source and Stock. Creation of Default Source and Stock for it
 * Return Shipping address for MSI
-* Store Pick-Up
+* Store Pick-Up for different Sources support
+* Add Drop Shipping support
 * Create and update existing reports for multi-source control
+
+## Shipping and Source Selection Algorithm
+* Introduce extension points to current checkout flow **(UNDER DEVELOPMENT)**
+* Prioritization sources for delivery products
+* Shipping Rates calculation. Basic admin UI and Extension points (SPIs).
+* Simplest “By Priority” Algorithm implementation 
+* “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database)
+* Update/Change source assignment in the existing orders 
+* Delivery Time Information
+* Make Source Selection Algorithm to be compatible with:
+  * Configurable product support
+  * Bundle product support
+  * Grouped product support
+* Make Source Selection Algorithm to be compatible with Backorders functionality
+* Multi Shipping Addresses support (?) 
+
+## Refactoring of Catalog Inventory and integrate new APIs into M2
+
+* Provide Integration tests covering current CatalogInventory behavior 
+* Apply CQRS approach using Query Interface (StockItem) for read scenarios (front-end usage) 
+* Apply CQRS approach using Command (SourceItem) for write scenarios (checkout, synchronization, import) 
+* Apply CQRS approach for SourceItem configuration
+* Separate sales related business logic from Catalog Inventory module
+* Improve modularity of Inventory. Make it agnostic to Sales, Checkout, Quote.
+* Integrate Source Selection Algorithm to Checkout process
