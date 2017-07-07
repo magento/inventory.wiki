@@ -8,7 +8,7 @@ There are 3 tracks where we started investigation/design/coding:
 * Introduce new API for Source Management **(DONE during DE contribution Day - [#PR28](https://github.com/magento-engcom/magento2/pull/28))**
 * Provide Web API for Source Management **(DONE during DE contribution Day - [#PR26](https://github.com/magento-engcom/magento2/pull/26))**
 * Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37))**
-* Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests **(DONE during UK contribution Day - [#PR38](https://github.com/magento-engcom/magento2/pull/38))**
+* Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests **(DONE during UK contribution Day - [#PR38](https://github.com/magento-engcom/magento2/pull/38) [#PR36](https://github.com/magento-engcom/magento2/pull/36))**
 * Read API. Stock interface and its management **(DONE during UK contribution Day - [#PR35](https://github.com/magento-engcom/magento2/pull/35))**
 * Source assignment per each product Admin UI **(UNDER DEVELOPMENT)**
 * Product assignment per each source Admin UI **(UNDER DEVELOPMENT)**
