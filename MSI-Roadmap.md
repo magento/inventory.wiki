@@ -55,3 +55,6 @@ There are 3 tracks where we started investigation/design/coding:
 * Separate sales related business logic from Catalog Inventory module
 * Improve modularity of Inventory. Make it agnostic to Sales, Checkout, Quote.
 * Integrate Source Selection Algorithm to Checkout process
+
+
+Initial plan is to work on *Source Management* and *Source selection algorithm*, and when these tracks would be ready for delivery start to integrate new Inventory solution into existing Catalog and Checkout functionality substituting CatalogInventory API we have now.
