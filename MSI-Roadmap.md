@@ -57,4 +57,4 @@ There are 3 tracks where we started investigation/design/coding:
 * Integrate Source Selection Algorithm to Checkout process
 
 
-The initial plan is to work on **Source Management** and **Source Selection Algorithm**, and when these tracks would be ready for delivery start to integrate new Inventory solution into existing Catalog and Checkout functionality substituting CatalogInventory API we have now.
+_The initial plan is to work on **Source Management** and **Source Selection Algorithm**, and when these tracks would be ready for delivery start to integrate new Inventory solution into existing Catalog and Checkout functionality substituting CatalogInventory API we have now._
