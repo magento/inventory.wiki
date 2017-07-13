@@ -5,11 +5,11 @@ As MSI considered as a community initiative project - all the work implemented a
 There are 3 tracks where we started investigation/design/coding:
 
 ## Source Management
-* Introduce new API for Source Management **(DONE during DE contribution Day - [#PR28](https://github.com/magento-engcom/magento2/pull/28))**
-* Provide Web API for Source Management **(DONE during DE contribution Day - [#PR26](https://github.com/magento-engcom/magento2/pull/26))**
-* Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37) [#PR32](https://github.com/magento-engcom/magento2/pull/32))**
-* Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests **(DONE during UK contribution Day - [#PR38](https://github.com/magento-engcom/magento2/pull/38) [#PR36](https://github.com/magento-engcom/magento2/pull/36))**
-* Read API. Stock interface and its management **(DONE during UK contribution Day - [#PR35](https://github.com/magento-engcom/magento2/pull/35))**
+* ~~Introduce new API for Source Management **(DONE during DE contribution Day - [#PR28](https://github.com/magento-engcom/magento2/pull/28))**~~
+* ~~Provide Web API for Source Management **(DONE during DE contribution Day - [#PR26](https://github.com/magento-engcom/magento2/pull/26))**~~
+* ~~Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37) [#PR32](https://github.com/magento-engcom/magento2/pull/32))**~~
+* ~~Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests **(DONE during UK contribution Day - [#PR38](https://github.com/magento-engcom/magento2/pull/38) [#PR36](https://github.com/magento-engcom/magento2/pull/36))**~~
+* ~~Read API. Stock interface and its management **(DONE during UK contribution Day - [#PR35](https://github.com/magento-engcom/magento2/pull/35))**~~
 * [Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) **(UNDER DEVELOPMENT)**
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(UNDER DEVELOPMENT)**
 * Sources to Stock assignment API **(UNDER DEVELOPMENT)**
