@@ -10,10 +10,10 @@ There are 3 tracks where we started investigation/design/coding:
 * ~~Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37) [#PR32](https://github.com/magento-engcom/magento2/pull/32))**~~ **(M)**
 * ~~Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests **(DONE during UK contribution Day - [#PR38](https://github.com/magento-engcom/magento2/pull/38) [#PR36](https://github.com/magento-engcom/magento2/pull/36))**~~  **(M)**
 * ~~Read API. Stock interface and its management **(DONE during UK contribution Day - [#PR35](https://github.com/magento-engcom/magento2/pull/35))**~~  **(S)**
-* [Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) **(UNDER DEVELOPMENT)**  **(M)**
+* ~~[Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) **(DONE)**~~  **(M)**
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(UNDER DEVELOPMENT)** **(M)**
 * Sources to Stock assignment API **(UNDER DEVELOPMENT)**  **(S)**
-* Admin UI for Sources to Stock assignment **(S)**
+* Admin UI for Sources to Stock assignment  **(UNDER DEVELOPMENT)** **(S)**
 * New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules **(M)**
 * Source to Website mapping (with possibility of mapping to custom Sales Channels) **(S)**
 * Control Product Stock per source and per stock. Thresholds and Notifications. **(M)**
