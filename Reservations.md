@@ -43,7 +43,7 @@ while we didn't process first order yet, because of high latency, another custom
 Magento starts to follow the steps mentioned above.
 Magento needs to decide whether we can proceed a sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55,_ minus a number of all existing reservations for product SKU-1 on Stock A_ in our case there is a reservation for 30 items of SKU-1 on Stock A, 
 55 - 30 = 25 > 10
-Thus, we make a decision that we can procced to checkout. 
+Thus, we make a decision that we can proceed to checkout. 
 
 
 
