@@ -12,8 +12,8 @@ There are 3 tracks where we started investigation/design/coding:
 * ~~Read API. Stock interface and its management **(DONE during UK contribution Day - [#PR35](https://github.com/magento-engcom/magento2/pull/35))**~~  **(S)**
 * ~~[Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) **(DONE)**~~  **(M)**
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(UNDER DEVELOPMENT)** **(M)**
-* Sources to Stock assignment API **(UNDER DEVELOPMENT)**  **(S)**
-* Admin UI for Sources to Stock assignment  **(UNDER DEVELOPMENT)** **(S)**
+* ~~Sources to Stock assignment API **(DONE)**~~  **(S)** [#PR39](https://github.com/magento-engcom/magento2/pull/39)
+* ~~Admin UI for Sources to Stock assignment  **(DONE)**~~ **(S)** [#PR39](https://github.com/magento-engcom/magento2/pull/39)
 * New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules **(M)**
 * Source to Website mapping (with possibility of mapping to custom Sales Channels) **(S)**
 * Control Product Stock per source and per stock. Thresholds and Notifications. **(M)**
