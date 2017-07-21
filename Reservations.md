@@ -39,7 +39,7 @@ Amount of SKU-1 on physical sources:
 The quantity of SKU-1 on StockItem A — 55 (_has not changed_)
 Reservation for SKU-1 on Stock A created in amount of 30 items.
 
-while we didn't process first order yet, because of high latency, another customer comes to the website and wants to order SKU-1 in amount of 10 items.
+While we didn't process first order yet, because of high latency, another customer comes to the website and wants to order SKU-1 in amount of 10 items.
 
 Magento starts to follow the steps mentioned above.
 Magento needs to decide whether we can proceed a sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, minus a number of all existing reservations for product SKU-1 on Stock A in our case there is a reservation for 30 items of SKU-1 on Stock A, 
