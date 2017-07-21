@@ -1,18 +1,25 @@
 ### MSI Documentation:
 
 1. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
-2. Technical Designs:  
+2. User Stories
+    * [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
+    * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
+    * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
+3. Technical Designs:  
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
     * [Source WebAPI](https://github.com/magento-engcom/magento2/wiki/Source-WebAPI)
     * [Sources to Sales Channels mapping](https://github.com/magento-engcom/magento2/wiki/Sources-to-Sales-Channels-Mapping)
+    * [Reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
-3. Admin UI
+4. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
-4. User Stories
-    * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
-    * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
 5. Weekly MSI Demos
     * [June 16, 2017](https://www.youtube.com/watch?v=GHI1eYM_bjY)
     * [June 23, 2017](https://www.youtube.com/watch?v=C7XsrNCO5tM)
+    * [June 30, 2017](https://www.youtube.com/watch?v=ci_RZCgREZ0)
+    * [July 7, 2017](https://youtu.be/Wjf9Nz9TzIk)
+    * [July 14, 2017](https://youtu.be/1UuK9Crbxf0)
+
+

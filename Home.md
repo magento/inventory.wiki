@@ -8,3 +8,5 @@ _**Checkout this repository to get the code**_: https://github.com/magento-engco
 
 **Multi-Source Inventory weekly Community Stand-up - each Friday at 15:00 UTC.**
 **Zoom Link - https://magento.zoom.us/j/355586473**
+
+[MSI Presentation](https://www.slideshare.net/maghamed/multi-source-inventory-msi-in-magento-2) on MagentoLive UK 

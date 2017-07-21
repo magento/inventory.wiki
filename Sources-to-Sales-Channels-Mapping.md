@@ -1,5 +1,6 @@
 ## Table of Contents  
 * [Description](#description)
+* [Omni channel](#omni-channel)
 * [Diagram of Relationship](#diagram-of-relationship)
 * [Draft of Interfaces](#interfaces-draft)
 * [Single Stock Example](#single-stock-example)
@@ -10,6 +11,10 @@ Merchant should have an ability to map existing physical sources to some particu
 Thus we need to provide an ability on the level of API to implement this kind of mapping.
 
 [[MSI/admin-ui/reserved-stock.jpeg]]
+
+## Omni channel 
+
+[[MSI/admin-ui/omnichannel.png]]
 
 ## Diagram of relationship
 
