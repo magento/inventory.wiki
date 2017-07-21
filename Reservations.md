@@ -19,4 +19,15 @@ For this sales channel, we create a virtual aggregated stock - Stock A and assig
 
 When a customer comes to the website, the system detects Stock which should be used (in our case Website -> Stock A), in the scope of this Stock we choose StockItems for product quantity retrieval. In our case for SKU-1
 
+### Order placement 
+
+Let's assume customer comes to Default Website and wants to buy product SKU-1 in the amount of 30 items.
+
+Magento needs to decide whether we can proceed a sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55,_ minus a number of all existing reservations for product SKU-1 on Stock A_ in our case there are no reservations created, so the number is 0, 55 - 0 > 30, so we can proceed to checkout and place order.
+
+At the time of order placement, the system is **agnostic** to the fact from which physical sources the qty of SKU-1 would be deducted afterward, that's why we don't use SourceItem interfaces during this process (order placement).
+Also, we can't deduct Qty of StockItem A, because it's read-only interface and represents index value.
+Thus, we create a Reservation for SKU-1 on Stock A in the amount of 30 items. Reservation creation is append-only operation, so there is no checks and blocking needed.
+
+
 
