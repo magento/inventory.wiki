@@ -21,5 +21,7 @@
     * [June 30, 2017](https://www.youtube.com/watch?v=ci_RZCgREZ0)
     * [July 7, 2017](https://youtu.be/Wjf9Nz9TzIk)
     * [July 14, 2017](https://youtu.be/1UuK9Crbxf0)
+    * [July 21, 2017](https://www.youtube.com/watch?v=So4_2yPgh1Q)
+
 
 
