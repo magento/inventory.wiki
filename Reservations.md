@@ -29,5 +29,25 @@ At the time of order placement, the system is **agnostic** to the fact from whic
 Also, we can't deduct Qty of StockItem A, because it's read-only interface and represents index value.
 Thus, we create a Reservation for SKU-1 on Stock A in the amount of 30 items. Reservation creation is append-only operation, so there is no checks and blocking needed.
 
+### The currect state of the system after first order has been placed:
+
+Amount of SKU-1 on physical sources: 
+* SourceItem A — 20
+* SourceItem B — 25
+* SourceItem C — 10
+The quantity of SKU-1 on StockItem A — 55 (_has not changed_)
+Reservation for SKU-1 on Stock A created in amount of 30 items.
+
+while we didn't process first order yet, because of high latency, another customer comes to the website and wants to order SKU-1 in amount of 10 items.
+
+Magento starts to follow the steps mentioned above.
+Magento needs to decide whether we can proceed a sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55,_ minus a number of all existing reservations for product SKU-1 on Stock A_ in our case there is a reservation for 30 items of SKU-1 on Stock A, 
+55 - 30 = 25 > 10
+Thus, we make a decision that we can procced to checkout. 
+
+
+
+
+
 
 
