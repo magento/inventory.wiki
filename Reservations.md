@@ -10,9 +10,10 @@ Reservations are append only operations and help us to prevent blocking operatio
 Initial conditions. 
 There are 3 physical sources: Source A, Source B, Source C and 
 There is Product with SKU-1 which is stored on each of these sources in next quantity:
-SourceItem A — 20
-SourceItem B — 25
-SourceItem C — 10 
+* SourceItem A — 20
+* SourceItem B — 25
+* SourceItem C — 10 
+
 There is the only sales channel (Default Website)
 For this sales channel, we create a virtual aggregated stock - Stock A and assign all existing physical sources to it. Thus, StockItem A for SKU-1 has the Quantity  20+25+10 = 55
 
