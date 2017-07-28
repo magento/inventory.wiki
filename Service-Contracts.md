@@ -243,3 +243,5 @@ interface UnassignSourceFromStockInterface
     public function execute($stockId, $sourceId);
 }
 ```
+
+Introducing these Domain services we get rid of the boilerplate code in business logic ( a client of the API), because for now Business Logic needs just to execute one Service Call depending on the given circumstances. 
