@@ -3,7 +3,7 @@
 * [Magento Repositories. Basics](#magento-repositories.-basics)
 * [Source, SourceItem Repositories and Multiple Save service for SourceItems](#source,-sourceitem-repositories-and-multiple-save-service-for-sourceitems)
 * [Stock Repository and Domain services for Source to Stock assignment](##stock-repository-and-domain-services-for-source-to-stock-assignment)
-* [API and SPI segregation](##API-and-SPI-segregation)
+* [API and SPI segregation](##api-and-spi-segregation)
 
 ## MSI Data Interfaces
 
