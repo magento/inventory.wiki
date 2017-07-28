@@ -269,7 +269,7 @@ On MSI project we decided to segregate API (Application Programming Interfaces) 
 * Separate class-commands to which Repository proxies initial call (like, Get Save GetList Delete) could be
 considered as SPI - Interfaces that you should extend and implement to customize current behavior
 
-For example if you look at the implementation of [StockRepository](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/Inventory/Model/StockRepository.php) you would see
+For example if you look at the implementation of [StockRepository](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
 
 ```php
 
@@ -347,5 +347,100 @@ class StockRepository implements StockRepositoryInterface
     {
         return $this->commandGetList->execute($searchCriteria);
     }
+}
+```
+
+These Commands represent Module's SPI interfaces and stored under namespace 
+`Magento\Inventory\Model\Stock\Command\*`
+Please, pay attention that **SPIs are stored in module Inventory**, but not the InventoryAPI.
+
+Here you can see SPI interfaces for Stock:
+
+```php
+/**
+ * Save Stock data command (Service Provider Interface - SPI)
+ *
+ * Separate command interface to which Repository proxies initial Save call, could be considered as SPI - Interfaces
+ * that you should extend and implement to customize current behaviour, but NOT expected to be used (called) in the code
+ * of business logic directly
+ *
+ * @see \Magento\InventoryApi\Api\StockRepositoryInterface
+ * @api
+ */
+interface SaveInterface
+{
+    /**
+     * Save Stock data
+     *
+     * @param StockInterface $stock
+     * @return int
+     * @throws CouldNotSaveException
+     */
+    public function execute(StockInterface $stock);
+}
+
+/**
+ * Get Stock by stockId command (Service Provider Interface - SPI)
+ *
+ * Separate command interface to which Repository proxies initial Get call, could be considered as SPI - Interfaces
+ * that you should extend and implement to customize current behaviour, but NOT expected to be used (called) in the code
+ * of business logic directly
+ *
+ * @see \Magento\InventoryApi\Api\StockRepositoryInterface
+ * @api
+ */
+interface GetInterface
+{
+    /**
+     * Get Stock data by given stockId
+     *
+     * @param int $stockId
+     * @return StockInterface
+     * @throws NoSuchEntityException
+     */
+    public function execute($stockId);
+}
+
+/**
+ * Delete Stock by stockId command (Service Provider Interface - SPI)
+ *
+ * Separate command interface to which Repository proxies initial Delete call, could be considered as SPI - Interfaces
+ * that you should extend and implement to customize current behaviour, but NOT expected to be used (called) in the code
+ * of business logic directly
+ *
+ * @see \Magento\InventoryApi\Api\StockRepositoryInterface
+ * @api
+ */
+interface DeleteByIdInterface
+{
+    /**
+     * Delete the Stock data by stockId. If stock is not found do nothing
+     *
+     * @param int $stockId
+     * @return void
+     * @throws CouldNotDeleteException
+     */
+    public function execute($stockId);
+}
+
+/**
+ * Find Stocks by SearchCriteria command (Service Provider Interface - SPI)
+ *
+ * Separate command interface to which Repository proxies initial GetList call, could be considered as SPI - Interfaces
+ * that you should extend and implement to customize current behaviour, but NOT expected to be used (called) in the code
+ * of business logic directly
+ *
+ * @see \Magento\InventoryApi\Api\StockRepositoryInterface
+ * @api
+ */
+interface GetListInterface
+{
+    /**
+     * Find Stocks by given SearchCriteria
+     *
+     * @param SearchCriteriaInterface|null $searchCriteria
+     * @return StockSearchResultsInterface
+     */
+    public function execute(SearchCriteriaInterface $searchCriteria = null);
 }
 ```
