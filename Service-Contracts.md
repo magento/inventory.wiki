@@ -137,3 +137,109 @@ Another reason why we don't provide a single save operation in SourceItemReposit
 If we provided both single and multiple save operations, 3rd party developer who would like to extend/customize save operation would have to Pluginize both of these methods to achieve the desired goal. But having only Multiple Save service - Magento provides the only place which should be customized. In this way, we decrease amount of efforts needed for System pluginization and the amount of possible customization mistakes accordingly (when in some scenarios Data Interface would not be handled properly). 
 
 Another interesting moment you can find in SourceItemRepository is the absence of get() method. There is no get method because SourceItem identifies by the compound identifier (SKU and source_id), because generally speaking it's a link entity. Thus, we recommend to use getList() method or introduce a dedicated "Sugar" interface which will retrieve SourceItem by SKU and Stock_ID
+
+[StockRepositoryInterface](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
+```php
+interface StockRepositoryInterface
+{
+    /**
+     * Save Stock data
+     *
+     * @param \Magento\InventoryApi\Api\Data\StockInterface $stock
+     * @return int
+     * @throws \Magento\Framework\Exception\CouldNotSaveException
+     */
+    public function save(StockInterface $stock);
+    /**
+     * Get Stock data by given stockId. If you want to create plugin on get method, also you need to create separate
+     * plugin on getList method, because entity loading way is different for these methods
+     *
+     * @param int $stockId
+     * @return \Magento\InventoryApi\Api\Data\StockInterface
+     * @throws \Magento\Framework\Exception\NoSuchEntityException
+     */
+    public function get($stockId);
+    /**
+     * Find Stocks by given SearchCriteria
+     *
+     * @param \Magento\Framework\Api\SearchCriteriaInterface|null $searchCriteria
+     * @return \Magento\InventoryApi\Api\Data\StockSearchResultsInterface
+     */
+    public function getList(SearchCriteriaInterface $searchCriteria = null);
+    /**
+     * Delete the Stock data by stockId. If stock is not found do nothing
+     *
+     * @param int $stockId
+     * @return void
+     * @throws \Magento\Framework\Exception\CouldNotDeleteException
+     */
+    public function deleteById($stockId);
+}
+```
+
+But the most interesting thing here is that for now (*_it's possibly would be changed when we start implementation of Source Selection Algorithm_), we decided **not to introduce Data Interface for SourceStockLink and Repository for its management** entity which represents a relation between physical sources to virtual Stock. So, there is a possibility both in admin interface as well as using Web API to assign/un-assign sources to particular Stock. 
+The decision was made taking into account all current possible user-scenarios how the code of business logic could work with Stock API.
+For now, we see next use-cases:
+* Retrieve a list of Sources assigned to particular Stock (this operation needed for Admin UI as well as for Source Selection algorithm in future).
+Precondition:
+In this case, we have a Stock entity and need to get a list of Sources assigned.
+If we would have independent SourceStockLink and SourceStockLinkRepository to manage this linkage, for example, same as we have for Product and Category ([CategoryLinkManagement](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/CategoryLinkManagementInterface.php) and [CategoryLinkRepository](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/CategoryLinkRepositoryInterface.php))
+We would end up with two service calls to achieve needed result:
+ 1. Call for SourceStockLinkRepository::getList() specifying SearchCriteria with Filter by StockID, doing so we will get list of SourceStockLinks. But because SourceStockLink is not a business entity, the real value for business logic represent Sources. Thus, we need to make additional call to SourceRepository to retrieve Source objects.
+ 2. Call to SourceRepository::getList method specifying SearchCriteria with Filter by SourceIDs[] retrieved from the SearchResult in step 1. 
+
+* Assign/Un-assign sources to Stock
+In this case, if we would have SourceStockLink and its repository, we need to create needed set of SourceStockLink objects and then save them with the help of SourceStockLinkRepository::save method.
+
+As you can see we provide quite a lot of responsibilities for the business logic. And to make pretty similar operation as to retrieve all the Sources assigned to particular Stock we need to make *2 Service Calls* preparing input data (building Search Criteria) and handling response of the 1st Service Call in special way (we get Search Result interface which we need to loop through to retrieve just IDs of sources from the returned items).
+
+But one of the main rules for Good API design: **don't make your client do anything you can do for them** _(this reduces the amount of boilerplate code your client will have)_
+
+That's why we decided to introduce dedicated domain services (read more about Domain Driven Design) which implement specific Use-Cases, along with this Client of the API** no need to make several calls** to achieve needed result. It's enough to make just a single API call.
+
+```php
+interface AssignSourcesToStockInterface
+{
+    /**
+     * Assign source id list by stock id
+     *
+     * @param int $stockId
+     * @param int[] $sourceIds
+     * @return void
+     * @throws \Magento\Framework\Exception\InputException
+     * @throws \Magento\Framework\Exception\CouldNotSaveException
+     */
+    public function execute($stockId, array $sourceIds);
+}
+```
+
+```php
+interface GetAssignedSourcesForStockInterface
+{
+    /**
+     * Get Sources assigned to Stock
+     *
+     * @param int $stockId
+     * @return \Magento\InventoryApi\Api\Data\SourceInterface[]
+     * @throws \Magento\Framework\Exception\InputException
+     * @throws \Magento\Framework\Exception\LocalizedException
+     */
+    public function execute($stockId);
+}
+```
+
+```php
+interface UnassignSourceFromStockInterface
+{
+    /**
+     * Unassign source from stock
+     *
+     * @param int $stockId
+     * @param int $sourceId
+     * @return void
+     * @throws \Magento\Framework\Exception\InputException
+     * @throws \Magento\Framework\Exception\CouldNotDeleteException
+     */
+    public function execute($stockId, $sourceId);
+}
+```
