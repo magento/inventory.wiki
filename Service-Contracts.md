@@ -444,3 +444,50 @@ interface GetListInterface
     public function execute(SearchCriteriaInterface $searchCriteria = null);
 }
 ```
+
+Commands' Implementation is pretty similar to what we used to see in the Repository
+For example, here you can see the listing of Save command for Stock
+```php
+/**
+ * @inheritdoc
+ */
+class Save implements SaveInterface
+{
+    /**
+     * @var StockResourceModel
+     */
+    private $stockResource;
+
+    /**
+     * @var LoggerInterface
+     */
+    private $logger;
+
+    /**
+     * @param StockResourceModel $stockResource
+     * @param LoggerInterface $logger
+     */
+    public function __construct(
+        StockResourceModel $stockResource,
+        LoggerInterface $logger
+    ) {
+        $this->stockResource = $stockResource;
+        $this->logger = $logger;
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function execute(StockInterface $stock)
+    {
+        try {
+            $this->stockResource->save($stock);
+            return $stock->getStockId();
+        } catch (\Exception $e) {
+            $this->logger->error($e->getMessage());
+            throw new CouldNotSaveException(__('Could not save Stock'), $e);
+        }
+    }
+}
+```
+
