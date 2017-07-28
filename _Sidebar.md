@@ -10,6 +10,7 @@
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
     * [Source WebAPI](https://github.com/magento-engcom/magento2/wiki/Source-WebAPI)
     * [Sources to Sales Channels mapping](https://github.com/magento-engcom/magento2/wiki/Sources-to-Sales-Channels-Mapping)
+    * [Service Contracts MSI]()
     * [Reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
 4. Admin UI
