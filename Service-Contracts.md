@@ -263,8 +263,89 @@ Introducing these Domain services we get rid of the boilerplate code in business
 
 ## API and SPI segregation
 
-On MSI project we decided to segregate API (Application Programming Interfaces) from SPI (Service Provider Interfaces). 
+On MSI project we decided to segregate API (Application Programming Interfaces) from SPI (Service Provider Interfaces) for better customization and decreasing coupling of components. 
 
 * Repository now could be considered as an API - Interface for usage (calling) in the business logic
 * Separate class-commands to which Repository proxies initial call (like, Get Save GetList Delete) could be
 considered as SPI - Interfaces that you should extend and implement to customize current behavior
+
+For example if you look at the implementation of [StockRepository](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/Inventory/Model/StockRepository.php) you would see
+
+```php
+
+/**
+ * @inheritdoc
+ */
+class StockRepository implements StockRepositoryInterface
+{
+    /**
+     * @var SaveInterface
+     */
+    private $commandSave;
+
+    /**
+     * @var GetInterface
+     */
+    private $commandGet;
+
+    /**
+     * @var DeleteByIdInterface
+     */
+    private $commandDeleteById;
+
+    /**
+     * @var GetListInterface
+     */
+    private $commandGetList;
+
+    /**
+     * @param SaveInterface $commandSave
+     * @param GetInterface $commandGet
+     * @param DeleteByIdInterface $commandDeleteById
+     * @param GetListInterface $commandGetList
+     */
+    public function __construct(
+        SaveInterface $commandSave,
+        GetInterface $commandGet,
+        DeleteByIdInterface $commandDeleteById,
+        GetListInterface $commandGetList
+    ) {
+        $this->commandSave = $commandSave;
+        $this->commandGet = $commandGet;
+        $this->commandDeleteById = $commandDeleteById;
+        $this->commandGetList = $commandGetList;
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function save(StockInterface $stock)
+    {
+        $this->commandSave->execute($stock);
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function get($stockId)
+    {
+        return $this->commandGet->execute($stockId);
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function deleteById($stockId)
+    {
+        $this->commandDeleteById->execute($stockId);
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function getList(SearchCriteriaInterface $searchCriteria = null)
+    {
+        return $this->commandGetList->execute($searchCriteria);
+    }
+}
+```
