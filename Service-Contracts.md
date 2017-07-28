@@ -1,8 +1,11 @@
+## MSI Data Interfaces
 
 You are already familiar with Data Interfaces we introduced and manipulate for MSI project. Most of them are presented on the diagram
 [[MSI/admin-ui/reservations.png]]
 
 Here we will describe you Service Interfaces which operate over these Data Interfaces and provide an ability for business logic to make a valuable operation with existing data.
+
+## Magento Repositories. Basics
 
 First of all, in Magento 2 for Domain Entities, we usually provide _RepositoryInterface_ which helps to manage particular entity.
 Usually typical repository provides next methods:
@@ -24,6 +27,9 @@ The main intention is to make API more readable and reduce dependencies of busin
 since most code uses the facade, thus allowing more flexibility in developing the system.
 
 For example, here you can see Repository for Source and SourceItem entities:
+
+## Source, SourceItem Repositories and Multiple Save service for SourceItems
+
 ```php
 /**
  * This is Facade for basic operations with Source
@@ -104,7 +110,7 @@ interface SourceItemRepositoryInterface
 }
 ```
 
-SourceItem is a link model which represents quantity of particular product (SKU) on particular Source (Source Id).
+SourceItem is a link model which represents the quantity of particular product (SKU) on particular Source (Source Id).
 The method save() is absent in SourceItemRepositoryInterface, due to different semantic as we provide an efficient API for Multiple Save operation instead. The operation of saving SourceItem would be heavily used at the time of each Import/Export and synchronization with external ERP and PIM systems take place. Thus, we need to save a lot of SourceItems given from the external system, if we would have the default operation of Single Entity save - that will lead to looping through the whole list of SourceItems being updated and performing this Repository::save operation one by one, which would produce performance degradation as result.
 
 To prevent the possible performance degradation during update/synchronization with external systems [Magento\InventoryApi\Api\SourceItemSaveInterface](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/InventoryApi/Api/SourceItemSaveInterface.php) provided. 
@@ -137,6 +143,8 @@ Another reason why we don't provide a single save operation in SourceItemReposit
 If we provided both single and multiple save operations, 3rd party developer who would like to extend/customize save operation would have to Pluginize both of these methods to achieve the desired goal. But having only Multiple Save service - Magento provides the only place which should be customized. In this way, we decrease amount of efforts needed for System pluginization and the amount of possible customization mistakes accordingly (when in some scenarios Data Interface would not be handled properly). 
 
 Another interesting moment you can find in SourceItemRepository is the absence of get() method. There is no get method because SourceItem identifies by the compound identifier (SKU and source_id), because generally speaking it's a link entity. Thus, we recommend to use getList() method or introduce a dedicated "Sugar" interface which will retrieve SourceItem by SKU and Stock_ID
+
+## Stock Repository and Domain services for Source to Stock assignment
 
 [StockRepositoryInterface](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
 ```php
