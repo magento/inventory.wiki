@@ -177,7 +177,7 @@ interface StockRepositoryInterface
 }
 ```
 
-But the most interesting thing here is that for now (*_it's possibly would be changed when we start implementation of Source Selection Algorithm_), we decided **not to introduce Data Interface for SourceStockLink and Repository for its management** entity which represents a relation between physical sources to virtual Stock. So, there is a possibility both in admin interface as well as using Web API to assign/un-assign sources to particular Stock. 
+But the most interesting thing here is that for now (*_it's possibly would be changed in future when we start implementation of Source Selection Algorithm_), we decided **not to introduce Data Interface for SourceStockLink and Repository for its management** entity which represents a relation between physical sources to virtual Stock. So, there is a possibility both in admin interface as well as using Web API to assign/un-assign sources to particular Stock. 
 The decision was made taking into account all current possible user-scenarios how the code of business logic could work with Stock API.
 For now, we see next use-cases:
 * Retrieve a list of Sources assigned to particular Stock (this operation needed for Admin UI as well as for Source Selection algorithm in future).
