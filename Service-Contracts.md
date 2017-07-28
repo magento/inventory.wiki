@@ -3,6 +3,7 @@
 * [Magento Repositories. Basics](#magento-repositories.-basics)
 * [Source, SourceItem Repositories and Multiple Save service for SourceItems](#source,-sourceitem-repositories-and-multiple-save-service-for-sourceitems)
 * [Stock Repository and Domain services for Source to Stock assignment](##stock-repository-and-domain-services-for-source-to-stock-assignment)
+* [API and SPI segregation](##API-and-SPI-segregation)
 
 ## MSI Data Interfaces
 
@@ -259,3 +260,11 @@ interface UnassignSourceFromStockInterface
 ```
 
 Introducing these Domain services we get rid of the boilerplate code in business logic ( a client of the API), because for now Business Logic needs just to execute one Service Call depending on the given circumstances. 
+
+## API and SPI segregation
+
+On MSI project we decided to segregate API (Application Programming Interfaces) from SPI (Service Provider Interfaces). 
+
+* Repository now could be considered as an API - Interface for usage (calling) in the business logic
+* Separate class-commands to which Repository proxies initial call (like, Get Save GetList Delete) could be
+considered as SPI - Interfaces that you should extend and implement to customize current behavior
