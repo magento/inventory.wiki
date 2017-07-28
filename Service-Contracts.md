@@ -1,3 +1,9 @@
+## Table of Contents  
+* [MSI Data Interfaces](#msi-data-interfaces)
+* [Magento Repositories. Basics](#magento-repositories.-basics)
+* [Source, SourceItem Repositories and Multiple Save service for SourceItems](#source,-sourceitem-repositories-and-multiple-save-service-for-sourceitems)
+* [Stock Repository and Domain services for Source to Stock assignment](##stock-repository-and-domain-services-for-source-to-stock-assignment)
+
 ## MSI Data Interfaces
 
 You are already familiar with Data Interfaces we introduced and manipulate for MSI project. Most of them are presented on the diagram
