@@ -120,7 +120,7 @@ interface SourceItemRepositoryInterface
 SourceItem is a link model which represents the quantity of particular product (SKU) on particular Source (Source Id).
 The method save() is absent in SourceItemRepositoryInterface, due to different semantic as we provide an efficient API for Multiple Save operation instead. The operation of saving SourceItem would be heavily used at the time of each Import/Export and synchronization with external ERP and PIM systems take place. Thus, we need to save a lot of SourceItems given from the external system, if we would have the default operation of Single Entity save - that will lead to looping through the whole list of SourceItems being updated and performing this Repository::save operation one by one, which would produce performance degradation as result.
 
-To prevent the possible performance degradation during update/synchronization with external systems [Magento\InventoryApi\Api\SourceItemSaveInterface](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/InventoryApi/Api/SourceItemSaveInterface.php) provided. 
+To prevent the possible performance degradation during update/synchronization with external systems [Magento\InventoryApi\Api\SourceItemSaveInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/SourceItemSaveInterface.php) provided. 
 
 ```php
 /**
@@ -153,7 +153,7 @@ Another interesting moment you can find in SourceItemRepository is the absence o
 
 ## Stock Repository and Domain services for Source to Stock assignment
 
-[StockRepositoryInterface](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
+[StockRepositoryInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
 ```php
 interface StockRepositoryInterface
 {
@@ -269,7 +269,7 @@ On MSI project we decided to segregate API (Application Programming Interfaces) 
 * Separate class-commands to which Repository proxies initial call (like, Get Save GetList Delete) could be
 considered as SPI - Interfaces that you should extend and implement to customize current behavior
 
-For example if you look at the implementation of [StockRepository](https://github.com/magento-engcom/magento2/blob/msi-stock-ui-aggregation/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
+For example if you look at the implementation of [StockRepository](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
 
 ```php
 
