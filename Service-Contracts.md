@@ -354,7 +354,7 @@ These Commands represent Module's SPI interfaces and stored under namespace
 `Magento\Inventory\Model\Stock\Command\*`
 Please, pay attention that **SPIs are stored in [module Inventory](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/Inventory)**, but not in the [InventoryAPI](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/InventoryApi).
 
-Here you can see SPI interfaces for Stock:
+Here you can see SPI interfaces for Stock [Magento\Inventory\Model\Stock\Command\\*](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/Inventory/Model/Stock/Command):
 
 ```php
 /**
