@@ -446,7 +446,7 @@ interface GetListInterface
 ```
 
 Commands' Implementation is pretty similar to what we used to see in the Repository
-For example, here you can see the listing of Save command for Stock
+For example, here you can see the listing of [Save command](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/Stock/Command/Save.php) for Stock
 ```php
 /**
  * @inheritdoc
