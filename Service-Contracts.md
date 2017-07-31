@@ -153,7 +153,7 @@ Another interesting moment you can find in SourceItemRepository is the absence o
 
 ## Stock Repository and Domain services for Source to Stock assignment
 
-[StockRepositoryInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
+[Magento\InventoryApi\Api\StockRepositoryInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
 ```php
 interface StockRepositoryInterface
 {
@@ -269,7 +269,7 @@ On MSI project we decided to segregate API (Application Programming Interfaces) 
 * Separate class-commands to which Repository proxies initial call (like, Get Save GetList Delete) could be
 considered as SPI - Interfaces that you should extend and implement to customize current behavior
 
-For example if you look at the implementation of [StockRepository](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
+For example if you look at the implementation of [Magento\Inventory\Model\StockRepository](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
 
 ```php
 
