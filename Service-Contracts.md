@@ -1,4 +1,4 @@
-## Table of Contents  
+## Table of Contents
 * [MSI Data Interfaces](#msi-data-interfaces)
 * [Magento Repositories. Basics](#magento-repositories-basics)
 * [Source, SourceItem Repositories and Multiple Save service for SourceItems](#source-sourceitem-repositories-and-multiple-save-service-for-sourceitems)
@@ -210,7 +210,7 @@ As you can see we provide quite a lot of responsibilities for the business logic
 
 But one of the main rules for Good API design: **don't make your client do anything you can do for them** _(this reduces the amount of boilerplate code your client will have)_
 
-That's why we decided to introduce dedicated domain services (read more about Domain Driven Design) which implement specific Use-Cases, along with this Client of the API** no need to make several calls** to achieve needed result. It's enough to make just a single API call.
+That's why we decided to introduce dedicated domain services (read more about Domain Driven Design) which implement specific Use-Cases, along with this Client of the API **no need to make several calls** to achieve needed result. It's enough to make just a single API call per each use-case.
 
 ```php
 interface AssignSourcesToStockInterface
