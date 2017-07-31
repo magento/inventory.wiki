@@ -352,7 +352,7 @@ class StockRepository implements StockRepositoryInterface
 
 These Commands represent Module's SPI interfaces and stored under namespace 
 `Magento\Inventory\Model\Stock\Command\*`
-Please, pay attention that **SPIs are stored in module Inventory**, but not the InventoryAPI.
+Please, pay attention that **SPIs are stored in [module Inventory](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/Inventory)**, but not in the [InventoryAPI](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/InventoryApi).
 
 Here you can see SPI interfaces for Stock:
 
