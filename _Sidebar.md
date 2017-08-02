@@ -12,7 +12,7 @@
     * [Sources to Sales Channels mapping](https://github.com/magento-engcom/magento2/wiki/Sources-to-Sales-Channels-Mapping)
     * [Service Contracts MSI](https://github.com/magento-engcom/magento2/wiki/Service-Contracts)
     * [Reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)
-    * [SotckItem indexation](https://github.com/magento-engcom/magento2/wiki/Indexation)
+    * [SotckItem indexation](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
 4. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
