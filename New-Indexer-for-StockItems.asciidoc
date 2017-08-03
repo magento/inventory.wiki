@@ -1,1 +1,2 @@
-test
+
+[[MSI/admin-ui/reservations.png]]
