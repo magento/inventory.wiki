@@ -11,18 +11,18 @@ Qty of Product1 on A + Qty of Product1 on B + Qty of Product1 on C
 We call it – Virtual Aggregated Stock (StockStatus in Magento words).
 
 There are two important responsibility to stock handling:
-* Aggregation (StockStatus), aggregating the stock of several sources 
-* Multiple sales channel can use the same aggregate (DE & NL sharing the same source)
+* Aggregation (StockItem), aggregating the stock of several sources 
+* Multiple sales channels can use the same aggregate (DE & NL sharing the same source)
 
 ![](http://i.imgur.com/tiDzphW.png)
 
-How it look like on the code level.
+How it looks like on the code level.
 On the code level we have next entities:
-* Source – definition of physical stock (store, source etc.)
-* StockItem – relation object, which represents amount of specific product on particular physical source. We use this entity for updating inventory on each particular source. (sync with PIM or ERP system, or stock deduction during the checkout process). Can’t be used for retrieving data which need to be rendered on front-end, because _only aggregated data should be used for all validations and UI representation_.
-* StockStatus – Aggregated Virtual Stock. Read-only data which were generated as a result of re-indexation process. Where based on pre-defined mapping we define what sources are assigned to current scope (sales channel), and aggregates quantities from all these sources. Also we use StockStatus to check whether specific Product is in Stock or Out of Stock.
-Making this segregation by Read-Only interface (StockStatus) and Write-Only interface (StockItem) we achieve CQRS on the level of CatalogInventory architecture.
-Roughly saying, all the GET HTTP requests should use StockStatus entity, all the POST/PUT should use StockItem.
+* Source – definition of physical stock (brick and mortar store, source, warehouse etc.)
+* SourceItem – relation object, which represents the amount of specific product on the particular physical source. We use this entity for updating inventory on each particular source. (sync with PIM or ERP system, or stock deduction during the checkout process). Can’t be used for retrieving data which need to be rendered on front-end, because _only aggregated data should be used for all validations and UI representation_.
+* StockItem – Aggregated Virtual Stock. Read-only data which were generated as a result of re-indexation process. Where based on pre-defined mapping we define what sources are assigned to current scope (sales channel), and aggregates quantities from all these sources. Also we use StockItem to check whether specific Product is in Stock or Out of Stock.
+Making this segregation by Read-Only interface (StockItem) and Write-Only interface (SourceItem) we achieve CQRS on the level of Inventory architecture.
+Roughly saying, all the GET HTTP requests should use StockItem entity, all the POST/PUT should use SourceItem.
 
 When Customer buys the product, it should be shipped from the particular location. A customer usually does not care what location product was shipped from, as soon as this is the cheapest option. For the Merchant, it is important to have minimal overhead for the inventory storage and shipping costs. An algorithm which assigns the particular inventory to the order item should take all these considerations into account and select the best possible options.
 Our current idea is to provide two out of the box algorithms:
