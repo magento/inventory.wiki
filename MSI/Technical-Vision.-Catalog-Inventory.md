@@ -12,7 +12,7 @@ We call it – Virtual Aggregated Stock (StockItem in Magento words).
 
 There are two important responsibility to stock handling:
 * Aggregation (StockItem), aggregating the stock of several sources 
-* Multiple sales channels can use the same aggregate (DE & NL sharing the same source)
+* Multiple sales channels can use the same aggregate (DE & NL sharing the same stock)
 
 ![](http://i.imgur.com/tiDzphW.png)
 
