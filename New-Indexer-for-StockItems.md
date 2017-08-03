@@ -1,3 +1,9 @@
+## Table of Contents
+* [What we need to index](#what-we-need-to-index)
+* [Index Dimensions](#index-dimensions)
+* [Index Aliases and Zero Downtime](#index-aliases-and-zero-downtime)
+* [Pull Request for StockItem Index](#pull-request-for-stockitem-index)
+
 ## What we need to index
 
 [[MSI/admin-ui/reservations.png]]
@@ -151,3 +157,6 @@ interface GetAssignedStocksForSourceInterface
     public function execute($sourceId);
 }
 ```
+## Pull Request for StockItem Index
+
+Work in Progress. Current code responsible for StockItem idex could be found [https://github.com/magento-engcom/magento2/pull/49](https://github.com/magento-engcom/magento2/pull/49)
