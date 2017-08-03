@@ -10,7 +10,7 @@ If Customer comes to this website and wants to buy some product (Product1), we s
 Qty of Product1 on A + Qty of Product1 on B + Qty of Product1 on C
 We call it – Virtual Aggregated Stock (StockItem in Magento words).
 
-There are two important responsibility to stock handling:
+There are two important considerations for stock handling:
 * Aggregation (StockItem), aggregating the stock of several sources 
 * Multiple sales channels can use the same aggregate (DE & NL share the same stock)
 
