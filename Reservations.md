@@ -52,14 +52,17 @@ Thus, we make a decision that we can proceed to checkout.
 
 ### Binding Reservation to Order. And Order Cancellation 
 
-We no need to bind a Reservation for Order placed, because that could introduce additional complexity and locks.
-We see Reservation as append-only operation. Like a log of commands (in Event Sourcing).
-Our stock calculation is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU minus all created reservations for this SKU made in the same Scope/SalesChannel (status = CREATED) plus all created reservations for this SKU made in the same Scope/SalesChannel (status = CANCELLED)
+We no need to bind a Reservation for Order placed (by order id, or order items), because that could introduce additional complexity and locks.
+We see Reservation as append-only operation. Like a log of commands (in Event Sourcing terms).
+Our stock calculation is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU **minus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CREATED)_ **plus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CANCELLED)_
 So, let’s imagine that Customer A bought 30 items of some product - we create a reservation for this sale.
 
 `ReservationID - 1 , StockId - 1, SKU - SKU-1, Qty - 30, Status - CREATED`
+
 if the order is canceled we could just create another Reservation
+
 `ReservationID - 2 , StockId - 1, SKU - SKU-1, Qty - 30, Status - CANCELLED`
+
 So, **we don't remove or modify already created reservations**, just append another one, which makes quantity correction.
 
 So, the second reservation would neglect the 1st one
