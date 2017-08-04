@@ -225,3 +225,25 @@ interface ReservationAppend
 }
 
 ```
+
+```php
+namespace Magento\InventoryApi\Api;
+
+/**
+ * Command which returns Reservation by Product SKU and Stock
+ *
+ * @api
+ */
+interface GetReservationsForProduct
+{
+    /**
+     * Get Reservations for given SKU in a given Stock
+     *
+     * @param string $sku
+     * @param int $stock_id
+     * @return Reservations[]
+     */
+    public function execute($sku, $stock_id);
+}
+
+```
