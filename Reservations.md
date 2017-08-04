@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Reservation Mechanism and its APIs](#reservation-mechanism-and-its-apis)
 * [Description of Order Placement operation Step by Step](#description-of-order-placement-operation-step-by-step)
+* [Reservation API](#reservation-api)
 
 ##   Reservation Mechanism and its APIs
 
@@ -68,8 +69,159 @@ So, **we don't remove or modify already created reservations**, just append anot
 So, the second reservation would neglect the 1st one
 Like +30 - 30 = 0
 
+## Reservation API
 
+### Data Interface
 
+```php
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+namespace Magento\InventoryApi\Api\Data;
 
+use Magento\Framework\Api\ExtensibleDataInterface;
+use Magento\InventoryApi\Api\Data\ReservationExtensionInterface;
 
+/**
+ * The entity responsible for reservations, created to keep inventory amount (product quantity) up-to-date.
+ * It is created to have a state between order creation and inventory deduction (deduction of specific SourceItems)
+ *
+ * @api
+ */
+interface ReservationInterface extends ExtensibleDataInterface
+{
+    /**
+     * Constants for keys of data array. Identical to the name of the getter in snake case
+     */
+    const RESERVATION_ID = 'reservation_id';
+    const STOCK_ID = 'stock_id';
+    const SKU = 'sku';
+    const QUANTITY = 'quantity';
+    const STATUS = 'status';
 
+    /**#@+
+     * Reservation possible statuses
+     */
+    const STATUS_CREATED = 1;   // For Order Created
+    const STATUS_CANCELLED = 2; // For Order Cancelled
+
+    /**#@-*/
+
+    /**
+     * Get Reservation id
+     *
+     * @return int|null
+     */
+    public function getReservationId();
+
+    /**
+     * Get stock id
+     *
+     * @param int $stockId
+     * @return void
+     */
+    public function getStockId($stockId);
+
+    /**
+     * Get Product SKU
+     *
+     * @return string|null
+     */
+    public function getSku();
+
+    /**
+     * Get Product Qty
+     *
+     * @return float|null
+     */
+    public function getQuantity();
+
+    /**
+     * Get Reservation Status
+     *
+     * @return int|null
+     */
+    public function getStatus();
+
+    /**
+     * Set Reservation Id
+     *
+     * @param int $reservationId
+     * @return void
+     */
+    public function setReservationId($reservationId);
+
+    /**
+     * Set stock id
+     *
+     * @param int $stockId
+     * @return void
+     */
+    public function setStockId($stockId);
+    
+    /**
+     * Set product SKU
+     *
+     * @param string $sku
+     * @return void
+     */
+    public function setSku($sku);
+    
+    /**
+     * Set Reservation quantity
+     *
+     * @param float $quantity
+     * @return void
+     */
+    public function setQuantity($quantity);
+    
+    /**
+     * Set Reservation status (One of self::STATUS_*)
+     *
+     * @param int $status
+     * @return void
+     */
+    public function setStatus($status);
+
+    /**
+     * Retrieve existing extension attributes object
+     *
+     * @return \Magento\InventoryApi\Api\Data\ReservationExtensionInterface|null
+     */
+    public function getExtensionAttributes();
+
+    /**
+     * Set an extension attributes object
+     *
+     * @param \Magento\InventoryApi\Api\Data\ReservationExtensionInterface $extensionAttributes
+     * @return void
+     */
+    public function setExtensionAttributes(ReservationExtensionInterface $extensionAttributes);
+}
+
+```
+
+### Reservation Service
+
+```php
+/**
+ * Command which append reservations when order placed or cancelled
+ *
+ * @api
+ */
+interface ReservationAppend
+{
+    /**
+     * Append reservations when Order Placed (or Cancelled)
+     *
+     * @param Reservation[] $reservations
+     * @return void
+     * @throws \Magento\Framework\Exception\InputException
+     * @throws \Magento\Framework\Exception\CouldNotSaveException
+     */
+    public function execute(array $reservations);
+}
+
+```
