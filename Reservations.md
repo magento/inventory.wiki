@@ -203,7 +203,7 @@ interface ReservationInterface extends ExtensibleDataInterface
 
 ```
 
-### Reservation Service
+### Reservation Services
 
 Append Reservation Service - used at a time when Order placed or canceled.
 At this time, we create a bunch of Reservations, each one responsible for particular SKU
@@ -229,6 +229,8 @@ interface ReservationAppend
 
 ```
 
+Next service used inside the StockItem entity and helps get precise Qty of Product available for sale.
+Because the source qty (quantity of product in particular brick and mortar store or warehouse) would be deducted just when the order would be processed there is a possibility of latency (delay), between order placement and order processing. Thus, we need to use opened Reservations to get a precise Qty of Stock availability.
 ```php
 
 /**
