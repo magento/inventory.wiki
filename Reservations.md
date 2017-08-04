@@ -53,7 +53,7 @@ Thus, we make a decision that we can proceed to checkout.
 
 ### Binding Reservation to Order. And Order Cancellation 
 
-We no need to bind a Reservation for Order placed (by order id, or order items), because that could introduce additional complexity and locks.
+We no need to bind a Reservation to Order placed (by order id, or order items), because that could introduce additional complexity and locks.
 We see Reservation as append-only operation. Like a log of commands (in Event Sourcing terms).
 Our stock calculation is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU **minus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CREATED)_ **plus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CANCELLED)_
 So, let’s imagine that Customer A bought 30 items of some product - we create a reservation for this sale.
@@ -105,7 +105,7 @@ interface ReservationInterface extends ExtensibleDataInterface
      * Reservation possible statuses
      */
     const STATUS_CREATED = 1;   // For Order Created
-    const STATUS_CANCELLED = 2; // For Order Cancelled
+    const STATUS_CANCELED = 2; // For Order Canceled
 
     /**#@-*/
 
@@ -205,9 +205,12 @@ interface ReservationInterface extends ExtensibleDataInterface
 
 ### Reservation Service
 
+Append Reservation Service - used at a time when Order placed or canceled.
+At this time, we create a bunch of Reservations, each one responsible for particular SKU
+And add these reservations for processing.
 ```php
 /**
- * Command which append reservations when order placed or cancelled
+ * Command which appends reservations when order placed or canceled
  *
  * @api
  */
@@ -227,7 +230,6 @@ interface ReservationAppend
 ```
 
 ```php
-namespace Magento\InventoryApi\Api;
 
 /**
  * Command which returns Reservation by Product SKU and Stock
@@ -240,10 +242,10 @@ interface GetReservationsForProduct
      * Get Reservations for given SKU in a given Stock
      *
      * @param string $sku
-     * @param int $stock_id
+     * @param int $stockId
      * @return Reservations[]
      */
-    public function execute($sku, $stock_id);
+    public function execute($sku, $stockId);
 }
 
 ```
