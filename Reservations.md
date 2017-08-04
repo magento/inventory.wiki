@@ -33,7 +33,7 @@ At the time of order placement, the system is **agnostic** to the fact from whic
 Also, we can't deduct Qty of StockItem A, because it's [read-only interface and represents index value](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems).
 Thus, we create a Reservation for SKU-1 on Stock A in the amount of 30 items. **Reservation creation is append-only operation**, so there are no checks and blocking operations (locks) needed.
 
-### The currect state of the system after first order has been placed:
+### The currect state of the system after first order has been placed (but not yet processed):
 
 Amount of SKU-1 on physical sources: 
 * SourceItem A — 20
