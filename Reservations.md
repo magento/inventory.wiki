@@ -31,7 +31,7 @@ Magento needs to decide whether we can proceed a sell (do we have enough product
 
 At the time of order placement, the system is **agnostic** to the fact from which physical sources the qty of SKU-1 would be deducted afterward, that's why we don't use SourceItem interfaces during this process (order placement).
 Also, we can't deduct Qty of StockItem A, because it's [read-only interface and represents index value](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems).
-Thus, we create a Reservation for SKU-1 on Stock A in the amount of 30 items. Reservation creation is append-only operation, so there is no checks and blocking needed.
+Thus, we create a Reservation for SKU-1 on Stock A in the amount of 30 items. **Reservation creation is append-only operation**, so there is no checks and blocking needed.
 
 ### The currect state of the system after first order has been placed:
 
