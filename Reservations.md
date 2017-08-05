@@ -102,11 +102,14 @@ interface ReservationInterface extends ExtensibleDataInterface
     const STATUS = 'status';
 
     /**#@+
-     * Reservation possible statuses
+     * Reservation possible statuses. Maybe make sense to intorduce extension point for Reservation Open-Close satuses
      */
-    const STATUS_CREATED = 1;   // For Order Created
-    const STATUS_CANCELED = 2; // For Order Canceled
+    const STATUS_ORDER_CREATED = 1;    // For Order Placed
+    const STATUS_RETURN_CREATED = 2;   // For RMA Placed
 
+    const STATUS_OREDER_COMPLETE = 101; // For Order Complete
+    const STATUS_OREDER_CANCELED = 102; // For Order Canceled
+    const STATUS_RMA_COMPLATE = 103;    // For RMA Canceled
     /**#@-*/
 
     /**
@@ -256,3 +259,35 @@ interface GetReservationsForProduct
 At the time of StockItem re-indexation it's too late to clear/complete open Reservations. Because StockItem index accepts SourceItem records which were updated as the result of Source Selection Algorithm. And it's impossible to detect in which scope (sales channel/stock id) the order has been placed. Thus, it's impossible to decide which Reservations should be complete, because Reservation created in the scope of stock_id (which is absent at this moment, Source could be assigned to More than 1 Stock).
 
 That's why we need to complete reservations at the Order processing time, when we processed the Order and got a result from Source Selection Algorithm (sources from which we need to fulfill the order placed, and the precise quantity of SKUs we need to deduct from the SourceItems). 
+
+As reservations are append-only operations it's proposed not to modify status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above +30 -30 = 0).
+That's why it's proposed to introduce OPENNING and CLOSING Reservation statuses for each business use cases.
+```
+Reservation for ORDER PLACED -> Reservation for ORDER COMPLETE
+Reservation for ORDER PLACED -> Reservation for ORDER CANCELED
+Reservation for RETURN (RMA) PLACED -> Reservation for RETURN (RMA) COMPLETE
+```
+
+For Opening Statuses it's proposed to use Integer values **below 100**. For example, 
+Reservation for ORDER PLACED - 1
+Reservation for RETURN (RMA) PLACED - 2
+For Closing Statuses it's proposed to use Integer values **above 100**. For example, 
+Reservation for ORDER COMPLETE - 101
+Reservation for ORDER CANCELED - 102
+Reservation for RETURN (RMA) COMPLETE - 103
+
+Idea is to clear reservation table (if needed) to prevent overloading finding Complete reservations (those one which were initially opened and then closed. So, we have a pair of reservations with one of Opening and Closing statuses accordingly).
+
+Launching a script periodically we could find such pairs and remove them from the table not affecting the calculation.
+```sql
+select 
+   MAX(r.status) as grouped_status, group_concat(reservation_id) as reservations
+from 
+   Reservations as r
+group by
+   stock_id, sku, qty
+having
+   grouped_status > 100
+```
+After executing this query we will get completed pairs in the **reservations**. Which then could be deleted from the reservations table. 
+It doesn't matter how fast is above query (how much time take to proceed one), because it's launched for service purposes only to remove unneeded reservations.
