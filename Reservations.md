@@ -251,3 +251,8 @@ interface GetReservationsForProduct
 }
 
 ```
+### Removal of processed Reservations
+
+At the time of StockItem re-indexation it's too late to clear/complete open Reservations. Because StockItem index accepts SourceItem records which were updated as the result of Source Selection Algorithm. And it's impossible to detect in which scope (sales channel/stock id) the order has been placed. Thus, it's impossible to decide which Reservations should be complete, because Reservation created in the scope of stock_id (which is absent at this moment, Source could be assigned to More than 1 Stock).
+
+That's why we need to complete reservations at the Order processing time, when we processed the Order and got a result from Source Selection Algorithm (sources from which we need to fulfill the order placed, and the precise quantity of SKUs we need to deduct from the SourceItems). 
