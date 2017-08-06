@@ -211,6 +211,8 @@ interface ReservationInterface extends ExtensibleDataInterface
 Append Reservation Service - used at a time when Order placed or canceled.
 At this time, we create a bunch of Reservations, each one responsible for particular SKU
 And add these reservations for processing.
+This service _must ensure_ that client doesn't use ReservationAppend service _to update already created reservations_. Because Reservations are append-only entities.
+For example, if we will use Database generated IDs, we could check the ReservationId which is passed in the scope of ReservationInterface is nullified. Or if UUIDs are used, we could check that there are no reservations with the same UUID placed already.
 ```php
 /**
  * Command which appends reservations when order placed or canceled
