@@ -199,7 +199,6 @@ To keep your test environment clean, clear all entities created in fixture files
 For example, in our case we have [app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php) 
 
 ```php
-
 use Magento\Framework\Api\SearchCriteriaBuilder;
 use Magento\InventoryApi\Api\Data\StockInterface;
 use Magento\InventoryApi\Api\StockRepositoryInterface;
