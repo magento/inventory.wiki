@@ -165,7 +165,7 @@ class UpdateTest extends WebapiAbstract
     }
 ```
 
-Our fixture in this case is pretty simple. It creates a Stock which needs to be updated in the scope of Test Case (update test case).
+Our fixture in this case is pretty simple. It creates a Stock which needs to be updated in the scope of Test Case (update test case). [app/code/Magento/InventoryApi/Test/_files/stock/stock.php](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/_files/stock/stock.php)
 
 ```php
 use Magento\Framework\Api\DataObjectHelper;
