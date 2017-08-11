@@ -168,6 +168,12 @@ class UpdateTest extends WebapiAbstract
 Our fixture in this case is pretty simple. It creates a Stock which needs to be updated in the scope of Test Case (update test case).
 
 ```php
+use Magento\Framework\Api\DataObjectHelper;
+use Magento\InventoryApi\Api\Data\StockInterface;
+use Magento\InventoryApi\Api\Data\StockInterfaceFactory;
+use Magento\InventoryApi\Api\StockRepositoryInterface;
+use Magento\TestFramework\Helper\Bootstrap;
+
 /** @var StockInterfaceFactory $stockFactory */
 $stockFactory = Bootstrap::getObjectManager()->get(StockInterfaceFactory::class);
 /** @var DataObjectHelper $dataObjectHelper */
