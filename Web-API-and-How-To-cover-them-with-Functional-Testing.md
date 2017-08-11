@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Introduction to Web API](#introduction-to-web-api)
 * [WebAPI in MSI](#webapi-in-msi)
+* [WebAPI Functional Testing](#webapi-functional-testing)
 
 ## Introduction to Web API 
 
@@ -75,3 +76,20 @@ Each typical route declaration consists of:
 - HTTP Method (GET, POST, PUT, DELETE) which should be used
 - Service class and method which is binded to URL specified above
 - Access control list, which provides an ability to specify who can access this API (for example, “anonymous” means anyone can access the service).
+
+After that (*also after you created an integration as described [here](http://devdocs.magento.com/guides/v2.0/get-started/bk-get-started-api.html)) you can make an external REST/SOAP calls to your Magento system.
+
+For example, after executing the command:
+`$curl http://127.0.0.1/index.php/rest/V1/inventory/stock/42`
+
+The Magento framework will then parse the URL, extract the arguments from the URL, and provide as arguments to the `Magento\InventoryApi\Api\StockRepositoryInterface::get($stockId)` method call, in our case $stockId binded to 42 value provided as a part of the URL.
+```xml
+    <!-- Example: curl http://127.0.0.1/index.php/rest/V1/inventory/stock/42 -->
+    <route url="/V1/inventory/stock/:stockId" method="GET">
+        <service class="Magento\InventoryApi\Api\StockRepositoryInterface" method="get"/>
+        <resources>
+            <resource ref="Magento_InventoryApi::stock"/>
+        </resources>
+    </route>
+```
+## WebAPI Functional Testing
