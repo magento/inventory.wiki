@@ -14,7 +14,7 @@ More about Web API configuration you can find on the [Magento DevDocs](http://de
 Magento has been constantly improving its Web APIs. Another big step forward on this way was integration with [Swagger](https://swagger.io/). After this integration developer can request a JSON Schema listing all the REST URLs supported by Magento instance (exactly the same as WSDL files for SOAP APIs). 
 
 This is an example, of what you can get for out-of-the-box Magento installation: [http://devdocs.magento.com/swagger/](http://devdocs.magento.com/swagger/).
- *documentation on the Magento devdocs website is generated with SwaggerUI using a schema derived from the latest build of Magento 2 Community Edition. 
+ _*documentation on the Magento devdocs website is generated with SwaggerUI using a schema derived from the latest build of Magento 2 Community Edition_. 
 So using the built-in ability to fetch the schema means you can always be sure you are getting the exact URLs supported by the site, taking into account which modules are active. More about Swagger integration with Magento 2 read on the [DevDocs](http://devdocs.magento.com/guides/v2.0/rest/generate-local.html).
 
 ### Headless Magento
