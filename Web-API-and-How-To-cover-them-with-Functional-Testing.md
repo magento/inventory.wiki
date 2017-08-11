@@ -218,3 +218,31 @@ if ($searchResult->getTotalCount()) {
     $stockRepository->deleteById($stock->getStockId());
 }
 ```
+
+Also to follow best practices we recommend to prepare fixtures using WebAPI calls as well.
+So, for testing how **Save** method works, use Web API **Get** call to retrieve result for the entity which was saved just before.
+
+because potentially such test is **fragile**:
+```php
+        $productRepository = $this->objectManager->create(\Magento\Catalog\Api\ProductRepositoryInterface::class);
+        $productRepository->save($productRepository->get(self::SIMPLE_PRODUCT_SKU)->setData('cost', $cost));
+        $serviceInfo = [
+            'rest' => [
+                'resourcePath' => '/V1/products/cost-information',
+                'httpMethod' => \Magento\Framework\Webapi\Rest\Request::HTTP_METHOD_POST
+            ],
+            'soap' => [
+                'service' => self::SERVICE_NAME,
+                'serviceVersion' => self::SERVICE_VERSION,
+                'operation' => self::SERVICE_NAME . 'Get',
+            ],
+        ];
+        $response = $this->_webApiCall($serviceInfo, ['skus' => [self::SIMPLE_PRODUCT_SKU]]);
+
+        /** @var \Magento\Catalog\Api\Data\ProductInterface $product */
+        $product = $productRepository->get(self::SIMPLE_PRODUCT_SKU);
+
+        $this->assertNotEmpty($response);
+        $this->assertEquals($product->getCost(), $cost);
+```
+Because it implies that **Web API calls are made to the same host where Tests are hosted**. And of it's not check with Repository Interface will fail. 
