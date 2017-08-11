@@ -93,3 +93,5 @@ The Magento framework will then parse the URL, extract the arguments from the UR
     </route>
 ```
 ## WebAPI Functional Testing
+
+The Web API testing framework allows you to test Magento Web API from the client application point of view. The tests can be used with either REST or SOAP. See [How to Run the Tests](http://devdocs.magento.com/guides/v2.0/get-started/web-api-functional-testing.html) for more information.
