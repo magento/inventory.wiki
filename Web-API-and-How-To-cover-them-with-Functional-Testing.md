@@ -1,5 +1,6 @@
 ## Table of Contents
-* [Introduction to Web API ](#introduction-to-web-api)
+* [Introduction to Web API](#introduction-to-web-api)
+* [WebAPI in MSI](#webapi-in-msi)
 
 ## Introduction to Web API 
 
@@ -19,3 +20,6 @@ Improving Web API is very important because of concept which is called [Headless
 
 Slide from the presentation given by Riccardo Tempesta ([@RicTempesta](https://twitter.com/RicTempesta) on Twitter )
 ![Headless Magento 2](http://i.imgur.com/IdHfWBW.jpg)
+
+## Web API in MSI
+
