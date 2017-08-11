@@ -107,3 +107,108 @@ Before that all the tests had to be located in the `dev/test/api-functional/test
     </testsuites>
 ```
 That will improve modularity of code, make our code more cohesive and will simplify work with code (as all code belonging to one module including tests would be stored in that module). *_these changes would be delivered into mainline soon_.
+
+Because API-Functional testing are tests which cover API, but not concrete implementation it makes sense to put WebAPI tests in the module which declares API contracts (**InventoryAPI**), but not the module which provides an implementation (**Inventory**).
+
+### Implementation Details
+
+The Web API functional testing framework depends on the integration testing framework and reuses most of the classes implemented there.
+In the Web API functional tests only, the custom annotation `@magentoApiDataFixture` is available for declaring fixtures. The difference of this annotation from `@magentoDataFixture` is that the fixture will be committed and accessible during HTTP requests made within the test body. The usage rules of `@magentoApiDataFixture` are the same as `@magentoDataFixture` usage rules.
+
+Here you can see that for [testing Stock Update operation](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/Api/StockRepository/UpdateTest.php#L22-L49) we use the fixture:
+`@magentoApiDataFixture ../../../../app/code/Magento/InventoryApi/Test/_files/stock/stock.php`
+```php
+namespace Magento\InventoryApi\Test\Api\StockRepository;
+
+use Magento\Framework\Webapi\Rest\Request;
+use Magento\InventoryApi\Api\Data\StockInterface;
+use Magento\TestFramework\Assert\AssertArrayContains;
+use Magento\TestFramework\TestCase\WebapiAbstract;
+
+class UpdateTest extends WebapiAbstract
+{
+    /**#@+
+     * Service constants
+     */
+    const RESOURCE_PATH = '/V1/inventory/stock';
+    const SERVICE_NAME = 'inventoryApiStockRepositoryV1';
+    /**#@-*/
+
+    /**
+     * @magentoApiDataFixture ../../../../app/code/Magento/InventoryApi/Test/_files/stock/stock.php
+     */
+    public function testUpdate()
+    {
+        $stock = $this->getStockDataByName('stock-name-1');
+        $stockId = $stock[StockInterface::STOCK_ID];
+        $expectedData = [
+            StockInterface::NAME => 'stock-name-1-updated',
+        ];
+        $serviceInfo = [
+            'rest' => [
+                'resourcePath' => self::RESOURCE_PATH . '/' . $stockId,
+                'httpMethod' => Request::HTTP_METHOD_PUT,
+            ],
+            'soap' => [
+                'service' => self::SERVICE_NAME,
+                'operation' => self::SERVICE_NAME . 'Save',
+            ],
+        ];
+        if (TESTS_WEB_API_ADAPTER == self::ADAPTER_REST) {
+            $this->_webApiCall($serviceInfo, ['stock' => $expectedData]);
+        } else {
+            $requestData = $expectedData;
+            $requestData['stockId'] = $stockId;
+            $this->_webApiCall($serviceInfo, ['stock' => $requestData]);
+        }
+        AssertArrayContains::assert($expectedData, $this->getStockDataById($stockId));
+    }
+```
+
+Our fixture in this case is pretty simple. It creates a Stock which needs to be updated in the scope of Test Case (update test case).
+
+```php
+/** @var StockInterfaceFactory $stockFactory */
+$stockFactory = Bootstrap::getObjectManager()->get(StockInterfaceFactory::class);
+/** @var DataObjectHelper $dataObjectHelper */
+$dataObjectHelper = Bootstrap::getObjectManager()->get(DataObjectHelper::class);
+/** @var StockRepositoryInterface $stockRepository */
+$stockRepository = Bootstrap::getObjectManager()->get(StockRepositoryInterface::class);
+
+/** @var StockInterface $stock */
+$stock = $stockFactory->create();
+$dataObjectHelper->populateWithArray(
+    $stock,
+    [
+        StockInterface::NAME => 'stock-name-1',
+    ],
+    StockInterface::class
+);
+$stockRepository->save($stock);
+```
+
+It's recommended to reuse fixtures defined in the scope of Integrational tests, no need to have independent fixtures for WebAPI and Integration tests because they will look the same. Having reusable fixtures will help us follow the DRY (Don't Repeat Yourself) principle.
+To keep your test environment clean, clear all entities created in fixture files or within tests itself from the DB after test execution. This can be done either directly in tearDown or by a corresponding rollback for the fixture file. This file should be named the same as a fixture, but with `_rollback` suffix.
+
+For example, in our case we have [app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php) 
+
+```php
+
+use Magento\Framework\Api\SearchCriteriaBuilder;
+use Magento\InventoryApi\Api\Data\StockInterface;
+use Magento\InventoryApi\Api\StockRepositoryInterface;
+use Magento\TestFramework\Helper\Bootstrap;
+/** @var StockRepositoryInterface $stockRepository */
+$stockRepository = Bootstrap::getObjectManager()->get(StockRepositoryInterface::class);
+/** @var SearchCriteriaBuilder $searchCriteriaBuilder */
+$searchCriteriaBuilder = Bootstrap::getObjectManager()->get(SearchCriteriaBuilder::class);
+$searchCriteria = $searchCriteriaBuilder
+    ->addFilter(StockInterface::NAME, ['stock-name-1', 'stock-name-1-updated'], 'in')
+    ->create();
+$searchResult = $stockRepository->getList($searchCriteria);
+if ($searchResult->getTotalCount()) {
+    $items = $searchResult->getItems();
+    $stock = reset($items);
+    $stockRepository->deleteById($stock->getStockId());
+}
+```
