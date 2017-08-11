@@ -95,3 +95,15 @@ The Magento framework will then parse the URL, extract the arguments from the UR
 ## WebAPI Functional Testing
 
 The Web API testing framework allows you to test Magento Web API from the client application point of view. The tests can be used with either REST or SOAP. See [How to Run the Tests](http://devdocs.magento.com/guides/v2.0/get-started/web-api-functional-testing.html) for more information.
+
+First of all, we've [provided a possibility](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/dev/tests/api-functional/phpunit.xml.dist#L19) to write Functional API tests in the scope of module to which they belong.
+Before that all the tests had to be located in the `dev/test/api-functional/testsuite`
+```xml
+    <testsuites>
+        <testsuite name="Magento Web API Functional Tests">
+            <directory suffix="Test.php">testsuite</directory>
+            <directory suffix="Test.php">../../../app/code/*/*/Test/Api</directory>
+        </testsuite>
+    </testsuites>
+```
+That will improve modularity of code, make our code more cohesive and will simplify work with code (as all code belonging to one module including tests would be stored in that module). *_these changes would be delivered into mainline soon_.
