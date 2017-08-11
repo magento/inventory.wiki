@@ -1,3 +1,6 @@
+## Table of Contents
+* [Introduction to Web API ](#introduction-to-web-api)
+
 ## Introduction to Web API 
 
 In Magento 2, the Web API testing allows us to test Magento 2 API from the client application perspective. 
