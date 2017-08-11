@@ -14,7 +14,9 @@ Magento has been constantly improving its Web APIs. Another big step forward on 
 
 This is an example, of what you can get for out-of-the-box Magento installation: [http://devdocs.magento.com/swagger/](http://devdocs.magento.com/swagger/).
  *documentation on the Magento devdocs website is generated with SwaggerUI using a schema derived from the latest build of Magento 2 Community Edition. 
-So using the built in ability to fetch the schema means you can always be sure you are getting the exact URLs supported by the site, taking into account which modules are active.
+So using the built-in ability to fetch the schema means you can always be sure you are getting the exact URLs supported by the site, taking into account which modules are active. More about Swagger integration with Magento 2 read on the [DevDocs](http://devdocs.magento.com/guides/v2.0/rest/generate-local.html).
+
+### Headless Magento
 
 Improving Web API is very important because of concept which is called [Headless Magento](https://alankent.me/2016/12/14/headless-magento-and-extensions/) gets more and more popularity and business model  where Magento 2 integrated with other external systems (like Drupal, Wordpress etc) or custom UI (for example, Single Page Application UI written on Angular or similar JS frameworks) which interacts with Magento Back-end business logic. 
 
@@ -23,3 +25,53 @@ Slide from the presentation given by Riccardo Tempesta ([@RicTempesta](https://t
 
 ## Web API in MSI
 
+The list of all possible Web APIs could be Found in **InventoryAPI** module 
+[/app/code/Magento/InventoryApi/etc/webapi.xml](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/etc/webapi.xml). It's important to underline, that because WebAPIs are entry-points for APIs belonging to Service Layer of the module, we put WebAPI configuration to the module which stores Inventory API (**InventoryAPI**), but not to the module which holds the implementation of these API (**Inventory**).
+
+Our typical Repository methods are well-mapped for RESTful APIs
+```
+Repository::get -> HTTP GET 
+Repository::save  -> HTTP POST (in case when we create new entity) or HTTP PUT (in case we update entity by ID)
+Repository::delete -> HTTP DELETE
+Repository::getList -> HTTP GET 
+```
+
+Here you can see the example of such Mapping for **Stock** entity:
+```xml
+    <!-- Stock -->
+    <route url="/V1/inventory/stock" method="GET">
+        <service class="Magento\InventoryApi\Api\StockRepositoryInterface" method="getList"/>
+        <resources>
+            <resource ref="Magento_InventoryApi::stock"/>
+        </resources>
+    </route>
+    <route url="/V1/inventory/stock/:stockId" method="GET">
+        <service class="Magento\InventoryApi\Api\StockRepositoryInterface" method="get"/>
+        <resources>
+            <resource ref="Magento_InventoryApi::stock"/>
+        </resources>
+    </route>
+    <route url="/V1/inventory/stock" method="POST">
+        <service class="Magento\InventoryApi\Api\StockRepositoryInterface" method="save"/>
+        <resources>
+            <resource ref="Magento_InventoryApi::stock_edit"/>
+        </resources>
+    </route>
+    <route url="/V1/inventory/stock/:stockId" method="PUT">
+        <service class="Magento\InventoryApi\Api\StockRepositoryInterface" method="save"/>
+        <resources>
+            <resource ref="Magento_InventoryApi::stock_edit"/>
+        </resources>
+    </route>
+    <route url="/V1/inventory/stock/:stockId" method="DELETE">
+        <service class="Magento\InventoryApi\Api\StockRepositoryInterface" method="deleteById"/>
+        <resources>
+            <resource ref="Magento_InventoryApi::stock_delete"/>
+        </resources>
+    </route>
+```
+Each typical route declaration consists of:
+- Specifying URL by which current API would be accessible
+- HTTP Method (GET, POST, PUT, DELETE) which should be used
+- Service class and method which is binded to URL specified above
+- Access control list, which provides an ability to specify who can access this API (for example, “anonymous” means anyone can access the service).
