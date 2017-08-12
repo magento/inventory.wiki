@@ -300,7 +300,7 @@ At the time of StockItem re-indexation it's too late to clear/complete open Rese
 
 That's why we need to complete reservations at the Order processing time, when we processed the Order and got a result from Source Selection Algorithm (sources from which we need to fulfill the order placed, and the precise quantity of SKUs we need to deduct from the SourceItems). 
 
-As reservations are append-only operations it's proposed not to modify status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above +30 -30 = 0).
+As reservations are append-only operations it's proposed not to modify status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above -30 +30 = 0).
 That's why it's proposed to introduce OPENNING and CLOSING Reservation statuses for each business use cases.
 ```
 Reservation for ORDER PLACED -> Reservation for ORDER COMPLETE
