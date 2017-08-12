@@ -226,6 +226,24 @@ interface ReservationInterface extends ExtensibleDataInterface
 
 ```
 
+*We should to consider a possibility when we no need to expose Reservation API for WebAPI (REST and SOAP).
+Currently, in Magento 2 WebAPI [imposes some restrictions for entity interfaces](https://github.com/magento/magento2/blob/develop/lib/internal/Magento/Framework/Webapi/ServiceInputProcessor.php#L189) (existence getter and setter methods).
+Thus, if we would not expose Reservation entity for WebAPI (REST, SOAP) -> we could use any interface we want (don't have mandatory setter methods).
+And because we agreed that Reservations are append-only immutable entities we could eliminate all the setter methods.
+So, we will end-up with ReservationInterface consisting of just getter methods.
+And we need to introduce `ReservationBuilderInterface` which will allow the possibility to set data into the reservation when we need to create one.
+after that, we could build Reservation entity.
+
+```php
+$reservationBuilder->setStockId(1);
+$reservationBuilder->setSku('sku');
+$reservationBuilder->setQty(10);
+$newReservation = $reservationBuilder->build();
+//now we could save Reservation entity 
+$reservationAppend->execute([$newReservation]);
+```
+Doing so, we could **ensure immutability on the level of Reservation interface**.
+
 ### Reservation Services
 
 Append Reservation Service - used at a time when Order placed or canceled.
