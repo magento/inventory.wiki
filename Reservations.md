@@ -28,7 +28,7 @@ When a customer comes to the website, the system detects Stock which should be u
 
 Let's assume customer comes to Default Website and wants to buy product SKU-1 in the amount of 30 items.
 
-Magento needs to decide whether we can proceed a sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, _minus a number of all existing reservations for product SKU-1 on Stock A_ in our case there are no reservations created, so the number is 0, 55 - 0 > 30, so we can proceed to checkout and place order.
+Magento needs to decide whether we can proceed a sale (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, _minus an aggregated quantity of all opened reservations for product SKU-1 on Stock A, plus an aggregated quantity of all closed reservations for product SKI-1 on Stock A._ In our case there are no reservations created, so the number is 0, 55 - 0 > 30, so we can proceed to checkout and place order.
 
 At the time of order placement, the system is **agnostic** to the fact from which physical sources the qty of SKU-1 would be deducted afterward, that's why we don't use SourceItem interfaces during this process (order placement).
 Also, we can't deduct Qty of StockItem A, because it's [read-only interface and represents index value](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems).
@@ -47,7 +47,7 @@ Reservation for SKU-1 on Stock A created in amount of 30 items.
 While we didn't process first order yet, because of high latency, another customer comes to the website and wants to order SKU-1 in amount of 10 items.
 
 Magento starts to follow the steps mentioned above.
-Magento needs to decide whether we can proceed a sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, minus a number of all existing reservations for product SKU-1 on Stock A in our case there is a reservation for 30 items of SKU-1 on Stock A, 
+Magento needs to decide whether we can proceed a sale (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, minus an aggregated quantity of all opened reservations for product SKU-1 on Stock A and plus an aggregated quantity of all closed reservations for product SKU-1, in our case there is an open reservation for (-30) items of SKU-1 on Stock A, 
 55 - 30 = 25 > 10
 Thus, we make a decision that we can proceed to checkout. 
 
