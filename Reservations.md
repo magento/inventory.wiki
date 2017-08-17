@@ -260,7 +260,7 @@ or
 Completed above order => Created Reservation for SKU-1 with Qty = (+30)
 ```
 
-Idea is to clear reservation table (if needed) to prevent overloading, finding Complete pairs of reservations. When we have a pair of reservations, **the sum of which is equal to O**, like -30 and +30. These two reservations don't affect the final quantity, thus could be deleted.
+Idea is to clear reservation table (if needed) to prevent overloading, finding Complete pairs of reservations. When we have a pair of reservations, **the sum of which is equal to O (Zero)**, like -30 and +30. These two reservations don't affect the final quantity, thus could be deleted.
 
 Launching a script periodically we could find such pairs and remove them from the table not affecting the calculation.
 ```sql
