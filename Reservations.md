@@ -205,7 +205,7 @@ To get Product Quantity available to be sold for specified Stock we need to intr
 ```php
 
 /**
- * Command which returns Quantity of products available to be sold by Product SKU and Stock Id
+ * Service which returns Quantity of products available to be sold by Product SKU and Stock Id
  *
  * @api
  */
