@@ -272,6 +272,6 @@ where
    stockId = {%id%} and sku  = {%sku%}
 ```
 After executing this query we will get a list of all created Reservations for the product in a given scope.
-Looping through these reservations we could find pairs which in sum gives 0 and remove them.
+Looping through these reservations we could find pairs which in sum gives 0 (Zero) and remove them.
  
 It doesn't matter how fast is above processing (how much time takes to proceed one) because it's launched for service purposes only to remove unneeded reservations.
