@@ -251,7 +251,7 @@ As reservations are append-only operations it's proposed not to modify the statu
 From the inventory point of view we don't bind Reservation to Order or other business operation, that's why we **don't introduce Reservation Statuses** (and apply [State Machine](https://en.wikipedia.org/wiki/State_pattern) design pattern for changing the reservation from one state to another one).
 All we need to do is to create another reservation. That's all.
 ```
-Order Placed for SKU-1 in Qty = 30 => Created Reservation for SKU-1 with Qty = (-30)
+Order Placed for SKU-1 in Qty 30 => Created Reservation for SKU-1 with Qty (-30)
 
 Canceled above order =>  Created Reservation for SKU-1 with Qty = (+30)
 
