@@ -48,7 +48,7 @@ While we didn't process first order yet, because of high latency, another custom
 
 Magento starts to follow the steps mentioned above.
 Magento needs to decide whether we can sell (do we have enough products to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, plus an aggregated quantity of all the reservations for product SKU-1 on Stock A 
-55 - 30 = 25 > 10
+55 + (-30) = 25 > 10
 Thus, we make a decision that we can proceed to checkout. 
 
 ### Binding Reservation to Order. And Order Cancellation 
