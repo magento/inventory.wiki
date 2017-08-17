@@ -83,12 +83,6 @@ where
 ```
 pretty simple query, and we've given total reservation qty.
 
-if we would have always Qty > 0, we need more sophisticated logic i.e.
-
-- process aggregation query for Open Reservation
-- process aggregation query for Closed Reservation
-- subtract 1. from 2.
-
 ## Reservation API
 
 ### Data Interface
