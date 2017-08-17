@@ -19,7 +19,7 @@ There is Product with SKU-1 which is stored on each of these sources in next qua
 * SourceItem B — 25
 * SourceItem C — 10 
 
-There is the only sales channel (Default Website)
+There is the only sales channel (Default Website).
 For this sales channel, we create a virtual aggregated stock - Stock A and assign all existing physical sources to it. Thus, StockItem A for SKU-1 has the Quantity  20+25+10 = 55
 
 When a customer comes to the website, the system detects Stock which should be used (in our case Website -> Stock A), in the scope of this Stock we choose StockItems for product quantity retrieval. In our case for SKU-1
@@ -28,7 +28,7 @@ When a customer comes to the website, the system detects Stock which should be u
 
 Let's assume customer comes to Default Website and wants to buy product SKU-1 in the amount of 30 items.
 
-Magento needs to decide whether we can proceed a sale (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, _minus an aggregated quantity of all opened reservations for product SKU-1 on Stock A, plus an aggregated quantity of all closed reservations for product SKI-1 on Stock A._ In our case there are no reservations created, so the number is 0, 55 - 0 > 30, so we can proceed to checkout and place order.
+Magento needs to decide whether we can sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, _plus an aggregated quantity of all the reservations for product SKU-1 on Stock A._ In our case there are no reservations created, so the number is 0, 55 - 0 > 30, so we can proceed to checkout and place order.
 
 At the time of order placement, the system is **agnostic** to the fact from which physical sources the qty of SKU-1 would be deducted afterward, that's why we don't use SourceItem interfaces during this process (order placement).
 Also, we can't deduct Qty of StockItem A, because it's [read-only interface and represents index value](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems).
@@ -47,13 +47,13 @@ Reservation for SKU-1 on Stock A created in the amount of (-30) items.
 While we didn't process first order yet, because of high latency, another customer comes to the website and wants to order SKU-1 in amount of 10 items.
 
 Magento starts to follow the steps mentioned above.
-Magento needs to decide whether we can proceed a sale (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, minus an aggregated quantity of all opened reservations for product SKU-1 on Stock A and plus an aggregated quantity of all closed reservations for product SKU-1, in our case there is an open reservation for (-30) items of SKU-1 on Stock A, 
+Magento needs to decide whether we can sell (do we have enough product to sell in our inventory), Quantity of SKU-1 on StockItem A is 55, plus an aggregated quantity of all the reservations for product SKU-1 on Stock A 
 55 - 30 = 25 > 10
 Thus, we make a decision that we can proceed to checkout. 
 
 ### Binding Reservation to Order. And Order Cancellation 
 
-We no need to bind a Reservation to Order placed (by order id, or order items), because that could introduce additional complexity and locks. Moreover we will create Reservation when RMA (Returns) would be created. Thus, Order is not the only business logic which emits the reservations.
+We no need to bind a Reservation to Order placed (by order id, or order items), because that could introduce additional complexity and locks. Moreover, we will create Reservation when RMA (Returns) would be created. Thus, Order is not the only business logic which emits the reservations.
 We see Reservation as append-only operation. Like a log of commands (in Event Sourcing terms).
 Our stock calculation is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU **minus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CREATED)_ **plus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CANCELLED)_
 So, let’s imagine that Customer A bought 30 items of some product - we create a reservation for this sale.
