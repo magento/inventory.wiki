@@ -253,7 +253,7 @@ select
 from 
    Reservations as r
 where
-   stock_id = {%stock_id%} and sku = {%sku%}
+   stockId = {%id%} and sku  = {%sku%}
 ```
 After executing this query we will get a list of all created Reservations for the product in a given scope.
 Looping through these reservations we could find pairs which in sum gives 0 and remove them.
