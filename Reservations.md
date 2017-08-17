@@ -54,8 +54,8 @@ Thus, we make a decision that we can proceed to checkout.
 ### Binding Reservation to Order. And Order Cancellation 
 
 We no need to bind a Reservation to Order placed (by order id, or order items), because that could introduce additional complexity and locks. Moreover, we will create Reservation when RMA (Returns) would be created. Thus, Order is not the only business logic which emits the reservations.
-We see Reservation as append-only operation. Like a log of commands (in Event Sourcing terms).
-Our stock calculation is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU **minus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CREATED)_ **plus** all created reservations for this SKU made in the same Scope/SalesChannel _(status = CANCELLED)_
+We see Reservation as append-only operation. Like a log of events (in Event Sourcing terms).
+Our stock calculation for product(SKU) is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU **plus** all created reservations for this SKU made in the same Scope/SalesChannel.
 So, let’s imagine that Customer A bought 30 items of some product - we create a reservation for this sale.
 
 `ReservationID - 1 , StockId - 1, SKU - SKU-1, Qty - (-30), Status - CREATED`
