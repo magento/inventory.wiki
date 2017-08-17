@@ -252,8 +252,11 @@ From the inventory point of view we don't bind Reservation to Order or other bus
 All we need to do is to create another reservation. That's all.
 ```
 Order Placed for SKU-1 in Qty = 30 => Created Reservation for SKU-1 with Qty = (-30)
+
 Canceled above order =>  Created Reservation for SKU-1 with Qty = (+30)
+
 or
+
 Completed above order => Created Reservation for SKU-1 with Qty = (+30)
 ```
 
