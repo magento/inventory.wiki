@@ -147,7 +147,7 @@ interface ReservationInterface
     /**
      * Get Reservation Metadata
      *
-     * @return string
+     * @return string|null
      */
     public function getMetadata();
 }
