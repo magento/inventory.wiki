@@ -160,7 +160,7 @@ interface ReservationInterface
 
 ```
 
-*We should to consider a possibility when we no need to expose Reservation API for WebAPI (REST and SOAP).
+**We no need to expose Reservation API for WebAPI (REST and SOAP), because we can consider Reservations as SPI, which happen as a side-effect of some particular business operation (like order placement, or return)**.
 Currently, in Magento 2 WebAPI [imposes some restrictions for entity interfaces](https://github.com/magento/magento2/blob/develop/lib/internal/Magento/Framework/Webapi/ServiceInputProcessor.php#L189) (existence getter and setter methods).
 Thus, if we would not expose Reservation entity for WebAPI (REST, SOAP) -> we could use any interface we want (don't have mandatory setter methods).
 And because we agreed that Reservations are append-only immutable entities we could eliminate all the setter methods.
