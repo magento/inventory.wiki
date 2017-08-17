@@ -160,7 +160,7 @@ Thus, if we would not expose Reservation entity for WebAPI (REST, SOAP) -> we co
 And because we agreed that Reservations are append-only immutable entities we could eliminate all the setter methods.
 So, we will end-up with ReservationInterface consisting of just getter methods.
 And we need to introduce `ReservationBuilderInterface` which will allow the possibility to set data into the reservation when we need to create one.
-after that, we could build Reservation entity.
+After that, we could build Reservation entity.
 
 ```php
 $reservationBuilder->setStockId(1);
