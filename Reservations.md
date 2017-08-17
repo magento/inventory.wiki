@@ -218,7 +218,7 @@ To get Product Quantity available to be sold for specified Stock we need to intr
 interface GetProductQuantityInStock
 {
     /**
-     * Get Reservations for given SKU in a given Stock
+     * Get Product Quantity for given SKU in a given Stock
      *
      * @param string $sku
      * @param int $stockId
@@ -230,38 +230,32 @@ interface GetProductQuantityInStock
 ```
 ### Removal of processed Reservations
 
-At the time of StockItem re-indexation it's too late to clear/complete open Reservations. Because StockItem index accepts SourceItem records which were updated as the result of Source Selection Algorithm. And it's impossible to detect in which scope (sales channel/stock id) the order has been placed. Thus, it's impossible to decide which Reservations should be complete, because Reservation created in the scope of stock_id (which is absent at this moment, Source could be assigned to More than 1 Stock).
+At the time of StockItem re-indexation it's too late to clear Reservations. Because StockItem index accepts SourceItem records which were updated as the result of Source Selection Algorithm. And it's impossible to detect in which scope (sales channel/stock id) the order has been placed. Thus, it's impossible to decide which Reservations should be removed, because Reservation created in the scope of stock_id (which is absent at this moment, Source could be assigned to More than 1 Stock).
 
-That's why we need to complete reservations at the Order processing time, when we processed the Order and got a result from Source Selection Algorithm (sources from which we need to fulfill the order placed, and the precise quantity of SKUs we need to deduct from the SourceItems). 
+That's why we need to create NEW reservation at the Order processing time when we processed the Order and got a result from Source Selection Algorithm (Sources we will use to fulfill the order placed, and the precise quantity of SKUs we need to deduct from the SourceItems). 
 
 As reservations are append-only operations it's proposed not to modify the status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above -30 +30 = 0).
-That's why it's proposed to introduce OPENNING and CLOSING Reservation statuses for each business use cases.
+From the inventory point of view we don't bind Reservation to Order or other business operation, that's why we **don't introduce Reservation Statuses** (and apply [State Machine](https://en.wikipedia.org/wiki/State_pattern) design pattern for changing the reservation from one state to another one).
+All we need to do is to create another reservation. That's all.
 ```
-Reservation for ORDER PLACED -> Reservation for ORDER COMPLETE
-Reservation for ORDER PLACED -> Reservation for ORDER CANCELED
-Reservation for RETURN (RMA) PLACED -> Reservation for RETURN (RMA) COMPLETE
+Order Placed for SKU-1 in Qty = 30 => Created Reservation for SKU-1 with Qty = (-30)
+Canceled above order =>  Created Reservation for SKU-1 with Qty = (+30)
+or
+Completed above order => Created Reservation for SKU-1 with Qty = (+30)
 ```
 
-For Opening Statuses it's proposed to use Integer values **below 100**. For example, 
-Reservation for ORDER PLACED - 1
-Reservation for RETURN (RMA) PLACED - 2
-For Closing Statuses it's proposed to use Integer values **above 100**. For example, 
-Reservation for ORDER COMPLETE - 101
-Reservation for ORDER CANCELED - 102
-Reservation for RETURN (RMA) COMPLETE - 103
-
-Idea is to clear reservation table (if needed) to prevent overloading finding Complete reservations (those one which were initially opened and then closed. So, we have a pair of reservations with one of Opening and Closing statuses accordingly).
+Idea is to clear reservation table (if needed) to prevent overloading, finding Complete pairs of reservations. When we have a pair of reservations, **the sum of which is equal to O**, like -30 and +30. These two reservations don't affect the final quantity, thus could be deleted.
 
 Launching a script periodically we could find such pairs and remove them from the table not affecting the calculation.
 ```sql
 select 
-   MAX(r.status) as grouped_status, group_concat(reservation_id) as reservations
+   reservation_id, qty
 from 
    Reservations as r
-group by
-   stock_id, sku, qty
-having
-   grouped_status > 100
+where
+   stock_id = {%stock_id%} and sku = {%sku%}
 ```
-After executing this query we will get completed pairs in the **reservations**. Which then could be deleted from the reservations table. 
-It doesn't matter how fast is above query (how much time take to proceed one), because it's launched for service purposes only to remove unneeded reservations.
+After executing this query we will get a list of all created Reservations for the product in a given scope.
+Looping through these reservations we could find pairs which in sum gives 0 and remove them.
+ 
+It doesn't matter how fast is above processing (how much time takes to proceed one) because it's launched for service purposes only to remove unneeded reservations.
