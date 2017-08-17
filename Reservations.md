@@ -110,7 +110,7 @@ use Magento\InventoryApi\Api\Data\ReservationExtensionInterface;
  *
  * @api
  */
-interface ReservationInterface extends ExtensibleDataInterface
+interface ReservationInterface
 {
     /**
      * Constants for keys of data array. Identical to the name of the getter in snake case
@@ -119,18 +119,7 @@ interface ReservationInterface extends ExtensibleDataInterface
     const STOCK_ID = 'stock_id';
     const SKU = 'sku';
     const QUANTITY = 'quantity';
-    const STATUS = 'status';
-
-    /**#@+
-     * Reservation possible statuses. Maybe make sense to intorduce extension point for Reservation Open-Close satuses
-     */
-    const STATUS_ORDER_CREATED = 1;    // For Order Placed
-    const STATUS_RETURN_CREATED = 2;   // For RMA Placed
-
-    const STATUS_OREDER_COMPLETE = 101; // For Order Complete
-    const STATUS_OREDER_CANCELED = 102; // For Order Canceled
-    const STATUS_RMA_COMPLATE = 103;    // For RMA Canceled
-    /**#@-*/
+    const METADATA = 'metadata';
 
     /**
      * Get Reservation id
@@ -150,78 +139,23 @@ interface ReservationInterface extends ExtensibleDataInterface
     /**
      * Get Product SKU
      *
-     * @return string|null
+     * @return string
      */
     public function getSku();
 
     /**
      * Get Product Qty
      *
-     * @return float|null
+     * @return float
      */
     public function getQuantity();
 
     /**
-     * Get Reservation Status
+     * Get Reservation Metadata
      *
-     * @return int|null
+     * @return string
      */
-    public function getStatus();
-
-    /**
-     * Set Reservation Id
-     *
-     * @param int $reservationId
-     * @return void
-     */
-    public function setReservationId($reservationId);
-
-    /**
-     * Set stock id
-     *
-     * @param int $stockId
-     * @return void
-     */
-    public function setStockId($stockId);
-    
-    /**
-     * Set product SKU
-     *
-     * @param string $sku
-     * @return void
-     */
-    public function setSku($sku);
-    
-    /**
-     * Set Reservation quantity
-     *
-     * @param float $quantity
-     * @return void
-     */
-    public function setQuantity($quantity);
-    
-    /**
-     * Set Reservation status (One of self::STATUS_*)
-     *
-     * @param int $status
-     * @return void
-     */
-    public function setStatus($status);
-
-    /**
-     * Retrieve existing extension attributes object
-     *
-     * @return \Magento\InventoryApi\Api\Data\ReservationExtensionInterface|null
-     */
-    public function getExtensionAttributes();
-
-    /**
-     * Set an extension attributes object
-     *
-     * @param \Magento\InventoryApi\Api\Data\ReservationExtensionInterface $extensionAttributes
-     * @return void
-     */
-    public function setExtensionAttributes(ReservationExtensionInterface $extensionAttributes);
+    public function getMetadata();
 }
 
 ```
