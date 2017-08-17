@@ -58,11 +58,11 @@ We see Reservation as append-only operation. Like a log of events (in Event Sour
 Our stock calculation for product(SKU) is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU **plus** all created reservations for this SKU made in the same Scope/SalesChannel.
 So, let’s imagine that Customer A bought 30 items of some product - we create a reservation for this sale.
 
-`ReservationID - 1 , StockId - 1, SKU - SKU-1, Qty - (-30), Status - CREATED`
+`ReservationID - 1 , StockId - 1, SKU - SKU-1, Qty - (-30)`
 
 if the order is canceled we could just create another Reservation
 
-`ReservationID - 2 , StockId - 1, SKU - SKU-1, Qty - (+30), Status - CANCELLED`
+`ReservationID - 2 , StockId - 1, SKU - SKU-1, Qty - (+30)`
 
 So, **we don't remove or modify already created reservations**, just append another one, which makes quantity correction.
 
@@ -234,7 +234,7 @@ At the time of StockItem re-indexation it's too late to clear/complete open Rese
 
 That's why we need to complete reservations at the Order processing time, when we processed the Order and got a result from Source Selection Algorithm (sources from which we need to fulfill the order placed, and the precise quantity of SKUs we need to deduct from the SourceItems). 
 
-As reservations are append-only operations it's proposed not to modify status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above -30 +30 = 0).
+As reservations are append-only operations it's proposed not to modify the status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above -30 +30 = 0).
 That's why it's proposed to introduce OPENNING and CLOSING Reservation statuses for each business use cases.
 ```
 Reservation for ORDER PLACED -> Reservation for ORDER COMPLETE
