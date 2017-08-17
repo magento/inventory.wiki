@@ -220,8 +220,27 @@ interface GetProductQuantityInStock
      */
     public function execute($sku, $stockId);
 }
-
 ```
+Similar service needs to be added for Checking whether Product is In Stock.
+```php
+/**
+ * Service which detects whether Product is In Stock for a given Stock
+ *
+ * @api
+ */
+interface IsProductInStock
+{
+    /**
+     * Is given SKU inStock for a given Stock Id
+     *
+     * @param string $sku
+     * @param int $stockId
+     * @return bool
+     */
+    public function execute($sku, $stockId);
+}
+```
+
 ### Removal of processed Reservations
 
 At the time of StockItem re-indexation it's too late to clear Reservations. Because StockItem index accepts SourceItem records which were updated as the result of Source Selection Algorithm. And it's impossible to detect in which scope (sales channel/stock id) the order has been placed. Thus, it's impossible to decide which Reservations should be removed, because Reservation created in the scope of stock_id (which is absent at this moment, Source could be assigned to More than 1 Stock).
