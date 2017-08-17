@@ -206,23 +206,23 @@ interface ReservationAppend
 
 ```
 
-Next service used inside the StockItem entity and helps get precise Qty of Product available for sale.
-Because the source qty (quantity of product in particular brick and mortar store or warehouse) would be deducted just when the order would be processed there is a possibility of latency (delay), between order placement and order processing. Thus, we need to use opened Reservations to get a precise Qty of Stock availability.
+To get Product Quantity available to be sold for specified Stock we need to introduce another service which will use StockItem Qty and deduct all existing reservations for this SKU in provided scope (StockId).
+
 ```php
 
 /**
- * Command which returns Reservation by Product SKU and Stock
+ * Command which returns Quantity of products available to be sold by Product SKU and Stock Id
  *
  * @api
  */
-interface GetReservationsForProduct
+interface GetProductQuantityInStock
 {
     /**
      * Get Reservations for given SKU in a given Stock
      *
      * @param string $sku
      * @param int $stockId
-     * @return Reservations[]
+     * @return float
      */
     public function execute($sku, $stockId);
 }
