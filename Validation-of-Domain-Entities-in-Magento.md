@@ -79,7 +79,7 @@ class ValidationResult
 }
 
 ```
-Custom Exception Type which could be thrown out of Service Contracts, providing an ability to return more than one error message to client. For example, could be useful sending Form Data when more than 1 field not passing validation checks.
+Custom Exception Type which could be thrown out of Service Contracts, providing an ability to return more than one error message to a client. For example, could be useful sending Form Data when more than 1 field not passing validation checks and that should be highlighted on the front-end.
 ```php
 <?php
 /**
