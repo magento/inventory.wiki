@@ -7,3 +7,8 @@ Validation depends completely on the context of the operation you’re trying to
 In domain-driven design (DDD) there is a consideration of the **always valid entity** (entities which are always in a valid state). There is no need to allow the entity to enter an invalid state. From the DDD perspective, validation rules can be viewed as invariants (the logical assertions that are held to always be true ). 
 
 If you let your entities become invalid, you’ve most likely lost the context of what operation was being performed on the entity in the first place.  An entity may change state for a wide variety of reasons for a wide variety of operations, so certain attributes may be valid in one operation and invalid in the next.
+
+## Thinking operationally
+
+Instead of thinking of changing state on an entity, we need to move up to a higher level of command/query separation, where we perform and execute commands on one or many entities. 
+Instead of answering the question, “_is this object valid_”, try and answer the question, “_Can this operation be performed?_”. Because our Service Contracts (command objects) know answers to all of the “Who, what, why” questions, they are in the best position to perform contextual validation based on the operation the user is trying to execute.
