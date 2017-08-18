@@ -1,3 +1,9 @@
+## Table of Contents
+* [Always valid entities](#always-valid-entities)
+* [Thinking operationally](#thinking-operationally)
+* [Validation Types](#validation-types)
+* [Validation in Magento MSI](#validation-in-magento-msi)
+
 ## Always valid entities
 
 It’s a common question, _“Where do I put validation?”_  Simple answer: put it where it’s needed.
@@ -22,7 +28,7 @@ There are two major types of validation:
 * Task-based where you don’t need to map validation errors to UI elements (happens in Magento Service Contract Commands).
 * CRUD-y where you do need to do that (happens in Magento Repositories).
 
-## Validation in Magento
+## Validation in Magento MSI 
 
 Based on the above it's decided to follow the practice of having always valid entities in the system. And make the Service Contract Command Services being responsible for Domain Entities validity. If the Entity is being created in a code of business logic, a creational pattern (Factory/Builder) which is used for entity instantiation should take a responsibility of preparation and validation of entity before the creation.
 
