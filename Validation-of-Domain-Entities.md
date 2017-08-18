@@ -14,3 +14,10 @@ If you let your entities become invalid, you’ve most likely lost the context o
 
 Instead of thinking of changing state on an entity, we need to move up to a higher level of command/query separation, where we perform and execute commands on one or many entities. 
 Instead of answering the question, “_is this object valid_”, try and answer the question, “_Can this operation be performed?_”. Because our Service Contracts (command objects) know answers to all of the “Who, what, why” questions, they are in the best position to perform contextual validation based on the operation the user is trying to execute.
+
+## Validation Types
+
+There are two major types of validation:
+
+* Task-based where you don’t need to map validation errors to UI elements (happens in Magento Service Contract Commands).
+* CRUD-y where you do need to do that (happens in Magento Repositories).
