@@ -28,4 +28,4 @@
     * [July 21, 2017](https://www.youtube.com/watch?v=So4_2yPgh1Q)
     * [Aug 4, 2017](https://www.youtube.com/watch?v=2VD6nOkmIZg)
     * [Aug 11, 2017](https://youtu.be/VYaxZsSsCQQ)
-
+    * [Aug 18, 2017](https://youtu.be/x_rOlx-FXYI)
