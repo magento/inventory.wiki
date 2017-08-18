@@ -1,3 +1,5 @@
+## Always valid entities
+
 It’s a common question, _“Where do I put validation?”_  Simple answer: put it where it’s needed.
 
 But it’s not just a question of “where”, but of “when”, “what” and “why”.  If we treat our entities as data holders, we might think to put all of our validation there, in the form of reactive validation, where the entity is allowed to be put into an “invalid” state.
