@@ -15,6 +15,7 @@
     * [SotckItem indexation](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)
     * [Web API and How To cover them with Functional Testing](https://github.com/magento-engcom/magento2/wiki/How-to-create-Web-API-and-How-To-cover-them-with-Functional-Testing)
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
+    * [Validation of Domain Entities](https://github.com/magento-engcom/magento2/wiki/Validation-of-Domain-Entities)
 4. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
