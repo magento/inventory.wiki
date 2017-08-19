@@ -30,7 +30,7 @@ Similar changes should be done by extension developers who cover their code with
 **From this time Community Engineering team starts to accept PRs using PHP 7 syntax**.
 
 But because Magento 2.2.0 supports PHP 7 from version [7.0.*](https://github.com/magento/magento2/blob/develop/composer.json#L11) we **don't support** usage of:
-* Nullable types (which could be handy for our Data interfaces)
+* **Nullable types** (which could be handy for our Data interfaces)
 ```php
 
 function testReturn(): ?string
@@ -43,7 +43,7 @@ function test(?string $name)
     var_dump($name);
 }
 ```
-* Void return type (which could be handy for our Commands, as they follow CQRS and return Void)
+* **Void return type** (which could be handy for our Commands, as they follow CQRS and return Void)
 ```php
 function testReturn(): void
 {
