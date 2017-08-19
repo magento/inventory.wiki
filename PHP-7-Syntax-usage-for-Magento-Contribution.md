@@ -51,3 +51,4 @@ function testReturn(): void
 }
 
 ```
+As these features were added in [PHP 7.1 release](http://php.net/manual/en/migration71.new-features.php).
