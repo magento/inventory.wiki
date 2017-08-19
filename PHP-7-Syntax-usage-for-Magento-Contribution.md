@@ -1,4 +1,4 @@
-At the beginning of this week, we've merged a pull request upgrading PHPUnit version to 6.2
+At the beginning of this week, we've merged a pull request upgrading PHPUnit version to [6.2](https://github.com/sebastianbergmann/phpunit/wiki/Release-Announcement-for-PHPUnit-6.2.0)
 https://github.com/magento/magento2/blob/develop/composer.json#L77
 
 Along with that we've updated all the Unit Tests in our code base for Magento Open Source (Community Edition)
