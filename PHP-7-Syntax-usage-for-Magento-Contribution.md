@@ -11,3 +11,17 @@ and Magento Commerce (Enterprise Edition)
 magento2ee iminiailo$ find ./app/code/Magento/ -type f -name "*Test.php" | wc -l
     1176
 ```
+As you probably know PHPUnit 6 is [Backward Incompatible release](https://thephp.cc/news/2017/02/migrating-to-phpunit-6) to 4.1 which was previously used by Magento 2. The list of most significant changes could be found [here](https://github.com/sebastianbergmann/phpunit/blob/6.0/ChangeLog-6.0.md).
+
+Main changes we were fixing in Magento 2 Unit test suit were:
+* **PHPUnit_Framework_TestCase is now PHPUnit\Framework\TestCase**
+PHPUnit's units of code are now namespaced. Among other things, this means that your test case classes now need to extend `PHPUnit\Framework\TestCase` instead of `PHPUnit_Framework_TestCase`. Thus, parent class for all Unit tests should be changed.
+* **Deprecated APIs Removed**
+Methods such as `getMock(), getMockWithoutInvokingTheOriginalConstructor(), setExpectedException(), setExpectedExceptionRegExp(), or hasPerformedExpectationsOnOutput()` that were deprecated before have now been removed from PHPUnit 6.
+`createMock(), createConfiguredMock(), createPartialMock(), createTestProxy(), and getMockBuilder()` should be used instead of `getMock() and getMockWithoutInvokingTheOriginalConstructor()`. And `expectException()` should be used instead of `setExpectedException()` (or the @expectException annotation).
+
+Similar changes should be done by extension developers who cover their code with Unit Tests and relied on PHPUnit 4.1 APIs.
+
+**This Upgrade was the last step on a way of PHP 7 syntax usage.**
+
+
