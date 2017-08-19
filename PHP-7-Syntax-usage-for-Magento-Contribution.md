@@ -27,5 +27,5 @@ Similar changes should be done by extension developers who cover their code with
 1.  [Return types](https://wiki.php.net/rfc/return_types) declaration
 2.  [Scalar type hinting](http://php.net/manual/en/functions.arguments.php#functions.arguments.type-declaration) 
 
-From this time Community Engineering team starts to accept PRs using PHP 7 syntax.
+**From this time Community Engineering team starts to accept PRs using PHP 7 synt**ax.
 
