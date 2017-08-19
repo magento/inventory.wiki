@@ -22,7 +22,7 @@ Methods such as `getMock(), getMockWithoutInvokingTheOriginalConstructor(), setE
 
 Similar changes should be done by extension developers who cover their code with Unit Tests and relied on PHPUnit 4.1 APIs.
 
-**This Upgrade was the last step on a way to PHP 7 syntax usage.**
+**This Upgrade was the last step on a way to PHP 7 syntax support.**
 
 1.  [Return types](https://wiki.php.net/rfc/return_types) declaration
 2.  [Scalar type hinting](http://php.net/manual/en/functions.arguments.php#functions.arguments.type-declaration) 
