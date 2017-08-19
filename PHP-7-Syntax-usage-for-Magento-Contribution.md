@@ -29,4 +29,4 @@ Similar changes should be done by extension developers who cover their code with
 
 **From this time Community Engineering team starts to accept PRs using PHP 7 syntax**.
 
-But because Magento 2.2.0 supports PHP 7 from version 7.0.* (https://github.com/magento/magento2/blob/develop/composer.json#L11)
+But because Magento 2.2.0 supports PHP 7 from version [7.0.*](https://github.com/magento/magento2/blob/develop/composer.json#L11) 
