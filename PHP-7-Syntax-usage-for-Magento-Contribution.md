@@ -27,5 +27,6 @@ Similar changes should be done by extension developers who cover their code with
 1.  [Return types](https://wiki.php.net/rfc/return_types) declaration
 2.  [Scalar type hinting](http://php.net/manual/en/functions.arguments.php#functions.arguments.type-declaration) 
 
-**From this time Community Engineering team starts to accept PRs using PHP 7 synt**ax.
+**From this time Community Engineering team starts to accept PRs using PHP 7 syntax**.
 
+But because Magento 2.2.0 supports PHP 7 from version 7.0.* (https://github.com/magento/magento2/blob/develop/composer.json#L11)
