@@ -8,9 +8,9 @@
 
 It’s a common question, _“Where do I put validation?”_  Simple answer: put it where it’s needed.
 
-But it’s not just a question of “where”, but of “when”, “what” and “why”.  If we treat our entities as data holders, we might think to put all of our validation there, in the form of reactive validation, where the entity is allowed to be put into an “invalid” state. [[Validation in a DDD world by Jimmy Bogard](https://lostechies.com/jimmybogard/2009/02/15/validation-in-a-ddd-world/)]
+But it’s not just a question of “where”, but of “when”, “what” and “why”.  If we treat our entities as data holders, we might think to put all of our validation there, in the form of reactive validation, where the entity is allowed to be put into an “invalid” state.
 
-Validation depends completely on the context of the operation you’re trying to perform. Life becomes much more complicated if we start having “IsValid” properties on our entities.
+Validation depends completely on the context of the operation you’re trying to perform. Life becomes much more complicated if we start having “IsValid” properties on our entities. [[Validation in a DDD world by Jimmy Bogard](https://lostechies.com/jimmybogard/2009/02/15/validation-in-a-ddd-world/)]
 
 In domain-driven design (DDD) there is a consideration of the **always valid entity** (entities which are always in a valid state). There is no need to allow the entity to enter an invalid state. From the DDD perspective, validation rules can be viewed as invariants (the logical assertions that are held to always be true ). 
 
