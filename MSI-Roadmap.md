@@ -40,7 +40,7 @@ There are 3 tracks where we started investigation/design/coding:
 * Simplest “By Priority” Algorithm implementation **(M)**
 * “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
 * Update/Change source assignment in the existing orders **(M)**
-* Delivery Time Information **(M)**
+* ~~Delivery Time Information~~ **(M)**
 * Make Source Selection Algorithm to be compatible with:
   * Configurable product support **(M)**
   * Bundle product support **(S)**
