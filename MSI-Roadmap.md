@@ -28,7 +28,7 @@ There are 3 tracks where we started investigation/design/coding:
 * Implement runtime calculation of Stock Quantity taking into account the reservations happened **(M)**
 * Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI **(S)**
 * Return Shipping address for MSI **(S)**
-* Store Pick-Up for different Sources support **(M)**
+* ~~Store Pick-Up for different Sources support~~ **(M)**
 * Add Drop Shipping support **(M)**
 * Create and update existing reports for multi-source control **(M)**
 
