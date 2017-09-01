@@ -30,3 +30,6 @@
     * [Aug 4, 2017](https://www.youtube.com/watch?v=2VD6nOkmIZg)
     * [Aug 11, 2017](https://youtu.be/VYaxZsSsCQQ)
     * [Aug 18, 2017](https://youtu.be/x_rOlx-FXYI)
+    * [Aug 25, 2017](https://www.youtube.com/watch?v=czeguFZnGB4)
+    * [Sep 1, 2017](https://www.youtube.com/watch?v=DI3YbF4ugGY)
+
