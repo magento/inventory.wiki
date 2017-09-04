@@ -2,4 +2,33 @@ Recently on the Magento DevBlog there was an [article](https://community.magento
 
 All the authors, as well as most of the readers who left feedback for this article, agreed that pre-generated IDs for Magento 2 is the way to go.
 
-But currently, Magento 2 Resource Models strongly relies on Database auto-generated IDs.
+But currently, Magento 2 Resource Models strongly dependent on Database auto-generated IDs.
+
+[Magento\Framework\Model\ResourceModel\Db\AbstractDb::isObjectNotNew(\Magento\Framework\Model\AbstractModel $object)](https://github.com/magento/magento2/blob/45896ba0f915270dbb628b29079c804f29ab4396/lib/internal/Magento/Framework/Model/ResourceModel/Db/AbstractDb.php#L749-L758)
+
+```php
+namespace Magento\Framework\Model\ResourceModel\Db;
+
+abstract class AbstractDb extends AbstractResource
+{
+//...
+    if ($this->isObjectNotNew($object)) {
+        $this->updateObject($object);
+    } else {
+        $this->saveNewObject($object);
+    }
+//...
+    /**
+     * Check if object is new
+     *
+     * @param \Magento\Framework\Model\AbstractModel $object
+     * @return bool
+     */
+    protected function isObjectNotNew(\Magento\Framework\Model\AbstractModel $object)
+    {
+        return $object->getId() !== null && (!$this->_useIsObjectNew || !$object->isObjectNew());
+    }
+//...
+}
+
+```
