@@ -97,7 +97,7 @@ Especially when we want to cover sophisticated use cases which involve a lot of 
 
 We changed the default behavior of Resource Models responsible for entity persistence. Now we make an SQL query checking whether entity already exists in the database or not. And depending on that we build Insert or Update query.
 
-This is done in [`Trait`](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/ResourceModel/PredefinedId.php)
+This is done in [`Trait`](https://github.com/magento-engcom/magento2/blob/e4b35937efbb109188cb3e7c853c92bc9cc4a978/app/code/Magento/Inventory/Model/ResourceModel/PredefinedId.php)
 
 ```php
 namespace Magento\Inventory\Model\ResourceModel;
