@@ -169,7 +169,7 @@ We need to overwrite default `saveNewObject` method to get rid of the unsetting 
         $this->getConnection()->insert($this->getMainTable(), $bind);
 ```
 
-This trait is being used by all the ResourceModels in the new Inventory module (for example, [Source Resoruce Model](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/ResourceModel/Source.php#L18-L23)).
+This trait is being used by all the ResourceModels in the new Inventory module (for example, [Source Resoruce Model](https://github.com/magento-engcom/magento2/blob/e4b35937efbb109188cb3e7c853c92bc9cc4a978/app/code/Magento/Inventory/Model/ResourceModel/Source.php#L18-L23)).
 
 After applying approach of Pre-Generated IDs, our code of Source to Stock assignments [shrunk to](https://github.com/magento-engcom/magento2/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php)
 
