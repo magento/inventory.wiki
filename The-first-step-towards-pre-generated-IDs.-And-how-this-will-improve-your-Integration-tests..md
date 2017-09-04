@@ -33,3 +33,29 @@ abstract class AbstractDb extends AbstractResource
 ```
 
 This check `$object->getId() !== null` does not allow you to specify ID for newly created entities.
+
+The current approach has been working from the ancient times (Magento 1), and most of Magento developers got used to it. So, what's wrong with it? 
+
+Let's consider how our Integration and Web API Functional tests look like when we rely on Database generated IDs on the example of MSI (Multi Source Inventory) project.
+We can't just create needed Entity in the test fixture and specify ID for it, to use this pre-specified ID to retrieve the same entity in Test. Thus, what we need to do in the test method, to retrieve the entity created in the fixture? - Correct, search for this Entity with `getList` method specifying search criteria filters given from the fixture.
+
+After that we end up with next boilerplate code:
+```php
+/** @var SourceRepositoryInterface $sourceRepository */
+$sourceRepository = Bootstrap::getObjectManager()->get(SourceRepositoryInterface::class);
+/** @var SearchCriteriaBuilder $searchCriteriaBuilder */
+$searchCriteriaBuilder = Bootstrap::getObjectManager()->get(SearchCriteriaBuilder::class);
+/** @var SortOrderBuilder $sortOrderBuilder */
+$sortOrderBuilder = Bootstrap::getObjectManager()->create(SortOrderBuilder::class);
+
+$sortOrder = $sortOrderBuilder
+    ->setField(SourceInterface::NAME)
+    ->setDirection(SortOrder::SORT_ASC)
+    ->create();
+$searchCriteria = $searchCriteriaBuilder
+    ->addFilter(SourceInterface::NAME, ['source-name-1', 'source-name-2', 'source-name-3', 'source-name-4'], 'in')
+    ->addSortOrder($sortOrder)
+    ->create();
+/** @var \Magento\InventoryApi\Api\Data\SourceInterface[] $sources */
+$sources = array_values($sourceRepository->getList($searchCriteria)->getItems());
+```
