@@ -81,7 +81,7 @@ $searchCriteria = $searchCriteriaBuilder
 $stocks = array_values($stockRepository->getList($searchCriteria)->getItems());
 ```
 
-### Business Logic code - creation of Source to Stock assignments
+### The code of Business Logic - creation Source to Stock assignments
 ```php
 /** @var AssignSourcesToStockInterface $assignSourcesToStock */
 $assignSourcesToStock = Bootstrap::getObjectManager()->get(AssignSourcesToStockInterface::class);
