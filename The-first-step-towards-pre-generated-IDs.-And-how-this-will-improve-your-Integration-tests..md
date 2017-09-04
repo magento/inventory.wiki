@@ -180,4 +180,4 @@ $assignSourcesToStock->execute([1, 2], 1);
 $assignSourcesToStock->execute([3], 2);
 ```
 
-Just for this particular case (Source to Stock assignment) testing - *we got rid of [more than 300 lines of boilerplate code](https://github.com/magento-engcom/magento2/pull/79/commits/a6e4d1a127b266d13a172608f58f03405189c700)* using Pre-Generated IDs approach.
+Just for this particular case (Source to Stock assignment) - *we got rid of [more than 300 lines of boilerplate code](https://github.com/magento-engcom/magento2/pull/79/commits/a6e4d1a127b266d13a172608f58f03405189c700)* in our  Integration tests using Pre-Generated IDs approach.
