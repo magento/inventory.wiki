@@ -39,8 +39,15 @@ The current approach has been working from the ancient times (Magento 1), and mo
 Let's consider how our Integration and Web API Functional tests look like when we rely on Database generated IDs on the example of MSI (Multi Source Inventory) project.
 We can't just create needed Entity in the test fixture and specify ID for it, to use this pre-specified ID to retrieve the same entity in Test. We can't predict what's ID would be specified by MySQL Auto Increment key, it depends whether you re-install database, or re-use it from the previous installation, etc. Thus, what we need to do in the test method, to retrieve the entity created in the fixture? - Correct, **search for this Entity with `getList` method specifying search criteria filters given from the fixture.**
 
-After that we end up with next boilerplate code:
-```php
+In our example, we have Sources and Stocks entities.
+For those entities we have next fixtures:
+* [Fixture which creates Sources](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Test/_files/sources.php)
+* [Fixture which creates Stocks](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Test/_files/stocks.php)
+
+Now we want to make Many-to-Many linkage (assignments). To test different use-cases with `Source To Stock` assignment functionality.
+Because we don't have another valid method of refering entities which were created in dedicated fixtures as pre-condition. We end up with next boilerplate code:
+### Boilerplate code for retrieving Sources by Name
+```php 
 /** @var SourceRepositoryInterface $sourceRepository */
 $sourceRepository = Bootstrap::getObjectManager()->get(SourceRepositoryInterface::class);
 /** @var SearchCriteriaBuilder $searchCriteriaBuilder */
@@ -58,4 +65,26 @@ $searchCriteria = $searchCriteriaBuilder
     ->create();
 /** @var \Magento\InventoryApi\Api\Data\SourceInterface[] $sources */
 $sources = array_values($sourceRepository->getList($searchCriteria)->getItems());
+```
+### Boilerplate code for retrieving Stocks by Name
+
+```php
+$sortOrder = $sortOrderBuilder
+    ->setField(StockInterface::NAME)
+    ->setDirection(SortOrder::SORT_ASC)
+    ->create();
+$searchCriteria = $searchCriteriaBuilder
+    ->addFilter(StockInterface::NAME, ['stock-name-1', 'stock-name-2'], 'in')
+    ->addSortOrder($sortOrder)
+    ->create();
+/** @var StockInterface[] $stocks */
+$stocks = array_values($stockRepository->getList($searchCriteria)->getItems());
+```
+
+### Business Logic code - creation of Source to Stock assignments
+```php
+/** @var AssignSourcesToStockInterface $assignSourcesToStock */
+$assignSourcesToStock = Bootstrap::getObjectManager()->get(AssignSourcesToStockInterface::class);
+$assignSourcesToStock->execute([$sources[0]->getSourceId(), $sources[1]->getSourceId()], $stocks[0]->getStockId());
+$assignSourcesToStock->execute([$sources[2]->getSourceId(), $sources[3]->getSourceId()], $stocks[1]->getStockId());
 ```
