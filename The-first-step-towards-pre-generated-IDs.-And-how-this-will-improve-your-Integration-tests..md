@@ -168,3 +168,5 @@ We need to overwrite default `saveNewObject` method to get rid of the unsetting 
         }
         $this->getConnection()->insert($this->getMainTable(), $bind);
 ```
+
+This trait is being used by all the ResourceModels in the new Inventory module (for example, [Source Resoruce Model](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/ResourceModel/Source.php#L18-L23)).
