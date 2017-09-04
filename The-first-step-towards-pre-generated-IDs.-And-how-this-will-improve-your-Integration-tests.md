@@ -89,7 +89,7 @@ $assignSourcesToStock->execute([$sources[0]->getSourceId(), $sources[1]->getSour
 $assignSourcesToStock->execute([$sources[2]->getSourceId(), $sources[3]->getSourceId()], $stocks[1]->getStockId());
 ```
 
-[Source to Stock assignment](https://github.com/magento-engcom/magento2/blob/msi-out-of-stock/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php) - source code.
+[Source to Stock assignment](https://github.com/magento-engcom/magento2/blob/742c2876b4e7b22be2bc6af9bc21d135e8dcbba9/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php) - source code.
 
 Especially when we want to cover sophisticated use cases which involve a lot of preconditions to be done - we need to create a lot of Boilerplate code.
 
