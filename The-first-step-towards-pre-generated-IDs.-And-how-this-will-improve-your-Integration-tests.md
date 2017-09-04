@@ -41,8 +41,8 @@ We can't just create desired Entity in the test fixture and specify ID for it, t
 
 In our example, we have Sources and Stocks entities.
 For those entities we have next fixtures:
-* [Fixture which creates Sources](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Test/_files/sources.php)
-* [Fixture which creates Stocks](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Test/_files/stocks.php)
+* [Fixture which creates Sources](https://github.com/magento-engcom/magento2/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/sources.php)
+* [Fixture which creates Stocks](https://github.com/magento-engcom/magento2/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/stocks.php)
 
 Now we want to make Many-to-Many linkage (assignments). To test different use-cases with `Source To Stock` assignment functionality.
 Because we don't have another valid method of refering entities which were created in dedicated fixtures as pre-condition. We end up with the following:
