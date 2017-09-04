@@ -30,5 +30,6 @@ abstract class AbstractDb extends AbstractResource
     }
 //...
 }
-
 ```
+
+This check `$object->getId() !== null` does not allow you to specify ID for newly created entity.
