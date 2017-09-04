@@ -88,3 +88,83 @@ $assignSourcesToStock = Bootstrap::getObjectManager()->get(AssignSourcesToStockI
 $assignSourcesToStock->execute([$sources[0]->getSourceId(), $sources[1]->getSourceId()], $stocks[0]->getStockId());
 $assignSourcesToStock->execute([$sources[2]->getSourceId(), $sources[3]->getSourceId()], $stocks[1]->getStockId());
 ```
+
+[Source to Stock assignment](https://github.com/magento-engcom/magento2/blob/msi-out-of-stock/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php) - source code.
+
+Especially when we want to cover sophisticated use cases which involve a lot of preconditions to be done - we need to create a lot of Boilerplate code.
+
+## How did we solve that issue on MSI project?  
+
+We changed the default behavior of Resource Models responsible for entity persistence. Now we make an SQL query checking whether entity already exists in the database or not. And depending on that we build Insert or Update query.
+
+This is done in [`Trait`](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/ResourceModel/PredefinedId.php)
+
+```php
+namespace Magento\Inventory\Model\ResourceModel;
+
+use Magento\Framework\Exception\LocalizedException;
+use Magento\Framework\Model\AbstractModel;
+
+/**
+ * Provides possibility of saving entity with predefined/pre-generated id
+ *
+ * The choice to use trait instead of inheritance was made to prevent the introduction of new layer super type on
+ * the module basis as well as better code reusability, as potentially current trait not coupled to Inventory module
+ * and other modules could re-use this approach.
+ */
+trait PredefinedId
+{
+    /**
+     * Overwrite default \Magento\Framework\Model\ResourceModel\Db\AbstractDb implementation of the isObjectNew
+     * @see \Magento\Framework\Model\ResourceModel\Db\AbstractDb::isObjectNew()
+     *
+     * Adding the possibility to check whether record already exists in DB or not
+     *
+     * @param AbstractModel $object
+     * @return bool
+     */
+    protected function isObjectNotNew(AbstractModel $object)
+    {
+        $connection = $this->getConnection();
+        $select = $connection->select()
+            ->from($this->getMainTable(), [$this->getIdFieldName()])
+            ->where($this->getIdFieldName() . ' = ?', $object->getId())
+            ->limit(1);
+        return (bool)$connection->fetchOne($select);
+    }
+
+    /**
+     * Save New Object
+     *
+     * Overwrite default \Magento\Framework\Model\ResourceModel\Db\AbstractDb implementation of the saveNewObject
+     * @see \Magento\Framework\Model\ResourceModel\Db\AbstractDb::saveNewObject()
+     *
+     * @param \Magento\Framework\Model\AbstractModel $object
+     * @throws LocalizedException
+     * @return void
+     */
+    protected function saveNewObject(\Magento\Framework\Model\AbstractModel $object)
+    {
+        $bind = $this->_prepareDataForSave($object);
+        $this->getConnection()->insert($this->getMainTable(), $bind);
+
+        if ($this->_isPkAutoIncrement) {
+            $object->setId($this->getConnection()->lastInsertId($this->getMainTable()));
+        }
+
+        if ($this->_useIsObjectNew) {
+            $object->isObjectNew(false);
+        }
+    }
+}
+
+```
+
+We need to overwrite default `saveNewObject` method to get rid of the unsetting pre-specified ID.
+```php
+        $bind = $this->_prepareDataForSave($object);
+        if ($this->_isPkAutoIncrement) {
+            unset($bind[$this->getIdFieldName()]);
+        }
+        $this->getConnection()->insert($this->getMainTable(), $bind);
+```
