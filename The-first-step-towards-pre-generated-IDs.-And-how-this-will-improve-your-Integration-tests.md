@@ -2,7 +2,7 @@ Recently on the Magento DevBlog there was an [article](https://community.magento
 
 All the authors, as well as most of the readers who left feedbacks for this article, agreed that pre-generated IDs for Magento 2 is the way to go.
 
-But currently, Magento 2 Resource Models are strongly dependent on Database IDs auto-generation as Magento does not provide service for ID allocation and `$_isPkAutoIncrement = false` is not acceptable for all business cases. 
+But currently, Magento 2 Resource Models are strongly dependent on Database IDs auto-generation as Magento does not provide service for ID allocation and `$_isPkAutoIncrement = false` is not acceptable for all cases. 
 
 [Magento\Framework\Model\ResourceModel\Db\AbstractDb::isObjectNotNew(\Magento\Framework\Model\AbstractModel $object)](https://github.com/magento/magento2/blob/45896ba0f915270dbb628b29079c804f29ab4396/lib/internal/Magento/Framework/Model/ResourceModel/Db/AbstractDb.php#L749-L758)
 
