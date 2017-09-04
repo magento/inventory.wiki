@@ -36,8 +36,8 @@ This check `$object->getId() !== null` does not allow you to specify ID for newl
 
 The current approach has been working from the ancient times (Magento 1), and most of Magento developers got used to it. So, what's wrong with it? 
 
-Let's consider how our Integration and Web API Functional tests look like when we rely on Database generated IDs on the example of MSI (Multi Source Inventory) project.
-We can't just create needed Entity in the test fixture and specify ID for it, to use this pre-specified ID to retrieve the same entity in Test. We can't predict what's ID would be specified by MySQL Auto Increment key, it depends whether you re-install database, or re-use it from the previous installation, etc. Thus, what we need to do in the test method to provide a robust implementation to retrieve the entity created in the fixture? - Correct, **search for this Entity with `getList` method specifying search criteria filters given from the fixture.**
+Let's see how our Integration and Web API Functional tests look like when we rely on Database generated IDs on the example of MSI (Multi Source Inventory) project.
+We can't just create desired Entity in the test fixture and specify ID for it, to use this pre-specified ID to retrieve the same entity in Test. We can't predict which ID would be specified by MySQL Auto Increment key, it depends whether you re-install database, or re-use it from the previous installation, etc. Thus, what we need to do in the test method to provide a robust implementation to retrieve the entity created in the fixture? - Correct, **search for this Entity with `getList` method specifying search criteria filters given from the fixture.**
 
 In our example, we have Sources and Stocks entities.
 For those entities we have next fixtures:
@@ -45,7 +45,7 @@ For those entities we have next fixtures:
 * [Fixture which creates Stocks](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Test/_files/stocks.php)
 
 Now we want to make Many-to-Many linkage (assignments). To test different use-cases with `Source To Stock` assignment functionality.
-Because we don't have another valid method of refering entities which were created in dedicated fixtures as pre-condition. We end up with next boilerplate code:
+Because we don't have another valid method of refering entities which were created in dedicated fixtures as pre-condition. We end up with the following:
 ### Boilerplate code for retrieving Sources by Name
 ```php 
 /** @var SourceRepositoryInterface $sourceRepository */
