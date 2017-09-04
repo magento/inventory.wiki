@@ -17,7 +17,7 @@
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
     * [Validation of Domain Entities](https://github.com/magento-engcom/magento2/wiki/Validation-of-Domain-Entities-in-Magento)
     * [PHP 7 Syntax usage for Magento contribution](https://github.com/magento-engcom/magento2/wiki/PHP-7-Syntax-usage-for-Magento-Contribution)
-    * [The first step towards pre generated IDs. And how this will improve your Integration tests.](https://github.com/magento-engcom/magento2/wiki/The-first-step-towards-pre-generated-IDs.-And-how-this-will-improve-your-Integration-tests)
+    * [The first step towards pre generated IDs. And how this will improve your Integration tests](https://github.com/magento-engcom/magento2/wiki/The-first-step-towards-pre-generated-IDs.-And-how-this-will-improve-your-Integration-tests)
 4. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
