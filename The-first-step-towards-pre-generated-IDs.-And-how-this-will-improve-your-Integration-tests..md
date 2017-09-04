@@ -170,3 +170,12 @@ We need to overwrite default `saveNewObject` method to get rid of the unsetting 
 ```
 
 This trait is being used by all the ResourceModels in the new Inventory module (for example, [Source Resoruce Model](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/ResourceModel/Source.php#L18-L23)).
+
+After applying approach of Pre-Generated IDs, our code of Source to Stock assignments [shrunk to](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php)
+
+```php
+/** @var AssignSourcesToStockInterface $assignSourcesToStock */
+$assignSourcesToStock = Bootstrap::getObjectManager()->get(AssignSourcesToStockInterface::class);
+$assignSourcesToStock->execute([1, 2], 1);
+$assignSourcesToStock->execute([3], 2);
+```
