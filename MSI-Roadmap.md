@@ -21,6 +21,7 @@ There are 3 tracks where we started investigation/design/coding:
 * Control Product Stock per source and per stock. Thresholds and Notifications. **(M)**
 * Configuration of the Shipping Options per source **(M)**
 * Import/Export of products aware about Sources.  **(S)**
+* Import/Export of Sources (new functionality + admin UI). **(L)**
 * Source Item Configuration Command API **(L)**
 * Stock Item Configuration Query API **(L)**
 * Indexation of StockItem Configuration (Aggregation) **(M)**
