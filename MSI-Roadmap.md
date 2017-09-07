@@ -16,6 +16,7 @@ There are 3 tracks where we started investigation/design/coding:
 * ~~Cover with WEB API all existing scenarious for SourceItem and Source to Stock linkage~~  **(DONE)** [#PR53](https://github.com/magento-engcom/magento2/pull/53) **(M)** 
 * ~~[New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)~~ **(DONE)** [#PR49](https://github.com/magento-engcom/magento2/pull/49) **(M)**
 * [Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations) **(UNDER DEVELOPMENT, CURRENT WEEK COMMITMENT)** **(L)**  
+* Implement runtime calculation of Stock Quantity taking into account the reservations happened **(M)**
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(M)**
 * Source to Website mapping (with possibility of mapping to custom Sales Channels) **(S)**
 * Control Product Stock per source and per stock. Thresholds and Notifications. **(M)**
@@ -26,7 +27,6 @@ There are 3 tracks where we started investigation/design/coding:
 * Stock Item Configuration Query API **(L)**
 * Indexation of StockItem Configuration (Aggregation) **(M)**
 * Admin UI for Source/Stock Item configuration **(M)**
-* Implement runtime calculation of Stock Quantity taking into account the reservations happened **(M)**
 * Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI **(S)**
 * Return Shipping address for MSI **(S)**
 * ~~Store Pick-Up for different Sources support~~ **(M)**
