@@ -4,7 +4,7 @@ As MSI considered as a community initiative project - all the work implemented a
 
 There are 3 tracks where we started investigation/design/coding:
 
-## Source Management
+## Source Management / Stock Management / Order Placement
 * ~~Introduce new API for Source Management **(DONE during DE contribution Day - [#PR28](https://github.com/magento-engcom/magento2/pull/28))**~~ **(S)**
 * ~~Provide Web API for Source Management **(DONE during DE contribution Day - [#PR26](https://github.com/magento-engcom/magento2/pull/26))**~~ **(S)**
 * ~~Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37) [#PR32](https://github.com/magento-engcom/magento2/pull/32))**~~ **(M)**
