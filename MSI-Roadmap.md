@@ -35,7 +35,7 @@ There are 3 Milestones where we started investigation/design/coding:
 
 
 ## Milestone 2: Shipping and Source Selection Algorithm
-* Introduce extension points to current checkout flow **(UNDER DEVELOPMENT)** **(L)**
+* Introduce extension points to current checkout flow **(L)**
 * Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
 * Simplest “By Priority” Algorithm implementation **(M)**
