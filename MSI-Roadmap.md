@@ -2,9 +2,9 @@ MSI Backlog which describes the deliverable state of Multi-Source Inventory proj
 
 As MSI considered as a community initiative project - all the work implemented along the project will belong to Magento Open Source edition (former Magento CE).
 
-There are 3 tracks where we started investigation/design/coding:
+There are 3 Milestones where we started investigation/design/coding:
 
-## Source Management / Stock Management / Stock Calculation 
+## Milestone 1: Source Management / Stock Management / Stock Calculation 
 * ~~Introduce new API for Source Management **(DONE during DE contribution Day - [#PR28](https://github.com/magento-engcom/magento2/pull/28))**~~ **(S)**
 * ~~Provide Web API for Source Management **(DONE during DE contribution Day - [#PR26](https://github.com/magento-engcom/magento2/pull/26))**~~ **(S)**
 * ~~Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37) [#PR32](https://github.com/magento-engcom/magento2/pull/32))**~~ **(M)**
@@ -34,7 +34,7 @@ There are 3 tracks where we started investigation/design/coding:
 * Create and update existing reports for multi-source control **(M)**
 
 
-## Shipping and Source Selection Algorithm
+## Milestone 2: Shipping and Source Selection Algorithm
 * Introduce extension points to current checkout flow **(UNDER DEVELOPMENT)** **(L)**
 * Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
@@ -49,7 +49,7 @@ There are 3 tracks where we started investigation/design/coding:
 * Make Source Selection Algorithm to be compatible with Backorders functionality **(M)**
 * Multi Shipping Addresses support (?) **(M)**
 
-## Refactoring of Catalog Inventory and integrate new APIs into M2
+## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
 
 * Provide Integration tests covering current CatalogInventory behavior **(L)**
 * Apply CQRS approach using Query Interface (StockItem) for read scenarios (front-end usage)  **(XL)**
