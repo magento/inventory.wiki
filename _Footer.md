@@ -1,1 +1,1 @@
-Multi-source Inventory developed by Magento 2 Community
+Multi-Source Inventory developed by Magento 2 Community
