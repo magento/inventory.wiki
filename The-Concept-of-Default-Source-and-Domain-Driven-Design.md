@@ -4,4 +4,6 @@ That's why we still should support existing admin UI for product configuration w
 [[MSI/admin-ui/qty.png]]
 Because we no need to overwhelm Admin UI with different Source options for those merchants who have the only Source and not going to use Multi-Source possibilities.
 
-But introducing the **Default** Role for Sources, which leads to adding _isDefault_ attribute to [SourceInterface](https://github.com/magento-engcom/msi/blob/0869236198cc9a67722922df71704180943b3db8/app/code/Magento/InventoryApi/Api/Data/SourceInterface.php) will violate Domain Driven Design (DDD) principles because there is no such Business Rull in Inventory Domain. 
+But introducing the **Default** as a **Role** for Sources, which leads to adding _isDefault_ attribute to [SourceInterface](https://github.com/magento-engcom/msi/blob/0869236198cc9a67722922df71704180943b3db8/app/code/Magento/InventoryApi/Api/Data/SourceInterface.php) will violate Domain Driven Design (DDD) principles because there is no such Business Rule in Inventory Domain as _Default Source_. 
+
+The _Default Source_ is a part of Catalog [Bounded Context](https://martinfowler.com/bliki/BoundedContext.html), but not Inventory One. Because Magento Catalog _wants_ to add a "special case" for installations with single source/stock to simplify Admin UI for those merchants.
