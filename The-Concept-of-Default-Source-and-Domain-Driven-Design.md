@@ -13,5 +13,7 @@ As Inventory can't add awareness about Default Role of the Source. This business
 
 There are two possible ways of adding this Business Rule:
 
-1. Adding Extension Attribute (isDefault) for SourceInterface
+1. Adding Extension Attribute (isDefault) for `SourceInterface`
 2. Introduce dedicated Services `getDefaultSource()` and `setDefaultSource(int $sourceId)`
+
+It's proposed to go with option 2 to make APIs more operation/command oriented.
