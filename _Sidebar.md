@@ -1,11 +1,12 @@
 ### MSI Documentation:
 
 1. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
-2. User Stories
+2. MSI Roadmap
     * [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
+3. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
-3. Technical Designs:  
+4. Technical Designs:  
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
     * [Source WebAPI](https://github.com/magento-engcom/magento2/wiki/Source-WebAPI)
@@ -18,10 +19,10 @@
     * [Validation of Domain Entities](https://github.com/magento-engcom/magento2/wiki/Validation-of-Domain-Entities-in-Magento)
     * [PHP 7 Syntax usage for Magento contribution](https://github.com/magento-engcom/magento2/wiki/PHP-7-Syntax-usage-for-Magento-Contribution)
     * [The first step towards pre generated IDs. And how this will improve your Integration tests](https://github.com/magento-engcom/magento2/wiki/The-first-step-towards-pre-generated-IDs.-And-how-this-will-improve-your-Integration-tests)
-4. Admin UI
+5. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
-5. Weekly MSI Demos
+6. Weekly MSI Demos
     * [June 16, 2017](https://www.youtube.com/watch?v=GHI1eYM_bjY)
     * [June 23, 2017](https://www.youtube.com/watch?v=C7XsrNCO5tM)
     * [June 30, 2017](https://www.youtube.com/watch?v=ci_RZCgREZ0)
