@@ -10,11 +10,11 @@ The _Default Source_ is a part of Catalog [Bounded Context](https://martinfowler
 
 Thus, what we end up with.
 
-As Inventory can't add awareness about Default Role of the Source. This business invariant should be added to the Catalog bounded context (but not to the Catalog module as it's demanded to prevent a formation of God-modules). Thus, it's recommended to introduce a dedicated module - **InventoryCatalog** where this logic would be placed.
+As Inventory can't add awareness about Default Role of the Source. This business invariant should be added to the Catalog bounded context (but not to the Catalog module as it's demanded to prevent a formation of God-modules). Thus, it's recommended to introduce a dedicated module - **InventoryCatalog** where this logic would be placed. Doing so - both Domain Logic and Modularity would be respected.
 
-There are two possible ways of adding this Business Rule:
+There are two possible ways of adding this Business Rule in Magento 2:
 
-1. Adding Extension Attribute (isDefault) for `SourceInterface`
+1. Adding Extension Attribute (isDefault) for `SourceInterface` from InventoryCatalog module.
 2. Introduce dedicated Services `getDefaultSource()` and `setDefaultSource(int $sourceId)`
 
 It's proposed to go with option 2 to make APIs more operation/command oriented.
