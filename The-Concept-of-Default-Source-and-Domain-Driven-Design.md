@@ -9,6 +9,7 @@ But introducing the **Default** as a **Role** for Sources, which leads to adding
 The _Default Source_ is a part of Catalog [Bounded Context](https://martinfowler.com/bliki/BoundedContext.html), but not Inventory One. It is Magento Catalog _wants_ to add a "special case" for installations with single source/stock to simplify Admin UI for those merchants. Thus, Inventory bounded context (read Inventory module and APIs declared as a part of its Service Contracts) should be **agnostic** to the Default Role Concept.
 
 Thus, what we end up with.
+
 As Inventory can't add awareness about Default Role of the Source. This business invariant should be added to the Catalog bounded context (but not to the Catalog module as it's demanded to prevent a formation of God-modules). Thus, it's recommended to introduce a dedicated module - **InventoryCatalog** where this logic would be placed.
 
 There are two possible ways of adding this Business Rule:
