@@ -4,7 +4,7 @@ Multi-Source Inventory (MSI) project is designed to enable stock management in m
 
 This project is driven by Magento 2 Community developers and all results of this project will be added to Magento 2 Community Edition for free
 
-_**Checkout this repository to get the code**_: https://github.com/magento-engcom/magento2
+_**Checkout this repository to get the code**_: https://github.com/magento-engcom/msi
 
 **Multi-Source Inventory weekly Community Stand-up - each Friday at 15:00 UTC.**
 **Zoom Link - https://magento.zoom.us/j/355586473**
