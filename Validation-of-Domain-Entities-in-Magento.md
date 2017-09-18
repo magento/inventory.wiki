@@ -34,7 +34,7 @@ Based on the above it's decided to follow the practice of having always valid en
 
 For the sake of convenience, we've introduced two classes to the Framework (not merged into Mainline yet).
 
-**Validation Result** - to provide an ability return more than one error which happened in the scope of Entity validation process. And `isValid()` method which helps to decide whether validation passed successfully. 
+**Validation Result** ([Magento\Framework\Validation\ValidationResult](https://github.com/magento-engcom/msi/blob/6f9018dc246da56d45ec5f215e071643b951370a/lib/internal/Magento/Framework/Validation/ValidationResult.php)) - to provide an ability return more than one error which happened in the scope of Entity validation process. And `isValid()` method which helps to decide whether validation passed successfully. 
 ```php
 <?php
 /**
