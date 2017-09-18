@@ -154,7 +154,7 @@ interface SourceRepositoryInterface
      */
     public function save(SourceInterface $source);
 ```
-Implementation of Save Command looks like 
+Implementation of Save Command ([Magento\Inventory\Model\Source\Command\Save](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/app/code/Magento/Inventory/Model/Source/Command/Save.php)) looks like 
 ```php
     /**
      * @param SourceValidatorInterface $sourceValidator
@@ -177,11 +177,9 @@ Implementation of Save Command looks like
     public function execute(SourceInterface $source)
     {
         $validationResult = $this->sourceValidator->validate($source);
-
         if (!$validationResult->isValid()) {
-            throw new ValidationException($validationResult->getErrors());
+            throw new ValidationException(__('Validation Failed'), null, 0, $validationResult);
         }
-
         try {
             $this->sourceResource->save($source);
             return $source->getSourceId();
