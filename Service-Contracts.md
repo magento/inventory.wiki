@@ -83,7 +83,7 @@ interface SourceRepositoryInterface
  * This is Facade for basic operations with SourceItem
  *
  * The method save is absent, due to different semantic (save multiple)
- * @see SourceItemSaveInterface
+ * @see SourceItemsSaveInterface
  *
  * There is no get method because SourceItem identifies by compound identifier (sku and source_id),
  * so need to use getList() method
@@ -120,7 +120,7 @@ interface SourceItemRepositoryInterface
 SourceItem is a link model which represents the quantity of particular product (SKU) on particular Source (Source Id).
 The method save() is absent in SourceItemRepositoryInterface, due to different semantic as we provide an efficient API for Multiple Save operation instead. The operation of saving SourceItem would be heavily used at the time of each Import/Export and synchronization with external ERP and PIM systems take place. Thus, we need to save a lot of SourceItems given from the external system, if we would have the default operation of Single Entity save - that will lead to looping through the whole list of SourceItems being updated and performing this Repository::save operation one by one, which would produce performance degradation as result.
 
-To prevent the possible performance degradation during update/synchronization with external systems [Magento\InventoryApi\Api\SourceItemSaveInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/SourceItemSaveInterface.php) provided. 
+To prevent the possible performance degradation during update/synchronization with external systems [Magento\InventoryApi\Api\SourceItemsSaveInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/SourceItemsSaveInterface.php) provided. 
 
 ```php
 /**
@@ -131,7 +131,7 @@ To prevent the possible performance degradation during update/synchronization wi
  *
  * @api
  */
-interface SourceItemSaveInterface
+interface SourceItemsSaveInterface
 {
     /**
      * Save Multiple Source item data
