@@ -323,3 +323,41 @@ class CarrierLinks implements SourceValidatorInterface
 }
 
 ```
+
+### Validation in Controllers
+
+If Controller has to handle validation results, for example, for highlighting form fields which need to be corrected.
+
+Next approach could be used ([Magento\Inventory\Controller\Adminhtml\Stock\Save](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/app/code/Magento/Inventory/Controller/Adminhtml/Stock/Save.php))
+
+```php
+    /**
+     * @inheritdoc
+     */
+    public function execute()
+    {
+        $resultRedirect = $this->resultRedirectFactory->create();
+        $requestData = $this->getRequest()->getParams();
+        if ($this->getRequest()->isPost() && !empty($requestData['general'])) {
+            try {
+                $stockId = $requestData['general'][StockInterface::STOCK_ID] ?? null;
+                $stockId = $this->processSave($stockId, $requestData);
+                $this->messageManager->addSuccessMessage(__('The Stock has been saved.'));
+                $this->processRedirectAfterSuccessSave($resultRedirect, $stockId);
+            } catch (NoSuchEntityException $e) {
+                $this->messageManager->addErrorMessage(__('The Stock does not exist.'));
+                $this->processRedirectAfterFailureSave($resultRedirect);
+            } catch (ValidationException $e) {
+                foreach ($e->getErrors() as $localizedError) {
+                    $this->messageManager->addErrorMessage($localizedError->getMessage());
+                }
+                $this->processRedirectAfterFailureSave($resultRedirect, $stockId);
+            } 
+        } else {
+            $this->messageManager->addErrorMessage(__('Wrong request.'));
+            $this->processRedirectAfterFailureSave($resultRedirect);
+        }
+        return $resultRedirect;
+    }
+
+```
