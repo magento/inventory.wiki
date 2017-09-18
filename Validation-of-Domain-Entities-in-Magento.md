@@ -34,7 +34,7 @@ Based on the above it's decided to follow the practice of having always valid en
 
 For the sake of convenience, we've introduced two classes to the Framework (not merged into Mainline yet).
 
-**Validation Result** ([Magento\Framework\Validation\ValidationResult](https://github.com/magento-engcom/msi/blob/6f9018dc246da56d45ec5f215e071643b951370a/lib/internal/Magento/Framework/Validation/ValidationResult.php)) - to provide an ability return more than one error which happened in the scope of Entity validation process. And `isValid()` method which helps to decide whether validation passed successfully. 
+**Validation Result** ([Magento\Framework\Validation\ValidationResult](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/lib/internal/Magento/Framework/Validation/ValidationResult.php)) - to provide an ability return more than one error which happened in the scope of Entity validation process. And `isValid()` method which helps to decide whether validation passed successfully. 
 ```php
 <?php
 /**
@@ -79,7 +79,7 @@ class ValidationResult
 }
 
 ```
-Custom Exception Type which could be thrown out of Service Contracts, providing an ability to return more than one error message to a client. For example, could be useful sending Form Data when more than 1 field not passing validation checks and that should be highlighted on the front-end.
+Custom Exception Type ([Magento\Framework\Validation\ValidationException](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/lib/internal/Magento/Framework/Validation/ValidationException.php)) which could be thrown out of Service Contracts, providing an ability to return more than one error message to a client. For example, could be useful sending Form Data when more than 1 field not passing validation checks and that should be highlighted on the front-end.
 ```php
 <?php
 /**
@@ -87,27 +87,47 @@ Custom Exception Type which could be thrown out of Service Contracts, providing 
  * See COPYING.txt for license details.
  */
 namespace Magento\Framework\Validation;
-
-use Magento\Framework\Exception\AbstractAggregateException;
-
+use Magento\Framework\Exception\AggregateExceptionInterface;
+use Magento\Framework\Exception\LocalizedException;
+use Magento\Framework\Phrase;
 /**
- * Add possibility to set several messages to exception
+ * Validation exception with possibility to set several error messages
  *
  * @api
  */
-class ValidationException extends AbstractAggregateException
+class ValidationException extends LocalizedException implements AggregateExceptionInterface
 {
     /**
-     * @param array $errors
+     * @var ValidationResult|null
+     */
+    private $validationResult;
+    /**
+     * @param Phrase $phrase
      * @param \Exception $cause
      * @param int $code
+     * @param ValidationResult|null $validationResult
      */
-    public function __construct(array $errors = [], \Exception $cause = null, $code = 0)
+    public function __construct(
+        Phrase $phrase,
+        \Exception $cause = null,
+        $code = 0,
+        ValidationResult $validationResult = null
+    ) {
+        parent::__construct($phrase, $cause, $code);
+        $this->validationResult = $validationResult;
+    }
+    /**
+     * @inheritdoc
+     */
+    public function getErrors()
     {
-        foreach ($errors as $error) {
-            $this->addError($error);
+        $localizedErrors = [];
+        if (null !== $this->validationResult) {
+            foreach ($this->validationResult->getErrors() as $error) {
+                $localizedErrors[] = new LocalizedException($error);
+            }
         }
-        parent::__construct($this->phrase, $cause, $code);
+        return  $localizedErrors;
     }
 }
 ```
