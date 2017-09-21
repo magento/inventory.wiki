@@ -17,7 +17,7 @@ There are 3 Milestones where we started investigation/design/coding:
 * ~~[New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)~~ **(DONE)** [#PR49](https://github.com/magento-engcom/magento2/pull/49) **(M)**
 * ~~[Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)~~ **(DONE)** **(L)** [#PR64](https://github.com/magento-engcom/magento2/pull/64)
 * Implement runtime calculation of Stock Quantity taking into account the reservations happened **(M)**
-* Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI **(S)**
+* [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) **(S)**
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(M)**
 * Source to Website mapping (with possibility of mapping to custom Sales Channels) **(S)**
 * Control Product Stock per source and per stock. Thresholds and Notifications. **(M)**
