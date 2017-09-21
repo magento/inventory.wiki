@@ -2,6 +2,7 @@
 * [Reservation Mechanism and its APIs](#reservation-mechanism-and-its-apis)
 * [Description of Order Placement operation Step by Step](#description-of-order-placement-operation-step-by-step)
 * [Reservation API](#reservation-api)
+* [Story Tasks on GitHub](#story-tasks-on-github)
 
 ##   Reservation Mechanism and its APIs
 
