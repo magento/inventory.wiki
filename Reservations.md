@@ -277,3 +277,10 @@ After executing this query we will get a list of all created Reservations for th
 Looping through these reservations we could find pairs which in sum gives 0 (Zero) and remove them.
  
 It doesn't matter how fast is above processing (how much time takes to proceed one) because it's launched for service purposes only to remove unneeded reservations.
+
+
+## Story Tasks on GitHub
+
+GitHub Story Label for current Story is ["Reservation"](https://github.com/magento-engcom/msi/labels/Reservation)
+and 
+Thus, you can find all the tickets related to the story following Story Label
