@@ -20,7 +20,7 @@ There are two possible ways of adding this Business Rule in Magento 2:
 It's proposed to go with option 2 to make APIs more operation/command oriented.
 
 
-## Story GitHub Tasks
+## Story Tasks on GitHub
 
 GitHub Story Label for current Story is ["Default Source Concept"](https://github.com/magento-engcom/msi/labels/Default%20Source%20Concept)
 Thus, you can find all the tickets related to the story following Story Label
