@@ -200,6 +200,8 @@ interface ReservationAppend
 
 ```
 
+### Services used during Checkout
+
 To get Product Quantity available to be sold for specified Stock we need to introduce another service which will use StockItem Qty and deduct all existing reservations for this SKU in provided scope (StockId) from it.
 
 ```php
