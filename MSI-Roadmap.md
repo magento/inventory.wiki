@@ -2,9 +2,15 @@ MSI Backlog which describes the deliverable state of Multi-Source Inventory proj
 
 As MSI considered as a community initiative project - all the work implemented along the project will belong to Magento Open Source edition (former Magento CE).
 
+## Overall Project Progress
+![14% Complete](http://progressed.io/bar/14?title=M1%20Progress)  
+
 There are 3 Milestones where we started investigation/design/coding:
 
 ## Milestone 1: Source Management / Stock Management / Stock Calculation 
+![34% Complete](http://progressed.io/bar/34?title=M1%20Progress)  
+
+_Story Size Estimation: S=1, M=3, L=10, XL=20_
 * ~~Introduce new API for Source Management **(DONE during DE contribution Day - [#PR28](https://github.com/magento-engcom/magento2/pull/28))**~~ **(S)**
 * ~~Provide Web API for Source Management **(DONE during DE contribution Day - [#PR26](https://github.com/magento-engcom/magento2/pull/26))**~~ **(S)**
 * ~~Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37) [#PR32](https://github.com/magento-engcom/magento2/pull/32))**~~ **(M)**
@@ -29,19 +35,22 @@ There are 3 Milestones where we started investigation/design/coding:
 * Indexation of StockItem Configuration (Aggregation) **(M)**
 * Admin UI for Source/Stock Item configuration **(M)**
 * Return Shipping address for MSI **(S)**
-* ~~Store Pick-Up for different Sources support~~ **(M)**
+* ~~Store Pick-Up for different Sources support~~ **(REMOVED FROM SCOPE)** **(M)**
 * Add Drop Shipping support **(M)**
 * Create and update existing reports for multi-source control **(M)**
 
 
 ## Milestone 2: Shipping and Source Selection Algorithm
+![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)  
+
+_Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Introduce extension points to current checkout flow **(L)**
 * Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
 * Simplest “By Priority” Algorithm implementation **(M)**
 * “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
 * Update/Change source assignment in the existing orders **(M)**
-* ~~Delivery Time Information~~ **(M)**
+* ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
 * Make Source Selection Algorithm to be compatible with:
   * Configurable product support **(M)**
   * Bundle product support **(S)**
@@ -50,7 +59,9 @@ There are 3 Milestones where we started investigation/design/coding:
 * Multi Shipping Addresses support (?) **(M)**
 
 ## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
+![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)  
 
+_Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Provide Integration tests covering current CatalogInventory behavior **(L)**
 * Apply CQRS approach using Query Interface (StockItem) for read scenarios (front-end usage)  **(XL)**
 * Apply CQRS approach using Command (SourceItem) for write scenarios (checkout, synchronization, import)  **(XL)**
@@ -58,6 +69,5 @@ There are 3 Milestones where we started investigation/design/coding:
 * Separate sales related business logic from Catalog Inventory module **(M)**
 * Improve modularity of Inventory. Make it agnostic to Sales, Checkout, Quote.  **(M)**
 * Integrate Source Selection Algorithm to Checkout process  **(M)**
-
 
 _The initial plan is to work on **Source Management** and **Source Selection Algorithm**, and when these tracks would be ready for delivery start to integrate new Inventory solution into existing Catalog and Checkout functionality substituting CatalogInventory API we have now._
