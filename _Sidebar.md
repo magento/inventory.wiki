@@ -37,6 +37,7 @@
     * [Sep 8, 2017](https://www.youtube.com/watch?v=iYEsqGaqNYQ)
     * [Sep 15, 2017](https://youtu.be/-QLOMKmx_1k)
     * [Sep 22, 2017](https://www.youtube.com/watch?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW&v=iSyBypICiAs)
+    * [Sep 29, 2017](https://www.youtube.com/watch?v=YOJdaCKEDFw)
 
 
 
