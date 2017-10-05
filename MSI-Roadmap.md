@@ -34,6 +34,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Source Item Configuration Command API **(L)**
 * Stock Item Configuration Query API **(L)**
 * Indexation of StockItem Configuration (Aggregation) **(M)**
+* Make Stock calculation and check availability services to support Backorders functionality **(M)**
 * Admin UI for Source/Stock Item configuration **(M)**
 * Return Shipping address for MSI **(S)**
 * ~~Store Pick-Up for different Sources support~~ **(REMOVED FROM SCOPE)** **(M)**
