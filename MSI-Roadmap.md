@@ -13,7 +13,7 @@ There are 3 Milestones where we started investigation/design/coding:
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
 | Status | Estimate | Story | PR(s) |
-| :-------------: | :-------------: | ------------- | ---------|
+| :-------------: | :-------------: | :------------- | ---------|
 | ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) |
 | ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento-engcom/magento2/pull/26) |
 | ✅ | 3 | Manage multiple sources admin UI | [28](https://github.com/magento-engcom/magento2/pull/28), [37](https://github.com/magento-engcom/magento2/pull/37), [32](https://github.com/magento-engcom/magento2/pull/32)|
