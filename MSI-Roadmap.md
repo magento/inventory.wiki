@@ -3,7 +3,7 @@ MSI Backlog which describes the deliverable state of Multi-Source Inventory proj
 As MSI considered as a community initiative project - all the work implemented along the project will belong to Magento Open Source edition (former Magento CE).
 
 ## Overall Project Progress
-![14% Complete](http://progressed.io/bar/14?title=M1%20Progress)  
+![16% Complete](http://progressed.io/bar/16?title=M1%20Progress)  
 
 There are 3 Milestones where we started investigation/design/coding:
 
