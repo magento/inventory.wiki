@@ -26,7 +26,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | [New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems) | [49](https://github.com/magento-engcom/magento2/pull/49) |
 | ✅ | 10 | [Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations) | [64](https://github.com/magento-engcom/magento2/pull/64) |
 | ✅ | 3 | [Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout) | |
-|  | 3 | [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) | |
+| ✅ | 3 | [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) | |
 |  | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | |
 |  | 10 | Import/Export of Sources (new functionality + admin UI) | |
 |  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
