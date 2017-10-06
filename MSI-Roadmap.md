@@ -24,13 +24,13 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * ~~[Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)~~ **(DONE)** **(L)** [#PR64](https://github.com/magento-engcom/magento2/pull/64)
 * ~~[Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout)~~ **(DONE)**  **(M)**
 * [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) **(IN PROGRESS)**  **(M)**
-* [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) **(M)**
+* [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) **(IN PROGRESS)** **(M)**
+* Import/Export of Sources (new functionality + admin UI). **(IN PROGRESS)** **(L)**
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(M)**
 * Stock to Website mapping (with possibility of mapping to custom Sales Channels) **(S)**
 * Control Product Stock per source and per stock. Thresholds and Notifications. **(M)**
 * Configuration of the Shipping Options per source **(M)**
 * Import/Export of products aware about Sources.  **(S)**
-* Import/Export of Sources (new functionality + admin UI). **(L)**
 * Source Item Configuration Command API **(L)**
 * Stock Item Configuration Query API **(L)**
 * Indexation of StockItem Configuration (Aggregation) **(M)**
