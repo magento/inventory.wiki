@@ -8,7 +8,7 @@ As MSI considered as a community initiative project - all the work implemented a
 There are 3 Milestones where we started investigation/design/coding:
 
 ## Milestone 1: Source Management / Stock Management / Stock Calculation 
-![34% Complete](http://progressed.io/bar/34?title=M1%20Progress)  
+![35% Complete](http://progressed.io/bar/35?title=M1%20Progress)  
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
