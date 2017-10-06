@@ -11,36 +11,37 @@ There are 3 Milestones where we started investigation/design/coding:
 ![34% Complete](http://progressed.io/bar/34?title=M1%20Progress)  
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
-* ~~Introduce new API for Source Management **(DONE during DE contribution Day - [#PR28](https://github.com/magento-engcom/magento2/pull/28))**~~ **(S)**
-* ~~Provide Web API for Source Management **(DONE during DE contribution Day - [#PR26](https://github.com/magento-engcom/magento2/pull/26))**~~ **(S)**
-* ~~Manage multiple sources admin UI  **(DONE - [#PR28](https://github.com/magento-engcom/magento2/pull/28) [#PR37](https://github.com/magento-engcom/magento2/pull/37) [#PR32](https://github.com/magento-engcom/magento2/pull/32))**~~ **(M)**
-* ~~Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests **(DONE during UK contribution Day - [#PR38](https://github.com/magento-engcom/magento2/pull/38) [#PR36](https://github.com/magento-engcom/magento2/pull/36))**~~  **(M)**
-* ~~Read API. Stock interface and its management **(DONE during UK contribution Day - [#PR35](https://github.com/magento-engcom/magento2/pull/35))**~~  **(S)**
-* ~~[Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) **(DONE)**~~  **(M)**
-* ~~Sources to Stock assignment API **(DONE)**~~  **(S)** [#PR39](https://github.com/magento-engcom/magento2/pull/39)
-* ~~Admin UI for Sources to Stock assignment  **(DONE)**~~ **(S)** [#PR39](https://github.com/magento-engcom/magento2/pull/39)
-* ~~Cover with WEB API all existing scenarious for SourceItem and Source to Stock linkage~~  **(DONE)** [#PR53](https://github.com/magento-engcom/magento2/pull/53) **(M)** 
-* ~~[New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)~~ **(DONE)** [#PR49](https://github.com/magento-engcom/magento2/pull/49) **(M)**
-* ~~[Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)~~ **(DONE)** **(L)** [#PR64](https://github.com/magento-engcom/magento2/pull/64)
-* ~~[Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout)~~ **(DONE)**  **(M)**
-* [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) **(IN PROGRESS)**  **(M)**
-* [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) **(IN PROGRESS)** **(M)**
-* Import/Export of Sources (new functionality + admin UI). **(IN PROGRESS)** **(L)**
-* [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(M)**
-* Stock to Website mapping (with possibility of mapping to custom Sales Channels) **(S)**
-* Control Product Stock per source and per stock. Thresholds and Notifications. **(M)**
-* Configuration of the Shipping Options per source **(M)**
-* Import/Export of products aware about Sources.  **(S)**
-* Source Item Configuration Command API **(L)**
-* Stock Item Configuration Query API **(L)**
-* Indexation of StockItem Configuration (Aggregation) **(M)**
-* Make Stock calculation and check availability services to support Backorders functionality **(M)**
-* Admin UI for Source/Stock Item configuration **(M)**
-* Return Shipping address for MSI **(S)**
-* ~~Store Pick-Up for different Sources support~~ **(REMOVED FROM SCOPE)** **(M)**
-* Add Drop Shipping support **(M)**
-* Create and update existing reports for multi-source control **(M)**
 
+| Status | Estimate | Story | PR(s) |
+| :-------------: | :-------------: | ------------- | ---------|
+| ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) |
+| ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento-engcom/magento2/pull/26) |
+| ✅ | 3 | Manage multiple sources admin UI | [28](https://github.com/magento-engcom/magento2/pull/28), [37](https://github.com/magento-engcom/magento2/pull/37), [32](https://github.com/magento-engcom/magento2/pull/32)|
+| ✅ | 3 | Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests | [38](https://github.com/magento-engcom/magento2/pull/38), [36](https://github.com/magento-engcom/magento2/pull/36) |
+| ✅ | 1 | Read API. Stock interface and its management | [35](https://github.com/magento-engcom/magento2/pull/35) |
+| ✅ | 3 | [Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) | |
+| ✅ | 1 | Sources to Stock assignment API | [39](https://github.com/magento-engcom/magento2/pull/39) |
+| ✅ | 1 | Admin UI for Sources to Stock assignment | [39](https://github.com/magento-engcom/magento2/pull/39) |
+| ✅ | 1 | Cover with WEB API all existing scenarios for SourceItem and Source to Stock linkage | [53](https://github.com/magento-engcom/magento2/pull/53) |
+| ✅ | 3 | [New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems) | [49](https://github.com/magento-engcom/magento2/pull/49) |
+| ✅ | 10 | [Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations) | [64](https://github.com/magento-engcom/magento2/pull/64) |
+| ✅ | 3 | [Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout) | |
+|  | 3 | [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) | |
+|  | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | |
+|  | 10 | Import/Export of Sources (new functionality + admin UI) | |
+|  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
+|  | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | |
+|  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications. | |
+|  | 3 | Configuration of the Shipping Options per source | |
+|  | 1 | Import/Export of products aware about Sources | |
+|  | 10 | Source Item Configuration Command API | |
+|  | 10 | Stock Item Configuration Query API | |
+|  | 3 | Indexation of StockItem Configuration (Aggregation) | |
+|  | 3 | Make Stock calculation and check availability services to support Backorders functionality | |
+|  | 3 | Admin UI for Source/Stock Item configuration | |
+|  | 3 | Return Shipping address for MSI | |
+|  | 3 | Add Drop Shipping support | |
+|  | 3 | Create and update existing reports for multi-source control | |
 
 ## Milestone 2: Shipping and Source Selection Algorithm
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)  
