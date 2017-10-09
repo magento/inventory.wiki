@@ -213,49 +213,70 @@ But one of the main rules for Good API design: **don't make your client do anyth
 That's why we decided to introduce dedicated domain services (read more about Domain Driven Design) which implement specific Use-Cases, along with this Client of the API **no need to make several calls** to achieve needed result. It's enough to make just a single API call per each use-case.
 
 ```php
+/**
+ * Assign Sources to Stock
+ *
+ * @api
+ */
 interface AssignSourcesToStockInterface
 {
     /**
-     * Assign source id list by stock id
+     * Assign Sources to Stock
      *
-     * @param int $stockId
+     * If one of the Sources or Stock with given id don't exist then exception will be thrown
+     *
      * @param int[] $sourceIds
+     * @param int $stockId
      * @return void
      * @throws \Magento\Framework\Exception\InputException
      * @throws \Magento\Framework\Exception\CouldNotSaveException
      */
-    public function execute($stockId, array $sourceIds);
+    public function execute(array $sourceIds, int $stockId);
 }
 ```
 
 ```php
+/**
+ * Get assigned Sources for Stock
+ *
+ * @api
+ */
 interface GetAssignedSourcesForStockInterface
 {
     /**
      * Get Sources assigned to Stock
+     *
+     * If Stock with given id doesn't exist then return an empty array
      *
      * @param int $stockId
      * @return \Magento\InventoryApi\Api\Data\SourceInterface[]
      * @throws \Magento\Framework\Exception\InputException
      * @throws \Magento\Framework\Exception\LocalizedException
      */
-    public function execute($stockId);
+    public function execute(int $stockId): array;
 }
 ```
 
 ```php
+/**
+ * Unassign Source from Stock
+ *
+ * @api
+ */
 interface UnassignSourceFromStockInterface
 {
     /**
      * Unassign source from stock
      *
-     * @param int $stockId
+     * If Source or Stock with given id doesn't exist then do nothing
+     *
      * @param int $sourceId
+     * @param int $stockId
      * @return void
      * @throws \Magento\Framework\Exception\InputException
      * @throws \Magento\Framework\Exception\CouldNotDeleteException
      */
-    public function execute($stockId, $sourceId);
+    public function execute(int $sourceId, int $stockId);
 }
 ```
 
