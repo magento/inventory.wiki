@@ -293,10 +293,6 @@ considered as SPI - Interfaces that you should extend and implement to customize
 For example if you look at the implementation of [Magento\Inventory\Model\StockRepository](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
 
 ```php
-
-/**
- * @inheritdoc
- */
 class StockRepository implements StockRepositoryInterface
 {
     /**
@@ -340,15 +336,15 @@ class StockRepository implements StockRepositoryInterface
     /**
      * @inheritdoc
      */
-    public function save(StockInterface $stock)
+    public function save(StockInterface $stock): int
     {
-        $this->commandSave->execute($stock);
+        return $this->commandSave->execute($stock);
     }
 
     /**
      * @inheritdoc
      */
-    public function get($stockId)
+    public function get(int $stockId): StockInterface
     {
         return $this->commandGet->execute($stockId);
     }
@@ -356,7 +352,7 @@ class StockRepository implements StockRepositoryInterface
     /**
      * @inheritdoc
      */
-    public function deleteById($stockId)
+    public function deleteById(int $stockId)
     {
         $this->commandDeleteById->execute($stockId);
     }
@@ -364,11 +360,12 @@ class StockRepository implements StockRepositoryInterface
     /**
      * @inheritdoc
      */
-    public function getList(SearchCriteriaInterface $searchCriteria = null)
+    public function getList(SearchCriteriaInterface $searchCriteria = null): StockSearchResultsInterface
     {
         return $this->commandGetList->execute($searchCriteria);
     }
 }
+
 ```
 
 These Commands represent Module's SPI interfaces and stored under namespace 
