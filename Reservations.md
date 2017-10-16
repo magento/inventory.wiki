@@ -67,7 +67,7 @@ if the order is canceled we could just create another Reservation
 
 So, **we don't remove or modify already created reservations**, just append another one, which makes quantity correction.
 
-So, the second reservation would neglect the 1st one
+So, the second reservation would negate the 1st one
 Like (-30) + 30 = 0
 
 Because from the calculation point of view it would be easier to have both negative (<0) and positive (>0) Qty values in Reservations. Like when we placed an order -> we created Reservation with Qty **-30**,
