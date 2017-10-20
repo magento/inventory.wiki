@@ -28,7 +28,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | [Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout) | [94](https://github.com/magento-engcom/msi/pull/94) |
 | ✅ | 3 | [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) | [94](https://github.com/magento-engcom/msi/pull/94) |
 |  | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimenions/some dimensions/partial update | |
-|  | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | |
+| ✅ | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | |
 |  | 10 | Import/Export of Sources (new functionality + admin UI) | |
 |  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
 |  | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | |
