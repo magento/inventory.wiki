@@ -34,6 +34,29 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Make Stock calculation and check availability services to support Backorders functionality | |
 |  | 3 | Add Drop Shipping support | |
 |  | 3 | Create and update existing reports for multi-source control | |
+|  | 3 | Add Stock/Website mapping UI | |
+|  | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | |
+|  | 1 | Website creation. We should assign Default stock to newly created website. Add an extension attribute stock_id to websiteInterface | |
+|  | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi Source purposes | |
+|  | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | |
+|  | 1 | Eliminate EE functionality of ScalableInventory | |
+|  | 3 | Add new index on Reservation which will update both OLD StockItem::Qty and StockStatus::Qty | |
+|  | 3 | Admin part (order in admin panel). Substitute stock deduction in admin pannel with Reservation placement  |  | 3 | Introduce Source Selection Algorith extension point | |
+|  | 3 | Simplest “By Priority” Algorithm implementation | |
+|  | 3 | Add Source Delivery awareness to Order page | |
+|  | 1 | Run Source Selection Algo by request on Order page | |
+|  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | |
+|  | 1 | Processing of different order statuses. Cancel Order, Partial cancel  | |
+|  | 1 | Change qty on Invoice step of Order page  | |
+|  | 3 | Migration M1.X, M2.1.X -> MSI  | |
+|  | 3 | Adapt OLD Cataloginventory StockItem to work through new Inventory interfaces  | |
+|  | 3 | Adapt OLD Cataloginventory StockStatus to work through new Inventory interfaces  | |
+|  | 3 | Adapt OLD CatalogInventory all other APIs  | |
+|  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source  | |
+|  | 1 | Adapt All cache invalidation taking into account new extension points (new Inventory APIs)  | |
+|  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | |
+|  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | |
+|  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)  
