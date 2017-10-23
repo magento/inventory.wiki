@@ -2,12 +2,9 @@ MSI Backlog which describes the deliverable state of Multi-Source Inventory proj
 
 As MSI considered as a community initiative project - all the work implemented along the project will belong to Magento Open Source edition (former Magento CE).
 
-## Overall Project Progress
-![16% Complete](http://progressed.io/bar/16?title=M1%20Progress)  
-
 There are 3 Milestones where we started investigation/design/coding:
 
-## Milestone 1: Source Management / Stock Management / Stock Calculation 
+## Milestone 1: MSI MVP (Minimal Viable Product) 
 ![35% Complete](http://progressed.io/bar/35?title=M1%20Progress)  
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
@@ -33,21 +30,19 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
 |  | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications. | |
-|  | 3 | Configuration of the Shipping Options per source | |
 |  | 1 | Import/Export of products aware about Sources | |
-|  | 10 | Source Item Configuration Command API | |
-|  | 10 | Stock Item Configuration Query API | |
-|  | 3 | Indexation of StockItem Configuration (Aggregation) | |
 |  | 3 | Make Stock calculation and check availability services to support Backorders functionality | |
-|  | 3 | Admin UI for Source/Stock Item configuration | |
-|  | 3 | Return Shipping address for MSI | |
 |  | 3 | Add Drop Shipping support | |
 |  | 3 | Create and update existing reports for multi-source control | |
 
-## Milestone 2: Shipping and Source Selection Algorithm
+## Milestone 2: Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)  
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
+
+
+
+
 * Introduce extension points to current checkout flow **(L)**
 * Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
