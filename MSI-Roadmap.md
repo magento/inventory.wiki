@@ -35,13 +35,17 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Add Drop Shipping support | |
 |  | 3 | Create and update existing reports for multi-source control | |
 
-## Milestone 2: Shipping and Source Selection Algorithm Improvement
+## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)  
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
-
-
+* Source Item Configuration Command API **(L)** _(moved from MLS1)_
+* Stock Item Configuration Query API  **(L)** _(moved from MLS1)_
+* Configuration of the Shipping Options per source  **(M)** _(moved from MLS1)_
+* Indexation of StockItem Configuration (Aggregation)  **(M)** _(moved from MLS1)_
+* Admin UI for Source/Stock Item configuration  **(M)** _(moved from MLS1)_
+* Return Shipping address for MSI  **(M)** _(moved from MLS1)_
 
 * Introduce extension points to current checkout flow **(L)**
 * Prioritization sources for delivery products **(M)**
