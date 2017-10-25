@@ -5,7 +5,7 @@
 3. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
-    * [Stock to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stock-to-Sales-Channel-Mapping)
+    * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
 4. Technical Designs:  
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
