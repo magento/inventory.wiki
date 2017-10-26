@@ -36,7 +36,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Create and update existing reports for multi-source control | |
 |  | 3 | Add Stock/Website mapping UI | |
 |  | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | |
-|  | 1 | Website creation. We should assign Default stock to newly created website. Add an extension attribute stock_id to websiteInterface | |
+|  | 1 | Website creation. We should assign Default stock to newly created website. | |
 |  | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi Source purposes | |
 |  | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | |
