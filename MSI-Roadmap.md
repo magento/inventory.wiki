@@ -73,14 +73,9 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Introduce extension points to current checkout flow **(L)**
 * Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
-* Simplest “By Priority” Algorithm implementation **(M)**
 * “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
 * Update/Change source assignment in the existing orders **(M)**
 * ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
-* Make Source Selection Algorithm to be compatible with:
-  * Configurable product support **(M)**
-  * Bundle product support **(S)**
-  * Grouped product support **(S)**
 * Make Source Selection Algorithm to be compatible with Backorders functionality **(M)**
 * Multi Shipping Addresses support (?) **(M)**
 
