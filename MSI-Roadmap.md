@@ -24,15 +24,15 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 10 | [Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations) | [64](https://github.com/magento-engcom/magento2/pull/64) |
 | ✅ | 3 | [Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout) | [94](https://github.com/magento-engcom/msi/pull/94) |
 | ✅ | 3 | [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) | [94](https://github.com/magento-engcom/msi/pull/94) |
-|  | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimenions/some dimensions/partial update | |
+|  | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimensions/some dimensions/partial update | |
 | ✅ | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | |
-|  | 10 | Import/Export of Sources (new functionality + admin UI) | |
+| ✅  | 10 | Import/Export of Sources (new functionality + admin UI) | |
 |  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
 |  | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications. | |
 |  | 1 | Import/Export of products aware about Sources | |
-|  | 3 | Make Stock calculation and check availability services to support Backorders functionality | |
-|  | 3 | Add Drop Shipping support | |
+| ✅ | 3 | Make Stock calculation and check availability services to support Backorders functionality | |
+| ✅ | 3 | Add Drop Shipping support | |
 |  | 3 | Create and update existing reports for multi-source control | |
 |  | 3 | Add Stock/Website mapping UI | |
 |  | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | |
