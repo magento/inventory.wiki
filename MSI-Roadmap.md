@@ -31,7 +31,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications. | |
 |  | 1 | Import/Export of products aware about Sources | |
-| ✅ | 3 | Make Stock calculation and check availability services to support Backorders functionality | |
+| ✅ | 3 | Make Stock calculation and check availability services to support Backorders functionality | [156](https://github.com/magento-engcom/msi/pull/156) |
 | ✅ | 3 | Add Drop Shipping support | |
 |  | 3 | Create and update existing reports for multi-source control | |
 |  | 3 | Add Stock/Website mapping UI | |
