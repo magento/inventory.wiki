@@ -6,6 +6,7 @@
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
+    * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
 4. Technical Designs:  
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
