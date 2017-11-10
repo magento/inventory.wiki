@@ -29,11 +29,11 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | Add Drop Shipping support | |
 | ✅ | 3 | Make Stock calculation and check availability services to support Backorders functionality | [156](https://github.com/magento-engcom/msi/pull/156) |
 |  | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimensions/some dimensions/partial update **(IN PROGRESS)** | |
-| ✅ | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) **(IN PROGRESS)** | |
+| ✅ | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications ([Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | |
-| ✅ | 3 | Add Stock/Website mapping UI **(IN PROGRESS)** | |
-| ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks **(IN PROGRESS)** | |
-| ✅ | 1 | Website creation. We should assign Default stock to newly created website. **(IN PROGRESS)** | |
+| ✅ | 3 | Add Stock/Website mapping UI | |
+| ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | |
+| ✅ | 1 | Website creation. We should assign Default stock to newly created website. | |
 |  | 1 | Import/Export of products aware about Sources | |
 |  | 3 | Create and update existing reports for multi-source control | |
 |  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
