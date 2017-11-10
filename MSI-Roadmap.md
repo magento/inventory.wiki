@@ -32,7 +32,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) **(IN PROGRESS)** | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications ([Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | |
 | ✅ | 3 | Add Stock/Website mapping UI **(IN PROGRESS)** | |
-|  | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks **(IN PROGRESS)** | |
+| ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks **(IN PROGRESS)** | |
 |  | 1 | Website creation. We should assign Default stock to newly created website. **(IN PROGRESS)** | |
 |  | 1 | Import/Export of products aware about Sources | |
 |  | 3 | Create and update existing reports for multi-source control | |
