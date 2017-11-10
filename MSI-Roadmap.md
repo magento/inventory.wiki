@@ -28,11 +28,11 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅  | 10 | Import/Export of Sources (new functionality + admin UI) | [147](https://github.com/magento-engcom/msi/pull/147), [116](https://github.com/magento-engcom/msi/pull/116) |
 | ✅ | 3 | Add Drop Shipping support | |
 | ✅ | 3 | Make Stock calculation and check availability services to support Backorders functionality | [156](https://github.com/magento-engcom/msi/pull/156) |
-|  | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimensions/some dimensions/partial update **(IN PROGRESS)** | |
+| ✅ | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimensions/some dimensions/partial update | |
 | ✅ | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications ([Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | |
-| ✅ | 3 | Add Stock/Website mapping UI | |
-| ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | |
+| ✅ | 3 | Add Stock/Website mapping UI | [168](https://github.com/magento-engcom/msi/pull/168), [173](https://github.com/magento-engcom/msi/pull/173) |
+| ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | [171](https://github.com/magento-engcom/msi/pull/171) |
 | ✅ | 1 | Website creation. We should assign Default stock to newly created website. | |
 |  | 1 | Import/Export of products aware about Sources | |
 |  | 3 | Create and update existing reports for multi-source control | |
