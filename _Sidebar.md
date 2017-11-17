@@ -46,6 +46,7 @@
     * [Oct 27, 2017](https://www.youtube.com/watch?v=p5i9zDgdRYE)
     * [Nov 3, 2017](https://www.youtube.com/watch?v=ZWGP75nLmWg&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
     * [Nov 10, 2017](https://www.youtube.com/watch?v=Bpg4RjUJ0Tk)
+    * [Nov 17, 2017](https://www.youtube.com/watch?v=LhiLlV5xnQM&index=18&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
 
 
 
