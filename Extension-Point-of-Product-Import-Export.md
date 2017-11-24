@@ -79,6 +79,7 @@ One story to consider with MSI is how an admin user imports source item data via
     }
     
 Our extension point is:
+
     $this->stockItemImporter->import($bunch); // Extension Point for MSI Source Item Importing
 
 Where stockItemImporter is an instance of `\Magento\CatalogImportExport\Model\StockItemImporterInterface`
