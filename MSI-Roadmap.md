@@ -5,7 +5,7 @@ As MSI considered as a community initiative project - all the work implemented a
 There are 3 Milestones where we started investigation/design/coding:
 
 ## Milestone 1: MSI MVP (Minimal Viable Product) 
-![53% Complete](http://progressed.io/bar/53?title=MVP%20Progress)  
+![57% Complete](http://progressed.io/bar/57?title=MVP%20Progress)  
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
