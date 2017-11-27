@@ -48,7 +48,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | |
 |  | 1 | Processing of different order statuses. Cancel Order, Partial cancel  | |
 |  | 1 | Change qty on Invoice step of Order page  | |
-|  | 3 | Migration M1.X, M2.1.X -> MSI  | |
+| ✅ | 3 | Migration M1.X, M2.1.X -> MSI  |  [198](https://github.com/magento-engcom/msi/pull/198)|
 |  | 3 | Adapt OLD Cataloginventory StockItem to work through new Inventory interfaces  | |
 |  | 3 | Adapt OLD Cataloginventory StockStatus to work through new Inventory interfaces  | |
 |  | 3 | Adapt OLD CatalogInventory all other APIs  | |
