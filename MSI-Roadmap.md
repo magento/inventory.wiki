@@ -40,7 +40,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi Source purposes | |
 |  | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | |
-|  | 3 | Add new index on Reservation which will update both OLD StockItem::Qty and StockStatus::Qty **(IN PROGRESS)** | |
+| ✅ | 3 | Add new index on Reservation which will update both OLD StockItem::Qty and StockStatus::Qty  | [170](https://github.com/magento-engcom/msi/pull/170) |
 |  | 3 | Admin part (order in admin panel). Substitute stock deduction in admin pannel with Reservation placement  |  | 3 | Introduce Source Selection Algorith extension point | |
 |  | 3 | Simplest “By Priority” Algorithm implementation | |
 |  | 3 | Add Source Delivery awareness to Order page | |
