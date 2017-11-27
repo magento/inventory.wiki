@@ -57,6 +57,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | |
 |  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | |
 |  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | |
+|  | 3 | Update/Change source assignment in the existing orders (**moved from MLS 2 by request of Mark**)   | |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)  
@@ -74,7 +75,6 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
 * “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
-* Update/Change source assignment in the existing orders **(M)**
 * ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
 * Make Source Selection Algorithm to be compatible with Backorders functionality **(M)**
 * Multi Shipping Addresses support (?) **(M)**
