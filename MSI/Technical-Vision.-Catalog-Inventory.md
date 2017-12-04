@@ -1,4 +1,4 @@
-Multi Location Inventory (MSI) is developing for Magento Open Source.
+Multi Source Inventory (MSI) is developing for Magento Open Source.
 MSI is an evolution of original CatalogInventory module and interfaces.
 
 We consider two main entities of stock:
