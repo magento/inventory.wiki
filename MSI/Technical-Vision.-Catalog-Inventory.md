@@ -1,5 +1,5 @@
-First of all, now we consider releasing Multi Location Inventory as a part of Magento Community Edition, not as a part of Enterprise edition as we planned before.
-MSI should be an evolution of our CatalogInventory module and interfaces we have there.
+Multi Location Inventory (MSI) is developing for Magento Open Source.
+MSI is an evolution of original CatalogInventory module and interfaces.
 
 We consider two main entities of stock:
 * Source stock, the stock that is physically in a source 
