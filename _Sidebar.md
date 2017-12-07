@@ -7,7 +7,9 @@
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
-4. Technical Designs:  
+4. Test Cases:
+   * [MSI P0 Test Scenarios](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
+5. Technical Designs:  
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
     * [Source WebAPI](https://github.com/magento-engcom/magento2/wiki/Source-WebAPI)
@@ -22,10 +24,10 @@
     * [The first step towards pre generated IDs. And how this will improve your Integration tests](https://github.com/magento-engcom/magento2/wiki/The-first-step-towards-pre-generated-IDs.-And-how-this-will-improve-your-Integration-tests)
     * [The Concept of Default Source and Domain Driven Design](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design)
     * [Extension Point of Product Import/Export](https://github.com/magento-engcom/msi/wiki/Extension-Point-of-Product-Import-Export)
-5. Admin UI
+6. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
-6. Weekly MSI Demos
+7. Weekly MSI Demos
     * [June 16, 2017](https://www.youtube.com/watch?v=GHI1eYM_bjY)
     * [June 23, 2017](https://www.youtube.com/watch?v=C7XsrNCO5tM)
     * [June 30, 2017](https://www.youtube.com/watch?v=ci_RZCgREZ0)
@@ -49,7 +51,6 @@
     * [Nov 10, 2017](https://www.youtube.com/watch?v=Bpg4RjUJ0Tk)
     * [Nov 17, 2017](https://www.youtube.com/watch?v=LhiLlV5xnQM&index=18&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
     * [Nov 24, 2017](https://youtu.be/HUhQS7S7QR0)
-
 
 
 
