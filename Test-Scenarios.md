@@ -2,3 +2,4 @@
 https://github.com/magento-engcom/test-cases/issues/3
 2. Creating New Source https://github.com/magento-engcom/test-cases/issues/4
 3. Creating New Stock https://github.com/magento-engcom/test-cases/issues/5
+4. Creating Simple Product and assign its inventory to particular Source https://github.com/magento-engcom/test-cases/issues/6
