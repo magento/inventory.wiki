@@ -51,7 +51,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Adapt OLD CatalogInventory all other APIs  | |
 |  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source  | |
 |  | 1 | Adapt All cache invalidation taking into account new extension points (new Inventory APIs)  | |
-|  | 3? | Update/Change source assignment -in the existing orders- on shipment (**moved from MLS 2 by request of Mark**)   | |
+|  | 3? | Update/Change source assignment ~~in the existing orders~~ on shipment (**moved from MLS 2 by request of Mark**)   | |
 |  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (**Added to MVP backlog by request of Mark**)   | |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
