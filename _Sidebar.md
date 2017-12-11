@@ -7,6 +7,7 @@
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
+    * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento-engcom/msi/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
 4. Test Cases:
    * [MSI P0 Test Scenarios](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
 5. Technical Designs:  
