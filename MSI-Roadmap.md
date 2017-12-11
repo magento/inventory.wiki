@@ -35,13 +35,16 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | [171](https://github.com/magento-engcom/msi/pull/171) |
 | ✅ | 1 | Website creation. We should assign Default stock to newly created website. | [165](https://github.com/magento-engcom/msi/pull/165) |
 |  | 1 | Import/Export of products aware about Sources | |
+|  | 3 | Create and update existing reports for multi-source control | |
 |  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
 |  | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi Source purposes | |
 |  | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | |
 | ✅ | 3 | Add new index on Reservation which will update both OLD StockItem::Qty and StockStatus::Qty  | [170](https://github.com/magento-engcom/msi/pull/170) |
-|  | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement  |  | 3 | Introduce Source Selection Algorithm extension point | |
-|  | ? | Introduce Basic Source Selection Algorithm to return Default source on order | |
+|  | 3 | Admin part (order in admin panel). Substitute stock deduction in admin pannel with Reservation placement  |  | 3 | Introduce Source Selection Algorith extension point | |
+|  | 3 | Simplest “By Priority” Algorithm implementation | |
+|  | 3 | Add Source Delivery awareness to Order page | |
+|  | 1 | Run Source Selection Algo by request on Order page | |
 |  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | |
 |  | 1 | Processing of different order statuses. Cancel Order, Partial cancel  | |
 |  | 1 | Change qty on Invoice step of Order page  | |
@@ -51,7 +54,10 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Adapt OLD CatalogInventory all other APIs  | |
 |  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source  | |
 |  | 1 | Adapt All cache invalidation taking into account new extension points (new Inventory APIs)  | |
-|  | 3? | Update/Change source assignment ~~in the existing orders~~ on shipment (**moved from MLS 2 by request of Mark**)   | |
+|  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | |
+|  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | |
+|  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | |
+|  | 3 | Update/Change source assignment in the existing orders (**moved from MLS 2 by request of Mark**)   | |
 |  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (**Added to MVP backlog by request of Mark**)   | |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
@@ -65,6 +71,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Indexation of StockItem Configuration (Aggregation)  **(M)** _(moved from MLS1)_
 * Admin UI for Source/Stock Item configuration  **(M)** _(moved from MLS1)_
 * Return Shipping address for MSI  **(M)** _(moved from MLS1)_
+
 * Introduce extension points to current checkout flow **(L)**
 * Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
@@ -72,14 +79,6 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
 * Make Source Selection Algorithm to be compatible with Backorders functionality **(M)**
 * Multi Shipping Addresses support (?) **(M)**
-* Create and update existing reports for multi-source control **(3)** _(moved from MLS1)_
-* Simplest “By Priority” Algorithm implementation **(3)** _(moved from MLS1)_
-* Add Source Delivery awareness to Order page **(3)** _(moved from MLS1)_
-* Run Source Selection Algo by request on Order page **(1)** _(moved from MLS1)_
-* Make Source Selection Algorithm to be compatible with: Configurable product **(3)** _(moved from MLS1)_
-* Make Source Selection Algorithm to be compatible with: Bundle product **(1)** _(moved from MLS1)_
-* Make Source Selection Algorithm to be compatible with: Grouped product **(1)** _(moved from MLS1)_
-
 
 ## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
 ![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)  
