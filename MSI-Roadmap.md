@@ -58,6 +58,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | |
 |  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | |
 |  | 3 | Update/Change source assignment in the existing orders (**moved from MLS 2 by request of Mark**)   | |
+|  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (**Added to MVP backlog by request of Mark**)   | |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)  
