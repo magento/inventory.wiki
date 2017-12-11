@@ -20,3 +20,7 @@ Moreover, in Product Import story @globalmark  specified
 What are `default` and `source2` in this example?
 Also, we need to make our Product Import being compatible with Source Inventory import.
 So that, if we use Source Code in one, we need to use the same identity in another one as well
+
+## Story Tickets
+
+Filter for all the story tickets has label: [SourceCode](https://github.com/magento-engcom/msi/labels/SourceCode)
