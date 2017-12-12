@@ -10,6 +10,7 @@
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento-engcom/msi/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
 4. Test Cases:
    * [MSI P0 Test Scenarios](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
+   * [Test Plans](https://github.com/magento-engcom/msi/wiki/Test-Plans)
 5. Technical Designs:  
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
