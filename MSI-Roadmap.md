@@ -34,9 +34,9 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | Add Stock/Website mapping UI | [168](https://github.com/magento-engcom/msi/pull/168), [173](https://github.com/magento-engcom/msi/pull/173) |
 | ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | [171](https://github.com/magento-engcom/msi/pull/171) |
 | ✅ | 1 | Website creation. We should assign Default stock to newly created website. | [165](https://github.com/magento-engcom/msi/pull/165) |
-|  | 1 | Import/Export of products aware about Sources | |
+|  | 1 | Import/Export of products aware about Sources **(Postponted)** | |
 |  | 3 | Create and update existing reports for multi-source control | |
-|  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) | |
+|  | 3 | [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(Postponted)** | |
 |  | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi Source purposes | |
 |  | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | |
