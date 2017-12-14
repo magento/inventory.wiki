@@ -8,9 +8,8 @@
     * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento-engcom/msi/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
-4. Test Cases:
-   * [MSI P0 Test Scenarios](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
-   * [Test Plans](https://github.com/magento-engcom/msi/wiki/Test-Plans)
+4. User Scenarios:
+   * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
 5. Technical Designs:  
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
