@@ -37,7 +37,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | Migration M1.X, M2.1.X -> MSI  |  [198](https://github.com/magento-engcom/msi/pull/198)|
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications ([Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | |
 |  | 3 | Create and update existing reports for multi-source control  **(IN PROGRESS)** | |
-|  | 1 | Import/Export of products aware of Sources **(DONE)** | |
+| ✅ | 1 | Import/Export of products aware of Sources **(DONE)** | [211](https://github.com/magento-engcom/msi/pull/211) |
 |  | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi-Source purposes **(IN PROGRESS)** | |
 |  | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction **(IN PROGRESS)** | |
 |  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (Added to MVP backlog by request of Mark) **(IN PROGRESS)**  | |
