@@ -44,11 +44,11 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Adapt OLD Cataloginventory StockItem to work through new Inventory interfaces **(IN PROGRESS)**  | [198](https://github.com/magento-engcom/msi/pull/198) |
 |  | 3 | Adapt OLD Cataloginventory StockStatus to work through new Inventory interfaces **(IN PROGRESS)**  | [198](https://github.com/magento-engcom/msi/pull/198) |
 |  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269) |
+|  | 3 | Add Source Delivery awareness to Order page **(IN PROGRESS)** | [315](https://github.com/magento-engcom/msi/pull/315) |
 |  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source **(IN PROGRESS)**  | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | |
 |  | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement |    |  | 3 | Introduce Source Selection Algorith extension point | |
 |  | 3 | Simplest “By Priority” Algorithm implementation | |
-|  | 3 | Add Source Delivery awareness to Order page | |
 |  | 1 | Run Source Selection Algo by request on Order page | |
 |  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | |
 |  | 1 | Processing of different order statuses. Cancel Order, Partial cancel  | |
