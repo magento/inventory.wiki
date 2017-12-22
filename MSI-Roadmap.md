@@ -5,7 +5,7 @@ As MSI considered as a community initiative project - all the work implemented a
 There are 3 Milestones where we started investigation/design/coding:
 
 ## Milestone 1: MSI MVP (Minimal Viable Product) 
-![63% Complete](http://progressed.io/bar/63?title=MVP%20Progress)  
+![76% Complete](http://progressed.io/bar/76?title=MVP%20Progress)  
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
@@ -37,12 +37,12 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | Migration M1.X, M2.1.X -> MSI  |  [198](https://github.com/magento-engcom/msi/pull/198)|
 | ✅ | 1 | Import/Export of products aware of Sources  | [211](https://github.com/magento-engcom/msi/pull/211) |
 | ✅ | 3 | Adapt OLD Cataloginventory StockItem to work through new Inventory interfaces  | [198](https://github.com/magento-engcom/msi/pull/198) |
-| ✅  | 3 | Adapt OLD Cataloginventory StockStatus to work through new Inventory interfaces  | [198](https://github.com/magento-engcom/msi/pull/198) |
-|  | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi-Source purposes **(DONE)** | |
-|  | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction **(DONE)** | [295](https://github.com/magento-engcom/msi/pull/295) |
-|  | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement  **(DONE)** |    |  | 3 | Introduce Source Selection Algorith extension point | |
-|  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (Added to MVP backlog by request of Mark) **(DONE)**  | [307](https://github.com/magento-engcom/msi/pull/307), [298](https://github.com/magento-engcom/msi/pull/298) |
-|  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source **(DONE)**  | |
+| ✅ | 3 | Adapt OLD Cataloginventory StockStatus to work through new Inventory interfaces  | [198](https://github.com/magento-engcom/msi/pull/198) |
+| ✅ | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi-Source purposes | |
+| ✅ | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | [295](https://github.com/magento-engcom/msi/pull/295) |
+| ✅ | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement |    |  | 3 | Introduce Source Selection Algorith extension point | |
+| ✅  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (Added to MVP backlog by request of Mark)  | [307](https://github.com/magento-engcom/msi/pull/307), [298](https://github.com/magento-engcom/msi/pull/298) |
+| ✅ | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications [Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) |
 |  | 3 | Create and update existing reports for multi-source control  **(IN PROGRESS)** | |
 |  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) |
