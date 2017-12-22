@@ -43,9 +43,9 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement  **(DONE)** |    |  | 3 | Introduce Source Selection Algorith extension point | |
 |  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (Added to MVP backlog by request of Mark) **(DONE)**  | [307](https://github.com/magento-engcom/msi/pull/307), [298](https://github.com/magento-engcom/msi/pull/298) |
 |  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source **(DONE)**  | |
-|  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications ([Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) |
+|  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications [Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) |
 |  | 3 | Create and update existing reports for multi-source control  **(IN PROGRESS)** | |
-|  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269) |
+|  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) |
 |  | 3 | Add Source Delivery awareness to Order page **(IN PROGRESS)** | [315](https://github.com/magento-engcom/msi/pull/315) |
 |  | 1 | Eliminate EE functionality of ScalableInventory | |
 |  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)** | |
