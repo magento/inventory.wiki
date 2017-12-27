@@ -47,7 +47,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Create and update existing reports for multi-source control  **(IN PROGRESS)** | |
 |  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) |
 |  | 3 | Add Source Delivery awareness to Order page **(IN PROGRESS)** | [315](https://github.com/magento-engcom/msi/pull/315) |
-|  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)** | |
+|  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)** [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Simplest+“By+Priority”+Algorithm+implementation") | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | |
 |  | 1 | Run Source Selection Algo by request on Order page | |
 |  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | |
