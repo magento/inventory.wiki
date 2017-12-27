@@ -9,7 +9,7 @@ There are 3 Milestones where we started investigation/design/coding:
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
-| Status | Estimate | Story | PR(s) | Related Label |
+| Status | Estimate | Story | PR(s) | Open Tickets |
 | :-------------: | :-------------: | :------------- | ---------| ---------|
 | ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) | |
 | ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento-engcom/magento2/pull/26) | |
@@ -43,7 +43,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement |    |  | 3 | Introduce Source Selection Algorith extension point | | |
 | ✅  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (Added to MVP backlog by request of Mark)  | [307](https://github.com/magento-engcom/msi/pull/307), [298](https://github.com/magento-engcom/msi/pull/298) | |
 | ✅ | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source | | |
-|  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications [Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) | |
+|  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications [Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) | [Tickets](https://github.com/magento-engcom/msi/labels/Control%20Product%20Stock%20per%20source%20and%20per%20stock.%20Thresholds%20and%20Notifications%20Product%20Alert) |
 |  | 3 | Create and update existing reports for multi-source control  **(IN PROGRESS)** | | |
 |  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) | |
 |  | 3 | Add Source Delivery awareness to Order page **(IN PROGRESS)** | [315](https://github.com/magento-engcom/msi/pull/315) | |
