@@ -45,7 +45,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source | | |
 |  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications [Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) | [Tickets](https://github.com/magento-engcom/msi/labels/Control%20Product%20Stock%20per%20source%20and%20per%20stock.%20Thresholds%20and%20Notifications%20Product%20Alert) |
 |  | 3 | Create and update existing reports for multi-source control  **(IN PROGRESS)** | | |
-|  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) | |
+|  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Adapt+OLD+CatalogInventory+all+other+APIs") |
 |  | 3 | Add Source Delivery awareness to Order page **(IN PROGRESS)** | [315](https://github.com/magento-engcom/msi/pull/315) | |
 |  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Simplest+“By+Priority”+Algorithm+implementation") |
 |  | 1 | Eliminate EE functionality of ScalableInventory | | |
