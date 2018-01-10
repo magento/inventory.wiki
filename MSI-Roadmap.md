@@ -49,7 +49,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | 3 | Add Source Delivery awareness to Order page **(IN PROGRESS)** | [315](https://github.com/magento-engcom/msi/pull/315) | [Tickets](https://github.com/magento-engcom/msi/labels/Add%20Source%20Delivery%20awareness%20to%20Order%20page) |
 |  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Simplest+“By+Priority”+Algorithm+implementation") |
 |  | 1 | Eliminate EE functionality of ScalableInventory | | |
-|  | 1 | Run Source Selection Algo by request on Order page | | |
+|  | 1 | Run Source Selection Algo by request on Order page **(IN PROGRESS)** | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A%22Add+Source+Delivery+awareness+to+Order+page%22) |
 |  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | | |
 |  | 1 | Processing of different order statuses. Cancel Order, Partial cancel  | |
 |  | 1 | Change qty on Invoice step of Order page  | | |
