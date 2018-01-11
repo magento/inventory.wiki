@@ -9,6 +9,8 @@ There are 3 Milestones where we started investigation/design/coding:
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
+See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o/magento-engcom/msi)
+
 | Status | Estimate | Story | PR(s) | Open Tickets |
 | :-------------: | :-------------: | :------------- | ---------| ---------|
 | ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) | |
