@@ -11,55 +11,56 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
 See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o/magento-engcom/msi)
 
-| Status | Estimate | Story | PR(s) | Open Tickets |
-| :-------------: | :-------------: | :------------- | ---------| ---------|
-| ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) | |
-| ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento-engcom/magento2/pull/26) | |
-| ✅ | 3 | Manage multiple sources admin UI | [28](https://github.com/magento-engcom/magento2/pull/28), [37](https://github.com/magento-engcom/magento2/pull/37), [32](https://github.com/magento-engcom/magento2/pull/32)| |
-| ✅ | 3 | Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests | [38](https://github.com/magento-engcom/magento2/pull/38), [36](https://github.com/magento-engcom/magento2/pull/36) | |
-| ✅ | 1 | Read API. Stock interface and its management | [35](https://github.com/magento-engcom/magento2/pull/35) | |
-| ✅ | 3 | [Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) | | |
-| ✅ | 1 | Sources to Stock assignment API | [39](https://github.com/magento-engcom/magento2/pull/39) | |
-| ✅ | 1 | Admin UI for Sources to Stock assignment | [39](https://github.com/magento-engcom/magento2/pull/39) | |
-| ✅ | 1 | Cover with WEB API all existing scenarios for SourceItem and Source to Stock linkage | [53](https://github.com/magento-engcom/magento2/pull/53) | |
-| ✅ | 3 | [New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems) | [49](https://github.com/magento-engcom/magento2/pull/49) | |
-| ✅ | 10 | [Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations) | [64](https://github.com/magento-engcom/magento2/pull/64) | |
-| ✅ | 3 | [Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout) | [94](https://github.com/magento-engcom/msi/pull/94) | |
-| ✅ | 3 | [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) | [94](https://github.com/magento-engcom/msi/pull/94) | |
-| ✅ | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | [113](https://github.com/magento-engcom/msi/pull/113), [121](https://github.com/magento-engcom/msi/pull/121), [118](https://github.com/magento-engcom/msi/pull/118), [122](https://github.com/magento-engcom/msi/pull/122), [126](https://github.com/magento-engcom/msi/pull/126) | |
-| ✅  | 10 | Import/Export of Sources (new functionality + admin UI) | [147](https://github.com/magento-engcom/msi/pull/147), [116](https://github.com/magento-engcom/msi/pull/116) | |
-| ✅ | 3 | Add Drop Shipping support | | |
-| ✅ | 3 | Make Stock calculation and check availability services to support Backorders functionality | [156](https://github.com/magento-engcom/msi/pull/156) | |
-| ✅ | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimensions/some dimensions/partial update | [141](https://github.com/magento-engcom/msi/pull/141) | |
-| ✅ | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | | |
-| ✅ | 3 | Add Stock/Website mapping UI | [168](https://github.com/magento-engcom/msi/pull/168), [173](https://github.com/magento-engcom/msi/pull/173) | |
-| ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | [171](https://github.com/magento-engcom/msi/pull/171) | |
-| ✅ | 1 | Website creation. We should assign Default stock to newly created website. | [165](https://github.com/magento-engcom/msi/pull/165) | |
-| ✅ | 3 | Add new index on Reservation which will update both OLD StockItem::Qty and StockStatus::Qty  | [170](https://github.com/magento-engcom/msi/pull/170) | |
-| ✅ | 3 | Migration M1.X, M2.1.X -> MSI  |  [198](https://github.com/magento-engcom/msi/pull/198)| |
-| ✅ | 1 | Import/Export of products aware of Sources  | [211](https://github.com/magento-engcom/msi/pull/211) | |
-| ✅ | 3 | Adapt OLD Cataloginventory StockItem to work through new Inventory interfaces  | [198](https://github.com/magento-engcom/msi/pull/198) | |
-| ✅ | 3 | Adapt OLD Cataloginventory StockStatus to work through new Inventory interfaces  | [198](https://github.com/magento-engcom/msi/pull/198) | |
-| ✅ | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi-Source purposes | | |
-| ✅ | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | [295](https://github.com/magento-engcom/msi/pull/295) | |
-| ✅ | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement |    |  | 3 | Introduce Source Selection Algorith extension point | | |
-| ✅  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (Added to MVP backlog by request of Mark)  | [307](https://github.com/magento-engcom/msi/pull/307), [298](https://github.com/magento-engcom/msi/pull/298) | |
-|  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source **(IN PROGRESS)** | | [Tickets](https://github.com/magento-engcom/msi/labels/Adapt%20Returns%20%28SalesInventory%29.%20All%20returns%20should%20happen%20on%20Default%20Source) |
-|  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications [Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) | [Tickets](https://github.com/magento-engcom/msi/labels/Control%20Product%20Stock%20per%20source%20and%20per%20stock.%20Thresholds%20and%20Notifications%20Product%20Alert) |
+| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic |
+| :-------------: | :-------------: | :------------- | ---------| ---------| ---------|
+| ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) | | |
+| ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento-engcom/magento2/pull/26) | | |
+| ✅ | 3 | Manage multiple sources admin UI | [28](https://github.com/magento-engcom/magento2/pull/28), [37](https://github.com/magento-engcom/magento2/pull/37), [32](https://github.com/magento-engcom/magento2/pull/32)| | |
+| ✅ | 3 | Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests | [38](https://github.com/magento-engcom/magento2/pull/38), [36](https://github.com/magento-engcom/magento2/pull/36) | | |
+| ✅ | 1 | Read API. Stock interface and its management | [35](https://github.com/magento-engcom/magento2/pull/35) | | |
+| ✅ | 3 | [Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) | | | |
+| ✅ | 1 | Sources to Stock assignment API | [39](https://github.com/magento-engcom/magento2/pull/39) | | |
+| ✅ | 1 | Admin UI for Sources to Stock assignment | [39](https://github.com/magento-engcom/magento2/pull/39) | | |
+| ✅ | 1 | Cover with WEB API all existing scenarios for SourceItem and Source to Stock linkage | [53](https://github.com/magento-engcom/magento2/pull/53) | | |
+| ✅ | 3 | [New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems) | [49](https://github.com/magento-engcom/magento2/pull/49) | | |
+| ✅ | 10 | [Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations) | [64](https://github.com/magento-engcom/magento2/pull/64) | | |
+| ✅ | 3 | [Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento-engcom/msi/wiki/Reservations#services-used-during-checkout) | [94](https://github.com/magento-engcom/msi/pull/94) | | |
+| ✅ | 3 | [Implement Reservation Clean-Up](https://github.com/magento-engcom/msi/wiki/Reservations#removal-of-processed-reservations) | [94](https://github.com/magento-engcom/msi/pull/94) | | |
+| ✅ | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | [113](https://github.com/magento-engcom/msi/pull/113), [121](https://github.com/magento-engcom/msi/pull/121), [118](https://github.com/magento-engcom/msi/pull/118), [122](https://github.com/magento-engcom/msi/pull/122), [126](https://github.com/magento-engcom/msi/pull/126) | | |
+| ✅  | 10 | Import/Export of Sources (new functionality + admin UI) | [147](https://github.com/magento-engcom/msi/pull/147), [116](https://github.com/magento-engcom/msi/pull/116) | | |
+| ✅ | 3 | Add Drop Shipping support | | | |
+| ✅ | 3 | Make Stock calculation and check availability services to support Backorders functionality | [156](https://github.com/magento-engcom/msi/pull/156) | | |
+| ✅ | 3 | Multi Dimensional Index for Stock Inventory. Add support to invalidate all dimensions/some dimensions/partial update | [141](https://github.com/magento-engcom/msi/pull/141) | | |
+| ✅ | 1 | Stock to Website mapping (with possibility of mapping to custom Sales Channels) | | | |
+| ✅ | 3 | Add Stock/Website mapping UI | [168](https://github.com/magento-engcom/msi/pull/168), [173](https://github.com/magento-engcom/msi/pull/173) | | |
+| ✅ | 1 | Stock Removal. Throw an exception and allow to delete just unassigned stocks | [171](https://github.com/magento-engcom/msi/pull/171) | | |
+| ✅ | 1 | Website creation. We should assign Default stock to newly created website. | [165](https://github.com/magento-engcom/msi/pull/165) | | |
+| ✅ | 3 | Add new index on Reservation which will update both OLD StockItem::Qty and StockStatus::Qty  | [170](https://github.com/magento-engcom/msi/pull/170) | | |
+| ✅ | 3 | Migration M1.X, M2.1.X -> MSI  |  [198](https://github.com/magento-engcom/msi/pull/198)| | |
+| ✅ | 1 | Import/Export of products aware of Sources  | [211](https://github.com/magento-engcom/msi/pull/211) | | |
+| ✅ | 3 | Adapt OLD Cataloginventory StockItem to work through new Inventory interfaces  | [198](https://github.com/magento-engcom/msi/pull/198) | | |
+| ✅ | 3 | Adapt OLD Cataloginventory StockStatus to work through new Inventory interfaces  | [198](https://github.com/magento-engcom/msi/pull/198) | | |
+| ✅ | 3 | Checkout adaptation. Adapt CatalogInventory\StockItem configuration for Multi-Source purposes | | | |
+| ✅ | 3 | Substitute stock deduction on current checkout flow with Reservation placement. Async stock deduction | [295](https://github.com/magento-engcom/msi/pull/295) | | |
+| ✅ | 3 | Admin part (order in admin panel). Substitute stock deduction in admin panel with Reservation placement |    
+|  | 3 | Introduce Source Selection Algorithm extension point | | | |
+| ✅  | 3 | Add Source Code attribute, to provide an ability not to depend on internal Magento surrogate identity (SourceId). Fix Product and SourceItem import/export functionality, which currently use SourceId (Added to MVP backlog by request of Mark)  | [307](https://github.com/magento-engcom/msi/pull/307), [298](https://github.com/magento-engcom/msi/pull/298) | | |
+|  | 3 | Adapt Returns (SalesInventory). All returns should happen on Default Source **(IN PROGRESS)** | | [Tickets](https://github.com/magento-engcom/msi/labels/Adapt%20Returns%20%28SalesInventory%29.%20All%20returns%20should%20happen%20on%20Default%20Source) | |
+|  | 3 | Control Product Stock per source and per stock. Thresholds and Notifications [Product Alert](http://docs.magento.com/m1/ce/user_guide/catalog/inventory-product-alert.html)). **(IN PROGRESS)** | [321](https://github.com/magento-engcom/msi/pull/321) | [Tickets](https://github.com/magento-engcom/msi/labels/Control%20Product%20Stock%20per%20source%20and%20per%20stock.%20Thresholds%20and%20Notifications%20Product%20Alert) | |
 |  | 3 | Create and update existing reports for multi-source control  | | |
-|  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Adapt+OLD+CatalogInventory+all+other+APIs") |
+|  | 3 | Adapt OLD CatalogInventory all other APIs **(IN PROGRESS)**  | [269](https://github.com/magento-engcom/msi/pull/269), [304](https://github.com/magento-engcom/msi/pull/304) | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Adapt+OLD+CatalogInventory+all+other+APIs") | |
 | ✅ | 3 | Add Source Delivery awareness to Order page  | [315](https://github.com/magento-engcom/msi/pull/315) | [Tickets](https://github.com/magento-engcom/msi/labels/Add%20Source%20Delivery%20awareness%20to%20Order%20page) |
-|  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Simplest+“By+Priority”+Algorithm+implementation") |
+|  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Simplest+“By+Priority”+Algorithm+implementation") | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | | |
-| ✅ | 1 | Run Source Selection Algo by request on Order page **(IN PROGRESS)** | | [Tickets](https://github.com/magento-engcom/msi/labels/Run%20Source%20Selection%20Algo%20by%20request%20on%20Order%20page) |
+| ✅ | 1 | Run Source Selection Algo by request on Order page **(IN PROGRESS)** | | [Tickets](https://github.com/magento-engcom/msi/labels/Run%20Source%20Selection%20Algo%20by%20request%20on%20Order%20page) | |
 |  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | | |
-|  | 1 | Processing of different order statuses. Cancel Order, Partial cancel **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/labels/Processing%20of%20different%20order%20statuses.%20Cancel%20Order%20Partial%20cancel) |
-|  | 1 | Change qty on Invoice step of Order page **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Change+qty+on+Invoice+step+of+Order+page") |
-|  | 1 | Adapt All cache invalidation taking into account new extension points (new Inventory APIs)  | | |
-|  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | | |
-|  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | | |
-|  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | | |
-|  | 3 | Update/Change source assignment in the existing orders (**moved from MLS 2 by Mark's request**)   | | |
+|  | 1 | Processing of different order statuses. Cancel Order, Partial cancel **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/labels/Processing%20of%20different%20order%20statuses.%20Cancel%20Order%20Partial%20cancel) | |
+|  | 1 | Change qty on Invoice step of Order page **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Change+qty+on+Invoice+step+of+Order+page") | |
+|  | 1 | Adapt All cache invalidation taking into account new extension points (new Inventory APIs)  | | | |
+|  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | | | |
+|  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | | | |
+|  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | | | |
+|  | 3 | Update/Change source assignment in the existing orders (**moved from MLS 2 by Mark's request**)   | | | |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
