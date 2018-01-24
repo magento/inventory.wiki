@@ -1,65 +1,128 @@
-QA
-0) Repo infrastructure
-1) Module for prototype. Catalog?
-2) Do we nned to introduce new module?
-3) Can close bulk during processing?
+This document describes main concepts of new functionality on lower level
+
+## General
 
 The main idea is creating working solution on first iteration.
 It helps us to:
 - possibility to immediately start implementation of base part;
 - discover new issues;
-- Unblock work for more sophisticated cases;
+- unblock work for more sophisticated cases.
 
-1) Introduce new
+## Stories:
 
+### Story 1: Introduce extension point in REST request processing
 
+1) Introduce new interface `RequestProcessorInterface`
+```
+use Magento\Framework\Webapi\Rest\Request;
+use Magento\Framework\Webapi\Rest\Response;
 
-Steps:
-0) Introduce new request processor for async operation
+interface RequestProcessorInterface
+{
+    public function process(Request $request, Response $responce): Response;
+}
+```
 
-1) Configuration
-1.1. async-webapi.xml
+2) Inject this interface into `\Magento\Webapi\Controller\Rest` via constructor 
+```
+RequestProcessorInterface $requestProcessor = null
+$this->requestProcessor ?: ObjectManager::getInstance()->get(RequestProcessorInterface::class);
+```
+
+3) Adapt code to work with new Interface
+Replace
+```
+if ($this->isSchemaRequest()) {
+    $this->processSchemaRequest();
+} else {
+    $this->processApiRequest();
+}
+```
+on
+```
+$responce = $this->requestProcessor->process($request, $responce);
+```
+
+4) Base implementation of RequestProcessorInterface
+```
+private $processors;
+
+public function process(Request $request, Response $responce)
+{
+   if (!isset($this->processors[$request->getPathInfo()])) {
+        throw new NotFoundException(__('Specified request does not match any route.'));
+   }
+   $processor = $this->objectmanager->get($this->processors[$request->getPathInfo()]);
+   $processor->process($request, $responce);
+}
+```
+
+5) Update di.xml
+Something like
+```
+<item key="scheme" type="string">SchemeProcessor</item>
+<item key="V1" type="string">SyncProcessor</item>
+```
+
+*Pay attention:* this task was partial finished in
+https://github.com/magento/bulk-api-ce/pull/1/files
+
+### Story 2: Introduce Async request processors
+
+1) Request processor should set proper Status Code
+> 202 ACCEPTED
+> The request has been accepted for processing, but the processing has not been completed. The request might or might not eventually be acted upon, as it might be disallowed when processing actually takes place.
+
+2) Processor should set into response UID
+ 
+3) Register processor in DI
+```
+<item key="async" type="string">AsyncProcessor</item>
+```
+
+### Story 3: Publish mechanism for Product
+
+1) Create WebaApi routing declaration
+```
 <route url="/async/V1/products" method="POST">
-    <service class="Magento\Catalog\Api\SaveProductsInterface" method="execute"/>
+    <service class="Magento\Catalog\Model\SaveProductPublisherInterface" method="execute"/>
     <resources>
         <resource ref="Magento_Catalog::products" />
     </resources>
 </route>
-Why do we need to intruduce <input topic="products.save" /> in web-api.xml?
+```
 
-1.2. communication.xml?
-<topic name="products.save">
-    <handler name="products.save.consumer" type="Magento\Catalog\Model\ProductConsumerInterface" method="execute"/>
-</topic>
-bind publishing with topic
-Why do we need request field?
+*Open Questions:*
+And yes, at this moment wi will use current declaration.
+We will have separate files for sync and async routing configuration, but generally is good to reuse current declaration (xsd scheme)
+This way reduces the complexity and threshold of occurrence
 
+2) Describe configuration on `communication.xml`
+Generally, maybe we will expand this declaration. Know we use current declaration.
 
-2) Introduce new point for processing async queries
-2.1. Interface Magento\Catalog\Api\SaveProductsInterface, implementation
+3) Implement `Magento\Catalog\Model\SaveProductPublisherInterface` (interface name is preliminary)
+- Generate UID `$bulkUID = $this->identityService->generateId(); // \Magento\Framework\DataObject\IdentityGeneratorInterface`
+- Create factory for operations (personal factory for each entity) and encapsulate logic of operation creating
+- Schedule bulk `$result = $this->bulkManagement->scheduleBulk($bulkUID, $operations, $bulkDescription, $userId); // \Magento\Framework\Bulk\BulkManagementInterface::scheduleBulk`
+- Should return bulk  UID
 
-2.2. Operation factory (per entity) introduce
-$bulkUuid = $this->identityService->generateId(); (\Magento\Framework\DataObject\IdentityGeneratorInterface)
-operations: \Magento\AsynchronousOperations\Api\Data\OperationInterface
-Think about DTO serealization?
-Pay attention on topic_name
+At this state we can hardcode topic name in implementation
 
-2.3.
-$result = $this->bulkManagement->scheduleBulk($bulkUuid, $operations, $bulkDescription, $userId);
-Think about \Magento\AsynchronousOperations\Model\BulkManagement::scheduleBulk exception
-return $bulkUuid
+4) Cover functionality with API functional tests (for checking result we can use some temporal new object in test namespace)
 
 
-3) Consumer interface Magento\Catalog\Model\ProductConsumerInterface and implementation
+### Story 5: Consumer for Product
+1) Consumer implementation
+```
+interface Magento\Catalog\Model\ProductConsumerInterface
 public function processOperations(\Magento\AsynchronousOperations\Api\Data\OperationListInterface $operationList)
+```
+
+2) Cover functionality with API functional tests
+
+### Story 6: Introduce Web API for `\Magento\Framework\Bulk\BulkStatusInterface`
 
 
-4) Rest API for bulk statuses
+## Other open questions:
 
-extension attributes => external id
-
-
-
-1.4.
-magento_acknowledged_bulk - viewed bulk
-
+1) Why do we need external_id for products? Product has SKU (system independent identifier)
