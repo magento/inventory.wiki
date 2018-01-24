@@ -26,27 +26,12 @@ interface RequestProcessorInterface
 }
 ```
 
-2) Inject this interface into `\Magento\Webapi\Controller\Rest` via constructor 
-```
-RequestProcessorInterface $requestProcessor = null
-$this->requestProcessor ?: ObjectManager::getInstance()->get(RequestProcessorInterface::class);
-```
-
-3) Adapt code to work with new Interface
-Replace
-```
-if ($this->isSchemaRequest()) {
-    $this->processSchemaRequest();
-} else {
-    $this->processApiRequest();
-}
-```
-on
+2) Inject this interface to `\Magento\Webapi\Controller\Rest
 ```
 $responce = $this->requestProcessor->process($request, $responce);
 ```
 
-4) Base implementation of RequestProcessorInterface
+3) Base implementation of RequestProcessorInterface
 ```
 private $processors;
 
