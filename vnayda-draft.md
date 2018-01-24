@@ -1,3 +1,6 @@
+Base information:
+https://github.com/magento-engcom/bulk-api/wiki
+
 This document describes main concepts of new functionality on lower level
 
 ## General
