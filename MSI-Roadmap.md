@@ -52,7 +52,7 @@ See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o
 | ✅ | 3 | Add Source Delivery awareness to Order page  | [315](https://github.com/magento-engcom/msi/pull/315) | [Tickets](https://github.com/magento-engcom/msi/labels/Add%20Source%20Delivery%20awareness%20to%20Order%20page) | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/383) |
 |  | 3 | Simplest “By Priority” Algorithm implementation **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Simplest+“By+Priority”+Algorithm+implementation") | |
 |  | 1 | Eliminate EE functionality of ScalableInventory | | |
-| ✅ | 1 | Run Source Selection Algo by request on Order page **(IN PROGRESS)** | | [Tickets](https://github.com/magento-engcom/msi/labels/Run%20Source%20Selection%20Algo%20by%20request%20on%20Order%20page) | |
+| ✅ | 1 | Run Source Selection Algo by request on Order page **(IN PROGRESS)** | | [Tickets](https://github.com/magento-engcom/msi/labels/Run%20Source%20Selection%20Algo%20by%20request%20on%20Order%20page) | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/402) |
 |  | 1 | Processing of different order statuses. Reorder (close Reservation, create new Reservation)  | | |
 |  | 1 | Processing of different order statuses. Cancel Order, Partial cancel **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/labels/Processing%20of%20different%20order%20statuses.%20Cancel%20Order%20Partial%20cancel) | |
 |  | 1 | Change qty on Invoice step of Order page **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Change+qty+on+Invoice+step+of+Order+page") | |
