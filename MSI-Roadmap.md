@@ -57,10 +57,10 @@ See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o
 |  | 1 | Processing of different order statuses. Cancel Order, Partial cancel **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/labels/Processing%20of%20different%20order%20statuses.%20Cancel%20Order%20Partial%20cancel) | |
 |  | 1 | Change qty on Invoice step of Order page **(IN PROGRESS)**  | | [Tickets](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A"Change+qty+on+Invoice+step+of+Order+page") | |
 |  | 1 | Adapt All cache invalidation taking into account new extension points (new Inventory APIs)  | | | |
-|  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | | | |
-|  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | | | |
-|  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | | | |
-|  | 3 | Update/Change source assignment in the existing orders (**moved from MLS 2 by Mark's request**)   | | | |
+|  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/457)|
+|  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/458) |
+|  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/459) |
+|  | 3 | Update/Change source assignment in the existing orders   | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/460) |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
