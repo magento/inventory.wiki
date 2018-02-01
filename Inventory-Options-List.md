@@ -1,5 +1,5 @@
 
-| Name | Product p./Config | Scope | Applied To | Description  |
+| Name | Prod.page / Config | Scope | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock | Y / Y | Global |   | 
 | Quantity | Y / N | Global |   | |
