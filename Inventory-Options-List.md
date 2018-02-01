@@ -3,7 +3,7 @@
 | :------------- | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock | Y / Y | Global |   | 
 | Quantity | Y / N | Global |   | |
-| Out-of-Stock Threshold | Y / Y | Global |
+| Out-of-Stock Threshold | Y / Y | Global | Stock |
 | Minimum Qty Allowed in Shopping Cart | Y / Y | Global | Stock |
 | Maximum Qty Allowed in Shopping Cart | Y / Y | Global | Stock |
 | Qty Uses Decimals | Y / N | Global | Source and Stock |
