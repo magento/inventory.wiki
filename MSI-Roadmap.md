@@ -63,7 +63,7 @@ See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o
 |  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/457)|
 |  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/458) |
 |  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/459) |
-|  | 3 | Update/Change source assignment in the existing orders   | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/460) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/500/repository/91593797/epic/460) |
+|  | 3 | Update/Change source assignment in the existing orders   | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/460) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/460) |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
