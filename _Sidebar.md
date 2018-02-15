@@ -18,7 +18,7 @@
     * [Sources to Sales Channels mapping](https://github.com/magento-engcom/magento2/wiki/Sources-to-Sales-Channels-Mapping)
     * [Service Contracts MSI](https://github.com/magento-engcom/magento2/wiki/Service-Contracts)
     * [Reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)
-    * [SotckItem indexation](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)
+    * [StockItem indexation](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)
     * [Web API and How To cover them with Functional Testing](https://github.com/magento-engcom/magento2/wiki/How-to-create-Web-API-and-How-To-cover-them-with-Functional-Testing)
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
     * [Validation of Domain Entities](https://github.com/magento-engcom/magento2/wiki/Validation-of-Domain-Entities-in-Magento)
@@ -29,7 +29,14 @@
 6. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
-7. Weekly MSI Demos
+7. MFTF Tests for Extensions
+    * [Getting Started](https://github.com/magento-engcom/magento2/wiki/Getting-Started)
+    * [MSI Test Cases](https://github.com/magento-engcom/magento2/wiki/MSI-Test-Cases)
+    * [Location of Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Tests)
+    * [Adding an Extension to MFTF](https://github.com/magento-engcom/magento2/wiki/Adding-Extension-To-MFTF)
+    * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
+    * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/MFTF-T)
+8. Weekly MSI Demos
     * [June 16, 2017](https://www.youtube.com/watch?v=GHI1eYM_bjY)
     * [June 23, 2017](https://www.youtube.com/watch?v=C7XsrNCO5tM)
     * [June 30, 2017](https://www.youtube.com/watch?v=ci_RZCgREZ0)
