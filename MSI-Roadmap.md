@@ -11,8 +11,8 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
 See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o/magento-engcom/msi)
 
-| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic |
-| :-------------: | :-------------: | :------------- | ---------| ---------| ---------|
+| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | Progress |
+| :-------------: | :-------------: | :------------- | ---------| ---------| ---------| ---------|
 | ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) | | |
 | ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento-engcom/magento2/pull/26) | | |
 | ✅ | 3 | Manage multiple sources admin UI | [28](https://github.com/magento-engcom/magento2/pull/28), [37](https://github.com/magento-engcom/magento2/pull/37), [32](https://github.com/magento-engcom/magento2/pull/32)| | |
@@ -63,7 +63,7 @@ See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o
 |  | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/457)|
 |  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/458) |
 |  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/459) |
-|  | 3 | Update/Change source assignment in the existing orders   | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/460) |
+|  | 3 | Update/Change source assignment in the existing orders   | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/460) | ![](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/500/repository/91593797/epic/460) |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
