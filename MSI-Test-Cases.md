@@ -2,11 +2,11 @@
 2. Choose a _High Severity_ scenario for automation.
 	* High Severity: **severity:s0**, **severity:s1**
 	* Lower Severity: **severity:s2**,  **severity:s3**, **severity:s4**
-3. Add the "**AutomationStatus:________**" tag to the scenario in HipTest (i.e. **AutomationStatus:InProgress**).
+3. Add the appropriate "**AutomationStatus:________**" tag to the scenario in HipTest (i.e. **AutomationStatus:InProgress**).
 	* **InProgress**
 		* The Test is under development.
 	* **PendingAutomation**
-		* Waiting for MFTF enhancement.
+		* Waiting for MFTF enhancements.
 	* **Automated**
 		* The Test has been Automated.
 	* **Manual**
