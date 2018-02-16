@@ -2,7 +2,9 @@
 2. Choose a _High Severity_ scenario for automation.
 	* High Severity: **severity:s0**, **severity:s1**
 	* Lower Severity: **severity:s2**,  **severity:s3**, **severity:s4**
+		![Automation Status](https://i.imgur.com/uSwRwtY.png)
 3. Add the appropriate "**AutomationStatus:________**" tag to the scenario in HipTest (i.e. **AutomationStatus:InProgress**).
+		![ZenHub Automation Status](https://i.imgur.com/DUvgysn.png)
 	* **InProgress**
 		* The Test is under development.
 	* **PendingAutomation**
