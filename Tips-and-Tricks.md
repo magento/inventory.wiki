@@ -6,7 +6,7 @@
 	* [PHPStorm]() has a feature were you can setup Live Templates for files that you create often. Please review their post regarding how to setup Live Templates.
 		* [PHPStorm Creating and Editing Live Templates](https://www.jetbrains.com/help/phpstorm/creating-and-editing-live-templates.html)
 
-3. **_Meta Data_**
+3. **_Metadata_**
 	1. If you are automating a feature of the Admin that is used often, i.e. "Adding a Product", you should look into creating the Metadata for the object you are trying to create via the UI. This will allow you to quickly setup the same entity in the future without "driving" the UI saving you LOTS of time in your test.
 	2. *_TOOL(s)_*
 		* Charles Proxy - Capture Network Traffic: https://www.charlesproxy.com/download/
