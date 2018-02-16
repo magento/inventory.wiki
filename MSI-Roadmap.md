@@ -64,8 +64,8 @@ See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o
 |  | 1 | Make Source Selection Algorithm to be compatible with: Bundle product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/458)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/458) |
 |  | 1 | Make Source Selection Algorithm to be compatible with: Grouped product    | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/459)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/459) |
 |  | 3 | Update/Change source assignment in the existing orders   | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/460) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/460) |
-|  | 40 | Add MSI content to Merchant documentation **(IN PROGRESS)**)  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/543) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/543) |
-|  | 0 | MFTF Test Coverage **(IN PROGRESS)**)  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
+|  | 40 | Add MSI content to Merchant documentation **(IN PROGRESS)**  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/543) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/543) |
+|  | 0 | MFTF Test Coverage **(IN PROGRESS)**  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
 
 ## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
