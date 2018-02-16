@@ -1,5 +1,3 @@
-## RUNNING TESTS
-
 1. *CD* to the **acceptance** test directory:
 	* `cd [PATH_TO_MAGENTO_CORE]/dev/tests/acceptance`
 2. There are a few different ways you could run your Tests:
