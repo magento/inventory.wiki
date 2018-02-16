@@ -1,9 +1,7 @@
-## DEV DOCS
+### DEV DOCS
 * [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html)
 
 ***
-
-## GETTING STARTED
 
 Below is a brief overview of the key sections in the MFTF Dev Docs tailored to Extension Developers and the MSI project.
 
