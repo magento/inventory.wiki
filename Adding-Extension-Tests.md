@@ -1,5 +1,3 @@
-## ADDING EXTENSION TESTS
-
 1. Open the following directory:
 	`[PATH_TO_MAGENTO_CORE]/dev/tests/acceptance`
 2. Open the `.env` file in the `acceptance` directory.
