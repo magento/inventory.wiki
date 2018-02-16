@@ -1,5 +1,3 @@
-## MSI TEST CASES
-
 1. Go to **HipTest**: [HipTest - MSI](https://hiptest.net/app/projects/69435/test-plan/folders/409056)
 2. Choose a _High Severity_ scenario for automation.
 	* High Severity: **severity:s0**, **severity:s1**
