@@ -1,5 +1,3 @@
-## TIPS AND TRICKS
-
 1. **_PHPStorm 2017.1+ Codeception Support_**
 	* [Codeception Support Comes to PhpStorm 2017.1 | PhpStorm Blog](https://blog.jetbrains.com/phpstorm/2017/03/codeception-support-comes-to-phpstorm-2017-1/)
 
