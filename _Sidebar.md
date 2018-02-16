@@ -32,8 +32,8 @@
 7. MFTF Extension Tests
     * [Getting Started](https://github.com/magento-engcom/magento2/wiki/Getting-Started)
     * [MSI Test Cases](https://github.com/magento-engcom/magento2/wiki/MSI-Test-Cases)
-    * [Location of Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Tests)
-    * [Adding Extension Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Tests)
+    * [Location of Your Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Your-Tests)
+    * [Adding Extension Tests](https://github.com/magento-engcom/magento2/wiki/Adding-Extension-Tests)
     * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
     * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/Tips-and-Tricks)
 8. Weekly MSI Demos
