@@ -1,19 +1,25 @@
 1. **_PHPStorm 2017.1+ Codeception Support_**
 	* [PHPStorm 2017.1+](https://www.jetbrains.com/phpstorm/) now provides support for a Codeception Test Runner which provides incredibly useful tools for debugging Codeception based tests. Please review their Blog post regarding how to setup the Test Runner.
 		* [Codeception Support Comes to PhpStorm 2017.1 | PhpStorm Blog](https://blog.jetbrains.com/phpstorm/2017/03/codeception-support-comes-to-phpstorm-2017-1/)
+		![PHPStorm Codeception Setup](https://i.imgur.com/tVEljlC.png)
 
 2. **_PHPStorm 2017 Template Files_**
 	* [PHPStorm]() has a feature were you can setup Live Templates for files that you create often. Please review their post regarding how to setup Live Templates.
 		* [PHPStorm Creating and Editing Live Templates](https://www.jetbrains.com/help/phpstorm/creating-and-editing-live-templates.html)
+		![PHPStorm Live Templates](https://i.imgur.com/sYOeZcg.png)
 
 3. **_Metadata_**
 	1. If you are automating a feature of the Admin that is used often, i.e. "Adding a Product", you should look into creating the Metadata for the object you are trying to create via the UI. This will allow you to quickly setup the same entity in the future without "driving" the UI saving you LOTS of time in your test.
 	2. *_TOOL(s)_*
 		* Charles Proxy - Capture Network Traffic: https://www.charlesproxy.com/download/
 			1. Start Charles Proxy and begin **recording**.
+				![Charles Proxy Recording](https://i.imgur.com/kgZmEC8.png)
 			2. Create the entity you need using the Admin UI.
+				![Save Entity via Admin UI](https://i.imgur.com/mCozeCH.png)
 			3. Locate the **POST** request for your Store.
+				![Charles Proxy POST](https://i.imgur.com/RxLKB67.png)
 			4. The **POST** request will have most of the details that you will need for your **MetaData**.
+				![MFTF Metadata XML](https://i.imgur.com/1KQv7eL.png)
 
 4. **_Action Groups_**
 	1. Available Action Groups worth noting:
