@@ -1,3 +1,9 @@
+##### Selenium Server
+* **Please Note**: In order to run the tests you need to have an instance of Selenium Server running locally.
+	* [SeleniumHQ Download Page](http://www.seleniumhq.org/download/)
+
+***
+
 1. *CD* to the **acceptance** test directory:
 	* `cd [PATH_TO_MAGENTO_CORE]/dev/tests/acceptance`
 2. Generate the Tests:
