@@ -1,10 +1,10 @@
 1. **_PHPStorm 2017.1+ Codeception Support_**
-	* [PHPStorm 2017.1+](https://www.jetbrains.com/phpstorm/) now provides support for a Codeception Test Runner which provides incredibly useful tools for debugging Codeception based tests. Please review their Blog post regarding how to setup the Test Runner.
+	* [PHPStorm 2017.1+](https://www.jetbrains.com/phpstorm/) has a Codeception Test Runner that provides incredibly useful tools for debugging Codeception based tests. Please review their Blog post regarding how to setup the Test Runner.
 		* [Codeception Support Comes to PhpStorm 2017.1 | PhpStorm Blog](https://blog.jetbrains.com/phpstorm/2017/03/codeception-support-comes-to-phpstorm-2017-1/)
 		![PHPStorm Codeception Setup](https://i.imgur.com/tVEljlC.png)
 
 2. **_PHPStorm 2017 Template Files_**
-	* [PHPStorm]() has a feature were you can setup Live Templates for files that you create often. Please review their post regarding how to setup Live Templates.
+	* [PHPStorm](https://www.jetbrains.com/phpstorm/) has a feature were you can setup Templates for files that you create often. Please review their post regarding how to setup Live Templates.
 		* [PHPStorm Creating and Editing Live Templates](https://www.jetbrains.com/help/phpstorm/creating-and-editing-live-templates.html)
 		![PHPStorm Live Templates](https://i.imgur.com/sYOeZcg.png)
 
