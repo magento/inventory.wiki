@@ -1,5 +1,5 @@
 1. Go to **HipTest**: [HipTest - MSI](https://hiptest.net/app/projects/69435/test-plan/folders/409056)
-	* if you don't have access to MSI at HipTest, please request it in #msi or #msi-mftf-testing slack channels.
+	* if you don't have access to MSI at HipTest, please request it in [#msi](https://magentocommeng.slack.com/messages/C5FU5E2HY) or [#msi-mftf-testing](https://magentocommeng.slack.com/messages/C99UU1NLE) slack channels.
 2. Choose a _High Severity_ scenario for automation.
 	* High Severity: **severity:s0**, **severity:s1**
 	* Lower Severity: **severity:s2**,  **severity:s3**, **severity:s4**
