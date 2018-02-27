@@ -26,6 +26,7 @@
     * [The first step towards pre generated IDs. And how this will improve your Integration tests](https://github.com/magento-engcom/magento2/wiki/The-first-step-towards-pre-generated-IDs.-And-how-this-will-improve-your-Integration-tests)
     * [The Concept of Default Source and Domain Driven Design](https://github.com/magento-engcom/msi/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design)
     * [Extension Point of Product Import/Export](https://github.com/magento-engcom/msi/wiki/Extension-Point-of-Product-Import-Export)
+    * [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/Source-Selection-Algorithm)
 6. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
