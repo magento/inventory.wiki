@@ -65,23 +65,57 @@ interface ItemRequestInterface
     public function getQty();
 }
 ```
-After these changes Source Selection Algorithm should be adjusted like this:
+After these changes Source Selection Algorithm service should be adjusted like this:
 ```php
 /**
  * Returns source selection algorithm result for given Inventory Request 
  *
  * @api
  */
-interface SourceSelectionAlgorithmInterface
+interface SourceSelectionServiceInterface
 {
     /**
      * @param InventoryRequestInterface $inventoryRequest
-     * @param string $algorithmType    DEFAULT | BY_PRIORITY | MINIMAL_COST | etc
+     * @param string $algorithmCode    DEFAULT | BY_PRIORITY | MINIMAL_COST | etc
      * @return SourceSelectionAlgorithmResultInterface
      */
     public function execute(
        InventoryRequestInterface $inventoryRequest,
-       string $algorithmType
+       string $algorithmCode
     ): SourceSelectionAlgorithmResultInterface;
+}
+```
+SSA Provider should be adjusted accordingly to return all the registered algorithms
+
+```php
+/**
+ * Returns the list of Data Interfaces which represent registered SSA in the system
+ *
+ * @api
+ */
+interface SourceSelectionAlgorithmProviderInterface
+{
+    /**
+     * @return SourceSelectionAlgorithm[]
+     */
+    public function execute(): ShippingAlgorithmInterface;
+}
+
+/**
+ * Data Interface representing particular Source Selection Algorithm
+ *
+ * @api
+ */
+interface SourceSelectionAlgorithm
+{
+    /**
+     * @return string
+     */
+    public function getCode(): string;
+
+    /**
+     * @return string
+     */
+    public function getTitle(): string;
 }
 ```
