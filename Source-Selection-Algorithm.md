@@ -32,7 +32,7 @@ Taking into account that there could be at least two valid business cases when S
 /**
  * Request products in a given Qty to be delivered to Shipping Address
  */
-interface InventoryRequest
+interface InventoryRequestInterface
 {
     /**
      * @return \Magento\InventoryShipping\Api\Data\ShippingAddressInterface
@@ -63,5 +63,22 @@ interface ItemRequestInterface
      * @return float
      */
     public function getQty();
+}
+```
+After these changes Source Selection Algorithm should be adjusted like this:
+```php
+/**
+ * Returns source selection algorithm result for given Inventory Request 
+ *
+ * @api
+ */
+interface SourceSelectionAlgorithmInterface
+{
+    /**
+     * @param InventoryRequestInterface $inventoryRequest
+     * @param string $algorithmType    DEFAULT | BY_PRIORITY | MINIMAL_COST | etc
+     * @return SourceSelectionAlgorithmResultInterface
+     */
+    public function execute(InventoryRequestInterface $inventoryRequest, $algorithmType): SourceSelectionAlgorithmResultInterface;
 }
 ```
