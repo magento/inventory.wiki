@@ -29,6 +29,9 @@ But that's not flexible as potentially some could want to launch algorithm at th
 Taking into account that there could be at least two valid business cases when SSA launched, and the source of data is different (Order and Quote) - it makes sense to introduce a new layer of Abstraction and make the algorithm use abstracted data container, but not particular Magento entity.
 
 ```php
+/**
+ * Request products in a given Qty to be delivered to Shipping Address
+ */
 interface InventoryRequest
 {
     /**
@@ -42,6 +45,9 @@ interface InventoryRequest
     public function getItems();
 }
 
+/**
+ * Represents requested quantity for particular product
+ */
 interface ItemRequestInterface
 {
     /**
