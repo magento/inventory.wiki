@@ -79,6 +79,9 @@ interface SourceSelectionAlgorithmInterface
      * @param string $algorithmType    DEFAULT | BY_PRIORITY | MINIMAL_COST | etc
      * @return SourceSelectionAlgorithmResultInterface
      */
-    public function execute(InventoryRequestInterface $inventoryRequest, $algorithmType): SourceSelectionAlgorithmResultInterface;
+    public function execute(
+       InventoryRequestInterface $inventoryRequest,
+       string $algorithmType
+    ): SourceSelectionAlgorithmResultInterface;
 }
 ```
