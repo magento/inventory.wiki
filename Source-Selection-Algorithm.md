@@ -28,4 +28,36 @@ interface ShippingAlgorithmInterface
 
 But that's not flexible as potentially some could want to launch algorithm at the time when Order is being placed. For example, on fronted when customer proceeds to checkout. The goal of this move is to provide more accurate shipping cost to charge from a customer. In this case Order object is not created yet, thus we can't use it as input data for SSA, the system should deal with Quote object instead. 
 
-Taking into account that there could be at least two valid business cases when SSA launched, and the source of data is different (Order and Quote) - it makes sense to introduce new layer of Abstraction and make the algorithm use abstracted data container, but not particular Magento entity.
+Taking into account that there could be at least two valid business cases when SSA launched, and the source of data is different (Order and Quote) - it makes sense to introduce a new layer of Abstraction and make the algorithm use abstracted data container, but not particular Magento entity.
+
+```php
+interface InventoryRequest
+{
+    /**
+     * @return \Magento\InventoryShipping\Api\Data\ShippingAddressInterface
+     */
+    public function getShippingAddress();
+
+    /**
+     * @return \Magento\InventoryShipping\Api\Data\ItemRequestInterface[]
+     */
+    public function getItems();
+}
+
+interface ItemRequestInterface
+{
+    /**
+     * Requested SKU
+     *
+     * @return string
+     */
+    public function getSku();
+
+    /**
+     * Requested Product Quantity
+     *
+     * @return float
+     */
+    public function getQty();
+}
+```
