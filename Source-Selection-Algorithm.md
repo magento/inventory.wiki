@@ -249,3 +249,36 @@ Algorithm Provider should be configured the same way - to show all available Alg
 As it was mentioned above, Magento out of the box will provide the functionality of determining Sources to fulfill the Order at the time when Shipment created for an existing order.  
 UI Mockup - https://magento.invisionapp.com/share/H9FM70D7QCU#/screens/279334129_Shipment
 ![Source Slecetion Algorithm Admin UI](http://i.imgur.com/ZUvzwmv.png)
+
+So, InventoryRequest data (which serves as Input for Source Selection Algorithm), should be retrieved from the Order object. For these purposes, we need to introduce InventoryRequestFactory which creates InventoryRequestFactory based on inbound Order object.
+
+```php
+class InventoryRequestFactory
+{
+    /**
+     * @param \Magento\Sales\Api\Data\OrderInterface $order
+     * @return InventoryRequestInterface
+     */
+    public function create(\Magento\Sales\Api\Data\OrderInterface $order) : InventoryRequestInterface 
+    {
+        // TODO
+    }
+}
+```
+
+If 3PD would like to customize Inventory in future and decide to add Source Selection Algorithm at the time of checkout - he needs to introduce own factory, which produces  InventoryRequestInterface based on Quote object. Like this:
+
+```php
+
+class InventoryRequestFactory
+{
+    /**
+     * @param \Magento\Quote\Api\Data\CartInterface $quote
+     * @return InventoryRequestInterface
+     */
+    public function create(\Magento\Quote\Api\Data\CartInterface $quote) : InventoryRequestInterface 
+    {
+        // TODO
+    }
+}
+```
