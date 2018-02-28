@@ -4,8 +4,8 @@ The main goal of SSA is to receive the total number of requested SKUs and their 
 
 Based on results provided by SSA, Magento makes a deduction for each Source Item with specified quantity. A merchant can modify provided results adjusting quantities for deduction or even re-assigning sources from which delivery happen. That's why we never save results of Source Selection Algorithm as the results make sense just for given point of time, and can get invalid after some time (when stock data changed on source basis).
 
-Minimal Viable Product (MVP) of MSI will implement Source Deduction at the time when Order has already been placed and Merchant creates Shipping for the given Order. 
-That's why in current implementation is dealing with Order object from which all needed data is retrieved - [ShippingAlgorithmInterface](https://github.com/magento-engcom/msi/blob/4d7772f8c64160d89db27c019741538646d810f7/app/code/Magento/InventoryShipping/Model/ShippingAlgorithmInterface.php).
+Minimal Viable Product (MVP) of MSI will provide Source Deduction at the time when Order has already been placed and Merchant creates Shipping for the given Order. 
+That's why current implementation is dealing with Order object from which all needed data is retrieved - [ShippingAlgorithmInterface](https://github.com/magento-engcom/msi/blob/4d7772f8c64160d89db27c019741538646d810f7/app/code/Magento/InventoryShipping/Model/ShippingAlgorithmInterface.php).
 ```php
 namespace Magento\InventoryShipping\Model;
 
@@ -24,9 +24,9 @@ interface ShippingAlgorithmInterface
 }
 ```
 
-But that's not flexible as potentially some could want to launch algorithm at the time when Order is being placed. For example, on fronted when customer proceeds to checkout. The goal of this move is to provide more accurate shipping cost to charge a customer. In this case Order object is not created yet, thus we can't use it as input data for SSA, the system should deal with Quote object instead. 
+But that's not flexible as potentially some could want to introduce customization and launch algorithm at the time when Order is being placed. For example, on fronted when customer proceeds to checkout. The goal of this move is to provide more accurate shipping cost to charge a customer. In this case Order object is not created yet, thus we can't use it as input data for SSA, the system should deal with Quote object instead. 
 
-Taking into account that there could be at least two valid business cases when SSA launched, and the source of data is different (Order and Quote) - it makes sense to introduce a new layer of Abstraction and make the algorithm use abstracted data container, but not particular Magento entity.
+Taking into account that there could be at least two valid business cases when SSA launched, and the source of data is different (Order and Quote) - it makes sense to introduce a new layer of Abstraction and make the algorithm use abstract data container, but not particular Magento entity.
 
 ```php
 /**
