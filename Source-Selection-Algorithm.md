@@ -151,7 +151,7 @@ namespace Some\Vendor\Namespace\SourceSelection;
  *
  * @api
  */
-class MinimalDeliveryCost implements SourceSelectionInterface
+class MinimalDeliveryCostAlgorithm implements SourceSelectionInterface
 {
     public function execute(
        InventoryRequestInterface $inventoryRequest
@@ -170,7 +170,7 @@ After that 3PD suppose to provide new SSA to the SourceSelectionServiceInterface
         <arguments>
             <argument name="sourceSelectionMethods" xsi:type="array">
                 <item name="priority" xsi:type="string">Magento\InventoryShipping\Model\PriorityBasedAlgorithm</item>
-                <item name="minimalDeliveryCost" xsi:type="string">Some\Vendor\Namespace\SourceSelection\MinimalDeliveryCost</item>
+                <item name="minimalDeliveryCost" xsi:type="string">Some\Vendor\Namespace\SourceSelection\MinimalDeliveryCostAlgorithm</item>
             </argument>
         </arguments>
     </type>
@@ -219,7 +219,7 @@ Algorithm Provider should be configured the same way - to show all available Alg
     <type name="SourceSelectionAlgorithmProvider">
         <arguments>
             <argument name="availableAlgorithms" xsi:type="array">
-                <item name="priorityBased" xsi:type="array">
+                <item name="priority" xsi:type="array">
                     <item xsi:type="string" name="code">priority</item>
                     <item xsi:type="string" name="title">Algorithm which provides Source Selections based on predefined priority of Source</item>
                 </item>
