@@ -76,7 +76,7 @@ interface SourceSelectionServiceInterface
 {
     /**
      * @param InventoryRequestInterface $inventoryRequest
-     * @param string $algorithmCode    DEFAULT | BY_PRIORITY | MINIMAL_COST | etc
+     * @param string $algorithmCode    BY_PRIORITY | MINIMAL_COST | etc
      * @return SourceSelectionAlgorithmResultInterface
      */
     public function execute(
