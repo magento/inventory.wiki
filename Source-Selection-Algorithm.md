@@ -119,3 +119,46 @@ interface SourceSelectionAlgorithm
     public function getTitle(): string;
 }
 ```
+
+To add new Algorithm 3PD should register it in the system. To do so, he needs to provide own implementation for the interface.
+
+```php
+/**
+ * Returns source selection algorithm result for given Inventory Request 
+ * Current algorithm should be implemented in order to add own extension of SSA
+ *
+ * @spi
+ */
+interface SourceSelectionInterface
+{
+    /**
+     * @param InventoryRequestInterface $inventoryRequest
+     * @return SourceSelectionAlgorithmResultInterface
+     */
+    public function execute(
+       InventoryRequestInterface $inventoryRequest
+    ): SourceSelectionAlgorithmResultInterface;
+}
+```
+
+like this:
+
+```
+namespace Some\Vendor\Namespace\SourceSelection;
+
+/**
+ * Minimal Delivery Cost for Merchant algorithm
+ *
+ * @api
+ */
+class MinimalDeliveryCost implements ShippingAlgorithmProviderInterface
+{
+    public function execute(
+       InventoryRequestInterface $inventoryRequest
+    ): SourceSelectionAlgorithmResultInterface;
+    {
+        // TODO: Implement execute() method.
+    }
+}
+
+```
