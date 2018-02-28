@@ -151,7 +151,7 @@ namespace Some\Vendor\Namespace\SourceSelection;
  *
  * @api
  */
-class MinimalDeliveryCost implements ShippingAlgorithmProviderInterface
+class MinimalDeliveryCost implements SourceSelectionInterface
 {
     public function execute(
        InventoryRequestInterface $inventoryRequest
@@ -161,4 +161,50 @@ class MinimalDeliveryCost implements ShippingAlgorithmProviderInterface
     }
 }
 
+```
+
+After that 3PD suppose to provide new SSA to the SourceSelectionServiceInterface implementation to make it aware of all the possible methods. This should be done via DI configuration. 
+
+```xml
+    <type name="Magento\InventoryShipping\Model\SourceSelectionService">
+        <arguments>
+            <argument name="sourceSelectionMethods" xsi:type="array">
+                <item name="priority" xsi:type="string">Magento\InventoryShipping\Model\PriorityBasedAlgorithm</item>
+                <item name="minimalDeliveryCost" xsi:type="string">Some\Vendor\Namespace\SourceSelection\MinimalDeliveryCost</item>
+            </argument>
+        </arguments>
+    </type>
+```
+
+```php
+class SourceSelectionService implements SourceSelectionServiceInterface
+{
+    /**
+     * @param array
+     */
+    public function __construct(
+        array $sourceSelectionMethods,
+        \Magento\Framework\ObjectManagerInterface $objectManager
+    ) {
+        $this->sourceSelectionMethods = $sourceSelectionMethods;
+        $this->objectManager = $objectManager;
+    }
+
+
+    public function execute(
+        InventoryRequestInterface $inventoryRequest,
+        string $algorithmCode
+    ): SourceSelectionAlgorithmResultInterface
+    {
+        $sourceSelectionClassName = $this->sourceSelectionMethods[$algorithmCode];
+
+        $sourceSelectionAlgorithm = $this->objectManager->create($sourceSelectionClassName);
+        if (false === $sourceSelectionAlgorithm instanceof SourceSelectionInterface) {
+            throw new \LogicException(
+                $sourceSelectionClassName . ' doesn\'t implement SourceSelectionInterface'
+            );
+        }
+        return $sourceSelectionAlgorithm->execute($inventoryRequest);
+    }
+}
 ```
