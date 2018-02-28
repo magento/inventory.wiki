@@ -213,3 +213,21 @@ class SourceSelectionService implements SourceSelectionServiceInterface
     }
 }
 ```
+
+Algorithm Provider should be configured the same way - to show all available Algorithms in the system
+```xml
+    <type name="SourceSelectionAlgorithmProvider">
+        <arguments>
+            <argument name="availableAlgorithms" xsi:type="array">
+                <item name="priorityBased" xsi:type="array">
+                    <item xsi:type="string" name="code">priority</item>
+                    <item xsi:type="string" name="title">Algorithm which provides Source Selections based on predefined priority of Source</item>
+                </item>
+                <item name="minimalDeliveryCost" xsi:type="array">
+                    <item xsi:type="string" name="code">minimalDeliveryCost</item>
+                    <item xsi:type="string" name="title">Algorithm which provides Shipping option with minimal delivery cost for Merchant</item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+```
