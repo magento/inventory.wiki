@@ -138,8 +138,8 @@ To add new Algorithm 3PD should register it in the system. To do so, he needs to
 /**
  * Returns source selection algorithm result for given Inventory Request 
  * Current interface should be implemented in order to add own Source Selection Method
- *
- * @spi
+ * 
+ * @api
  */
 interface SourceSelectionInterface
 {
