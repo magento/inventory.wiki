@@ -143,7 +143,7 @@ interface SourceSelectionInterface
 
 like this:
 
-```
+```php
 namespace Some\Vendor\Namespace\SourceSelection;
 
 /**
