@@ -125,7 +125,7 @@ To add new Algorithm 3PD should register it in the system. To do so, he needs to
 ```php
 /**
  * Returns source selection algorithm result for given Inventory Request 
- * Current algorithm should be implemented in order to add own extension of SSA
+ * Current interface should be implemented in order to add own Source Selection Method
  *
  * @spi
  */
