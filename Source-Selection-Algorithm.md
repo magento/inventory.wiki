@@ -246,6 +246,6 @@ Algorithm Provider should be configured the same way - to show all available Alg
 
 ## How Magento deals with SSA
 
-As it was mentioned above, Magento out of the box will provide the functionality of determining Sources to fulfill the Order at the time when Shipping created for an existing order.  
+As it was mentioned above, Magento out of the box will provide the functionality of determining Sources to fulfill the Order at the time when Shipment created for an existing order.  
 UI Mockup - https://magento.invisionapp.com/share/H9FM70D7QCU#/screens/279334129_Shipment
 ![Source Slecetion Algorithm Admin UI](http://i.imgur.com/ZUvzwmv.png)
