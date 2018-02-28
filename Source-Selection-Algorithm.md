@@ -1,8 +1,17 @@
+## Table of Contents
+* [Source Selection Algorithm Introduction](#source-selection-algorithm-introduction)
+* [Decoupling SSA from Order object](#decoupling-ssa-from-order-object)
+* [Adding new Algorithm by 3rd party developer](#adding-new-algorithm-by-3rd-party-developer)
+
+## Source Selection Algorithm Introduction
+
 When the system needs to determine from which Sources the delivery should be done - Source Selection Algorithm (SSA) has to be launched.
 
 The main goal of SSA is to receive the total number of requested SKUs and their quantities, as well as the shipping address (the destination where the products should be shipped to), and based on particular business need which could be configured by merchant (organize delivery from Sources with Highest priority first or Minimal delivery cost etc.) algorithm should provide a list of Source Items with Quantities to deduct per each Source Item.
 
 Based on results provided by SSA, Magento makes a deduction for each Source Item with specified quantity. A merchant can modify provided results adjusting quantities for deduction or even re-assigning sources from which delivery happen. That's why we never save results of Source Selection Algorithm as the results make sense just for given point of time, and can get invalid after some time (when stock data changed on source basis).
+
+## Decoupling SSA from Order object
 
 Minimal Viable Product (MVP) of MSI will provide Source Deduction at the time when Order has already been placed and Merchant creates Shipping for the given Order. 
 That's why current implementation is dealing with Order object from which all needed data is retrieved - [ShippingAlgorithmInterface](https://github.com/magento-engcom/msi/blob/4d7772f8c64160d89db27c019741538646d810f7/app/code/Magento/InventoryShipping/Model/ShippingAlgorithmInterface.php).
@@ -119,6 +128,8 @@ interface SourceSelectionAlgorithm
     public function getTitle(): string;
 }
 ```
+
+## Adding new Algorithm by 3rd party developer
 
 To add new Algorithm 3PD should register it in the system. To do so, he needs to provide own implementation for the interface.
 
