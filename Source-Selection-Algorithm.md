@@ -196,6 +196,11 @@ class SourceSelectionService implements SourceSelectionServiceInterface
         string $algorithmCode
     ): SourceSelectionAlgorithmResultInterface
     {
+       if (!isset($this->sourceSelectionMethods[$algorithmCode])) {
+            throw new \LogicException(
+                'There is no such Source Selection Algorithm implemented: ' . $algorithmCode
+            );
+        }
         $sourceSelectionClassName = $this->sourceSelectionMethods[$algorithmCode];
 
         $sourceSelectionAlgorithm = $this->objectManager->create($sourceSelectionClassName);
