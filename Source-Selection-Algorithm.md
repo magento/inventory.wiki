@@ -111,9 +111,9 @@ SSA Provider should be adjusted accordingly to return all the registered algorit
 interface SourceSelectionAlgorithmProviderInterface
 {
     /**
-     * @return SourceSelectionAlgorithm[]
+     * @return SourceSelectionAlgorithmInterface[]
      */
-    public function execute(): SourceSelectionAlgorithm;
+    public function execute();
 }
 
 /**
@@ -121,7 +121,7 @@ interface SourceSelectionAlgorithmProviderInterface
  *
  * @api
  */
-interface SourceSelectionAlgorithm
+interface SourceSelectionAlgorithmInterface
 {
     /**
      * @return string
