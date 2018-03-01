@@ -45,6 +45,11 @@ Taking into account that there could be at least two valid business cases when S
 interface InventoryRequestInterface
 {
     /**
+     * @return int
+     */
+    public function getStockId();
+
+    /**
      * @return \Magento\InventoryShipping\Api\Data\ShippingAddressInterface
      */
     public function getShippingAddress();
