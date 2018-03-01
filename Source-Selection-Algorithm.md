@@ -172,7 +172,7 @@ class MinimalDeliveryCostAlgorithm implements SourceSelectionInterface
 {
     public function execute(
        InventoryRequestInterface $inventoryRequest
-    ): SourceSelectionAlgorithmResultInterface;
+    ): SourceSelectionResultInterface;
     {
         // TODO: Implement execute() method.
     }
@@ -211,7 +211,7 @@ class SourceSelectionService implements SourceSelectionServiceInterface
     public function execute(
         InventoryRequestInterface $inventoryRequest,
         string $algorithmCode
-    ): SourceSelectionAlgorithmResultInterface
+    ): SourceSelectionResultInterface
     {
        if (!isset($this->sourceSelectionMethods[$algorithmCode])) {
             throw new \LogicException(
