@@ -113,7 +113,7 @@ interface SourceSelectionAlgorithmProviderInterface
     /**
      * @return SourceSelectionAlgorithm[]
      */
-    public function execute(): ShippingAlgorithmInterface;
+    public function execute(): SourceSelectionAlgorithm;
 }
 
 /**
