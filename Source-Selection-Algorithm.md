@@ -92,12 +92,12 @@ interface SourceSelectionServiceInterface
     /**
      * @param InventoryRequestInterface $inventoryRequest
      * @param string $algorithmCode    BY_PRIORITY | MINIMAL_COST | etc
-     * @return SourceSelectionAlgorithmResultInterface
+     * @return SourceSelectionResultInterface
      */
     public function execute(
        InventoryRequestInterface $inventoryRequest,
        string $algorithmCode
-    ): SourceSelectionAlgorithmResultInterface;
+    ): SourceSelectionResultInterface;
 }
 ```
 SSA Provider should be adjusted accordingly to return all the registered algorithms
@@ -150,11 +150,11 @@ interface SourceSelectionInterface
 {
     /**
      * @param InventoryRequestInterface $inventoryRequest
-     * @return SourceSelectionAlgorithmResultInterface
+     * @return SourceSelectionResultInterface
      */
     public function execute(
        InventoryRequestInterface $inventoryRequest
-    ): SourceSelectionAlgorithmResultInterface;
+    ): SourceSelectionResultInterface;
 }
 ```
 
