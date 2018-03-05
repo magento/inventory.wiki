@@ -3,6 +3,7 @@
 * [Request for Extension](#request-for-sourceitem-extension)
 * [SourceItem entity representation](#sourceitem-entity-representation)
 * [Recommendation how to extend SourceItem entity](#recommendation-how-to-extend-sourceitem-entity)
+* [Existing usages of Extension Attributes](existing-usages-of-extension-attributes)
 
 ## Overview
 
@@ -185,3 +186,18 @@ But if you just want to add an attribute which makes sense only in the scope of 
 
 The same recommendation is applicable for import/export: if you consider that you are introducing new Entity - it’s better to introduce the independent Import/Export process for it.
 If it’s part of SourceItem - just extend existing Import/Export of SourceItems
+
+## Existing usages of Extension Attributes
+
+Existing examples of Extension Attributes usages could be either in Magento MSI codebase.
+For example, InventorySales module introduces Extension Attribute `sales_channels` injecting it to Stock entity [Magento/InventorySales/etc/extension_attributes.xml](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/etc/extension_attributes.xml)
+
+```
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Api/etc/extension_attributes.xsd">
+    <extension_attributes for="Magento\InventoryApi\Api\Data\StockInterface">
+        <attribute code="sales_channels" type="Magento\InventorySalesApi\Api\Data\SalesChannelInterface[]" />
+    </extension_attributes>
+</config>
+```
+
