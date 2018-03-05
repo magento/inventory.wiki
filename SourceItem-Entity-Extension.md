@@ -3,7 +3,7 @@
 * [Request for Extension](#request-for-sourceitem-extension)
 * [SourceItem entity representation](#sourceitem-entity-representation)
 * [Recommendation how to extend SourceItem entity](#recommendation-how-to-extend-sourceitem-entity)
-* [Existing usages of Extension Attributes](existing-usages-of-extension-attributes)
+* [Existing usages of Extension Attributes](#existing-usages-of-extension-attributes)
 
 ## Overview
 
