@@ -2,8 +2,8 @@
 * [Overview](#overview)
 * [Request for Extension](#request-for-sourceitem-extension)
 * [SourceItem entity representation](#sourceitem-entity-representation)
-* [Adding new Data interface representing Allocated Space](#adding-new-data-interface-representing-allocated-space)
 * [Recommendation how to extend SourceItem entity](#recommendation-how-to-extend-sourceitem-entity)
+* [Adding new Data interface representing Allocated Space](#adding-new-data-interface-representing-allocated-space)
 * [Existing usages of Extension Attributes](#existing-usages-of-extension-attributes)
 
 ## Overview
