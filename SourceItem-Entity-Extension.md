@@ -138,7 +138,7 @@ interface SourceItemInterface extends ExtensibleDataInterface
 }
 
 ```
-Here are attributes:
+Here are attributes description:
 - SKU - represents product SKU
 - SourceCode - the reference to Source where the product located
 - Quantify - the number of products located on particular Source 
@@ -146,3 +146,42 @@ Here are attributes:
 - getExtensionAttributes/setExtensionAttributes - methods preserved for extension Data Interface with custom attributes
 
 ## Recommendation how better to extend SourceItem entity
+
+Here is I recommend you to keep a general recommendation for extending Magento entities:
+- From the code standpoint - to use Extension attributes, as \Magento\InventoryApi\Api\Data\SourceItemInterface provides two methods for these purposes 
+```php    
+    /**
+     * Retrieve existing extension attributes object
+     *
+     * Null for return is specified for proper work SOAP requests parser
+     *
+     * @return \Magento\InventoryApi\Api\Data\SourceItemExtensionInterface|null
+     */
+    public function getExtensionAttributes();
+
+    /**
+     * Set an extension attributes object
+     *
+     * @param \Magento\InventoryApi\Api\Data\SourceItemExtensionInterface $extensionAttributes
+     * @return void
+     */
+    public function setExtensionAttributes(SourceItemExtensionInterface $extensionAttributes);
+```
+
+- From DB standpoint - to introduce own table to store these fields. 
+Usage of own table would help you to prevent possible backward incompatibilities in future. As in Magento 2.3 we are introducing Declarative schema for Magento entities, thus a way how DB tables declared could be changed soon.
+Also, in general, Magento considers DB table structure as a private implementation which potentially could be changed in future. That's why Magento introduces additional abstraction layer on top of Data Schema creation.
+
+Not sure whether you need to introduce a dedicated Data Interface for your needs.
+You may need it if you are really introducing the Interface which represents an entity from your business domain.
+Like `The Space` in your warehouse and you would like to provide an ability of space management (which is currently absent in MSI and may be added in future releases).
+Thus, you would like to specify particular place(-s) where products are located within the warehouse. 
+And either you would like to introduce date of arrival and date of shipment as you know that some products will arrive soon and need some space to be allocated, but have not been delivered yet.
+On the other hand - some product already sold, but not yet shipped from the warehouse.
+For these purposes - you can introduce own Data Interface and some services which will provide you manipulation over these data.
+But if you just want to add an attribute which makes sense only in the scope of SourceItem entity - it’s better to inject one into the SourceItemInterface via ExtensionAttributes.
+
+>and also what will be preferable approach of import/export:
+
+The same recommendation is applicable for import/export: if you consider that you are introducing new Entity - it’s better to introduce the independent Import/Export process for it.
+If it’s part of SourceItem - just extend existing Import/Export of SourceItems
