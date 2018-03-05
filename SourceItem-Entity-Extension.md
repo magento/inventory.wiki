@@ -201,3 +201,6 @@ For example, InventorySales module introduces Extension Attribute `sales_channel
 </config>
 ```
 
+Retrieval and persistence of this attribute implemented via 2 plugins:
+- Load Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\LoadSalesChannelsOnGetPlugin](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/LoadSalesChannelsOnGetPlugin.php))
+- Save Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\SaveSalesChannelsLinksPlugin](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/SaveSalesChannelsLinksPlugin.php))
