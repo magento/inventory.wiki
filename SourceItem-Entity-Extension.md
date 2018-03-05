@@ -192,7 +192,7 @@ If it’s part of SourceItem - just extend existing Import/Export of SourceItems
 Existing examples of Extension Attributes usages could be either found in Magento MSI codebase.
 For example, InventorySales module introduces Extension Attribute `sales_channels` injecting it to Stock entity [Magento/InventorySales/etc/extension_attributes.xml](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/etc/extension_attributes.xml)
 
-```
+```xml
 <?xml version="1.0"?>
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Api/etc/extension_attributes.xsd">
     <extension_attributes for="Magento\InventoryApi\Api\Data\StockInterface">
