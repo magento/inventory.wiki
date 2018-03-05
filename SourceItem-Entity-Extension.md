@@ -138,5 +138,11 @@ interface SourceItemInterface extends ExtensibleDataInterface
 }
 
 ```
+Here are attributes:
+- SKU - represents product SKU
+- SourceCode - the reference to Source where the product located
+- Quantify - the number of products located on particular Source 
+- Status - status per Source (In Stock / Out of Stock) describing whether we can fulfill orders from this Source.
+- getExtensionAttributes/setExtensionAttributes - methods preserved for extension Data Interface with custom attributes
 
 ## Recommendation how better to extend SourceItem entity
