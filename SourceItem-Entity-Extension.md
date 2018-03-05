@@ -2,6 +2,7 @@
 * [Overview](#overview)
 * [Request for Extension](#request-for-sourceitem-extension)
 * [SourceItem entity representation](#sourceitem-entity-representation)
+* [Adding new Data interface representing Allocated Space](#adding-new-data-interface-representing-allocated-space)
 * [Recommendation how to extend SourceItem entity](#recommendation-how-to-extend-sourceitem-entity)
 * [Existing usages of Extension Attributes](#existing-usages-of-extension-attributes)
 
@@ -186,6 +187,115 @@ But if you just want to add an attribute which makes sense only in the scope of 
 
 The same recommendation is applicable for import/export: if you consider that you are introducing new Entity - it’s better to introduce the independent Import/Export process for it.
 If it’s part of SourceItem - just extend existing Import/Export of SourceItems
+
+## Adding new Data interface representing Allocated Space
+
+For example, according to business requirements merchant wants to manage the allocated space on each Source.
+What he can do is to introduce dedicated Entity responsible for this - SourceItemPlaceAllocation
+
+```php
+interface SourceItemPlaceAllocation
+{
+    /**
+     * Get Source Code
+     *
+     * @return string
+     */
+    public function getSourceCode();
+
+    /**
+     * Set Source Code
+     *
+     * @param string $sourceCode
+     * @return void
+     */
+    public function setSourceCode(string $sourceCode);
+
+    /**
+     * Get SKU
+     *
+     * @return string
+     */
+    public function getSku();
+
+    /**
+     * Set Sku
+     *
+     * @param string $sku
+     * @return void
+     */
+    public function setSku(string $sku);
+
+    /**
+     * Get date of arrival
+     *
+     * @return string
+     */
+    public function getDateOfArrival();
+
+    /**
+     * Get date of arrival
+     *
+     * @param string $date
+     * @return void
+     */
+    public function setDateOfArrival(string $date);
+
+    /**
+     * Get date of shipment
+     *
+     * @return string
+     */
+    public function getDateOfShipment();
+
+    /**
+     * Get date of shipment
+     *
+     * @param string $date
+     * @return void
+     */
+    public function setDateOfShipment(string $date);
+
+    /**
+     * Get Source Item location within Source
+     *
+     * @return string
+     */
+    public function getLocationWithinSource();
+
+    /**
+     * Set Source Item location within Source
+     *
+     * @param string $location
+     * @return void
+     */
+    public function setLocationWithinSource(string $location);
+
+    /**
+     * Amount of Place Occupied by these SourceItems
+     *
+     * @return float
+     */
+    public function getOccupiedSpace();
+
+    /**
+     * Set Amount of Place Occupied by these SourceItems
+     *
+     * @param string $occupiedSpace
+     * @return void
+     */
+    public function setOccupiedSpace(float $occupiedSpace);
+}
+```
+
+And Service which will retrieve current entity. 
+```php
+interface GetAllocatedPlaceBySourceItem
+{
+    public function execute(string $sku, string $sourceCode) : SourceItemPlaceAllocation;
+}
+```
+There, of course, could be other services introduced. For example, to calculate all occupied space per Source for  specified Date. 
 
 ## Existing usages of Extension Attributes
 
