@@ -189,7 +189,7 @@ If it’s part of SourceItem - just extend existing Import/Export of SourceItems
 
 ## Existing usages of Extension Attributes
 
-Existing examples of Extension Attributes usages could be either in Magento MSI codebase.
+Existing examples of Extension Attributes usages could be either found in Magento MSI codebase.
 For example, InventorySales module introduces Extension Attribute `sales_channels` injecting it to Stock entity [Magento/InventorySales/etc/extension_attributes.xml](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/etc/extension_attributes.xml)
 
 ```
