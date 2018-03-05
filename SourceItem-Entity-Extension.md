@@ -2,7 +2,7 @@
 * [Overview](#overview)
 * [Request for Extension](#request-for-sourceitem-extension)
 * [SourceItem entity representation](#sourceitem-entity-representation)
-* [Recommendation how is better to extend SourceItem entity](recommendation-how-better-to-extend-sourceitem-entity)
+* [Recommendation how to extend SourceItem entity](#recommendation-how-to-extend-sourceitem-entity)
 
 ## Overview
 
@@ -145,7 +145,7 @@ Here are attributes description:
 - Status - status per Source (In Stock / Out of Stock) describing whether we can fulfill orders from this Source.
 - getExtensionAttributes/setExtensionAttributes - methods preserved for extension Data Interface with custom attributes
 
-## Recommendation how better to extend SourceItem entity
+## Recommendation how to extend SourceItem entity
 
 Here is I recommend you to keep a general recommendation for extending Magento entities:
 - From the code standpoint - to use Extension attributes, as \Magento\InventoryApi\Api\Data\SourceItemInterface provides two methods for these purposes 
