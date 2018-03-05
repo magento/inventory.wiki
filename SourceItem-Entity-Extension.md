@@ -2,7 +2,7 @@
 * [Overview](#overview)
 * [Request for Extension](#request-for-sourceitem-extension)
 * [SourceItem entity representation](#sourceitem-entity-representation)
-* [Recommendation how is better to extend SourceItem entity](recommendation-how-is-better-to-extend-sourceitem-entity)
+* [Recommendation how is better to extend SourceItem entity](recommendation-how-better-to-extend-sourceitem-entity)
 
 ## Overview
 
@@ -139,4 +139,4 @@ interface SourceItemInterface extends ExtensibleDataInterface
 
 ```
 
-## Recommendation how is better to extend SourceItem entity
+## Recommendation how better to extend SourceItem entity
