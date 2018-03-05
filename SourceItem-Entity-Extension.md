@@ -314,4 +314,4 @@ This is how the declaration looks like: [Magento/InventorySales/etc/extension_at
 
 Retrieval and persistence of this attribute implemented via 2 plugins:
 - Load Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\LoadSalesChannelsOnGetPlugin](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/LoadSalesChannelsOnGetPlugin.php))
-- Save Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\SaveSalesChannelsLinksPlugin](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/SaveSalesChannelsLinksPlugin.php))
+- Save Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\SaveSalesChannelsLinksPlugin](https://github.com/magento-engcom/msi/blob/4b500bc43805a66ccadea642d023bcad33bc54a0/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/SaveSalesChannelsLinksPlugin.php))
