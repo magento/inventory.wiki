@@ -169,7 +169,7 @@ Here is I recommend you to keep a general recommendation for extending Magento e
 ```
 
 - From DB standpoint - to introduce own table to store these fields. 
-Usage of own table would help you to prevent possible backward incompatibilities in future. As in Magento 2.3 we are introducing Declarative schema for Magento entities, thus a way how DB tables declared could be changed soon.
+Usage of own table would help you to prevent possible backward incompatibilities in future. As in Magento 2.3 we are introducing Declarative schema for Magento entities. Thus, a way how DB tables declared could be changed soon.
 Also, in general, Magento considers DB table structure as a private implementation which potentially could be changed in future. That's why Magento introduces additional abstraction layer on top of Data Schema creation.
 
 Not sure whether you need to introduce a dedicated Data Interface for your needs.
