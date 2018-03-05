@@ -295,7 +295,7 @@ interface GetAllocatedPlaceBySourceItem
     public function execute(string $sku, string $sourceCode) : SourceItemPlaceAllocation;
 }
 ```
-There, of course, could be other services introduced. For example, to calculate all occupied space per Source for  specified Date. 
+There, of course, could be other services introduced. For example, to calculate all occupied space per Source for specified Date, but the main idea is that extension developer is introducing own entities (stored in a dedicated table or even Data Storage) and manage linkage to existing SourceItem. 
 
 ## Existing usages of Extension Attributes
 
