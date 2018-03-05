@@ -1,6 +1,6 @@
 ## Table of Contents
 * [Overview](#overview)
-* [Request for Extension](#request-for-sourceitem-extension)
+* [Request for SourceItem Extension](#request-for-sourceitem-extension)
 * [SourceItem entity representation](#sourceitem-entity-representation)
 * [Recommendation how to extend SourceItem entity](#recommendation-how-to-extend-sourceitem-entity)
 * [Adding new Data interface representing Allocated Space](#adding-new-data-interface-representing-allocated-space)
