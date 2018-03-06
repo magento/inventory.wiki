@@ -1,5 +1,7 @@
 MSI Backlog which describes the deliverable state of Multi-Source Inventory project.
 
+See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o/magento-engcom/msi)
+
 As MSI considered as a community initiative project - all the work implemented along the project will belong to Magento Open Source edition (former Magento CE).
 
 There are 3 Milestones where we started investigation/design/coding:
