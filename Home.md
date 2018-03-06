@@ -6,7 +6,9 @@ This project is driven by Magento 2 Community developers and all results of this
 
 ## Scrum Process
 
-**Project board with the Epics and Tasks in progress** https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?repos=91593797
+Find tasks and epics in progress at our ZenHub Board
+
+**ZenHub Board** https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?repos=91593797
 
 We have weekly Community Stand-up: **each Friday at 16:00 UTC.**
 To join, please follow Zoom link - https://magento.zoom.us/j/355586473
