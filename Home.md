@@ -28,3 +28,5 @@ Please check [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadma
 ## Additional Information
 
 [MSI Presentation](https://www.slideshare.net/maghamed/multi-source-inventory-msi-in-magento-2) on MagentoLive UK 
+
+Official Twitter hashtag [#MagentoMSI](https://twitter.com/hashtag/MagentoMSI?src=hash)
