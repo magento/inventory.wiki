@@ -39,29 +39,8 @@
     * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
     * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/Tips-and-Tricks)
 8. Weekly MSI Demos
-    * [June 16, 2017](https://www.youtube.com/watch?v=GHI1eYM_bjY)
-    * [June 23, 2017](https://www.youtube.com/watch?v=C7XsrNCO5tM)
-    * [June 30, 2017](https://www.youtube.com/watch?v=ci_RZCgREZ0)
-    * [July 7, 2017](https://youtu.be/Wjf9Nz9TzIk)
-    * [July 14, 2017](https://youtu.be/1UuK9Crbxf0)
-    * [July 21, 2017](https://www.youtube.com/watch?v=So4_2yPgh1Q)
-    * [Aug 4, 2017](https://www.youtube.com/watch?v=2VD6nOkmIZg)
-    * [Aug 11, 2017](https://youtu.be/VYaxZsSsCQQ)
-    * [Aug 18, 2017](https://youtu.be/x_rOlx-FXYI)
-    * [Aug 25, 2017](https://www.youtube.com/watch?v=czeguFZnGB4)
-    * [Sep 1, 2017](https://www.youtube.com/watch?v=DI3YbF4ugGY)
-    * [Sep 8, 2017](https://www.youtube.com/watch?v=iYEsqGaqNYQ)
-    * [Sep 15, 2017](https://youtu.be/-QLOMKmx_1k)
-    * [Sep 22, 2017](https://www.youtube.com/watch?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW&v=iSyBypICiAs)
-    * [Sep 29, 2017](https://www.youtube.com/watch?v=YOJdaCKEDFw)
-    * [Oct 6, 2017](https://www.youtube.com/watch?v=ZtBNIE8FbjI&index=1&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
-    * [Oct 13, 2017](https://www.youtube.com/watch?v=i4aAJT1LIZk&index=2&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
-    * [Oct 20, 2017](https://youtu.be/2NztsWW_ORU)
-    * [Oct 27, 2017](https://www.youtube.com/watch?v=p5i9zDgdRYE)
-    * [Nov 3, 2017](https://www.youtube.com/watch?v=ZWGP75nLmWg&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
-    * [Nov 10, 2017](https://www.youtube.com/watch?v=Bpg4RjUJ0Tk)
-    * [Nov 17, 2017](https://www.youtube.com/watch?v=LhiLlV5xnQM&index=18&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
-    * [Nov 24, 2017](https://youtu.be/HUhQS7S7QR0)
+    * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/watch?v=RWVKe6iOXjQ&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
+   
 
 
 
