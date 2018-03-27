@@ -1,5 +1,7 @@
 Welcome to the Magento 2 **Multi-Source Inventory (MSI)** project documentation!
 
+![Test](https://raw.githubusercontent.com/wiki/magento-engcom/msi/circuit.png)
+
 First of all, check **ZenHub Board** https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?repos=91593797
 
 Multi-Source Inventory (MSI) project is designed to enable stock management in multiple locations so that merchants can properly reflect their physical inventory in Magento without having to use extensions or customization.
