@@ -4,7 +4,7 @@
 2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
 3. MSI User Guide
    * [Overview](https://github.com/magento-engcom/msi/wiki/MSI-Documentation)
-   * [Overview](https://github.com/magento-engcom/msi/wiki/Create-Sources)
+   * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
 3. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
