@@ -5,6 +5,7 @@
 3. MSI User Guide
    * [Overview](https://github.com/magento-engcom/msi/wiki/MSI-Documentation)
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
+   * [Using MSI with Products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products)
 3. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
