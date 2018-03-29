@@ -6,6 +6,7 @@
    * [Overview](https://github.com/magento-engcom/msi/wiki/MSI-Documentation)
    * [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
+   * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock)
    * [Using MSI with Products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products)
    * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
 3. User Stories
