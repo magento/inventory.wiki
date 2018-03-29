@@ -4,6 +4,7 @@
 2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
 3. MSI User Guide
    * [Overview](https://github.com/magento-engcom/msi/wiki/MSI-Documentation)
+   * [Global Settings] (https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
    * [Using MSI with Products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products)
    * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
