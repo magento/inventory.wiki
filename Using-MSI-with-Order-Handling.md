@@ -13,3 +13,6 @@ enables you to specify which sources supply stock to a specific web site. It is 
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
+
+# Re-run source selection algorithm
+If you need to, you can re-run the source algorithm for orders that have not been shipped or have been partially shipped.
