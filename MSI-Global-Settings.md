@@ -1,4 +1,3 @@
-# MSI Global Settings
 A variety of settings are necessary to implement MSI in Magento.  These include the Source Algorithm, and .
 ## Source Algorithm
 When configuring your sources, you can specify which sources supply stock to a specific web site. As an administrator for a site targeting Algerian customers making purchases through an Algerian site, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to that site and prioritize the sources. The delivery algorithm in MSI will consider the priority you set on each source when shipments are created. For example, if you have a site targeted to English customers, you can configure the sources to first use an English source by default, but if that source runs out of stock, the algorithm then goes to an Irish or French source.
