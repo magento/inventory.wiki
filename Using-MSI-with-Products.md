@@ -1,4 +1,4 @@
-See the existing documentation (Catalog > Products in the Magento User Guide) that describes how to create and maintain stocks of Products.
+See the existing documentation (Catalog > Products in the Magento User Guide) that describes how to create and maintain stocks of products.
 
 However, there are special configurations to consider when implementing MSI with products. 
 
