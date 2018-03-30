@@ -1,8 +1,6 @@
-# Considering Multisource Inventory when Handling Orders
-
 See the existing documentation (Magento User Guide) that describes how to process orders.
 
-There are special configurations to consider when implementing MSI with order handling, though. 
+When implementing MSI with order handling, though, there are special configurations to consider. 
 
 This section needs to cover:
 * How source selection algorithm is applied during checkout, both on frontend and for admin panel orders
