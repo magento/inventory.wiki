@@ -1,8 +1,6 @@
 See the existing documentation (Magento User Guide) that describes how to process orders.
 
-When implementing MSI with order handling, though, there are special configurations to consider. 
-
-This section needs to cover:
+When implementing MSI with order handling, though, there are special configurations to consider. These include the following:
 * How source selection algorithm is applied during checkout, both on frontend and for admin panel orders
 * How merchant can re-run source selection algorithm on demand for orders that have not been shipped or have been partially shipped
 * How merchant can override choices of algorithm when creating shipments, but this will not impact the amount charged to the customer
