@@ -7,6 +7,6 @@ When implementing MSI with order handling, though, there are special configurati
 * How you can refund (issue credit memo) for orders, either in full or partially. Show what happens when return to stock is selected on credit memo
 * Stock operations for orders that are cancelled before they are fulfilled
 
-# Apply the Source Selection Algorithm During Checkout
+# How the Source Selection Algorithm Is Applied at Checkout
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
