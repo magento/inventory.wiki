@@ -21,7 +21,7 @@
 	2. Add the following information to the ZenHub issue:
 		* **HipTest**: https://hiptest.net/app/projects/XXXXX/test-plan/folders/XXXXXX/scenarios/XXXXXXX
 		* **GitHub Repo**: https://github.com/magento-engcom/msi/tree/XXX-Repo-Name
-		* **Test Path in MSI Repo**: `[MODULE_NAME]/Test/Functional/Test/TEST_NAME.xml`
+		* **Test Path in MSI Repo**: `[MODULE_NAME]/Test/Acceptance/Test/TEST_NAME.xml`
 	3. Add ZenHub link to HipTest Description:
 		* **ZenHub Ticket**: https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/XXXX
 5. Once the Test Case is Automated replace the ZenHub label with “**Automated**”.
