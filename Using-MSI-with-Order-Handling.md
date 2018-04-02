@@ -12,7 +12,7 @@ When implementing MSI with order handling, though, there are special configurati
 As described in the Global Settings piece of this chapter, the Source Selection Algorithm
 enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
 
-You set the priority of the sources (the Source Selection Algorithm) in the Assign Sources area of the Edit Stock page.  
+You set the priority of the sources (the Source Selection Algorithm) in the Assign Sources page, which you can get to from the Product Edit and New Stock pages.  
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
