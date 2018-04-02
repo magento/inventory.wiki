@@ -1,4 +1,4 @@
-For information about each stage of the order workflow, how to process orders, create invoices, and shipments, see the existing documentation (Sales > Order Management in the Magento User Guide). That section of the User Guide also describes how to issue credit memos and manage returns.
+For information about each stage of the order workflow, including how to process orders, create invoices, and make shipments, see the existing documentation (Sales > Order Management in the Magento User Guide). That section of the User Guide also describes how to issue credit memos and manage returns.
 
 When implementing MSI with order handling, though, there are special configurations to consider. These include the following:
 
