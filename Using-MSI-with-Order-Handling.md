@@ -13,6 +13,10 @@ As described in the Global Settings piece of this chapter, the Source Selection 
 enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
 
 You set the priority of the sources (the Source Selection Algorithm) in the Assign Sources page, which you can get to from the Product Edit and New Stock pages.  
+
+Here is the Assign Sources grid with only the default source:
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-b4.png)  
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
