@@ -9,7 +9,7 @@ When implementing MSI with order handling, though, there are special configurati
 * Stock operations for orders that are cancelled before they are fulfilled
 
 # How the Source Selection Algorithm Is Applied at Checkout
-As described in the Global Settings piece of this chapter, the Source Algorithm
+As described in the Global Settings piece of this chapter, the Source Selection Algorithm
 enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
