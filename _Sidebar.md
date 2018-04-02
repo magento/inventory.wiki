@@ -3,7 +3,13 @@
 1. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
 2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
 3. MSI User Guide
-   * [Overview](https://github.com/magento-engcom/msi/wiki/MSI-Documentation)
+   * [Overview](https://github.com/magento-engcom/msi/wiki/Overview)
+   * [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
+   * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
+   * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) 
+   * [Assign Stock to Sites](https://github.com/magento-engcom/msi/wiki/Assign-Stock-to-Sites) 
+   * [Using MSI with Products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products)
+   * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
 3. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)

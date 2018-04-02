@@ -1,0 +1,25 @@
+For information about each stage of the order workflow, including how to process orders, create invoices, and make shipments, see the existing documentation (Sales > Order Management in the Magento User Guide). That section of the User Guide also describes how to issue credit memos and manage returns.
+
+When implementing MSI with order handling, though, there are special configurations to consider. These include the following:
+
+* How the source selection algorithm is applied at checkout
+* How you can re-run the source selection algorithm as needed for orders that have not been shipped or have been partially shipped
+* How you can override choices of algorithm when creating shipments, but not affect the amount charged to the customer
+* How you can refund orders (via a credit memo), either in full or in part. Show what happens when return to stock is selected on credit memo
+* How to handle stock operations for orders that are cancelled before they are fulfilled
+
+# How the Source Selection Algorithm Is Applied at Checkout
+As described in the Global Settings piece of this chapter, the Source Selection Algorithm
+enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
+
+You set the priority of the sources (the Source Selection Algorithm) in the Assign Sources page, which you can get to from the Product Edit and New Stock pages.  
+
+Here is the Assign Sources grid with only the default source:
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-b4.png)  
+ 
+## Apply the Source Selection Algorithm During Checkout on the Frontend
+## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
+
+# Re-run Source Selection Algorithm
+If you need to, you can re-run the source algorithm for orders that have not been shipped or have been partially shipped.
