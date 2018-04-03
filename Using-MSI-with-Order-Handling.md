@@ -25,7 +25,8 @@ Here is the Assign Sources grid after assigning other sources:
 The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use.
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
-End users do not see anything related to MSI (by design). It would only impact orders created from the admin panel.
+End users do not see anything related to MSI. It only affects orders created from the admin panel.
+
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
 # Re-run Source Selection Algorithm
