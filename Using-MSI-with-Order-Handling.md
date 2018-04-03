@@ -30,7 +30,7 @@ End users do not see anything related to MSI. It only affects orders created fro
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
 # Re-run Source Selection Algorithm
-If you need to, you can re-run the source algorithm for orders that have not been shipped or have been partially shipped.
+If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
 
 # Override choices of algorithm when creating shipments
 You can override the choices of the algorithm without affecting the amount charged to the customer.
