@@ -32,7 +32,8 @@ If you need to, you can re-run the source algorithm for orders that have not bee
 # Override choices of algorithm when creating shipments
 You can override the choices of the algorithm without affecting the amount charged to the customer.
 
-# Refund orders (via a credit memo), either in full or in part. 
-Show what happens when return to stock is selected on credit memo
+# Refund Orders 
+You can refund orders (via a credit memo), either in full or in part. 
+Show what happens when return to stock is selected on credit memo.
 
 # Handle stock operations for orders that are cancelled before they are fulfilled
