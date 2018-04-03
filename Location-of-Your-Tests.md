@@ -12,5 +12,6 @@
 
 ***
 
-* In my [MSI branch](https://github.com/magento-pangolin/magento2ce/tree/MQE-727-MSI-Test-Cases) I stored my tests in the following directory:
+* In my [MSI branch](https://github.com/magento-pangolin/magento2ce/tree/MQE-727-MSI-Test-Cases) I stored my tests and data in the following directories:
 	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Acceptance`
+	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/Acceptance`
