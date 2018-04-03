@@ -18,6 +18,10 @@ Here is the Assign Sources grid with only the default source:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-b4.png)  
  
+Here is the Assign Sources grid with only the default source:
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-b4.png)  
+ 
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
