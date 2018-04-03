@@ -28,7 +28,10 @@ Here is the Assign Sources grid after assigning other sources:
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source algorithm for orders that have not been shipped or have been partially shipped.
 
-# Override choices of algorithm when creating shipments, but not affect the amount charged to the customer
+# Override choices of algorithm when creating shipments
+You can override the choices of the algorithm without affecting the amount charged to the customer.
+
 # Refund orders (via a credit memo), either in full or in part. 
 Show what happens when return to stock is selected on credit memo
+
 # Handle stock operations for orders that are cancelled before they are fulfilled
