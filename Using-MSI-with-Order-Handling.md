@@ -21,6 +21,8 @@ Here is the Assign Sources grid with only the default source:
 Here is the Assign Sources grid after assigning other sources:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-after.png)  
+
+The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use.
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
 End users do not see anything related to MSI (by design). It would only impact orders created from the admin panel.
