@@ -18,7 +18,7 @@ Here is the Assign Sources grid with only the default source:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-b4.png)  
  
-Here is the Assign Sources grid with after assigning other sources:
+Here is the Assign Sources grid after assigning other sources:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-after.png)  
  
