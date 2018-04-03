@@ -32,13 +32,13 @@ End users do not see anything related to MSI. It only affects orders created fro
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
 
-# Override choices of algorithm when creating shipments
-You can override the choices of the algorithm without affecting the amount charged to the customer.
+# Override Choices of Algorithm 
+When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.
 
 # Refund Orders 
 You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo) 
-However, The MSI functionality enables you to return a product to the correct stock on a credit memo.
+However, the MSI functionality enables you to return a product to the correct stock on a credit memo.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-refund-stock.png)
 
-# Handle stock operations for orders that are cancelled before they are fulfilled
+# Handle Stock Operations for Orders That Are Cancelled before They Are Fulfilled
