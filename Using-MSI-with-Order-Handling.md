@@ -9,7 +9,7 @@ When implementing MSI with order handling, though, there are special configurati
 * How to handle stock operations for orders that are cancelled before they are fulfilled
 
 # How the Source Selection Algorithm Is Applied at Checkout
-As described in the Global Settings piece of this chapter, the Source Selection Algorithm
+As described in the Global Settings section of this chapter, the Source Selection Algorithm
 enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
 
 You set the priority of the sources (the Source Selection Algorithm) in the Assign Sources page, which you can get to from the Product Edit and New Stock pages.  
@@ -18,12 +18,25 @@ Here is the Assign Sources grid with only the default source:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-b4.png)  
  
-Here is the Assign Sources grid with after assigning other sources:
+Here is the Assign Sources grid after assigning other sources:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-after.png)  
+
+The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use.
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
+End users do not see anything related to MSI. It only affects orders created from the admin panel.
+
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
 # Re-run Source Selection Algorithm
-If you need to, you can re-run the source algorithm for orders that have not been shipped or have been partially shipped.
+If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
+
+# Override choices of algorithm when creating shipments
+You can override the choices of the algorithm without affecting the amount charged to the customer.
+
+# Refund Orders 
+You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo) 
+However, The MSI functionality enables you to return a product to the correct stock on a credit memo.
+
+# Handle stock operations for orders that are cancelled before they are fulfilled
