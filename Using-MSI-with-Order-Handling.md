@@ -23,6 +23,7 @@ Here is the Assign Sources grid after assigning other sources:
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-after.png)  
  
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
+End users do not see anything related to MSI (by design). It would only impact orders created from the admin panel.
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
 # Re-run Source Selection Algorithm
