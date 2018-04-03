@@ -41,4 +41,6 @@ However, the MSI functionality enables you to return a product to the correct st
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-refund-stock.png)
 
+The product returns to the source it came from.  You can check by looking at the product's stock page.
+
 # Handle Stock Operations for Orders That Are Cancelled before They Are Fulfilled
