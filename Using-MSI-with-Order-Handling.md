@@ -36,7 +36,7 @@ If you need to, you can re-run the source selection algorithm for orders that ha
 You can override the choices of the algorithm without affecting the amount charged to the customer.
 
 # Refund Orders 
-You can refund orders (via a credit memo), either in full or in part. This is described in the Magento user Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo) 
+You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo) 
 However, The MSI functionality entails other activity when you select return to stock on a credit memo.
 
 # Handle stock operations for orders that are cancelled before they are fulfilled
