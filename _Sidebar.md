@@ -13,6 +13,7 @@
    * [MSI with Import and Export Tools](https://github.com/magento-engcom/msi/wiki/MSI-with-Import-and-Export-Tools)
    * [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
+   * [Virtual and Downloadable](https://github.com/magento-engcom/msi/wiki/Virtual-and-Downloadable)
 3. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
