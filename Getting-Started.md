@@ -1,7 +1,12 @@
-### OFFICIAL MFTF DEV DOCS
-* [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html)
+### Prepare Environment
+* Please follow the [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html) guide to setup your environment.
+
+1. Selnium
+2. Browser plugin
 
 ***
+
+### Prepare Repository
 
 Below is a rough overview of the key steps outlined in the Official MFTF Dev Docs tailored to Extension Developers and the MSI project.
 
