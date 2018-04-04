@@ -46,7 +46,7 @@
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
 7. MFTF Extension Tests
-    * [Getting Started](https://github.com/magento-engcom/magento2/wiki/Getting-Started)
+    * [Getting Started with MFTF](https://github.com/magento-engcom/msi/wiki/Getting-Started-with-MFTF)
     * [Finding Test Cases to Automate](https://github.com/magento-engcom/msi/wiki/Finding-Test-Cases-to-Automate)
     * [Location of Your Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Your-Tests)
     * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
