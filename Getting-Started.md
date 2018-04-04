@@ -55,7 +55,5 @@ CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Accept
 ### Run MSI Tests
 
 Execute the MSI group of the tests: 
-```
-cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance
-./vendor/bin/robo group msi
-```
+* `cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance`
+* `./vendor/bin/robo group msi`
