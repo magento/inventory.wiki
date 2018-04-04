@@ -12,7 +12,7 @@ Admin user imports Stock Source data
 
 System > Import > Stock Sources\
 Download Sample File link generates valid sample import file\
-User uploads sample file, three Import Behaviors\
+User uploads sample file, three Import Behaviors
 
 Add/Update
 Replace
