@@ -11,7 +11,7 @@ Relevant sources are assigned to stock assigned to website where order is placed
 Correct stock reservation for all products in order\
 Stock reservations made against sources with sufficient quantity\
 Algorithm follows merchant setting (example: by priority)\
-Performance of source selection algorithm > linear based on number of products and sources in cart\
+Performance of source selection algorithm > linear based on number of products and sources in cart
 
 What to Demo:
 
