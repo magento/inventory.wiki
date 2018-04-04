@@ -3,6 +3,7 @@ See the existing documentation (Catalog > Products in the Magento User Guide) th
 However, there are special configurations to consider when implementing MSI with products. 
 
 # Default Source and Stock and Custom Sources and Stocks
+As described in the Assign Stock to Sites part of this chapter, 
 Admin user creates a new website\
 Admin user creates a new website from the admin. Default stock is automatically assigned for new website
 
