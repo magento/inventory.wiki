@@ -40,7 +40,7 @@ MAGENTO_ADMIN_USERNAME=admin`
 #admin password
 MAGENTO_ADMIN_PASSWORD=admin123
 ```
-8. Configure the location of the tests in the new modules.
+8. Configure the location of the tests in the MSI modules.
 Uncomment the `#CUSTOM_MODULE_PATH` attribute. Set the coma separated **FULL PATHs** to your Modules' MFTF Test directories:
 `CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/[MODULE_NAME]/Test/Acceptance`
 
@@ -51,4 +51,9 @@ CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Accept
 9. Generate the tests. Run: `./vendor/bin/robo generate:tests`
 
 ### Run MSI Tests
-Execute the MSI group of the tests: `./vendor/bin/robo group msi`
+
+Execute the MSI group of the tests: 
+```
+cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance
+./vendor/bin/robo group msi
+```
