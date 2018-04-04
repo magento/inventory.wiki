@@ -5,15 +5,10 @@
 
 Below is a rough overview of the key steps outlined in the Official MFTF Dev Docs tailored to Extension Developers and the MSI project.
 
-1. Clone the Magento2 Core repo: [magento/magento2](https://github.com/magento/magento2)
-	* `git clone https://github.com/magento/magento2.git magento-core`
-		* **MSI - PLEASE NOTE**: The [MSI Magento2 repo](https://github.com/magento-engcom/msi/) is NOT in sync with Magento Core. You will need to do the following edits in `magento-core` so you can point MFTF to your MSI Tests.
-			* **MSI MFTF Test Location**: https://github.com/magento-engcom/msi/tree/develop/dev/tests/acceptance
-			* **Magento Core MFTF Test Location**: https://github.com/magento/magento2/tree/2.2-develop/dev/tests/acceptance
-2. *CD* to **magento-core**:
-	* `cd [PATH_TO_MAGENTO_CORE]`
-3. *CD* to the **acceptance** test directory:
-	* `cd dev/tests/acceptance`
+1. Clone MSI Repo
+`git clone https://github.com/magento-engcom/ms.git msi`
+2. *CD* to the **acceptance** test directory of **msi**:
+	* `cd msi/dev/tests/acceptance`
 4. Install the dependencies:
 	* `composer install`
 5. Build the project:
