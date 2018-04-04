@@ -11,6 +11,7 @@ Update made in Quantity field for product\
 Update reflected under Default Source in Sources section of product on Save
 
 # Assigning Products to Sources
+To assign products to sources, open the Products page (Catalog > Products)
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-products.png)
 # Modifying Quantity for Products by Source
 # Set Other Settings by Source for a Product
