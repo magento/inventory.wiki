@@ -1,0 +1,1 @@
+Stock Status Notification Email with MSI
