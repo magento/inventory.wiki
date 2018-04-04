@@ -37,10 +37,10 @@ When creating shipments, you can override the choices of the algorithm without a
 
 # Refund Orders 
 You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo) 
-However, the MSI functionality enables you to return a product to the correct stock on a credit memo.
+The MSI functionality enables you to return a product to the correct stock by using a credit memo. Click the Return to Stock checkbox to do so.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-refund-stock.png)
 
-The product returns to the source it came from.  You can check by looking at the product's stock page.
+The product returns to the specific source it came from.  You can check by looking at the product's stock page.
 
 # Handle Stock Operations for Orders That Are Cancelled before They Are Fulfilled
