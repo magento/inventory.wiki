@@ -1,8 +1,15 @@
 ### Prepare Environment
 * Please follow the [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html) guide to setup your environment.
 
-1. Selnium
-2. Browser plugin
+1. Run the Selenium server
+   * Download the latest Selenium Server.
+   * Download a Selenium web driver for your web browser into the same directory that contains the Selenium server.
+   * Add the directory with the web driver to PATH.
+   * Run the Selenium server in terminal (or other command line interface):
+```
+java -jar <path_to_selenium_directory>/selenium-server-standalone-<version>.jar
+```
+2. Disable `Add Secret Key in URLs` option in `Stores->Configuration->Admin->Security`
 
 ***
 
@@ -42,3 +49,6 @@ Uncomment the `#CUSTOM_MODULE_PATH` attribute. Set the coma separated **FULL PAT
 CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Acceptance,[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/Acceptance
 ```
 9. Generate the tests. Run: `./vendor/bin/robo generate:tests`
+
+### Run MSI Tests
+Execute the MSI group of the tests: `./vendor/bin/robo group msi`
