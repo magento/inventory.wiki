@@ -15,14 +15,25 @@ Below is a rough overview of the key steps outlined in the Official MFTF Dev Doc
 	* `./vendor/bin/robo build:project`
 6. Locate and Open the **.env** file.
 7. Fill in the minimal necessary details:
-	* `MAGENTO_BASE_URL=`
-	* `MAGENTO_BACKEND_NAME=`
-	* `MAGENTO_ADMIN_USERNAME=`
-	* `MAGENTO_ADMIN_PASSWORD=`
-3. Uncomment the `#CUSTOM_MODULE_PATH` attribute:
-	* `CUSTOMER_MODULE_PATHS=`
-4. Set the **FULL PATH** to your Modules MFTF Test directory:
+```sh
+#Magento Base url. It should include `index.php/` if rewrites rules are not enabled.
+MAGENTO_BASE_URL=http://mageto.url/`, 
+
+#Magento backend route name
+MAGENTO_BACKEND_NAME=admin`
+
+#admin username
+MAGENTO_ADMIN_USERNAME=admin`
+
+#admin password
+MAGENTO_ADMIN_PASSWORD=admin123
+```
+8. Configure the location of the tests in the new modules.
+Uncomment the `#CUSTOM_MODULE_PATH` attribute. Set the coma separated **FULL PATHs** to your Modules' MFTF Test directories:
 `CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/[MODULE_NAME]/Test/Acceptance`
-Example: `CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Acceptance,[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/Acceptance`
-5. Save your work.
-6. Run: `./vendor/bin/robo generate:tests`
+
+***Example:***
+```conf
+CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Acceptance,[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/Acceptance
+```
+9. Generate the tests. Run: `./vendor/bin/robo generate:tests`
