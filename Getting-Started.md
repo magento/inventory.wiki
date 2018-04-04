@@ -48,7 +48,7 @@ Uncomment the `#CUSTOM_MODULE_PATH` attribute. Set the comma separated **FULL PA
 ```conf
 CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Acceptance,[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/Acceptance
 ```
-*Note:* Right now tests are located in the branch for this PR https://github.com/magento-engcom/msi/pull/625. Use it as a reference until it is merged to the `2.3-develop`
+**Note:** Right now tests are located in the PR branch https://github.com/magento-engcom/msi/pull/625. Use it as a reference until it is merged to the `2.3-develop`
 
 9. Generate the tests. Run: `./vendor/bin/robo generate:tests`
 
