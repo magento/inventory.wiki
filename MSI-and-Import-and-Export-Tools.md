@@ -6,7 +6,7 @@ System > Export > Stock Sources\
 Filters can be used (optionally)\
 Click Continue \
 .csv file is generated with correct columns: source_code, sku, status, quantity\ 
-.csv file contains correct values \
+.csv file contains correct values 
 
 Admin user imports Stock Source data
 
