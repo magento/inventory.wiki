@@ -3,6 +3,9 @@ See the existing documentation (Catalog > Products in the Magento User Guide) th
 However, there are special configurations to consider when implementing MSI with products. 
 
 # Default Source and Stock and Custom Sources and Stocks
+Admin user creates a new website\
+Admin user creates a new website from the admin. Default stock is automatically assigned for new website\
+
 Admin user updates Default Source for product from product edit page\
 Update made in Quantity field for product\
 Update reflected under Default Source in Sources section of product on Save
