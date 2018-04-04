@@ -2,10 +2,11 @@ See the existing documentation (Catalog > Products in the Magento User Guide) th
 
 However, there are special configurations to consider when implementing MSI with products. 
 
-# Difference between default source and stock and custom sources and stocks
-# How merchant admin user can assign products to sources
-# How merchant admin user can modify quantity for products by source
-# How merchant admin user can set other settings by source for a product (such as notify quantity)
-# How source assignment and qty can be modified during import
-# How to export source information
-# How to transfer quantity between sources for a product
+# Default Source and Stock and Custom Sources and Stocks
+# Assigning Products to Sources
+# Modifying Quantity for Products by Source
+# Set Other Settings by Source for a Product
+(such as notify quantity)
+# Modifying Source Assignment and Quantity During Import
+# Exporting Source Information
+# Transferring Quantity between Sources for a Product
