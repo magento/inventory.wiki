@@ -3,6 +3,10 @@ See the existing documentation (Catalog > Products in the Magento User Guide) th
 However, there are special configurations to consider when implementing MSI with products. 
 
 # Default Source and Stock and Custom Sources and Stocks
+Admin user updates Default Source for product from product edit page\
+Update made in Quantity field for product\
+Update reflected under Default Source in Sources section of product on Save
+
 # Assigning Products to Sources
 # Modifying Quantity for Products by Source
 # Set Other Settings by Source for a Product
