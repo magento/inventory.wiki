@@ -4,9 +4,9 @@ Working with configurable products and MSI.
 
 Acceptance Criteria:
 
-Checkout completed with no errors when configurable products are in cart
-Quantity ordered > 1
-Associated child product is assigned to multiple sources
+Checkout completed with no errors when configurable products are in cart\
+Quantity ordered > 1\
+Associated child product is assigned to multiple sources\
 Relevant sources are assigned to stock assigned to website where order is placed
 Correct stock reservation for all products in order
 Stock reservations made against sources with sufficient quantity
