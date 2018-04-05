@@ -21,8 +21,10 @@ You can also adjust other settings in the Assign Sources grid. These include the
 For general information about importing data into Magento, see Operations > System > Data Transfer > Import in the Magento User Guide.
 
 MSI affects imports by
+
 # Exporting Source Information
 For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.
+To specifically export source information, choose Stock Sources from the Entity Type menu.
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
 
 To specify source information, 
