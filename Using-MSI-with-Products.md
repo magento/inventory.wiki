@@ -10,7 +10,7 @@ You can update the default Source for products from the product edit page. You u
 # Assigning Products to Sources
 To assign products to sources, open the Products page (Catalog > Products).
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-products.png)
-Then open the Edit Product page for the particular product you want by clicking Edit under the Action column for that product. Then scroll down the page to the Sources area, and assign a source to the product.
+Then open the Edit Product page for the particular product you want by clicking Edit in the Action column for that product. Then scroll down the page to the Sources area, and assign a source to the product.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 # Modifying Quantity for Products by Source
