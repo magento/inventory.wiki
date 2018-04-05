@@ -1,5 +1,3 @@
-# Stock Status Notification Email with MSI
-
 The Magento User Guide has information about configuring email notifications in Reference > Configuration Reference > Catalog > Catalog.  The MSI functionality affects email notifications by...
 
 You can enable this feature for registered customers. There are several types of email alerts. 
