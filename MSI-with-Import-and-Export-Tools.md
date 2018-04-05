@@ -2,7 +2,9 @@ The Magento User Guide has information about how to use the Import and Export to
 
 Export Stock Source data (System > Export > Stock Sources).
 Filters can be used if necessary.
+
 Click Continue \
+
 .csv file is generated with source_code, sku, status, and quantity columns.  
 
 Admin user imports Stock Source data
