@@ -4,7 +4,7 @@ When configuring your sources, you can specify which sources supply stock to a s
 
 It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or other customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost to the customer.
 
-
+# Inventory Options List
 | Name | Product Option | Config Option | Scope | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock | Y | Y | Global |   | 
