@@ -3,3 +3,19 @@ A variety of settings are necessary to implement MSI in Magento.  These include 
 When configuring your sources, you can specify which sources supply stock to a specific web site. For example, as an administrator for a site targeting Algerian customers making purchases through an Algerian site, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to that site and prioritize the sources. The delivery algorithm in MSI will consider the priority you set on each source when shipments are created. For example, if you have a site targeted to English customers, you can configure the sources to first use an English source by default, but if that source runs out of stock, the algorithm then goes to an Irish or French source.
 
 It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or other customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost to the customer.
+
+
+| Name | Product Option | Config Option | Scope | Applied To | Description  |
+| :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
+| Manage Stock | Y | Y | Global |   | 
+| Quantity | Y | N | Global |   | |
+| Out-of-Stock Threshold | Y | Y | Global | Stock |
+| Minimum Qty Allowed in Shopping Cart | Y | Y | Global | Stock |
+| Maximum Qty Allowed in Shopping Cart | Y | Y | Global | Stock |
+| Qty Uses Decimals | Y | N | Global | Source and Stock |
+| Allow Multiple Boxes for Shipping | Y | N | Global | | Does it mean we need to make delivery from the only source? For example, delivery from 1 source is more preferable than delivery from many sources. But what to do if we can't fulfill order from 1 Source, but can do it from many ones? **Answer:** Yes, if not possible to fulfill from a single source, then more than one should be used. Otherwise it's possible to place items in the cart that cannot be purchased in combination.|
+| Backorders | Y | Y | Global | Source |
+| Notify for Quantity Below | Y | Y | Global | Source |
+| Enable Qty Increments | Y | Y | Global | Stock |
+| Stock Status | Y | N | Global |
+| Automatically Return Credit Memo Item to Stock | N | Y | Global | Source |
