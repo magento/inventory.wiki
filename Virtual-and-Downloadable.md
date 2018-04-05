@@ -1,5 +1,10 @@
 Virtual and Downloadable
 
+Final stock deduction for these products will happen according to the source selection algorithm when the order is invoiced
+
+The merchant will not be able to manually adjust the results of the algorithm
+
+------------------
 the stock quantity would be removed as soon as a virtual or downloadable is sold and not wait for shipment
 This means one of two things:
 1. We don’t provide an ability to assign Virtual/Downloadable products on Sources. Make V and D products assigned to Stocks according their assignments to Websites. In this case, at the time of order placement we know that only one Source allocating V/D assigned to current Stock (in the scope of which we place order), thus we can make source deduction instantly.
