@@ -23,5 +23,7 @@ For general information about importing data into Magento, see Operations > Syst
 MSI affects imports by
 # Exporting Source Information
 For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
+
 To specify source information, 
 # Transferring Quantity between Sources for a Product
