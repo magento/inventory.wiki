@@ -5,7 +5,7 @@ Filters can be used if necessary.
 
 Click Continue.
 
-.csv file is generated with source_code, sku, status, and quantity columns.  
+The application writes a .csv file with source_code, sku, status, and quantity columns.  
 
 Admin user imports Stock Source data
 
