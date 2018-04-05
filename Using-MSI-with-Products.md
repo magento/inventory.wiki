@@ -5,7 +5,7 @@ As described in the Assign Stock to Sites part of this chapter, by default, new 
 
 When you create a new website as an administrator, default stock is automatically assigned for the new website.
 
-You can update default Source for products from the product edit page. You update the quantity of stock on the same grid. You can see the new source and quantity under Default Source in the Sources section of the product when you save it.
+You can update the default Source for products from the product edit page. You update the quantity of stock on the same grid. You can see the new source and quantity under Default Source in the Sources section of the product when you save it.
 
 # Assigning Products to Sources
 To assign products to sources, open the Products page (Catalog > Products).
