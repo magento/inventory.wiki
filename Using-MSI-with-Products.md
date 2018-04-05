@@ -16,7 +16,7 @@ Then open the Edit Product page for the particular product you want by clicking 
 # Modifying Quantity for Products by Source
 To change the quantity of product in stock, change the number in the Qty field for the source.  If you are done, tap the Save button.
 # Modify Other Settings by Source for a Product
-You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  See the Notification section of this chapter for more about configuring product notifications. 
+You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  See the Notification section of this chapter for more about configuring product notifications. For general information about notifications, see  Getting Started > Basic Configuration > Store Admin > Message Inbox in the Magento User Guide.
 # Modifying Source Assignment and Quantity During Import
 # Exporting Source Information
 # Transferring Quantity between Sources for a Product
