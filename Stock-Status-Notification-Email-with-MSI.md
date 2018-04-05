@@ -20,3 +20,4 @@ The in-stock alert setting creates a link called “Notify me when this product 
 Email is only sent by the configured time (Magento cron job).
 
 Products with alerts have a Product Alerts sections in the Product Information panel that lists the customers who have subscribed to an alarm.
+https://medium.com/@LarsRoettig/enable-notify-me-when-this-product-is-in-stock-in-magento2-8a069932f57b
