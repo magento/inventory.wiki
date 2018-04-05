@@ -1,8 +1,6 @@
 The Magento User Guide has information about how to use the Import and Export tools in Operations > System > Data Transfer.  Specific to MSI:
 
-Admin user exports Stock Source data
-
-System > Export > Stock Sources\
+Export Stock Source data (System > Export > Stock Sources)
 Filters can be used (optionally)\
 Click Continue \
 .csv file is generated with correct columns: source_code, sku, status, quantity  
