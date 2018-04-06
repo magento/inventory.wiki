@@ -5,7 +5,7 @@ You can enable this feature for registered customers. There are several types of
 Price change alert, second is in-stock alert. For each alert type you can choose the email template to use.
 
 First Step is show Out of Stock Products\
-Stores > Configuration > Catalog > Inventory > Display Out of Stock Products Option.
+Stores  >  Configuration  >  Catalog  >  Inventory  >  Display Out of Stock Products Option.
 
 The Second Step is enable
 Stores — Catalog — CatalogProduct Alerts — Allow Alert When Product Comes Back in Stock
