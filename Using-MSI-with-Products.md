@@ -18,10 +18,14 @@ To change the quantity of product in stock, change the number in the Qty field f
 
 # Transferring Quantity between Sources for a Product
 To transfer stock between sources, on the Assign Sources grid, load in the sources between which you want to transfer stock.  Then change the numbers as necessary in the Qty column. 
+
 # Modify Other Settings by Source for a Product
 You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  See the Notification section of this chapter for more about configuring product notifications. For general information about notifications, see  Getting Started > Basic Configuration > Store Admin > Message Inbox in the Magento User Guide.
+
 # Modifying Source Assignment and Quantity During Import
 For general information about importing data into Magento, see Operations > System > Data Transfer > Import in the Magento User Guide.
+You make imports on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import.png)
 
 MSI affects imports by
 
