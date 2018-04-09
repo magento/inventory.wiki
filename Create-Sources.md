@@ -43,8 +43,8 @@ b. Enter the Email address of the primary contact.
 c. In the Phone field, enter the area code and phone number of the primary contact.
 
 d. In the Fax field, enter the area code and phone number of the fax, if available.
-
-Contact Info
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new source-contactinfo.png)
+*Contact Info*
 
 5. Under Address Data, do the following:
 
