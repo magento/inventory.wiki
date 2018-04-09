@@ -14,7 +14,7 @@ One of the first actions you will take when setting up Magento Multisource Inven
 1. On the Admin sidebar, tap Stores. Then under Settings, choose Manage Sources. 
 2. In the upper-right corner, tap Add New Source.
 
-Manage Sources
+*Manage Sources*
 
 3. Under General, do the following:
 
