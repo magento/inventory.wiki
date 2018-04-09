@@ -1,8 +1,5 @@
 You create sources on the New Source page.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source.png)
-*New Source*
-
 After you create your sources, you create stocks and assign your sources to them. 
 
 ## Add a New Source
