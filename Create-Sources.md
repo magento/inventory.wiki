@@ -30,6 +30,8 @@ e. In the Latitude and Longitude fields, enter the Global Positioning System (GP
 
 To find the GPS coordinates with Google Maps, enter the address in the Search box. Then, right-click the marker on the map, and choose What’s here? The GPS coordinates appear in the details box below the street address.
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-general.png)
+*General*
 4. Under Contact Info, do the following:
 
 a. In the Contact Name field, enter the full name of the primary contact at the inventory
