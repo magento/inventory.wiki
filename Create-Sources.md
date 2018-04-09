@@ -3,10 +3,11 @@ You create sources on the New Source page.
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source.png) 
 After you create your sources, you create stocks and assign your sources to them. 
 
-Add a New Source
+## Add a New Source
+
 One of the first actions you will take when setting up Magento Multisource Inventory is to add new inventory sources, such as warehouse locations and facilities.
 
-To add a new inventory source:
+### To add a new inventory source:
 
 1. On the Admin sidebar, tap Stores. Then under Settings, choose Manage Sources. 
 2. In the upper-right corner, tap Add New Source.
