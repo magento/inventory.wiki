@@ -30,21 +30,32 @@ e. In the Latitude and Longitude fields, enter the Global Positioning System (GP
 
 To find the GPS coordinates with Google Maps, enter the address in the Search box. Then, right-click the marker on the map, and choose What’s here? The GPS coordinates appear in the details box below the street address.
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-general.png)
+*General*
+
 4. Under Contact Info, do the following:
 
 a. In the Contact Name field, enter the full name of the primary contact at the inventory
 source.
+
 b. Enter the Email address of the primary contact.
+
 c. In the Phone field, enter the area code and phone number of the primary contact.
+
 d. In the Fax field, enter the area code and phone number of the fax, if available.
 
 Contact Info
 
 5. Under Address Data, do the following:
+
 a. Choose the Country where the inventory source is located.
+
 b. In the State/Province field, enter the standard abbreviation for the state or province where the inventory source is located.
+
 c. Enter the City where the inventory source is located.
+
 d. Enter the Street address of the inventory source.
+
 e. In the Postcode field, enter the ZIP or postal code where the inventory source is located.
 
 6. Expand the Carriers section. Then, set Use global shipping configuration to one of the following:
