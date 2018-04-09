@@ -2,6 +2,7 @@ After you create your sources, you create stocks and assign your sources to them
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-stock.png) 
 
+## Assign Stock to Sites
 By default, new stock is assigned to your Main Website, if that is the only site you have, or you can assign stock to any of multiple websites if you have a multisite installation. This is part of the built-in Sales Channels functionality.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-sales-channels.png)
