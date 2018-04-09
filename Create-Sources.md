@@ -32,6 +32,7 @@ To find the GPS coordinates with Google Maps, enter the address in the Search bo
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-general.png)
 *General*
+
 4. Under Contact Info, do the following:
 
 a. In the Contact Name field, enter the full name of the primary contact at the inventory
