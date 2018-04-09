@@ -4,16 +4,25 @@ You create sources on the New Source page.
 After you create your sources, you create stocks and assign your sources to them. 
 
 Add a New Source
-One of the first actions you will take when setting up Magento Multisite Inventory is to add new inventory sources, such as warehouse locations and facilities.
+One of the first actions you will take when setting up Magento Multisource Inventory is to add new inventory sources, such as warehouse locations and facilities.
+
 To add a new inventory source:
+
 On the Admin sidebar, tap Stores. Then under Settings, choose Manage Sources. In the upper-right corner, tap             .
 Manage Sources
+
 Under General, do the following:
+
 a. Enter a unique Name to identify the inventory source.
+
 b. Enter a unique Code in lowercase characters. If necessary, you can use a hyphen instead of a space.
+
 c. If this inventory source is ready to use, set Is Enabled to “Yes.”
+
 d. Enter a brief Description of this inventory source for reference by Admin users.
+
 e. In the Latitude and Longitude fields, enter the Global Positioning System (GPS) coordinates of the facility location.
+
 To find the GPS coordinates with Google Maps, enter the address in the Search box. Then, right-click the marker on the map, and choose What’s here? The GPS coordinates appear in the details box below the street address.
 Add
 New
@@ -21,10 +30,9 @@ Source
  1. 2.
 3.
  6
-Magento Commerce User Guide
- CHAPTER 1: Multisource Inventory Setting Up Multi-source Inventory
   General
 Under Contact Info, do the following:
+
 a. In the Contact Name field, enter the full name of the primary contact at the inventory
 source.
 b. Enter the Email address of the primary contact.
