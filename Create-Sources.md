@@ -63,7 +63,9 @@ e. In the Postcode field, enter the ZIP or postal code where the inventory sourc
 Yes Uses the point of origin described in Shipping Settings for the global configuration.
 No Choose the shipping method that you want to use from the list. To choose several, hold down the Ctrl key, and click each method.
 
-Carriers
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-carriers.png)
+
+*Carriers*
 
 7. To save your work, do one of the following:
 *  To save your work and continue editing, tap Save & Continue.
