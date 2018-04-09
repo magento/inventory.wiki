@@ -11,6 +11,11 @@ One of the first actions you will take when setting up Magento Multisource Inven
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources.png)
 *Manage Sources*
 
+The New Source page opens:
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source.png)
+*New Source*
+
 3. Under General, do the following:
 
 a. Enter a unique Name to identify the inventory source.
