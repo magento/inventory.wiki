@@ -8,7 +8,7 @@ There are several reasons for having multiple sources for your products.  One of
  
 A further important feature that is built upon having multiple sources of inventories is that of sales channels.  These sales channels must be able to support sales through inventories across geographies as large as the populations that are being exposed to the sales channels. 
 
-You should also consider the different strategies involved with installing Magento 2.3 vs. upgrading from 2.2 to 2.3.  If you install 2.3, the MSI extension is installed by default. If you upgrade from 2.2 to 2.3, you must first perform the upgrade and then install the MSI extension. This is described in the Installation section of the MAgento User Guide. 
+You should also consider the different strategies involved with installing Magento 2.3 vs. upgrading from 2.2 to 2.3.  If you install 2.3, the MSI extension is installed by default. If you upgrade from 2.2 to 2.3, you must first perform the upgrade and then install the MSI extension. This is described in the Installation section of the Magento User Guide. 
 
 Another benefit of MSI is its efficient export and import process.  If you have a large inventory, this can be beneficial for stock movement, reports, and so on. 
 
