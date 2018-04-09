@@ -1,6 +1,4 @@
-You create sources on the New Source page.
-
-After you create your sources, you create stocks and assign your sources to them. 
+You create sources on the New Source page.  After you create your sources, you create stocks and assign your sources to them. 
 
 ## Add a New Source
 
