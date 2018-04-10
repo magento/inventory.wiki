@@ -30,7 +30,7 @@ For general information about importing data into Magento, see Operations > Syst
 
 You make imports on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
 
-When making an import with MSI, the system can handle the source_code information in the input file. These codes are the codes you created describing your sources. You can then export the same information as needed. 
+When making an import with MSI, the system can handle the source_code information in the input file. These codes are the codes you previously assigned to your sources. You can then export the same information as needed. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import.png)
 
