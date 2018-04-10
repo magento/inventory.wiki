@@ -65,3 +65,36 @@ To specifically export source information, choose Stock Sources from the Entity 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
 
 # Description of Why & How for Mass Action
+Admin user Manages stocks in Manage Stocks grid
+
+* Mass action: Delete
+* Pagination
+* Filter source data
+* Save and load data views
+* Search by keyword
+
+Admin user deletes Stocks
+
+* From the Manage Stock grid
+* Edit a stock, click Delete in the header (this feature is not yet implemented)
+  * If stock has no Sales Channels assigned, stock is deleted
+  * If stock has Sales Channels assigned, "Stock has at least one sale channel and could not be deleted."
+  * If stock being edited is Default Stock, "Default Stock could not be deleted."
+* From the grid using mass action
+  * Select one or more Stocks
+  * Use Delete mass action
+    * If stock(s) has no Sales Channels assigned, stock is deleted
+    * If stock(s) has Sales Channels assigned, "Stock has at least one sale channel and could not be deleted."
+    * If Default Stock is selected for Delete mass action, "Default Stock could not be deleted."
+
+Admin user deletes Sources
+
+* From the Manage Sources grid
+* Edit a source, click Delete in the header (this feature is not yet implemented)
+  * Source is deleted
+  * If source being edited is Default Source, "Default Source could not be deleted."
+* From the grid using mass action (this feature is not yet implemented)
+  * Select one or more Sources
+  * Use Delete mass action
+    * Source(s) is deleted
+    * If Default Source is selected for Delete mass action, "Default Source could not be deleted."
