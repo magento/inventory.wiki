@@ -14,6 +14,8 @@ Then open the Edit Product page for the particular product you want by clicking 
 # Modifying Quantity for Products by Source
 To change the quantity of product in stock, change the number in the Qty field for the source.  If you are done, tap the Save button.
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-save-button.png)
+
 # Transferring Quantity between Sources for a Product
 To transfer stock between sources, on the Assign Sources grid, load in the sources between which you want to transfer stock.  Then change the numbers as necessary in the Qty column. 
 
