@@ -5,9 +5,12 @@ When configuring your sources, you can specify which sources supply stock to a s
 
 It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or other customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost to the merchant.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/large_source_selection_algorithm.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-advanced-inventory.png)
 
 # Inventory Options List
+To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose Products.  Then click Edit on the Action column for the product you are interested in, and scroll the page down to the Sources area.  There tap the Advanced Inventory button, and the Advanced Inventory page opens.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/large_source_selection_algorithm.png)
+
 | Name | Product Option | Config Option | Scope | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock | Y | Y | Global |   | 
