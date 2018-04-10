@@ -11,6 +11,7 @@ To assign products to sources, open the Products page (Catalog > Products).
 Then open the Edit Product page for the particular product you want by clicking Edit in the Action column for that product. Then scroll down the page to the Sources area, and assign a source to the product.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
+
 # Modifying Quantity for Products by Source
 To change the quantity of product in stock, change the number in the Qty field for the source.  If you are done, tap the Save button.
 
@@ -18,6 +19,8 @@ To change the quantity of product in stock, change the number in the Qty field f
 
 # Transferring Quantity between Sources for a Product
 To transfer stock between sources, on the Assign Sources grid, load in the sources between which you want to transfer stock.  Then change the numbers as necessary in the Qty column. 
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 
 # Modify Other Settings by Source for a Product
 You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  See the Notification section of this chapter for more about configuring product notifications. For general information about notifications, see  Getting Started > Basic Configuration > Store Admin > Message Inbox in the Magento User Guide.
