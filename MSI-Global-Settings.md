@@ -12,7 +12,8 @@ To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-advanced-inventory.png)
 
-
+Below are the inventory options and there descriptions.
+ 
 | Name | Product Option | Config Option | Scope | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock | Y | Y | Global |   | 
