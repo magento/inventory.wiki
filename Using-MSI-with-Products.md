@@ -1,7 +1,7 @@
 For basic information about working with products in Magento, see the Products documentation (Catalog > Products in the Magento User Guide) that describes how to create and maintain stocks of products. The following information describes the special configurations to consider when implementing MSI with products. 
 
 # Default Source and Stock and Custom Sources and Stocks
-As described in the Assign Stock to Sites part of this chapter, new stock is created by default when you create a new website, and you can then assign stock to any of multiple websites if you have a multisite installation. 
+As described in the Assign Stock to Sites part of this chapter, new stock is created by default when you create a new website, and you can then assign that stock (and any other stock) to any of multiple websites if you have a multisite installation. 
 
 You can update the default Source for products from the product edit page, and update the quantity of stock on the same Sources grid. You can see the new source and quantity under Default Source in the Sources section of the product when you save it.
 
