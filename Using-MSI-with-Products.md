@@ -3,7 +3,16 @@ For basic information about working with products in Magento, see the Products d
 # Default Source and Stock and Custom Sources and Stocks
 As described in the Assign Stock to Sites part of this chapter, new stock is created by default when you create a new website, and you can then assign that stock (and any other stock) to any of multiple websites if you have a multisite installation. 
 
-The remainder of this section describes how you can update the default Source for products from the product edit page, and update the quantity of stock on the same Sources grid. You can see the new source and quantity under Default Source in the Sources section of the product when you save it.
+The remainder of this section describes how you can 
+* Assigning Products to Sources
+* Modifying Quantity for Products by Source
+* Transferring Quantity between Sources for a Product
+* Modify Other Settings by Source for a Product
+* Modifying Source Assignment and Quantity During Import
+* Exporting Source Information
+* Description of Why & How for Mass Action
+
+update the default Source for products from the product edit page, and update the quantity of stock on the same Sources grid. You can see the new source and quantity under Default Source in the Sources section of the product when you save it.
 
 # Assigning Products to Sources
 To assign products to sources, open the Products page (Catalog > Products).
