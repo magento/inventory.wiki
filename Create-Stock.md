@@ -1,4 +1,4 @@
-After you create your sources, you need to create your stocks of products you will be offering in your website, and assign your sources to the product stock. 
+After you create your sources, you need to create the stocks of products you will be offering on your website, and assign those sources to the product stock they will be supplying. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-stock.png) 
 
