@@ -42,7 +42,7 @@ If you are done, tap the Save button.
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-save-button.png)
 
 # Transferring Quantity between Sources for a Product
-To transfer stock between sources, on the Assign Sources grid, load in the sources between which you want to transfer stock.  Then change the numbers as necessary in the Qty column. 
+To transfer stock between sources, on the Assign Sources grid, assign the sources between which you want to transfer stock.  Then change the numbers as necessary in the Qty column. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 
