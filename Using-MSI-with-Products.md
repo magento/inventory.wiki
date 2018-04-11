@@ -36,7 +36,7 @@ Assign a source by tapping the checkbox next to the source you want.  Then tap t
 
 # Modifying Quantity for Products by Source
 
-If you aren't on the Assign Sources page already, tap Catalog on the Admin menu, choose Products, and the Products page opens. There click Edit for the product in the Action column, the Edit Product page opens, and then tap the Assign Sources button. 
+If you aren't on the Assign Sources page already, go to Admin > Catalog > Products, and the Products page opens. There click Edit for the product in the Action column, the Edit Product page opens, and then tap the Assign Sources button. 
 
 To change the quantity of product in stock, change the number in the Qty field for the source.  
 
