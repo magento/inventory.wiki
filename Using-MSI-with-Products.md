@@ -20,7 +20,8 @@ Specifically, these subjects are described:
 * Description of Why & How for Mass Action
 
 # Assigning Products to Sources
-To assign products to sources, open the Products page (Catalog > Products).
+To assign products to sources, open the Products page by tapping Catalog on the Admin menu and then choosing Products.
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-products.png)
 Then open the Edit Product page for the particular product you want by clicking Edit in the Action column for that product. Then scroll down the page to the Sources area, and assign a source to the product.
 
