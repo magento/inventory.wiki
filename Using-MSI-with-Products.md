@@ -32,7 +32,7 @@ To assign a source to the product, tap the Assign Sources button, and the Assign
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
 
-Assign a source by tapping the checkbox next to the source you want.  Then tap the Done button, the Assign Sources page closes, and you are returned to the Assign Sources page, where you can see the new sources assigned to the product.  
+Assign a source by tapping the checkbox next to the source you want.  Then tap the Done button, the Assign Sources page closes, and you are returned to the Assign Sources page. There you can see the new sources assigned to the product.  
 
 # Modifying Quantity for Products by Source
 
