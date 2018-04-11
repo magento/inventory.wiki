@@ -70,7 +70,7 @@ To specifically export source information, choose Stock Sources from the Entity 
 
 # Description of Why & How for Mass Action
 
-Single Stock and 
+## Single-Stock and Multi-Stock Modes
 
 Admin user Manages stocks in Manage Stocks grid
 
