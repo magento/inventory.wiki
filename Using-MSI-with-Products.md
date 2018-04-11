@@ -36,7 +36,7 @@ Assign a source by tapping the checkbox next to the source you want.  Then tap t
 
 # Modifying Quantity for Products by Source
 
-On the Assign Sources page (if you aren't there already, tap Catalog on the Admin menu, choose Products, tap the Assign Sources button) to change the quantity of product in stock, change the number in the Qty field for the source.  
+If you aren't on the Assign Sources page already, tap Catalog on the Admin menu, choose Products, and tap the Assign Sources button. To change the quantity of product in stock, change the number in the Qty field for the source.  
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 
