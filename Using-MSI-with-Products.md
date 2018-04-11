@@ -69,6 +69,9 @@ To specifically export source information, choose Stock Sources from the Entity 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
 
 # Description of Why & How for Mass Action
+
+Single Stock and 
+
 Admin user Manages stocks in Manage Stocks grid
 
 * Mass action: Delete
