@@ -24,15 +24,15 @@ To assign products to sources, open the Products page by tapping Catalog on the 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-products.png)
 
-Then open the Edit Product page for the particular product you want by clicking Edit in the Action column for that product. The Edit Product page opens.  Then scroll down the Edit Product page to the Sources area, and assign a source to the product.
+Then open the Edit Product page for the particular product you want by clicking Edit in the Action column for that product. The Edit Product page opens.  Scroll down the Edit Product page to the Sources area.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 
-Tap the Assign Sources button, and the Assign Sources page opens.  
+To assign a source to the product, tap the Assign Sources button, and the Assign Sources page opens.  
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
 
-Assign a source by tapping the checkbox next to the source you want.  Then tap the done button, and the page closes.
+Assign a source by tapping the checkbox next to the source you want.  Then tap the done button, and the page closes. On the 
 
 # Modifying Quantity for Products by Source
 To change the quantity of product in stock, change the number in the Qty field for the source.  
