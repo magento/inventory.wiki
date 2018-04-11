@@ -40,7 +40,7 @@ If you aren't on the Assign Sources page already, tap Catalog on the Admin menu,
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 
-If you are done, tap the Save button.
+When you are done, tap the Save button.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-save-button.png)
 
