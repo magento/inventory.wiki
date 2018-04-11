@@ -12,5 +12,5 @@ You should also consider the different strategies involved with installing Magen
 
 Another benefit of MSI is its efficient export-import process.  Its Application Programming Interfaces (APIs) are helpful if you have a large inventory. The APIs can be beneficial for moving  stock, creating reports, and so on. 
 
-So, once you make the decision to use the MSI extension, your first step is to install it.  Once installed, you need to set it up (configure it).  The first step in configuration is to create sources.
+So, once you make the decision to use the MSI extension, your first step is to install it or enable it.  Once installed, you need to set it up (configure it).  The first step in configuration is to create sources.
  
