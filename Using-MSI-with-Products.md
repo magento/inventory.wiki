@@ -78,13 +78,13 @@ For general information about notifications, see Getting Started > Basic Configu
 
 # Modifying Source Assignment and Quantity During Import
 
-You make imports on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
+You import inventory data with the utility on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import.png)
 :--:
 *Import Page*
 
-When making an import with MSI, the source_code and quantity columns in the input file enable you to describe the source assignment and quantity of your stock. You can allso export the same type of information as needed. 
+When importing data with MSI, the source_code and quantity columns in the input file enable you to describe the source assignment and quantity of your stock. You can also export the same type of information as needed. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import-export-data.png)
 :--:
