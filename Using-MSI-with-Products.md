@@ -104,7 +104,9 @@ To specifically export source information, choose Stock Sources from the Entity 
 
 For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  
 
-# Description of Why & How for Mass Action
+# Using Mass Action Transfer
+
+You can use the use the mass action feature when you want to transfer inventory between sources, but do not want to have to edit each product individually. This can save you a great deal of time.  Also, if you need to transfer a large number of products, mass action is the only possible way to complete this action in the admin panel. (It is possible to transfer large volume of inventory using Application Programming Interfaces (APIs) (see the Rest API Reference), but many admin users are not familiar with APIs.)
 
 ## Single-Stock and Multi-Stock Modes
 
