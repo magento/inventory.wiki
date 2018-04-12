@@ -79,7 +79,7 @@ You make imports on the Import page. To open the Import page, tap System on the 
 :--:
 *Import Page*
 
-When making an import with MSI, the source_code and quantity columns in the input file enable you to describe the source assignment and quantity of your stock. You can then export the same type of information as needed. 
+When making an import with MSI, the source_code and quantity columns in the input file enable you to describe the source assignment and quantity of your stock. You can allso export the same type of information as needed. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import-export-data.png)
 :--:
@@ -92,6 +92,8 @@ For general information about exporting data from Magento, see Operations > Syst
 To specifically export source information, choose Stock Sources from the Entity Type menu.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
+:--:
+*Export Stock Sources*
 
 # Description of Why & How for Mass Action
 
