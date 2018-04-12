@@ -5,7 +5,7 @@ When configuring your sources, you can specify which sources supply stock to a s
 
 The delivery algorithm in MSI will consider the priority you set on each source when shipments are created. For example, if you have a site targeted to English customers, you can configure the sources to first use an English source by default, but if that source runs out of stock, the algorithm then goes to an Irish or French source.
 
-It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or other customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost to the merchant.
+It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or other customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/large_source_selection_algorithm.png)
 
