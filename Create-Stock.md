@@ -1,5 +1,7 @@
 After you create your sources, you need to create the stocks of products you will be offering on your website, and assign the sources to the product stock they will be supplying. 
 
+To open the New Stock page, tap Stores on the Admin menu, choose Manage Stocks under Settings, and then tap Add New Stock.
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-stock.png) 
 :--:
 *New Stock Page*
