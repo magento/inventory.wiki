@@ -60,6 +60,8 @@ When you are done, tap the Save button.
 To transfer stock between sources, on the Sources grid of the Edit Product page, assign the sources between which you want to transfer stock.  Then change the numbers as necessary in the Qty column. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
+:--:
+*Multiple Sources Available to Transfer Stock*
 
 # Modify Other Settings by Source for a Product
 You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  See the Notification section of this chapter for more about configuring product notifications. For general information about notifications, see  Getting Started > Basic Configuration > Store Admin > Message Inbox in the Magento User Guide.
