@@ -8,6 +8,8 @@ The delivery algorithm in MSI will consider the priority you set on each source 
 It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or other customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/large_source_selection_algorithm.png)
+:--:
+*Source Selection Algorithm*
 
 # Inventory Options List
 This shows the inventory options that can be set, and at what level (global vs. product).
