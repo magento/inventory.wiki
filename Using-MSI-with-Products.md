@@ -70,7 +70,7 @@ Source Item Status: This is either In Stock or Out of Stock.
 
 Notify Quantity: The number of items left in stock before notifications are sent warning of low remainder. 
 
-Notify Quantity Use Default: If the checkbox is checked, then the system uses the default, which is set 
+Notify Quantity Use Default: If the checkbox is checked, then the system uses the default, which is set in the Advanced Inventory page. 
 
 See the Notification section of this chapter for more about configuring product notifications. 
 
