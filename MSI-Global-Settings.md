@@ -9,7 +9,7 @@ It is also possible to have alternative algorithms to prioritize sources, if you
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/large_source_selection_algorithm.png)
 :--:
-*Source Selection Algorithm*
+*Source Selection Algorithm Page*
 
 # Inventory Options List
 This shows the inventory options that can be set, and at what level (global vs. product).
