@@ -77,7 +77,6 @@ See the Notification section of this chapter for more about configuring product 
 For general information about notifications, see Getting Started > Basic Configuration > Store Admin > Message Inbox in the Magento User Guide.
 
 # Modifying Source Assignment and Quantity During Import
-For general information about importing data into Magento, see Operations > System > Data Transfer > Import in the Magento User Guide.
 
 You make imports on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
 
@@ -90,6 +89,8 @@ When making an import with MSI, the source_code and quantity columns in the inpu
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import-export-data.png)
 :--:
 *Import-Export Data*
+
+For general information about importing data into Magento, see Operations > System > Data Transfer > Import in the Magento User Guide.
 
 # Exporting Source Information
 
