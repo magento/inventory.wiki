@@ -48,7 +48,7 @@ To change the quantity of product in stock, change the number in the Qty field f
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 :--:
-*Advanced Inventory Page*
+*Multiple Assigned Sources*
 
 When you are done, tap the Save button.
 
