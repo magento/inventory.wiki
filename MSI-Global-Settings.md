@@ -8,6 +8,8 @@ It is also possible to have alternative algorithms to prioritize sources, if you
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/large_source_selection_algorithm.png)
 
 # Inventory Options List
+This shows the inventory options that can be set, and at what level (global vs. product).
+
 To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose Products.  Then click Edit on the Action column for the product you are interested in, and scroll the page down to the Sources area.  There tap the Advanced Inventory button, and the Advanced Inventory page opens.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-advanced-inventory.png)
