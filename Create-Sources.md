@@ -65,7 +65,7 @@ e. In the Postcode field, enter the ZIP or postal code where the inventory sourc
 :--:
 *Address Data*
 
-6. Expand the Carriers section. Then, set Use global shipping configuration to one of the following:
+6. Expand the Carriers section. Then, set use global Shipping configuration to one of the following:
 
 Yes: Uses the point of origin described in Shipping Settings for the global configuration.
 
