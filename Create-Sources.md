@@ -8,7 +8,8 @@ You create sources on the New Source page.  After you create your sources, you c
 2. In the upper-right corner, tap Add New Source.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources.png)
-:*Manage Sources*:
+:----:
+*Manage Sources*
 
 The New Source page opens.
 
