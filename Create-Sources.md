@@ -5,11 +5,12 @@ You create sources on the New Sources page.  After you create your sources, you 
 ### To add a new inventory source:
 
 1. On the Admin sidebar, tap Stores. Then under Settings, choose Manage Sources. 
-2. In the upper-right corner, tap Add New Source.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources.png)
 :----:
 *Manage Sources*
+
+2. In the upper-right corner, tap Add New Source.
 
 The New Source page opens.
 
