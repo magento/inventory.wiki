@@ -94,6 +94,7 @@ To specifically export source information, choose Stock Sources from the Entity 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
 :--:
 *Export Stock Sources*
+
 For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  
 
 # Description of Why & How for Mass Action
