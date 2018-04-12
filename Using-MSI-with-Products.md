@@ -23,6 +23,8 @@ Specifically, these subjects are described:
 To assign products to sources, open the Products page by tapping Catalog on the Admin menu and then choosing Products. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-products.png)
+:--:
+*Products Page*
 
 Then open the Edit Product page for the particular product you want by clicking Edit in the Action column for that product. The Edit Product page opens.  Scroll down the Edit Product page to the Sources area.
 
