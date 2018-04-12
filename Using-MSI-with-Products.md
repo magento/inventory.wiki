@@ -66,11 +66,11 @@ To transfer stock between sources, go to the Sources area of the Edit Product pa
 # Modify Other Settings by Source for a Product
 You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  
 
-Source Item Status: This is either In Stock or Out of Stock
+Source Item Status: This is either In Stock or Out of Stock.
 
-Notify Quantity: The number of items left in stock before notifications are sent warning of low remainder 
+Notify Quantity: The number of items left in stock before notifications are sent warning of low remainder. 
 
-Notify Quantity Use Default: If the checkbox is checked, then the system uses the default, which is set
+Notify Quantity Use Default: If the checkbox is checked, then the system uses the default, which is set 
 
 See the Notification section of this chapter for more about configuring product notifications. 
 
