@@ -38,7 +38,7 @@ To assign a source to the product, tap the Assign Sources button, and the Assign
 :--:
 *Assign Sources Page*
 
-Assign a source by tapping the checkbox next to the source you want.  Then tap the Done button, the Assign Sources page closes, and you are returned to the Assign Sources page. There you can see the new sources assigned to the product.  
+Assign a source by tapping the checkbox next to the source you want.  Then tap the Done button, the Assign Sources page closes, and you are returned to the Edit Product page. There you can see the new sources assigned to the product.  
 
 # Modifying Quantity for Products by Source
 
