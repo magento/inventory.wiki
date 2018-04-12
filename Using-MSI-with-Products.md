@@ -87,13 +87,14 @@ When making an import with MSI, the source_code and quantity columns in the inpu
 
 # Exporting Source Information
 
-For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  To open the Export page, tap System on the Admin panel, then under Data Transfer choose Export.
+To open the Export page, tap System on the Admin panel, then under Data Transfer choose Export.
 
 To specifically export source information, choose Stock Sources from the Entity Type menu.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
 :--:
 *Export Stock Sources*
+For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  
 
 # Description of Why & How for Mass Action
 
