@@ -1,4 +1,4 @@
-A variety of settings are necessary to implement MSI in Magento.  These include the Source Selection Algorithm and the Inventory Options List.
+A variety of settings are necessary to implement MSI in Magento.  These include the Source Selection Algorithm and the settings in the Inventory Options List.
 
 # Source Selection Algorithm
 When configuring your sources, you can specify which sources supply stock to a specific web site. For example, as an administrator for a site targeting Algerian customers making purchases through an Algerian site, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to that site and prioritize the sources. 
