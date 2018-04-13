@@ -1,4 +1,4 @@
-One of the first actions you will take when setting up Magento Multisource Inventory is to add new inventory sources, such as warehouse locations and facilities.  
+One of the first actions you need to take when setting up Magento Multisource Inventory is to add new inventory sources, such as warehouse locations and facilities, to product stock.  
 
 You create sources on the New Sources page.  After you create your sources, you create stocks and assign your sources to them.
 
