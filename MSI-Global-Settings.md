@@ -7,7 +7,7 @@ The delivery algorithm in MSI will consider the priority you set on each source 
 
 It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or other customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost.
 
-# How the Source Selection Algorithm Works
+## How the Source Selection Algorithm Works
 
 The Source Selection Algorithm (SSA) receives the total number of requested stock keeping units (SKUs) and their quantities, as well as the shipping address and priorities you provide (highest priority first or minimal delivery cost, and so on). The algorithm then provides a list of source items with quantities to deduct per each source item.
 
