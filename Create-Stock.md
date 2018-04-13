@@ -6,6 +6,19 @@ To open the New Stock page, tap Stores on the Admin menu, choose Manage Stocks u
 :--:
 *New Stock Page*
 
+Drag & drop (Sources) functionality on the Stock edit page influences source priority
+which we use in Source Selection by Priority Algorithm (currently the only one we going to ship).
+
+So, if you have three sources A, B, C assigned to Stock1, 
+
+then the algorithm will try to fulfill the order using source A first
+
+then B
+
+and at the end C.
+
+This does not influence the Source grid on the Edit Product page.
+
 ## Assign Stock to Sites
 By default, the system creates new stock when new sites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign stock to a sales channel, any existing stock becomes unassigned.  
 
