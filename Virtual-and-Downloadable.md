@@ -7,6 +7,7 @@ The merchant will not be able to manually adjust the results of the algorithm
 ------------------
 the stock quantity would be removed as soon as a virtual or downloadable is sold and not wait for shipment
 This means one of two things:
+
 1. We don’t provide an ability to assign Virtual/Downloadable products on Sources. Make V and D products assigned to Stocks according their assignments to Websites. In this case, at the time of order placement we know that only one Source allocating V/D assigned to current Stock (in the scope of which we place order), thus we can make source deduction instantly.
 
 But recently several guys here told us, that they want the same Multi-Sourcing support for V product as we have for Simple one (when product could be assigned to different Sources).
@@ -18,4 +19,11 @@ Because we will make deduction for Virtual at once, but for Simple we will postp
 
 the interesting thing with this is that if we have mixed order containing say, Virtual and Simple/Configurable products. We could show Source Selection for them and merchant can modify one. 
 The issue mostly affect orders which consist only from V or D products. As we don’t have shipment - we loose explicit extension point at shipment time. 
+
 And we don’t persist the results of source selection, as currently we store extension attribute `SourceCode` into the ShipmentInterface, which would not be created neither for V nor for D products.
+
+On mixed orders
+Make a compensating o
+Merchant 
+As soon as its invoice
+Ultimate stockdeduction happens at time of invoice, adn  cant be overriden, and follows default algorithm
