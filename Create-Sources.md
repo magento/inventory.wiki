@@ -67,9 +67,9 @@ e. In the Postcode field, enter the ZIP or postal code where the inventory sourc
 
 6. Expand the Carriers section. Then, set use global Shipping configuration to one of the following:
 
-Yes: Uses the point of origin described in Shipping Settings for the global configuration.
+Yes: Uses the point of origin described in Shipping Settings (Stores > Settings > Configuration >  Sales > Shipping Settings) for the global configuration.
 
-No: Choose the shipping method that you want to use from the list. To choose several, hold down the Ctrl key, and click each method.
+No: Uses the shipping method you choose from the list. To choose several, hold down the Ctrl key, and click each method.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-carriers.png)
 :--:
