@@ -2,6 +2,12 @@ The following information describes the special configurations to consider when 
 
 For basic information about working with products in Magento, see the Products documentation (Catalog > Products in the Magento User Guide) that describes how to create and maintain stocks of products.  
 
+# How the Source Selection Algorithm Works
+
+The Source Selection Algorithm (SSA) receives the total number of requested stock keeping units (SKUs) and their quantities, as well as the shipping address and priorities you provide (highest priority first or minimal delivery cost etc.). The algorithm then provides a list of source items with quantities to deduct per each source item.
+
+Based on results provided by SSA, Magento makes a deduction for each Source Item with specified quantity. You can then modify provided results adjusting quantities for deduction or even re-assigning sources from which deliveries happen. That is why the system does not save results of Source Selection Algorithm as the results make sense just for given point of time, and can get invalid after some time (when stock data changed on source basis).
+
 # Default Source and Stock and Custom Sources and Stocks
 In order to sell products, or stock, from your website, you must have the stock assigned to the source, such as a warehouse, that the stock comes from.
 
