@@ -2,7 +2,7 @@ The Multisource Inventory (MSI) extension to Magento enables you to specify the 
  
 # Choosing Whether to Use MSI
  
-If you have a Magento installation that uses multiple web sites, fed by multiple warehouses of sources, then the Multisource feature is advantageous and a good choice.  If you currently only have a single source of products feeding one or more web sites, then the MSI extension would have more limited use at the moment, specifically that of the concurrent checkout, but you could use it in the future if you expand to using multiple warehouses.
+If you have a Magento installation that uses multiple websites, fed by multiple warehouses of sources, then the Multisource feature is advantageous and a good choice.  If you currently only have a single source of products feeding one or more web sites, then the MSI extension would have more limited use at the moment. Its immediate advantage is that of the concurrent checkout, but you could use MSI in the future if you expand to using multiple warehouses.
  
 There are several reasons for having multiple sources for your products.  One of these is geography; do you have physically separated warehouses in different cities or countries? Another is whether your shipping companies have different drop locations; another is whether you have vendors supplying products at different locations.
 
