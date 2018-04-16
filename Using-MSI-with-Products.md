@@ -14,7 +14,7 @@ Specifically, the following subjects are described in this section:
 * Assigning Products to Sources
 * Modifying Quantity for Products by Source
 * Transferring Quantity between Sources for a Product
-* Modify Other Settings by Source for a Product
+* Modifying Other Settings by Source for a Product
 * Modifying Source Assignment and Quantity During Import
 * Exporting Source Information
 * Description of Why & How for Mass Action
