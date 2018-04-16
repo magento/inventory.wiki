@@ -116,6 +116,8 @@ Note that if a product does not have an SKU, information for that product is not
 
 You can use the use the Mass Action feature when you want to transfer inventory between sources, but do not want to have to edit each product individually. This can save you a great deal of time.  Also, if you need to transfer a large number of products, mass action is the only possible way to complete this action in the admin panel. (It is possible to transfer a large volume of inventory using Application Programming Interfaces (APIs) (see the REST API Reference), but many admin users are not familiar with APIs.)
 
+You make a mass transfer by opening the Products page (Admin > Catalog > Products), and choosing Mass Transfer from the Actions menu.
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action-menu.png)
 :--:
 *Mass Action Transfer*
