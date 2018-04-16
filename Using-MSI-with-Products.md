@@ -63,7 +63,7 @@ To transfer stock between sources, go to the Sources area of the Edit Product pa
 :--:
 *Multiple Sources Available to Transfer Stock*
 
-# Modify Other Settings by Source for a Product
+# Modifying Other Settings by Source for a Product
 You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  
 
 Source Item Status: This is either In Stock or Out of Stock.
