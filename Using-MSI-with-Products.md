@@ -32,6 +32,8 @@ Then open the Edit Product page for the particular product you want by clicking 
 :--:
 *Sources Area of Edit Product Page*
 
+Note that the Sources area does not appear unless a Source other than the Default source has been created and is available.  
+
 To assign a source to the product, tap the Assign Sources button, and the Assign Sources page opens.  
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
