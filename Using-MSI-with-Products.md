@@ -3,7 +3,7 @@ The following information describes the special configurations to consider when 
 For basic information about working with products in Magento, see the Products documentation (Catalog > Products in the Magento User Guide) that describes how to create and maintain stocks of products.  
 
 
-# Default Source and Stock and Custom Sources and Stocks
+# Sources and Stock
 In order to sell products, or stock, from your website, you must have the stock assigned to the source, such as a warehouse, that the stock comes from.
 
 As described in the Assign Stock to Sites part of this chapter, new stock is created by default when you create a new website, and you can then assign that stock (and any other stock) to any of multiple websites if you have a multisite installation. 
