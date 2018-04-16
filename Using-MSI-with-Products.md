@@ -80,6 +80,10 @@ For general information about notifications, see Getting Started > Basic Configu
 
 # Import-Export
 
+Magento has functionality to enable you to import and export data describing your inventory.  MSI has more features enabling movement of data describing the sources of your stock, as well as the Mass Action Transfer.  
+
+For a description of the standard Magento import-export functionality, see Operations > System > Data Transfer in the Magento User Guide. 
+
 ##  Modifying Source Assignment and Quantity During Import
 
 You import inventory data with the utility on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
