@@ -76,7 +76,9 @@ See the Notification section of this chapter for more about configuring product 
 
 For general information about notifications, see Getting Started > Basic Configuration > Store Admin > Message Inbox in the Magento User Guide.
 
-# Modifying Source Assignment and Quantity During Import
+# Import-Export
+
+##  Modifying Source Assignment and Quantity During Import
 
 You import inventory data with the utility on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
 
@@ -92,7 +94,7 @@ When importing data with MSI, the source_code and quantity columns in the input 
 
 For general information about importing data into Magento, see Operations > System > Data Transfer > Import in the Magento User Guide.
 
-# Exporting Source Information
+##  Exporting Source Information
 
 To open the Export page, tap System on the Admin panel, then under Data Transfer choose Export.
 
@@ -104,15 +106,15 @@ To specifically export source information, choose Stock Sources from the Entity 
 
 Note that if a product does not have an SKU, information for that product is not exported. For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  
 
-# Using Mass Action Transfer
+##  Using Mass Action Transfer
 
-You can use the use the mass action feature when you want to transfer inventory between sources, but do not want to have to edit each product individually. This can save you a great deal of time.  Also, if you need to transfer a large number of products, mass action is the only possible way to complete this action in the admin panel. (It is possible to transfer a large volume of inventory using Application Programming Interfaces (APIs) (see the REST API Reference), but many admin users are not familiar with APIs.)
+You can use the use the Mass Action feature when you want to transfer inventory between sources, but do not want to have to edit each product individually. This can save you a great deal of time.  Also, if you need to transfer a large number of products, mass action is the only possible way to complete this action in the admin panel. (It is possible to transfer a large volume of inventory using Application Programming Interfaces (APIs) (see the REST API Reference), but many admin users are not familiar with APIs.)
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action-menu.png)
 :--:
 *Mass Action Transfer*
 
-## Single-Stock and Multi-Stock Modes
+###  Single-Stock and Multi-Stock Modes
 
 Admin user Manages stocks in Manage Stocks grid
 
