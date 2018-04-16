@@ -17,7 +17,7 @@ Specifically, the following subjects are described in this section:
 * Modifying Other Settings by Source for a Product
 * Modifying Source Assignment and Quantity During Import
 * Exporting Source Information
-* Description of Why & How for Mass Action
+* Mass Action Transfer
 
 # Assigning Products to Sources
 To assign products to sources, open the Products page by tapping Catalog on the Admin menu and then choosing Products. 
