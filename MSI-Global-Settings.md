@@ -39,6 +39,6 @@ Following are the inventory options and their descriptions.
 | Notify for Quantity Below | Y    | Y               | Global          | Source   | Enter the stock level that triggers a Quantity Below notification
 | Enable Qty Increments | Y        | Y               | Global          | Stock    | To sell the product in quantity increments, do the following: a. Set Enable Qty Increments to “Yes.” b. In the Qty Increments field, enter the number of products that must be purchased in an incremental step.
 | Stock Status | Y  | N  | Global | Stock         | If the product is currently in stock, set Stock Status to “In Stock.”
-| Automatically Return Credit Memo Item to Stock | N | Y | Global      | Source | Handle stock returns automatically.
+| Automatically Return Credit Memo Item to Stock | N | Y | Global      | Source | The system handles stock returns automatically.
 
 See Catalog > Managing Inventory for information about standard Magento use of the Advanced Inventory page. 
