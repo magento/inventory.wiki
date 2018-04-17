@@ -120,7 +120,7 @@ You can use the use the Mass Action feature when you want to transfer inventory 
 
 Also, if you need to transfer a large number of products, mass action is the only possible way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs) (see the REST API Reference), but many admin users are not familiar with APIs.)
 
-You make a mass transfer by opening the Products page (Admin > Catalog > Products), and choosing Mass Transfer from the Actions menu.
+You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Manage Stocks), and choosing Mass Transfer from the Actions menu.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action1.png)
 :--:
