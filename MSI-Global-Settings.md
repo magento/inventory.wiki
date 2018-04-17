@@ -34,7 +34,7 @@ Following are the inventory options and their descriptions.
 | Minimum Qty Allowed in Shopping Cart | Y       | Y | Global          | Stock    | Determines the minimum number of the product that can be purchased in a single order.
 | Maximum Qty Allowed in Shopping Cart | Y | Y       | Global          | Stock    | Determines the maximum number of the product that can be purchased in a single order.
 | Qty Uses Decimals | Y            | N               | Global          | Source and Stock | If the quantity is a decimal value, set Qty Uses Decimals to “Yes”.
-| Allow Multiple Boxes for Shipping | Y | N | Global |                            | We need to make delivery from the only source.  If not possible to fulfill from a single source, then more than one should be used. Otherwise it's possible to place items in the cart that cannot be purchased in combination.|
+| Allow Multiple Boxes for Shipping | Y | N | Global |                            | If not possible to fulfill from a single source, then more than one should be used. Otherwise it's possible to place items in the cart that cannot be purchased in combination.|
 | Backorders    | Y                | Y               | Global          | Source   |
 | Notify for Quantity Below | Y    | Y               | Global          | Source   |
 | Enable Qty Increments | Y        | Y               | Global          | Stock    |
