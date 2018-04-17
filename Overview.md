@@ -1,4 +1,4 @@
-The Multisource Inventory (MSI) extension to Magento enables you to specify the location of your products. You use these locations to fulfill customers’ orders that you sell through your websites. When managing Magento web sites, these product locations are called sources.
+The Multisource Inventory (MSI) extension to Magento enables you to specify the locations, or sources, of your products. You use these sources to fulfill customers’ orders that you sell through your websites. 
  
 # Choosing Whether to Use MSI
  
