@@ -110,7 +110,9 @@ To specifically export source information, choose Stock Sources from the Entity 
 :--:
 *Export Stock Sources*
 
-Note that if a product does not have an SKU, information for that product is not exported. For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  
+Note that if a product does not have an SKU, information for that product is not exported. 
+
+For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  
 
 ##  Using Mass Action Transfer
 
