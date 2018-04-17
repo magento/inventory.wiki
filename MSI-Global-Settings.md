@@ -33,12 +33,12 @@ Following are the inventory options and their descriptions.
 | Out-of-Stock Threshold | Y       | Y               | Global          | Stock    | Quantity to trigger notification
 | Minimum Qty Allowed in Shopping Cart | Y       | Y | Global          | Stock    | Determines the minimum number of the product that can be purchased in a single order.
 | Maximum Qty Allowed in Shopping Cart | Y | Y       | Global          | Stock    | Determines the maximum number of the product that can be purchased in a single order.
-| Qty Uses Decimals | Y            | N               | Global          | Source and Stock | If the quantity is a decimal value, set Qty Uses Decimals to “Yes”.
+| Qty Uses Decimals | Y            | N               | Global          | Source and Stock | If the quantity is a decimal value, set Qty Uses Decimals to “Yes.”
 | Allow Multiple Boxes for Shipping | Y | N | Global |                            | If not possible to fulfill from a single source, then more than one should be used. Otherwise it's possible to place items in the cart that cannot be purchased in combination.|
 | Backorders    | Y  | Y | Global  | Source   | Can be No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer
 | Notify for Quantity Below | Y    | Y               | Global          | Source   | Enter the stock level that triggers a Quantity Below notification
 | Enable Qty Increments | Y        | Y               | Global          | Stock    | To sell the product in quantity increments, do the following: a. Set Enable Qty Increments to “Yes.” b. In the Qty Increments field, enter the number of products that must be purchased in an incremental step.
-| Stock Status | Y                 | N               | Global          | If the product is currently in stock, set Stock Status to “In Stock.”
+| Stock Status | Y  | N  | Global | Stock         | If the product is currently in stock, set Stock Status to “In Stock.”
 | Automatically Return Credit Memo Item to Stock | N | Y | Global      | Source | Handle stock returns automatically.
 
 See Catalog > Managing Inventory for information about standard Magento use of the Advanced Inventory page. 
