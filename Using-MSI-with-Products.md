@@ -80,7 +80,7 @@ For general information about notifications, see Getting Started > Basic Configu
 
 # Import-Export
 
-Magento has functionality to enable you to import and export data files of your inventory.  The MSI extension has further features enabling import and export of data describing the sources of your stock, and MSI also has the Mass Action Transfer utility.  
+Magento has functionality to enable you to import and export data files showing your inventory.  The MSI extension has further features enabling import and export of data describing the sources of your stock, and MSI also has the Mass Action Transfer utility.  
 
 For a description of the standard Magento import-export functionality, see Operations > System > Data Transfer in the Magento User Guide. 
 
