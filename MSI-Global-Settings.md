@@ -18,23 +18,23 @@ Based on results provided by the SSA, Magento makes a deduction for each Source 
 *Source Selection Algorithm Page*
 
 # Inventory Options List
-This shows the inventory options that can be set, and at what level (global vs. product).
+This shows the inventory options that can be set, and at what level (global vs. product).  Most of these are on the Advanced Inventory page, but some are on the Assigned Sources grid.
 
 To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose Products.  On the Products page, click Edit on the Action column for the product you are interested in, and scroll the Edit Products page down to the Sources area.  There tap the Advanced Inventory button, and the Advanced Inventory page opens.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-advanced-inventory.png)
 
-Below are the inventory options and there descriptions.
+Below are the inventory options and their descriptions.
  
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock   | Y               | Y               | Global          |          | Opens the longer form if set to Yes
-| Quantity       | Y               | N               | Global          |          |           |
-| Out-of-Stock Threshold | Y       | Y               | Global          | Stock    |
-| Minimum Qty Allowed in Shopping Cart | Y       | Y | Global          | Stock    |
-| Maximum Qty Allowed in Shopping Cart | Y | Y       | Global          | Stock    |
-| Qty Uses Decimals | Y            | N               | Global          | Source and Stock |
-| Allow Multiple Boxes for Shipping | Y | N | Global |                            | Does it mean we need to make delivery from the only source? For example, delivery from 1 source is more preferable than delivery from many sources. But what to do if we can't fulfill order from 1 Source, but can do it from many ones? **Answer:** Yes, if not possible to fulfill from a single source, then more than one should be used. Otherwise it's possible to place items in the cart that cannot be purchased in combination.|
+| Quantity (Assigned Sources grid) | Y               | N               | Global   | Number of stock|           |
+| Out-of-Stock Threshold | Y       | Y               | Global          | Stock    | Quantity to trigger notification
+| Minimum Qty Allowed in Shopping Cart | Y       | Y | Global          | Stock    | Determines the minimum number of the product that can be purchased in a single order.
+| Maximum Qty Allowed in Shopping Cart | Y | Y       | Global          | Stock    | Determines the maximum number of the product that can be purchased in a single order.
+| Qty Uses Decimals | Y            | N               | Global          | Source and Stock | Yes or no
+| Allow Multiple Boxes for Shipping | Y | N | Global |                            | We need to make delivery from the only source.  If not possible to fulfill from a single source, then more than one should be used. Otherwise it's possible to place items in the cart that cannot be purchased in combination.|
 | Backorders    | Y                | Y               | Global          | Source   |
 | Notify for Quantity Below | Y    | Y               | Global          | Source   |
 | Enable Qty Increments | Y        | Y               | Global          | Stock |
