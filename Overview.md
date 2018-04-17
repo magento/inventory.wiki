@@ -12,7 +12,7 @@ A further important feature that is built upon having multiple sources of invent
 
 ## Fresh Installation versus Upgrade
 
-You should also consider the different strategies involved with installing Magento 2.3 vs. upgrading from 2.2 to 2.3.  If you install 2.3, the MSI extension is installed by default. If you upgrade from 2.2 to 2.3, you must first perform the upgrade and then enable the MSI extension. This is described in the Installation section of the Magento User Guide. 
+You should also consider the different strategies involved with installing Magento 2.3 vs. upgrading from 2.2 to 2.3.  If you have a fresh 2.3 install, then the MSI extension is installed by default. If you upgrade from 2.2 to 2.3, you must first perform the upgrade and then enable the MSI extension. This is described in the Installation section of the Magento User Guide. 
 
 ## Export-Import Process
 
