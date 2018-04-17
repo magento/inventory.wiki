@@ -26,10 +26,10 @@ To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose 
 
 Below are the inventory options and there descriptions.
  
-| Name | Product Option | Config Option | Scope | Applied To | Description  |
+| Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
-| Manage Stock | Y | Y | Global |   | 
-| Quantity | Y | N | Global |   | |
+| Manage Stock   | Y               | Y               | Global          |          | 
+| Quantity       | Y               | N .             | Global          |          |           |
 | Out-of-Stock Threshold | Y | Y | Global | Stock |
 | Minimum Qty Allowed in Shopping Cart | Y | Y | Global | Stock |
 | Maximum Qty Allowed in Shopping Cart | Y | Y | Global | Stock |
