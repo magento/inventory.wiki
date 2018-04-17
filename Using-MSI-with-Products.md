@@ -92,7 +92,7 @@ You import inventory data with the utility on the Import page. To open the Impor
 :--:
 *Import Page*
 
-When importing data with MSI, the source_code and quantity columns in the input file enable you to describe the source assignment and quantity of your stock. This allows you to update and correct any inaccuracies in your records of your inventory regarding sources and quantities of your stock.  You can also export the same type of information as needed. 
+When importing data with MSI, the source_code and quantity columns in the input file enable you to describe the source assignment and quantity of your stock. This allows you to update and correct any inaccuracies in inventory records regarding sources and quantities of stock in a spreadsheet rather than one at a time through the application interface.  You can also export the same type of information as needed. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import-export-data.png)
 :--:
