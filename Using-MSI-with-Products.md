@@ -122,7 +122,7 @@ Also, if you need to transfer a large number of products, mass action is the onl
 
 You make a mass transfer by opening the Products page (Admin > Catalog > Products), and choosing Mass Transfer from the Actions menu.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action-menu.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action1.png)
 :--:
 *Mass Action Transfer*
 
