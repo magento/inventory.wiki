@@ -142,15 +142,15 @@ To delete Stocks, do the following:
 
 From the Manage Stock grid, edit a stock, and click Delete in the header.
   * If stock has no Sales Channels assigned, stock is deleted
-  * If stock has Sales Channels assigned, you are told that "Stock has at least one sale channel and could not be deleted."
-  * If stock being edited is Default Stock, "Default Stock could not be deleted."
+  * If stock has Sales Channels assigned, you are told that "Stock has at least one sales channel and could not be deleted."
+  * If stock being edited is Default Stock, you are told that "Default Stock could not be deleted."
 
 * From the grid using mass action
   * Select one or more Stocks
-  * Use Delete mass action
+  * Choose Delete from the Actions menu.
     * If stock(s) has no Sales Channels assigned, stock is deleted
-    * If stock(s) has Sales Channels assigned, "Stock has at least one sale channel and could not be deleted."
-    * If Default Stock is selected for Delete mass action, "Default Stock could not be deleted."
+    * If stock(s) has Sales Channels assigned, you get "Stock has at least one sale channel and could not be deleted."
+    * If Default Stock is selected for Delete mass action, you get "Default Stock could not be deleted."
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-stock.png)
 :--:
