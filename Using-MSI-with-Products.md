@@ -130,11 +130,6 @@ Whether the system works in single source or multisource mode depends on how man
 
 Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
-:--:
-*Product Assign Sources Drag and Drop Grid*
-
-
 You have these functions available in the Manage Stocks grid:
 
 * Mass action Delete
