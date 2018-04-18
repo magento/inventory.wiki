@@ -128,7 +128,7 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 
 Whether the system works in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode.
 
-Whether the system is in single source or multisource mode affects the Product and Shipping pages. For example, in single-source mode you see the standard pages, without multisource functionality. In Multisource mode, the Product pages add source item management items.
+Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.
 
 Admin user Manages stocks in Manage Stocks grid
 
