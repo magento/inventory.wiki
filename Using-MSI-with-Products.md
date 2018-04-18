@@ -116,7 +116,7 @@ For general information about exporting data from Magento, see Operations > Syst
 
 You can use the use the Mass Action feature when you want to transfer inventory between sources, but do not want  to edit each product individually. This can save you a great deal of time with large inventories.  
 
-Also, if you need to transfer a large number of products, mass action is the only way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs) (see the REST API Reference), but many admin users are not familiar with APIs.)
+Also, if you need to transfer a large quantity of products, mass action is the only way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs), but many admin users are not familiar with APIs [see the REST API Reference]).
 
 You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Manage Stocks), and choosing Mass Transfer from the Actions menu.
 
