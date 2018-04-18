@@ -100,7 +100,7 @@ For general information about importing data into Magento, see Operations > Syst
 
 ##  Exporting Source Information
 
-To open the Export page, tap System on the Admin panel, then under Data Transfer choose Export.
+To open the Export page, tap System on the Admin panel, and then under Data Transfer choose Export.
 
 To specifically export source information, choose Stock Sources from the Entity Type menu.
 
