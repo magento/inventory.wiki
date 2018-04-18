@@ -126,6 +126,14 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 
 ###  Single-Source and Multi-Source Modes
 
+Whether the system works in single- or multiple-sources mode depends on how many active sources there are.
+
+If there is more than 1 active source - the system is in multi source mode
+
+That decision impacts the Product and Shipping UI. For example, in single source mode we fully preserve existing UI.
+
+In Multi source we change UI of products adding source items management
+
 Admin user Manages stocks in Manage Stocks grid
 
 * Mass action: Delete
