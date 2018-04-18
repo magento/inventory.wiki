@@ -124,7 +124,7 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 :--:
 *Mass Action Transfer*
 
-###  Single-Stock and Multi-Stock Modes
+###  Single-Source and Multi-Source Modes
 
 Admin user Manages stocks in Manage Stocks grid
 
