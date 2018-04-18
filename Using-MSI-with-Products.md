@@ -124,11 +124,11 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 :--:
 *Mass Action Transfer*
 
-###  Single-Source and Multi-Source Modes
+###  Single Source and Multisource Modes
 
-Whether the system works in single- or multi-source mode depends on how many active sources there are. If there is more than one active source, then the system is in multi-source mode.
+Whether the system works in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode.
 
-Whether the system is in single- or multi-source mode affects the Product and Shipping pages. For example, in single-source mode you see the standard pages, without multiple source functionality. In Multi-source mode, the Product pages add source items management items.
+Whether the system is in single source or multisource mode affects the Product and Shipping pages. For example, in single-source mode you see the standard pages, without multisource functionality. In Multisource mode, the Product pages add source item management items.
 
 Admin user Manages stocks in Manage Stocks grid
 
@@ -151,6 +151,10 @@ Admin user deletes Stocks
     * If stock(s) has no Sales Channels assigned, stock is deleted
     * If stock(s) has Sales Channels assigned, "Stock has at least one sale channel and could not be deleted."
     * If Default Stock is selected for Delete mass action, "Default Stock could not be deleted."
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-stock.png)
+:--:
+*Manage Stock*
 
 Admin user deletes Sources
 
