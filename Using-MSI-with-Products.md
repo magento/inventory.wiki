@@ -132,7 +132,7 @@ Whether the system is in single source or multisource mode affects the functiona
 
 You have these functions available in the Manage Stocks grid:
 
-* Mass action: Delete
+* Mass action Delete
 * Pagination
 * Filter source data
 * Save and load data views
