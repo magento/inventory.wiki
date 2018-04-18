@@ -142,7 +142,7 @@ To delete Stocks, do the following:
 
 From the Manage Stock grid, edit a stock, and click Delete in the header.
   * If stock has no Sales Channels assigned, stock is deleted
-  * If stock has Sales Channels assigned, "Stock has at least one sale channel and could not be deleted."
+  * If stock has Sales Channels assigned, you are told that "Stock has at least one sale channel and could not be deleted."
   * If stock being edited is Default Stock, "Default Stock could not be deleted."
 
 * From the grid using mass action
