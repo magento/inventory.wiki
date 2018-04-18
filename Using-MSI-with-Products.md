@@ -130,7 +130,7 @@ Whether the system works in single source or multisource mode depends on how man
 
 Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.
 
-Admin user Manages stocks in Manage Stocks grid
+You have these functions available in the Manage Stocks grid:
 
 * Mass action: Delete
 * Pagination
@@ -138,13 +138,13 @@ Admin user Manages stocks in Manage Stocks grid
 * Save and load data views
 * Search by keyword
 
-Admin user deletes Stocks
+To delete Stocks, do the following:
 
-* From the Manage Stock grid
-* Edit a stock, click Delete in the header (this feature is not yet implemented)
+From the Manage Stock grid, edit a stock, and click Delete in the header.
   * If stock has no Sales Channels assigned, stock is deleted
   * If stock has Sales Channels assigned, "Stock has at least one sale channel and could not be deleted."
   * If stock being edited is Default Stock, "Default Stock could not be deleted."
+
 * From the grid using mass action
   * Select one or more Stocks
   * Use Delete mass action
@@ -156,14 +156,14 @@ Admin user deletes Stocks
 :--:
 *Manage Stock*
 
-Admin user deletes Sources
+You can use Mass Action to delete Sources.
 
-* From the Manage Sources grid
-* Edit a source, click Delete in the header (this feature is not yet implemented)
+On the Manage Sources grid
+* Edit a source, and click Delete in the header.
   * Source is deleted
-  * If source being edited is Default Source, "Default Source could not be deleted."
-* From the grid using mass action (this feature is not yet implemented)
+  * If the Source being edited is a Default Source, you get the "Default Source could not be deleted" message.
+* From the grid using mass action:
   * Select one or more Sources
   * Use Delete mass action
-    * Source(s) is deleted
-    * If Default Source is selected for Delete mass action, "Default Source could not be deleted."
+    * Sources are deleted
+    * If Default Source is selected for Delete mass action, you get the "Default Source could not be deleted" message.
