@@ -13,6 +13,10 @@ The Source Selection Algorithm (SSA) receives the total number of requested stoc
 
 Based on results provided by the SSA, the Magento application makes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen. That is why the system does not save the results of the SSA; the results are usable only for a given period of time, and can become invalid if stock data changes.
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
+:--:
+*Getting to the Source Selection Algorithm Page*
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-ssa-ship.png)
 :--:
 *Source Selection Algorithm Page*
