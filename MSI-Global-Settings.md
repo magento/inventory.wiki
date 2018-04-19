@@ -1,4 +1,4 @@
-A variety of settings are necessary to implement MSI in Magento.  These include the Source Selection Algorithm and the settings in the Inventory Options List.
+A variety of settings are necessary to implement MSI in Magento.  These include the Source Selection Algorithm (SSA) and the settings in the Inventory Options List.
 
 # Source Selection Algorithm
 When configuring your sources, you can specify which sources supply stock to a specific web site. For example, as an administrator for a site targeting Algerian customers making purchases through an Algerian site, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to that site and prioritize the sources. 
@@ -11,7 +11,7 @@ It is also possible to have alternative algorithms to prioritize sources, if you
 
 The Source Selection Algorithm (SSA) receives the total number of requested stock-keeping units (SKUs) and their quantities, as well as the shipping address and priorities you provide (highest priority first or minimal delivery cost, and so on). The algorithm then provides a list of source items with quantities to deduct per each source item.
 
-Based on results provided by the SSA, Magento makes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen. That is why the system does not save the results of the SSA; the results are usable only for a given period of time, and can become invalid if stock data changes.
+Based on results provided by the SSA, the Magento application makes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen. That is why the system does not save the results of the SSA; the results are usable only for a given period of time, and can become invalid if stock data changes.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/large_source_selection_algorithm.png)
 :--:
