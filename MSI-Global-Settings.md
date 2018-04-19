@@ -13,6 +13,14 @@ The Source Selection Algorithm (SSA) receives the total number of requested stoc
 
 Based on results provided by the SSA, the Magento application makes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen. That is why the system does not save the results of the SSA; the results are usable only for a given period of time, and can become invalid if stock data changes.
 
+## Setting Priority of the Source Selection Algorithm
+
+The Sources area of the New Stock page has a list of sources in the Assign Sources grid.  You can change the priority of the sources by dragging and dropping them in the order you would like.  The source at the top of the list has the highest priority, and the source at the bottom has the lowest priority.
+
+Note that the Assign Sources grid on the Product Edit Page also has a list of sources in priority, but you cannot adjust the sources there.
+
+You can get to the Assign Sources grid on the New Stock page by tapping Stores on the Admin menu, then choosing Manage Stock, then New Stock, and scrolling down the page.
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
 :--:
 *Changing Source Selection Algorithm Priority on the New Stock Page*
