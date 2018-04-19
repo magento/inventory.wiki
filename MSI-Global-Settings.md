@@ -9,7 +9,7 @@ It is also possible to have alternative algorithms to prioritize sources, if you
 
 ## How the Source Selection Algorithm Works
 
-The Source Selection Algorithm (SSA) receives the total number of requested stock-keeping units (SKUs) and their quantities, as well as the shipping address and priorities you provide (highest priority first or minimal delivery cost, and so on). The algorithm then provides a list of source items with quantities to deduct per each source item.
+The Source Selection Algorithm (SSA) receives the total number of requested stock-keeping units (SKUs) and their quantities, as well as the shipping addresses and priorities you provide (highest priority first or minimal delivery cost, and so on). The algorithm then provides a list of source items with quantities to deduct per each source item.
 
 Based on results provided by the SSA, the Magento application makes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen. That is why the system does not save the results of the SSA; the results are usable only for a given period of time, and can become invalid if stock data changes.
 
