@@ -25,13 +25,15 @@ You can get to the Assign Sources grid on the New Stock page by tapping Stores o
 :--:
 *Changing Source Selection Algorithm Priority on the New Stock Page*
 
-The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, you need to create stock in advance and assign a couple of sources to it.
+The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, you need to:
+
+Create stock in advance and assign a couple of sources to it.
  
-Then You must create an order, which you fulfill with non-default stock.
+Create an order, which you fulfill with non-default stock.
 
 After that create a product and assign it to these sources.
 
-Then place an order for this product, and after that the page will open.
+Then place an order for this product, and after that the page opens.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
 :--:
