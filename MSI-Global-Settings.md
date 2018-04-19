@@ -1,7 +1,7 @@
 A variety of settings are necessary to implement MSI in Magento.  These include settings for the Source Selection Algorithm (SSA) and the settings in the Inventory Options List.
 
 # Source Selection Algorithm
-When configuring your sources, you can specify which sources supply stock to a specific web site. For example, as an administrator for a site targeting Algerian customers making purchases through an Algerian site, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to that site and prioritize the sources. 
+When configuring sources, you can specify which sources supply stock to specific web sites. For example, as an administrator for a site targeting Algerian customers making purchases through Algerian web sites, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to those sites, and prioritize the sources. 
 
 The delivery algorithm in MSI will consider the priority you set on each source when shipments are created. For example, if you have a site targeted to English customers, you can configure the sources to first use an English source by default, but if that source runs out of stock, the algorithm then goes to an Irish or French source.
 
@@ -9,9 +9,17 @@ It is also possible to have alternative algorithms to prioritize sources, if you
 
 ## How the Source Selection Algorithm Works
 
-The Source Selection Algorithm (SSA) receives the total number of requested stock-keeping units (SKUs) and their quantities, as well as the shipping address and priorities you provide (highest priority first or minimal delivery cost, and so on). The algorithm then provides a list of source items with quantities to deduct per each source item.
+The Source Selection Algorithm (SSA) receives the total number of requested stock-keeping units (SKUs) and their quantities, as well as the shipping addresses and priorities you provide (highest priority first or minimal delivery cost, and so on). The algorithm then provides a list of source items with quantities to deduct per each source item.
 
 Based on results provided by the SSA, the Magento application makes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen. That is why the system does not save the results of the SSA; the results are usable only for a given period of time, and can become invalid if stock data changes.
+
+## Setting Priority of the Source Selection Algorithm
+
+The Sources area of the New Stock page has a list of sources in the Assign Sources grid.  You can change the priority of the sources by dragging and dropping them in the order you would like.  The source at the top of the list has the highest priority, and the source at the bottom has the lowest priority.
+
+Note that the Assign Sources grid on the Product Edit Page also has a similar list of sources in priority, but you cannot adjust those sources.
+
+You can get to the Assign Sources grid on the New Stock page by tapping Stores on the Admin menu, then choosing Manage Stock, then New Stock, and scrolling down the page.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
 :--:
