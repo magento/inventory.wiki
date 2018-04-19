@@ -27,13 +27,10 @@ You can get to the Assign Sources grid on the New Stock page by tapping Stores o
 
 The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
-Create stock in advance and assign a couple of sources to it.
- 
-Create an order, which you fulfill with non-default stock.
-
-After that create a product and assign it to these sources.
-
-Then place an order for this product, and after that the page opens.
+1. Create stock in advance and assign a couple of sources to it.
+1. Create an order, which you fulfill with non-default stock.
+1. Create a product and assign it to these sources.
+1. Place an order for this product, and after that the page opens.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
 :--:
