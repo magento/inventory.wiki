@@ -25,7 +25,7 @@ You can get to the Assign Sources grid on the New Stock page by tapping Stores o
 :--:
 *Changing Source Selection Algorithm Priority on the New Stock Page*
 
-The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, you need to:
+The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
 Create stock in advance and assign a couple of sources to it.
  
