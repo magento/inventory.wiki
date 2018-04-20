@@ -32,7 +32,7 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
 1. Create stock and assign at least a couple of sources to it.
 1. Create an order, and fulfill it with non-default stock.
 1. Create a product and assign it to these sources.
-1. Place an order for this product, and after that the page opens.
+1. Place an order for this product, and after that the page opens.  To place the order:
     1. Tap Sales in the Admin menu.
     1. Choose Orders.
     1. Click Create new Order button.
