@@ -33,15 +33,15 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
 1. Create an order, and fulfill it with non-default stock.
 1. Create a product and assign it to these sources.
 1. Place an order for this product, and after that the page opens.
-1. 1. Tap Sales in the Admin menu.
-1. 1. Choose Orders.
-1. 1. Click Create new Order button.
-1. 1. Choose existing customer of create a new one.
-1. 1. Click Add Product button
-1. 1. Choose product from list.
-1. 1. Click Submit Order button
-1. 1. Fill in required fields
-1. 1. Click Ship on upper menu bar.
+  1. Tap Sales in the Admin menu.
+  1. Choose Orders.
+  1. Click Create new Order button.
+  1. Choose existing customer of create a new one.
+  1. Click Add Product button
+  1. Choose product from list.
+  1. Click Submit Order button
+  1. Fill in required fields
+  1. Click Ship on upper menu bar.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
 :--:
