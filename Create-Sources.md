@@ -77,6 +77,6 @@ No: Uses the shipping method you choose from the list. To choose several, hold d
 
 7. To save your work, do one of the following:
     *  To save your work and continue editing, tap Save & Continue.
-    *  To save your work and return to the Manage Sources page, click the down arrow ( ) choose choose Save & Close.
+    *  To save your work and return to the Manage Sources page, click the down arrow ( ) and choose Save & Close.
     *  To save your work on the current source record and enter a new source, choose Save & New.
 
