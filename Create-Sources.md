@@ -43,7 +43,7 @@ source.
 
     c. In the Phone field, enter the area code and phone number of the primary contact.
 
-d. In the Fax field, enter the area code and phone number of the fax, if available.
+    d. In the Fax field, enter the area code and phone number of the fax, if available.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-contactinfo.png)
 :--:
