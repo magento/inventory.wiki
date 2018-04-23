@@ -36,7 +36,7 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
     1. Choose Orders.
     1. Click Create new Order button.
     1. Choose existing customer of create a new one.
-    1. Click Add Product button
+    1. Click Add Products button
     1. Choose product from list.
     1. Click Submit Order button
     1. Fill in required fields
