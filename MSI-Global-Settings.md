@@ -19,7 +19,7 @@ The Sources area of the New Stock page has a list of sources in the Assign Sourc
 
 Note that the Assign Sources grid on the Product Edit Page also has a similar list of sources in priority, but you cannot adjust those sources.
 
-You can get to the Assign Sources grid on the New Stock page by tapping Stores on the Admin menu, then choosing Manage Stock, then New Stock, and scrolling down the page.
+You can get to the Assign Sources grid on the New Stock page by tapping Stores on the Admin menu, then choosing Manage Stocks, then Add New Stock, and scrolling down the page.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
 :--:
