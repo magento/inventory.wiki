@@ -8,7 +8,9 @@ To open the New Stock page, tap Stores on the Admin menu, choose Manage Stocks u
 
 # Creating New Stock
 
-Assign a unique name to this stock. 
+You create new stock on the Edit Stock page.
+
+1.  First, assign a unique name to this stock. 
 
 ## Assign Stock to Sites
 
