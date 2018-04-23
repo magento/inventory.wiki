@@ -26,7 +26,7 @@ You create sources on the New Sources page.  After you create your sources, you 
 
     d. Enter a brief description of this inventory source for reference by Admin users.
 
-e. In the Latitude and Longitude fields, enter the Global Positioning System (GPS) coordinates of the facility location.
+    e. In the Latitude and Longitude fields, enter the Global Positioning System (GPS) coordinates of the facility location.
 
 To find the GPS coordinates with Google Maps, enter the address in the Search box. Then, right-click the marker on the map, and choose What’s here? The GPS coordinates appear in the details box below the street address.
 
