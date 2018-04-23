@@ -10,9 +10,9 @@ You create new stock on the Edit Stock page.
 :--:
 *New Stock Page*
 
-1. First, assign a unique name to this stock. 
+2. First, assign a unique name to this stock. 
 
-1. Sales Channels
+3. Sales Channels
 
 In this area you assign stock to sales channels.  Most sales channels are web sites.
 
