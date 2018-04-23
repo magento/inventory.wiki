@@ -2,7 +2,7 @@ One of the first actions you need to take when setting up Magento Multisource In
 
 You create sources on the New Sources page.  After you create sources, you create stocks and assign your sources to the stocks.
 
-### To add a new inventory source:
+##To Add a New Inventory Source
 
 1. On the Admin sidebar, tap Stores. Then under Settings, choose Manage Sources. 
 
