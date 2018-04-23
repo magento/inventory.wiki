@@ -1,18 +1,20 @@
 After you create your sources, you need to create the stocks of products you will be offering on your website, and assign the sources to the product stock they will be supplying. 
 
-To open the New Stock page, tap Stores on the Admin menu, choose Manage Stocks under Settings, and then tap Add New Stock.
+## Creating New Stock
+
+You create new stock on the Edit Stock page.
+
+1. To open the New Stock page, tap Stores on the Admin menu, choose Manage Stocks under Settings, and then tap Add New Stock.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-stock.png) 
 :--:
 *New Stock Page*
 
-# Creating New Stock
+1. First, assign a unique name to this stock. 
 
-You create new stock on the Edit Stock page.
+1. Sales Channels
 
-1.  First, assign a unique name to this stock. 
-
-## Assign Stock to Sites
+In this area you assign stock to sales channels.  Most sales channels are web sites.
 
 By default, the system creates new stock when new sites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign stock to a sales channel, any existing stock becomes unassigned.  
 
