@@ -18,13 +18,13 @@ You create sources on the New Sources page.  After you create your sources, you 
 
 3. Under General, do the following:
 
-a. Enter a unique Name to identify the inventory source.
+a. Enter a unique name to identify the inventory source.
 
-b. Enter a unique Code in lowercase characters. If necessary, you can use a hyphen instead of a space.
+b. Enter a unique code in lowercase characters. If necessary, you can use a hyphen instead of a space.
 
 c. If this inventory source is ready to use, set Is Enabled to “Yes.”
 
-d. Enter a brief Description of this inventory source for reference by Admin users.
+d. Enter a brief description of this inventory source for reference by Admin users.
 
 e. In the Latitude and Longitude fields, enter the Global Positioning System (GPS) coordinates of the facility location.
 
