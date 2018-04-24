@@ -19,7 +19,7 @@ You can set the priority of the SSA in the Sources area of the New Stock page an
 
 ### Sources Area of the New Stock Page
 
-The Sources area of the New Stock page has a list of sources in the Assign Sources grid.  You can change the priority of the sources by dragging and dropping them in the order you would like.  The source at the top of the list has the highest priority, and the source at the bottom has the lowest priority.
+The Sources area of the New Stock page has a list of sources in the Assign Sources grid.  You can change the priority of the sources by dragging and dropping them to be in the order you would like.  The source at the top of the list has the highest priority, and the source at the bottom has the lowest priority.
 
 Note that the Assign Sources grid on the Product Edit Page also has a similar list of sources in priority, but you cannot adjust those sources.
 
