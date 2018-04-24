@@ -4,17 +4,15 @@ After you create your sources, you need to create the stocks of products you wil
 
 You create new stock on the New Stock page.
 
-1. To open the New Stock page, tap Stores on the Admin menu, choose Manage Stocks under Settings, and then tap Add New Stock.
+1. Open the New Stock page by tapping Stores on the Admin menu, choosing Manage Stocks under Settings, and then tapping Add New Stock.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-stock.png) 
 :--:
 *New Stock Page*
 
-2. First, assign a unique name to this stock in the General area. 
+2. Assign a unique name to this stock in the General area. 
 
-3. Sales Channels
-
-    In this area you assign stock to sales channels.  Currently, most sales channels are websites. Choose one of the websites in the Websites menu to carry this stock.
+3. In the Sales Channels area you assign stock to sales channels.  Currently, most sales channels are websites. Choose one of the websites in the Websites menu to host this stock.
 
     You can assign stock to any of multiple websites if you have a multisite installation; this is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
 
@@ -26,7 +24,7 @@ You create new stock on the New Stock page.
 
 4. Use the Sources area to match your sources to this stock.  To do so, click Assign Sources.
 
-    On the Assign Sources page that opens, click the check box for the sources you want to apply to the new stock. Then click Done.
+    On the Assign Sources page that opens, click the check boxes for the sources you want to apply to the new stock. Then click Done.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
 :--:
@@ -34,10 +32,9 @@ You create new stock on the New Stock page.
 
 In the Assigned Sources grid, you can use the drag and drop functionality to influence source priority, which the Source Selection by Priority Algorithm uses.
 
-So, if you have four sources Default, assigned to Stock1, then the algorithm tries to fulfill the order using Default first, then Test1, Test2, and Test3.
+The following image shows four sources assigned to Stock1. The Assign Sources Algorithm tries to fulfill the order using Default first, then Test1, Test2, and Test3.
 
-(This does not influence the Source grid on the Edit Product page.)
-
+(Note that this Assigned Sources grid does not influence the Source grid on the Edit Product page.)
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
 :--:
