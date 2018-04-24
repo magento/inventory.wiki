@@ -15,6 +15,10 @@ Based on results provided by the SSA, the Magento application makes a deduction 
 
 ## Setting Priority of the Source Selection Algorithm
 
+You can set the priority of the SSA in the Sources area of the New Stock page and on the Source Selection Algorithm page in Shipping. 
+
+### Sources Area of the New Stock Page
+
 The Sources area of the New Stock page has a list of sources in the Assign Sources grid.  You can change the priority of the sources by dragging and dropping them in the order you would like.  The source at the top of the list has the highest priority, and the source at the bottom has the lowest priority.
 
 Note that the Assign Sources grid on the Product Edit Page also has a similar list of sources in priority, but you cannot adjust those sources.
@@ -26,6 +30,8 @@ You can get to the Assign Sources grid on the New Stock page by tapping Stores o
 *Changing Source Selection Algorithm Priority on the New Stock Page*
 
 To move a source up or down, click the drag handle on the left and drag the source's rectangle.
+
+### Source Selection Algorithm page in Shipping
 
 The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
