@@ -46,3 +46,4 @@ To move a source up or down, click the drag handle on the left and drag the sour
 :--:
 *Changed Priority of Sources on New Stock Page*
 
+When you have put the sources for the stock in the order you want, tap Save & Continue to return to the Manage Stock page.
