@@ -27,11 +27,9 @@ With a multisite configuration, you can tailor the stocks based upon geography. 
 
 ## Assign Sources
 
-Use this grid to match your sources to this stock.  To do so, click Assign Sources.
+Use the Sources area to match your sources to this stock.  To do so, click Assign Sources.
 
 On the Assign Sources page that opens, click the check box for the sources you want to apply to the new stock. Then click Done.
-
-To assign a source to the product, tap the Assign Sources button, and the Assign Sources page opens.  
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
 :--:
