@@ -33,7 +33,7 @@ With a multisite configuration, you can tailor the stocks based upon geography. 
 :--:
 *Assign Sources Page* 
 
-Drag & drop (Sources) functionality on the Stock edit page influences source priority, which the Source Selection by Priority Algorithm uses.
+In the Assigned Sources grid, you can use the drag and drop functionality to influence source priority, which the Source Selection by Priority Algorithm uses.
 
 So, if you have three sources A, B, C assigned to Stock1, then the algorithm tries to fulfill the order using source A first, then B, and then C.
 
