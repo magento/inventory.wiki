@@ -25,11 +25,9 @@ You create new stock on the New Stock page.
 
 With a multisite configuration, you can tailor the stocks based upon geography.  For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse. 
 
-## Assign Sources
+4. Use the Sources area to match your sources to this stock.  To do so, click Assign Sources.
 
-Use the Sources area to match your sources to this stock.  To do so, click Assign Sources.
-
-On the Assign Sources page that opens, click the check box for the sources you want to apply to the new stock. Then click Done.
+    On the Assign Sources page that opens, click the check box for the sources you want to apply to the new stock. Then click Done.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
 :--:
