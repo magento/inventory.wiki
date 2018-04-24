@@ -2,7 +2,7 @@ After you create your sources, you need to create the stocks of products you wil
 
 ## Creating New Stock
 
-You create new stock on the Edit Stock page.
+You create new stock on the New Stock page.
 
 1. To open the New Stock page, tap Stores on the Admin menu, choose Manage Stocks under Settings, and then tap Add New Stock.
 
