@@ -5,7 +5,7 @@
 ***
 
 1. *CD* to the **acceptance** test directory:
-	* `cd [PATH_TO_MAGENTO_CORE]/dev/tests/acceptance`
+	* `cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance`
 2. Generate the Tests:
 	* `./vendor/bin/robo generate:tests`
 3. There are a few different ways you could run your Tests:
