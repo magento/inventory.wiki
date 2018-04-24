@@ -18,11 +18,11 @@ You create new stock on the New Stock page.
 
     You can assign stock to any of multiple websites if you have a multisite installation; this is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
 
+    With a multisite configuration, you can tailor the stocks based upon geography.  For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse. 
+
     Note that by default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign new stock to a sales channel, any pre-existing stock with that name in that sales channel becomes unassigned.  
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-sales-channels.png)
-
-With a multisite configuration, you can tailor the stocks based upon geography.  For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse. 
 
 4. Use the Sources area to match your sources to this stock.  To do so, click Assign Sources.
 
