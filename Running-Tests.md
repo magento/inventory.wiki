@@ -15,6 +15,6 @@
 	2. Specific Group of Tests:
 		* **Robo**: `./vendor/bin/robo group [GROUP_NAME]`
 		* **Codeception**: `./vendor/bin/codecept run functional --debug --skip-group skip --group [GROUP_NAME]`
-	3. MSI Tests: `./vendor/bin/robo group msi`
+	3. MSI Tests:
 		* **Robo**: `./vendor/bin/robo group msi`
 		* **Codeception**: `./vendor/bin/codecept run functional --debug --skip-group skip --group msi`
