@@ -32,7 +32,7 @@
 
 5. **_List Existing Files_**
 	1. _CD_ to the acceptance test directory:
-		* `cd [PATH_TO_MAGENTO_CORE]/dev/tests/acceptance`
+		* `cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance`
 	2. Locate a list of **Action Groups**, **Pages**, **Sections**, **Data** and **Meta Data** using the following Terminal commands:
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/ActionGroup`
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Data`
