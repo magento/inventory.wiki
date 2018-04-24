@@ -22,9 +22,9 @@ You create new stock on the New Stock page.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-sales-channels.png)
 
-4. Use the Sources area to match your sources to this stock.  To do so, click Assign Sources.
+4. Use the Sources area to match your sources to this stock.  
 
-    On the Assign Sources page that opens, click the check boxes for the sources you want to apply to the new stock. Then click Done.
+    Click Assign Sources.  On the Assign Sources page that opens, click the check boxes for the sources you want to apply to the new stock. Then click Done.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
 :--:
