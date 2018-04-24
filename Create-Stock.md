@@ -30,9 +30,14 @@ With a multisite configuration, you can tailor the stocks based upon geography. 
 Use this grid to match your sources to this stock.  To do so, click Assign Sources.
 
 On the Assign Sources page that opens, click the check box for the sources you want to apply to the new stock. Then click Done.
- 
-Drag & drop (Sources) functionality on the Stock edit page influences source priority
-which we use in Source Selection by Priority Algorithm (currently the only one we going to ship).
+
+To assign a source to the product, tap the Assign Sources button, and the Assign Sources page opens.  
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
+:--:
+*Assign Sources Page* 
+
+Drag & drop (Sources) functionality on the Stock edit page influences source priority, which we use in Source Selection by Priority Algorithm (currently the only one we going to ship).
 
 So, if you have three sources A, B, C assigned to Stock1, then the algorithm will try to fulfill the order using source A first, then B, and at the end C.
 
