@@ -46,3 +46,7 @@ This does not influence the Source grid on the Edit Product page.
 
 To move a source up or down, click the drag handle on the left and drag the source's rectangle.
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop2.png)
+:--:
+*Changed Priority of Sources on New Stock Page*
+
