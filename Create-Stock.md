@@ -16,7 +16,7 @@ You create new stock on the New Stock page.
 
     In this area you assign stock to sales channels.  Currently, most sales channels are websites. Choose one of the websites in the Websites menu to carry this stock.
 
-    You can assign stock to any of multiple websites if you have a multisite installation. This is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
+    You can assign stock to any of multiple websites if you have a multisite installation; this is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
 
     Note that by default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign new stock to a sales channel, any pre-existing stock with that name in that sales channel becomes unassigned.  
 
