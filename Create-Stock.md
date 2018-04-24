@@ -14,9 +14,7 @@ You create new stock on the Edit Stock page.
 
 3. Sales Channels
 
-    In the Sales Channel area, choose one of the websites in the Websites menu to carry this stock.
-
-    In this area you assign stock to sales channels.  Most sales channels are websites.
+    In this area you assign stock to sales channels.  Currently, most sales channels are websites. Choose one of the websites in the Websites menu to carry this stock.
 
     You can assign stock to any of multiple websites if you have a multisite installation. This is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
 
