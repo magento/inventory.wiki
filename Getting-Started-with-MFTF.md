@@ -1,6 +1,11 @@
+### Documentation
+1. [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html)
+
+***
+
 ### Prepare Environment
 1. Disable `Add Secret Key in URLs` option in `Stores->Configuration->Admin->Security`.
-   * [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html)
+   * [Prepare Magento Instructions](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html#prepare-magento)
 
 2. Run the Selenium Server:
    * Download the latest Selenium Server Standalone JAR.
