@@ -20,7 +20,6 @@ You create new stock on the New Stock page.
 
     Note that by default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign new stock to a sales channel, any pre-existing stock with that name in that sales channel becomes unassigned.  
 
-
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-sales-channels.png)
 
 With a multisite configuration, you can tailor the stocks based upon geography.  For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse. 
@@ -35,9 +34,9 @@ With a multisite configuration, you can tailor the stocks based upon geography. 
 
 In the Assigned Sources grid, you can use the drag and drop functionality to influence source priority, which the Source Selection by Priority Algorithm uses.
 
-So, if you have three sources A, B, C assigned to Stock1, then the algorithm tries to fulfill the order using source A first, then B, and then C.
+So, if you have four sources Default, assigned to Stock1, then the algorithm tries to fulfill the order using Default first, then Test1, Test2, and Test3.
 
-This does not influence the Source grid on the Edit Product page.
+(This does not influence the Source grid on the Edit Product page.)
 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
