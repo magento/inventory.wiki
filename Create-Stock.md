@@ -10,7 +10,7 @@ You create new stock on the New Stock page.
 :--:
 *New Stock Page*
 
-2. First, assign a unique name to this stock. 
+2. First, assign a unique name to this stock in the General area. 
 
 3. Sales Channels
 
