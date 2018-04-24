@@ -8,7 +8,7 @@
 		* `Section`
 		* `Test`
 2. You can locate Sample Template files for each of the above directories in the following directory:
-	* `[PATH_TO_MAGENTO_CORE]/dev/tests/acceptance/tests/functional/Magento/FunctionalTest/SampleTemplates`
+	* `[PATH_TO_MAGENTO_MSI]/dev/tests/acceptance/tests/functional/Magento/FunctionalTest/SampleTemplates`
 
 ***
 
