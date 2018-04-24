@@ -46,7 +46,7 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
     1. Choose product from list.
     1. Tap the Submit Order button.
     1. Fill in required fields.
-    1. Click Ship on upper menu bar.
+    1. Click Ship on the upper menu bar.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
 :--:
