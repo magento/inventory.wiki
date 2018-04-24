@@ -27,6 +27,10 @@ With a multisite configuration, you can tailor the stocks based upon geography. 
 
 ## Assign Sources
 
+Use this grid to match your sources to this stock.  To do so, click Assign Sources.
+
+On the Assign Sources page that opens, click the check box for the sources you want to apply to the new stock. Then click Done.
+ 
 Drag & drop (Sources) functionality on the Stock edit page influences source priority
 which we use in Source Selection by Priority Algorithm (currently the only one we going to ship).
 
