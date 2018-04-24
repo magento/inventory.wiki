@@ -38,4 +38,11 @@ Drag & drop (Sources) functionality on the Stock edit page influences source pri
 So, if you have three sources A, B, C assigned to Stock1, then the algorithm tries to fulfill the order using source A first, then B, and then C.
 
 This does not influence the Source grid on the Edit Product page.
- 
+
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
+:--:
+*Changing Source Selection Algorithm Priority on the New Stock Page*
+
+To move a source up or down, click the drag handle on the left and drag the source's rectangle.
+
