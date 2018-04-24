@@ -14,11 +14,14 @@ You create new stock on the Edit Stock page.
 
 3. Sales Channels
 
+    In the Sales Channel area, choose one of the websites in the Websites menu to carry this stock.
+
     In this area you assign stock to sales channels.  Most sales channels are websites.
 
-    By default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign stock to a sales channel, any existing stock becomes unassigned.  
-
     You can assign stock to any of multiple websites if you have a multisite installation. This is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
+
+    Note that by default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign new stock to a sales channel, any pre-existing stock with that name in that sales channel becomes unassigned.  
+
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-sales-channels.png)
 
