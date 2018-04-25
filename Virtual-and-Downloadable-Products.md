@@ -4,15 +4,17 @@ Virtual and downloadable products are intangible items such as memberships, serv
 
 See Catalog > Creating Products > Virtual Product in the Magento User Guide for information about standard processing of Virtual products in Magento.
 
-MSI affects the handling of Virtual and Downloadable products in that final stock deduction for multisource virtual products will happen according to the source selection algorithm when the order is invoiced.
+MSI affects the handling of virtual and downloadable products in that final stock deduction for multisource virtual products will happen according to the source selection algorithm when the order is invoiced.
  
-You will not be able to manually adjust the results of the algorithm. The stock quantity is removed as soon as a virtual or downloadable is sold (it does not wait for shipment, as with single source).
+You will not be able to manually adjust the results of the algorithm. The stock quantity is lowered as soon as a virtual or downloadable product is sold (it does not wait for shipment, as with single source).
 
 This means one of two things:
 
-1. We don’t provide an ability to assign virtual downloadable products on Sources. Virtual down loadable products are assigned to Stocks according their assignments to Websites. At the time of order placement there is only one Source allocating virtual downloadable product assigned to current Stock (in the scope of which we place order), so the application can instantly reduce the inventory.
+1. We don’t provide the ability to assign virtual downloadable products on Sources. Virtual downloadable products are assigned to stocks according to their assignments to Websites. 
 
-But recently several guys here told us, that they want the same Multi-Sourcing support for V product as we have for Simple one (when product could be assigned to different Sources).
+When an order is placed, there is only one source allocating the virtual downloadable product assigned to the current stock, so the application can instantly reduce the inventory.
+
+However, some people want the same multi-sourcing support for virtual products as there is for simple products (when product could be assigned to different Sources).
 
 2. We need to run Source Selection algorithm at a time of checkout for particular product types . That will ruin abstraction we have currently, where front-end is agnostic to Multi-Sourcing at all and works the same with Single and Multi stocks placing Reservations, and introduces inconsistencies between different product types. 
 Because we will make deduction for Virtual at once, but for Simple we will postpone decision till Shipment step of the order.
