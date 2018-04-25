@@ -1,5 +1,4 @@
-Virtual and Downloadable
-
+Virtual and Downloadable Products
 
 
 Final stock deduction for these products will happen according to the source selection algorithm when the order is invoiced
@@ -29,3 +28,5 @@ Make a compensating o
 Merchant 
 As soon as its invoice
 Ultimate stockdeduction happens at time of invoice, adn  cant be overriden, and follows default algorithm
+
+See Catalog > Creating Products > Virtual Product in the Magento User Guide for information about standard processing of Virtual products in Magento.
