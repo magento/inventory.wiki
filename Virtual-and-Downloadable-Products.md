@@ -2,7 +2,9 @@ Virtual and downloadable products are intangible items such as memberships, serv
 
 See Catalog > Creating Products > Virtual Product in the Magento User Guide for information about standard processing of Virtual products in Magento.
 
-MSI affects the handling of virtual and downloadable products when the order is invoiced. The system reduces the final stock amount according to the Source Selection Algorithm.
+You only handle multisource virtual products differently than single source when it comes to assigning sources to the product, which you do not do with single source products.
+
+MSI affects the tracking of virtual and downloadable products when the order is invoiced. The system reduces the final stock amount according to the Source Selection Algorithm.
 
 Unlike regular products, you cannot manually adjust the results of the algorithm for virtual and downloadable products. The stock quantity is lowered as soon as a virtual or downloadable product is sold (it does not wait for shipment, as with single source).
 
@@ -14,7 +16,7 @@ When an order is placed, there is only one source allocating the virtual downloa
 
 However, some people want the same multi-sourcing support for virtual products as there is for simple products (when product could be assigned to different Sources).
 
-2. We need to run Source Selection algorithm at a time of checkout for particular product types . That will ruin abstraction we have currently, where front-end is agnostic to Multi-Sourcing at all and works the same with Single and Multi stocks placing Reservations, and introduces inconsistencies between different product types. 
+2. We need to run Source Selection algorithm at a time of checkout for particular product types. That will ruin abstraction we have currently, where front-end is agnostic to Multi-Sourcing at all and works the same with Single and Multi stocks placing Reservations, and introduces inconsistencies between different product types. 
 Because we will make deduction for Virtual at once, but for Simple we will postpone decision till Shipment step of the order.
 
 > I would propose that people wouldn’t want a manual step in there to decrement stock for virtual products.
