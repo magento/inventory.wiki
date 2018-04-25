@@ -1,5 +1,3 @@
-Virtual and Downloadable Products
-
 Virtual and downloadable products are intangible items such as memberships, services, warranties, or subscriptions, and digital downloads of books, music, videos, or other products. Virtual products can be sold individually, or included as Grouped Products or Bundled Products.
 
 See Catalog > Creating Products > Virtual Product in the Magento User Guide for information about standard processing of Virtual products in Magento.
