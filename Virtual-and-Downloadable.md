@@ -1,5 +1,7 @@
 Virtual and Downloadable
 
+
+
 Final stock deduction for these products will happen according to the source selection algorithm when the order is invoiced
 
 The merchant will not be able to manually adjust the results of the algorithm
