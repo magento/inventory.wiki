@@ -10,7 +10,7 @@ Unlike regular products, you cannot manually adjust the results of the algorithm
 
 This means one of two things:
 
-1. We don’t provide the ability to assign virtual downloadable products on Sources. Virtual downloadable products are assigned to stocks according to their assignments to Websites. 
+1. We don’t provide the ability to assign virtual downloadable products on Sources. Virtual downloadable products are assigned to stocks according to their assignments to websites. 
 
 When an order is placed, there is only one source allocating the virtual downloadable product assigned to the current stock, so the application can instantly reduce the inventory.
 
