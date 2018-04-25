@@ -4,7 +4,7 @@ See Catalog > Creating Products > Virtual Product in the Magento User Guide for 
 
 MSI affects the handling of virtual and downloadable products when the order is invoiced. The system reduces the final stock amount according to the Source Selection Algorithm.
 
-Unlike regular products, you cannot manually adjust the results of the algorithm. The stock quantity is lowered as soon as a virtual or downloadable product is sold (it does not wait for shipment, as with single source).
+Unlike regular products, you cannot manually adjust the results of the algorithm for virtual and downloadable products. The stock quantity is lowered as soon as a virtual or downloadable product is sold (it does not wait for shipment, as with single source).
 
 This means one of two things:
 
