@@ -2,9 +2,9 @@ Virtual and downloadable products are intangible items such as memberships, serv
 
 See Catalog > Creating Products > Virtual Product in the Magento User Guide for information about standard processing of Virtual products in Magento.
 
-MSI affects the handling of virtual and downloadable products in that final stock deduction for multisource virtual products will happen according to the source selection algorithm when the order is invoiced.
- 
-You will not be able to manually adjust the results of the algorithm. The stock quantity is lowered as soon as a virtual or downloadable product is sold (it does not wait for shipment, as with single source).
+MSI affects the handling of virtual and downloadable products when the order is invoiced. The system reduces the final stock amount for according to the Source Selection Algorithm.
+
+Unlike regular products, you cannot manually adjust the results of the algorithm. The stock quantity is lowered as soon as a virtual or downloadable product is sold (it does not wait for shipment, as with single source).
 
 This means one of two things:
 
@@ -19,9 +19,9 @@ Because we will make deduction for Virtual at once, but for Simple we will postp
 
 > I would propose that people wouldn’t want a manual step in there to decrement stock for virtual products.
 
-the interesting thing with this is that if we have mixed order containing say, Virtual and Simple/Configurable products, We could show Source Selection for them and merchant can modify one. 
+the interesting thing with this is that if you have a mixed order containing say, Virtual and Simple/Configurable products, Source Selection could be shown, and you can modify one. 
 
-The issue mostly affect orders which consist only from V or D products. As we don’t have shipment - we lose explicit extension point at shipment time. 
+The issue mostly affects orders that consist only from V or D products. As we don’t have shipment, we lose explicit extension point at shipment time. 
 
 And we don’t persist the results of source selection, as currently we store extension attribute `SourceCode` into the ShipmentInterface, which would not be created neither for V nor for D products.
 
