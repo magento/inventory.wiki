@@ -1,6 +1,6 @@
 Virtual and downloadable products are intangible items such as memberships, services, warranties, or subscriptions, and digital downloads of books, music, videos, or other products. Virtual products can be sold individually, or included as Grouped Products or Bundled Products.
 
-See Catalog > Creating Products > Virtual Product in the Magento User Guide for information about standard processing of Virtual products in Magento.
+See Catalog > Creating Products > Virtual Product in the Magento User Guide for information about standard processing of virtual products in Magento.
 
 You only handle multisource virtual products differently than single source when it comes to assigning sources when you create the product, which you do not do with single source products.  You assign the multiple sources on the Assign Sources page, which you get to through the New Product page (Admin > Catalog > Products > Add Product > Sources > Assign Sources).
 
