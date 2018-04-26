@@ -2,6 +2,8 @@ Configurable Products work the same with MSI as they do in single source, except
 
 Using Configurable products is described in the Magento User Guide in Catalog > Creating Products > Configurable Product. 
 
+The following screen capture shows a screen capture of a configurable product.  Note the two product sources on the right.
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-configurable-qty.png)
 :--:
 *Quantities in Multiple Sources for Product*
