@@ -8,6 +8,7 @@ The following screen capture shows a configurable product in MSI.  Note the two 
 :--:
 *Quantities in Multiple Sources for Product*
 
+The child products have Assign Sources areas on their edit product pages like simple products do with MSI.
 
 Acceptance Criteria:
 
