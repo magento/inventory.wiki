@@ -15,7 +15,7 @@ Based on results provided by the SSA, the Magento application makes a deduction 
 
 ## Setting Priority of the Source Selection Algorithm
 
-You can set the priority of the SSA in the Sources area of the New Stock page and on the Source Selection Algorithm page in Shipping. 
+You can set the priority of the SSA in the Sources area of the New or Edit Stock page and on the Source Selection Algorithm page in Shipping. 
 
 ### Sources Area of the New Stock Page
 
