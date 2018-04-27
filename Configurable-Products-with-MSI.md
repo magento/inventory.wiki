@@ -8,5 +8,5 @@ The following screen capture shows a configurable product in MSI.  Note the two 
 :--:
 *Quantities in Multiple Sources for Product*
 
-The child products have the same Assign Sources areas on their edit product pages, and Source Selection pages in shipping, as simple products do with MSI.
+In MSI, the child products have the same Assign Sources areas on their Edit Product pages, and Source Selection pages in shipping, as simple products do in MSI.
 
