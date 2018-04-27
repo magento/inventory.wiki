@@ -1,6 +1,6 @@
 Configurable Products work the same with MSI as they do in single source, except you can assign specific sources to child products if you need to.
 
-Using Configurable products is described in the Magento User Guide in Catalog > Creating Products > Configurable Product. 
+Creating Configurable products is described in the Magento User Guide in Catalog > Creating Products > Configurable Product. 
 
 The following screen capture shows a configurable product in MSI.  Note the two product sources on the right of the grid.
 
