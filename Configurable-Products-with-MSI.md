@@ -1,6 +1,8 @@
 Configurable Products work the same with MSI as they do in single source, except you can assign specific sources to child products if you need to. 
 
-Multisource configurable products are different from single source only when it comes to assigning sources when you create the product. You do not assign sources with single source products. You assign the multiple sources on the Assign Sources page, which you get to through the New Product page (Admin > Catalog > Products > Add Product > Sources > Assign Sources).
+Multisource configurable products are different from single source only when it comes to assigning sources when you create the product. You do not assign sources with single source products. 
+
+You assign the multiple sources on the Assign Sources page, which you get to through the New Product page (Admin > Catalog > Products > Add Product > Sources > Assign Sources).
 
 Creating Configurable products is described in the Magento User Guide in Catalog > Creating Products > Configurable Product. 
 
