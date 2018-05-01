@@ -7,4 +7,8 @@ Multisource Grouped Products are different from single source only when it comes
 
 Grouped products are described in the Magento User Guide under Catalog > Creating Products > Grouped Products, and Bundled products are under Catalog > Creating Products > Bundle Product.
 
-## Multisource Bundled Products
+## Multisource Bundle Products
+
+You create Bundle Products by choosing Bundle Products from the Add Product menu on the Products page.
+
+Help for using the standard Bundled Products is available in the Magento User Guide at Catalog > Creating Products > Bundle Product
