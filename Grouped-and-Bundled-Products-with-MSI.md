@@ -1,5 +1,5 @@
 ## Multisource Grouped Products
-Multisource Grouped Products are different from single source only when it comes to assigning sources when you create the product. You assign the multiple sources on the Assign Sources page, which you get to through the New Product page (Admin > Catalog > Products > Add Product > Sources > Assign Sources).
+A grouped product is made up of simple standalone products that are presented as a group as a grouped product. Multisource Grouped Products are different from single source only when it comes to assigning sources when you create the individual simple products for the grouped product. You assign the multiple sources for the simple products on the Assign Sources page, which you get to through the New Product page (Admin > Catalog > Products > Add Product > Sources > Assign Sources).
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-grouped-qty-per-source.png)
 :--:
