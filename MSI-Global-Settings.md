@@ -31,7 +31,7 @@ You can get to the Assign Sources grid on the New Stock page by tapping Stores o
 
 To move a source up or down, click the drag handle on the left and drag the source's rectangle up or down.
 
-### Source Selection Algorithm page in Shipping
+### Source Selection Algorithm Page in Shipping
 
 The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
