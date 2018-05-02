@@ -21,7 +21,7 @@ You can set the priority of the sources within a stock in the Sources area of th
 
 The Sources area of the New Stock page has a list of sources in the Assign Sources grid.  You can change the priority of the sources by dragging and dropping them to be in the order you would like.  The source at the top of the list has the highest priority, and the source at the bottom has the lowest priority.
 
-Note that the Assign Sources grid on the Product Edit Page also has a similar list of sources in priority, but you cannot adjust those sources.
+Note that the Assign Sources grid on the Product Edit Page also has a similar list of sources in priority, but you cannot adjust priority from the Product Edit page.
 
 You can get to the Assign Sources grid on the New Stock page by tapping Stores on the Admin menu, then choosing Manage Stocks, then Add New Stock, and scrolling down the page.
 
