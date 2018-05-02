@@ -76,7 +76,7 @@ Following are the inventory options and their descriptions.
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock   | Y               | Y               | Global          | Stock    | Displays more options if set to Yes.
-| Quantity (Assigned Sources grid) | Y               | N               | Global   | Stock | Number of stock.  |
+| Quantity (Assign Sources grid) | Y               | N               | Global   | Stock | Quantity of the item.  |
 | Out-of-Stock Threshold | Y       | Y               | Global          | Stock    | Quantity to trigger notification.
 | Minimum Qty Allowed in Shopping Cart | Y       | Y | Global          | Stock    | Determines the minimum number of the product that can be purchased in a single order.
 | Maximum Qty Allowed in Shopping Cart | Y | Y       | Global          | Stock    | Determines the maximum number of the product that can be purchased in a single order.
