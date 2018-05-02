@@ -50,11 +50,19 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
 :--:
-*Getting to the Source Selection Algorithm Page*
+*Getting to the Source Selection Shipment Page*
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-ssa-ship.png)
 :--:
-*Source Selection Algorithm Page*
+*Source Selection Shipment Page*
+
+The Source Selection Shipment page enables you to choose a specific source for a product shipment.  You make the choice in the Select Source menu. 
+
+You can also choose the quantity of stock to deduct from the source you choose in the Qty To Deduct column.  
+
+After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm to have the algorithm deduct the product from the stock.  
+
+Tap Create Shipment to initiate the shipping process.
 
 # Inventory Options List
 This shows the inventory options that can be set, and at what level (global vs. product).  Most of these are on the Advanced Inventory page, but some are on the Assigned Sources grid.
