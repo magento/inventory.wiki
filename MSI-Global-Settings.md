@@ -3,7 +3,7 @@ A variety of settings are helpful in implementing MSI in Magento.  These include
 # Source Selection Algorithm
 When configuring stock, you can specify which sources supply stock to specific web sites. For example, as an administrator for a site targeting Algerian customers making purchases through Algerian web sites, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to those sites, and prioritize the sources. 
 
-The source selection algorithm in MSI considers the priority you set on each source when shipments are created. For example, if you have a site targeted to Belgian customers, you can configure the sources to first use a Belgian source by default, but if that source runs out of stock, the algorithm could then use a Dutch or French source.
+The source selection algorithm in MSI considers the priority you set on each source when shipments are created. For example, if you have a site targeted to Belgian customers, you could configure the sources to first use a Belgian source by default, but if that source runs out of stock, the algorithm could then use a Dutch or French source.
 
 It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or a customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost.
 
