@@ -65,7 +65,7 @@ After choosing the source and assigning a quantity of stock, you can tap the Sou
 Tap Create Shipment to initiate the shipping process.
 
 # Inventory Options List
-This shows the inventory options that can be set, and at what level (global vs. product).  Most of these are on the Advanced Inventory page, but some are on the Assigned Sources grid.
+This shows the inventory options that can be set, and at what level (global vs. product).  Most of these are on the Advanced Inventory page, but some are on the Assign Sources grid.
 
 To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose Products.  On the Products page, click Edit on the Action column for the product you are interested in, and scroll the Edit Products page down to the Sources area.  There tap the Advanced Inventory button, and the Advanced Inventory page opens.
 
