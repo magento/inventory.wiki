@@ -7,7 +7,7 @@ If you do not create stock in your website, you will not be able to connect your
 
 As described in the Assign Stock to Sites part of this chapter, new stock is created by default when you create a new website, and you can then assign that stock (or any other stock) to any of multiple websites if you have a multisite installation. 
 
-The remainder of this section describes how you can update the default Source for products from the product edit page, and update the quantity on the same Sources grid on that page. You can see the new source and quantity under Default Source in the Sources section of the product when you save it.
+The remainder of this section describes how you can update the default Source for products from the product edit page, and update the quantity on the same Sources grid on that page. You can see the new source and quantity in the Default Source row in the Sources section of the product when you save it.
 
 Specifically, the following subjects are described in this section:
 
