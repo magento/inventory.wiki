@@ -66,7 +66,7 @@ You can also adjust other settings in the Assign Sources grid. These include the
 
 Source Item Status: This is either In Stock or Out of Stock.
 
-Notify Quantity: The number of items left in stock before notifications are sent warning of low remainder. 
+Notify Quantity: The number of items left in stock before notifications are sent warning of low quantity. 
 
 Notify Quantity Use Default: If the checkbox is checked, then the system uses the default, which is set in the Advanced Inventory page. 
 
