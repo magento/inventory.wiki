@@ -11,6 +11,8 @@ Grouped products are described in the Magento User Guide under Catalog > Creatin
 
 ## Multisource Bundle Products
 
+A bundle is a “build your own,” customizable product. Items in a bundle can be based on Simple Products or Virtual Products.
+
 You create Bundle Products by choosing Bundle Products from the Add Product menu on the Products page.
 
 Help for using the standard Bundled Products is available in the Magento User Guide at Catalog > Creating Products > Bundle Product
