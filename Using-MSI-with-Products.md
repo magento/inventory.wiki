@@ -129,7 +129,7 @@ Whether the system runs in single source or multisource mode depends on how many
 
 Here are the only sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources-disabled2.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources-enabled2.png)
 :--:
 *Only One Enabled Source*
 
