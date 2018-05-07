@@ -127,7 +127,7 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 
 Whether the system runs in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode. 
 
-Here are the only sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode:
+Here are the sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources-enabled2.png)
 :--:
@@ -147,5 +147,9 @@ You set a source as active or inactive by tapping its Enable button to Yes or No
 :--:
 *Enable Source Button*
 
-Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.
+Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.  Here is the Assign Sources section of the Edit Product page, which is only present when the system is in multisource mode (there is more than one source enabled:
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-multisource-setting.png)
+:--:
+*Assign Sources Grid Present on Edit Product Page when System Is in Multisource Mode* 
 
