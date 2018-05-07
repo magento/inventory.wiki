@@ -10,7 +10,7 @@
    * [Using MSI with Products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products)
    * [Virtual and Downloadable Products](https://github.com/magento-engcom/msi/wiki/Virtual-and-Downloadable-Products)
    * [Configurable Products with MSI](https://github.com/magento-engcom/msi/wiki/Configurable-Products-with-MSI)
-   * [Grouped and Bundle Products with MSI](https://github.com/magento-engcom/msi/wiki/Grouped-and-Bundled-Products-with-MSI)
+   * [Grouped and Bundle Products with MSI](https://github.com/magento-engcom/msi/wiki/Grouped-and-Bundle-Products-with-MSI)
    * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
    * [MSI with Import and Export Tools](https://github.com/magento-engcom/msi/wiki/MSI-with-Import-and-Export-Tools)
    * [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)
