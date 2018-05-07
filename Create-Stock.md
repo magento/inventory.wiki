@@ -12,7 +12,7 @@ You create new stock on the New Stock page.
 
 2. Assign a unique name to this stock in the General area. 
 
-3. In the Sales Channels area you assign stock to sales channels.  Currently, most sales channels are websites. Choose one of the websites in the Websites menu to host this stock.
+3. In the Sales Channels area you assign stock to sales channels.  Currently, sales channels are websites. Choose one of the websites in the Websites menu to host this stock.
 
     You can assign stock to any of multiple websites if you have a multisite installation; this is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
 
