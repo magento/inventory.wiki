@@ -34,7 +34,7 @@ In the Assigned Sources grid, you can use the drag and drop functionality to inf
 
 The following image shows four sources assigned to Stock1. The Assign Sources Algorithm tries to fulfill the order using Default first, then Test1, Test2, and Test3.
 
-(Note that this Assigned Sources grid does not influence the Source grid on the Edit Product page.)
+(Note that this Assigned Sources grid does not influence the Source grid on the Edit Product page. The Sources on that grid are ordered by when they are added.  The first one added is on the top of the list, the next one added is second, and so on.  They can be removed by tapping the unassign icon.)
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
 :--:
