@@ -22,7 +22,7 @@ You create sources on the New Sources page.  After you create sources, you creat
 
     b. Enter a unique code in lowercase characters. If necessary, you can use a hyphen instead of a space.
 
-    c. If this inventory source is ready to use, set Is Enabled to “Yes.”
+    c. If you would like this source to be able to fulfill orders as soon as products are assigned, and it has been assigned to a stock for one or more websites, select Enable.
 
     d. Enter a brief description of this inventory source for reference by Admin users.
 
