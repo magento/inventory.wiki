@@ -125,7 +125,7 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 
 ###  Single Source and Multisource Modes
 
-Whether the system works in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode. 
+Whether the system runs in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode. 
 
 Here are three sources set to disabled.  This would set the system to single source mode.
 
