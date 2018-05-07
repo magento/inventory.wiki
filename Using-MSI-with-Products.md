@@ -127,9 +127,9 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 
 Whether the system runs in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode. 
 
-Here are the only three sources in a Magento instance, and only one is set to enabled.  This would set the system to single source mode.
+Here are the only sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode:
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources-disabled.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources-enabled2.png)
 :--:
 *Only One Enabled Source*
 
