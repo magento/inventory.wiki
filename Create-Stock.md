@@ -14,7 +14,7 @@ You create new stock on the New Stock page.
 
 3. In the Sales Channels area you assign stock to sales channels.  Currently, sales channels are websites. Choose one of the websites in the Websites menu to host this stock.
 
-    You can assign stock to any of multiple websites if you have a multisite installation; this is part of the built-in Sales Channels functionality. Sales channels can be your websites or the sites of other retailers or social sites.
+    You can assign stock to any of multiple websites if you have a multisite installation; this is part of the built-in Sales Channels functionality. 
 
     With a multisite configuration, you can tailor the stocks based upon geography.  For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse. 
 
