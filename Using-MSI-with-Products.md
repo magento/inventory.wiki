@@ -124,11 +124,13 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 
 ###  Single Source and Multisource Modes
 
-Whether the system works in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode. You set a source as active by tapping its Enable button to Yes or No in its edit page.
+Whether the system works in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode. 
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action1.png)
+You set a source as active or inactive by tapping its Enable button to Yes or No in its edit page.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-source-enable.png)
 :--:
-*Mass Action Transfer*
+*Enable Source Button*
 
 Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.
 
