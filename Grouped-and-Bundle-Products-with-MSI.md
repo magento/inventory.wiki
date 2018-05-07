@@ -1,5 +1,5 @@
 ## Multisource Grouped Products
-A grouped product is made up of simple standalone products that are presented as a grouped product. Multisource Grouped Products are different from single source only when it comes to assigning sources when you create the individual simple products for the grouped product. 
+A Grouped Product is made up of simple standalone products that are presented as a Grouped Product. Multisource Grouped Products are different from single source only when it comes to assigning sources when you create the individual simple products for the grouped product. 
 
 You assign the multiple sources for the simple products on the Assign Sources page, which you get to through the New Product page (Admin > Catalog > Products > Add Product > Sources > Assign Sources).
 
