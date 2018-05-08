@@ -30,6 +30,14 @@ End users do not see anything related to MSI. It only affects orders created fro
 
 To manually checkout an order from the Admin panel, tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
 
+Then choose an existing order if there is one, or tap Create New Order to open the Create New Order page.
+
+Choose the customer whose order you need to place if the customer is there, or tap Create New Customer if not.
+
+On the Create New Order page, tap Add Products, and the products grid opens. 
+
+Choose one of the products by clicking its checkbox, and then tap Add Selected Product(s) to Order.
+
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
 
