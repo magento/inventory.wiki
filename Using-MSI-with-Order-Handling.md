@@ -8,11 +8,10 @@ When implementing MSI with order handling, though, there are special configurati
 * How you can refund orders (via a credit memo), either in full or in part. The system can return a product to stock when that is selected on the credit memo.
 * How to handle stock operations for orders that are cancelled before they are fulfilled
 
-# How the Source Selection Algorithm Is Applied at Checkout
-As described in the Global Settings section of this chapter, the Source Selection Algorithm
-enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
+# How the SSA Is Applied at Checkout
+As described in the Global Settings section of this chapter, the SSA enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
 
-You set the priority of the sources (the Source Selection Algorithm) in the Assign Sources page, which you can get to from the Product Edit and New Stock pages.  
+You set the priority of the sources in the Assign Sources grid, which you can get to from the Product Edit and New Stock pages.  
 
 Here is the Assign Sources grid with only the default source:
 
