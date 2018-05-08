@@ -1,4 +1,4 @@
-After you create your sources, you need to create the stocks of products you will be offering on your website or sites, and assign the sources to the product stock they will be supplying. Each website can only have a single stock assigned to it, and a single stock can be assigned to multiple websites.
+After you create your sources, you need to create the stock of products you will be offering on your website or sites, and assign the sources to the product stock they will be supplying. Each website can only have a single stock assigned to it, and a single stock can be assigned to multiple websites.
 
 ## Creating New Stock
 
