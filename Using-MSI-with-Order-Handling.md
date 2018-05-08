@@ -28,6 +28,8 @@ End users do not see anything related to MSI. It only affects orders created fro
 
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
+To manually checkout an order from the Admin panel, tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
+
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
 
