@@ -5,7 +5,7 @@ When implementing MSI with order handling, though, there are special configurati
 * How the source selection algorithm is applied at checkout
 * How you can re-run the source selection algorithm as needed for orders that have not been shipped or have been partially shipped
 * How you can override choices of algorithm when creating shipments, but not affect the amount charged to the customer
-* How you can refund orders (via a credit memo), either in full or in part. Show what happens when return to stock is selected on credit memo
+* How you can refund orders (via a credit memo), either in full or in part. The system can return a product to stock when that is selected on the credit memo.
 * How to handle stock operations for orders that are cancelled before they are fulfilled
 
 # How the Source Selection Algorithm Is Applied at Checkout
