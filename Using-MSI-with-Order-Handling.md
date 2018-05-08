@@ -11,7 +11,7 @@ When implementing MSI with order handling, though, there are special configurati
 # How the SSA Is Applied at Checkout
 As described in the Global Settings section of this chapter, the SSA enables you to specify which sources supply stock to a specific web site. It is applied both during regular checkout of customers' products and also during unusual checkouts of products.
 
-You set the priority of the sources in the Assign Sources grid, which you can get to from the Product Edit and New Stock pages.  
+In either case, you set the priority of the sources in the Assign Sources grid, which you can get to from the Product Edit and New Stock pages.  
 
 Here is the Assign Sources grid with only the default source:
 
