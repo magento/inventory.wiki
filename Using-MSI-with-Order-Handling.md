@@ -38,6 +38,8 @@ On the Create New Order page, tap Add Products, and the products grid opens.
 
 Choose one of the products by clicking its checkbox, and then tap Add Selected Product(s) to Order.
 
+Note that you must have a stock assigned to a source, which is 
+
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
 
