@@ -57,7 +57,7 @@ You can also choose the quantity of stock to deduct from the source you choose i
 
 After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm to have the algorithm deduct the product from the stock.  
 
-Tap Create Shipment to initiate the shipping process.
+Tap Proceed to Shipment to initiate the shipping process.
 
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
