@@ -60,7 +60,7 @@ After choosing the source and assigning a quantity of stock, you can tap the Sou
 Tap Proceed to Shipment to initiate the shipping process.
 
 # Re-run Source Selection Algorithm
-If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
+If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped. To do so, make any changes you would like to make from the Source menu in the Select a Source to Ship from area.
 
 # Override Choices of Algorithm 
 When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.
