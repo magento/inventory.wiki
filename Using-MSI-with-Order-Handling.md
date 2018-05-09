@@ -28,7 +28,9 @@ End users do not see anything related to MSI. It only affects orders created fro
 
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
-1. To manually checkout an order from the Admin panel, tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
+This enables you to manipulate an order's sources through the Source Selection tool.  It only works with a product in a new order.  If you have already created an order, you need to redo it.
+
+1. Tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
 
 1. Choose an existing order if there is one, or tap Create New Order to open the Create New Order page.
 
