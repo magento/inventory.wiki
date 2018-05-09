@@ -28,21 +28,36 @@ End users do not see anything related to MSI. It only affects orders created fro
 
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
-This enables you to manipulate an order's sources through the Source Selection tool.  It only works with a product in a new order.  If you have already created an order, you need to redo it.
+The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
-1. Tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
+1. Create stock and assign at least a couple of sources to it.
+1. Create a product and assign it to the same sources.
+1. Place an order for this product, and fulfill it with non-default stock.  To place the order:
+    1. Tap Sales in the Admin menu.
+    1. Choose Orders.
+    1. Tap the Create new Order button.
+    1. Choose existing customer or create a new one.
+    1. Tap the Add Products button.
+    1. Choose the product from the list.
+    1. Tap the Submit Order button.
+    1. Fill in required fields.
+    1. Click Ship on the upper menu bar.
 
-1. Tap Create New Order to open the Create New Order page.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
+:--:
+*Getting to the Source Selection Shipment Page*
 
-    On the Create New Order page, choose the customer whose order you need to place if the customer is there, or tap Create New Customer if not. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-ssa-ship.png)
+:--:
+*Source Selection Shipment Page*
 
-    If you have to create a new customer, fill out the form and save it, and then return to the Create New Order page.
+The Source Selection Shipment page enables you to choose a specific source for a product shipment.  You make the choice in the Select Source menu. 
 
-    On the Create New Order page, tap Add Products, and the products grid opens. 
+You can also choose the quantity of stock to deduct from the source you choose in the Qty To Deduct column.  
 
-1. Choose the products you want by clicking their checkboxes, and then tap Add Selected Product(s) to Order.
+After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm to have the algorithm deduct the product from the stock.  
 
-Note that you must have a stock assigned to a source, which is 
+Tap Create Shipment to initiate the shipping process.
 
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
