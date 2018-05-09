@@ -36,7 +36,7 @@ End users do not see anything related to MSI. It only affects orders created fro
 
 1. On the Create New Order page, tap Add Products, and the products grid opens. 
 
-1. Choose one of the products by clicking its checkbox, and then tap Add Selected Product(s) to Order.
+1. Choose the products you want by clicking their checkboxes, and then tap Add Selected Product(s) to Order.
 
 Note that you must have a stock assigned to a source, which is 
 
