@@ -33,36 +33,6 @@ To move a source up or down, click the drag handle on the left and drag the sour
 
 ### Source Selection Algorithm Page in Shipping
 
-The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
-
-1. Create stock and assign at least a couple of sources to it.
-1. Create a product and assign it to the same sources.
-1. Place an order for this product, and fulfill it with non-default stock.  To place the order:
-    1. Tap Sales in the Admin menu.
-    1. Choose Orders.
-    1. Tap the Create new Order button.
-    1. Choose existing customer or create a new one.
-    1. Tap the Add Products button.
-    1. Choose the product from the list.
-    1. Tap the Submit Order button.
-    1. Fill in required fields.
-    1. Click Ship on the upper menu bar.
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
-:--:
-*Getting to the Source Selection Shipment Page*
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-ssa-ship.png)
-:--:
-*Source Selection Shipment Page*
-
-The Source Selection Shipment page enables you to choose a specific source for a product shipment.  You make the choice in the Select Source menu. 
-
-You can also choose the quantity of stock to deduct from the source you choose in the Qty To Deduct column.  
-
-After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm to have the algorithm deduct the product from the stock.  
-
-Tap Create Shipment to initiate the shipping process.
 
 # Inventory Options List
 This shows the inventory options that can be set, and at what level (global vs. product).  Most of these are on the Advanced Inventory page, but some are on the Assign Sources grid.
