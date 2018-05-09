@@ -33,6 +33,8 @@ To move a source up or down, click the drag handle on the left and drag the sour
 
 ### Source Selection Algorithm Page in Shipping
 
+Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
+The Source Selection Algorithm page in the Shipping path has more configurability. It is described in the Using MSI with Order Handling section under Apply the Source Selection Algorithm During Checkout for Admin Panel Orders.
 
 # Inventory Options List
 This shows the inventory options that can be set, and at what level (global vs. product).  Most of these are on the Advanced Inventory page, but some are on the Assign Sources grid.
