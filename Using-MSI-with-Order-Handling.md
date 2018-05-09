@@ -36,7 +36,7 @@ End users do not see anything related to MSI. It only affects orders created fro
 
     If you have to create a new customer, fill out the form and save it, and then return to the Create New Order page.
 
-1. On the Create New Order page, tap Add Products, and the products grid opens. 
+    On the Create New Order page, tap Add Products, and the products grid opens. 
 
 1. Choose the products you want by clicking their checkboxes, and then tap Add Selected Product(s) to Order.
 
