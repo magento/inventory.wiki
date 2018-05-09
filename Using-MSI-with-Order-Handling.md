@@ -31,7 +31,10 @@ End users do not see anything related to MSI. It only affects orders created fro
 1. To manually checkout an order from the Admin panel, tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
 
 1. Choose an existing order if there is one, or tap Create New Order to open the Create New Order page.
-If you need to create a new order, on the Create New Order page, choose the customer whose order you need to place if the customer is there, or tap Create New Customer if not. If you have to create a new customer, fill out the form and save it, and then return to the Create New Order page.
+
+If you need to create a new order, on the Create New Order page, choose the customer whose order you need to place if the customer is there, or tap Create New Customer if not. 
+
+If you have to create a new customer, fill out the form and save it, and then return to the Create New Order page.
 
 1. On the Create New Order page, tap Add Products, and the products grid opens. 
 
