@@ -13,6 +13,6 @@ Grouped products are described in the Magento User Guide under Catalog > Creatin
 
 A bundle is a build-your-own, customizable product. Items in a bundle can be based on Simple Products or Virtual Products, both of which can have multiple sources. 
 
-You create Bundle Products by choosing Bundle Products from the Add Product menu on the Products page, and then adding products to the bundle.
+You create Bundle Products by choosing Bundle Products from the Add Product menu on the Products page, and then adding products to the bundle. As with Grouped products, MSI only affects the ability to use multiple sources for the products that form the Bundle and not the Bundle product itself. 
 
 Help for creating Bundle Products is available in the Magento User Guide under Catalog > Creating Products > [Bundle Product](http://docs.magento.com/m2/ce/user_guide/catalog/product-create-bundle.html).
