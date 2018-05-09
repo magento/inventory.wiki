@@ -60,13 +60,14 @@ After choosing the source and assigning a quantity of stock, you can tap the Sou
 Tap Proceed to Shipment to initiate the shipping process.
 
 # Re-run Source Selection Algorithm
-If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped. To do so, make any changes you would like to make from the Source menu in the Select a Source to Ship from area.
+If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped. If any changes have been made to the quantities or priorities of the sources, you can tap the Source Selection Algorithm button, and it will reprioritize the sources according to its algorithm.
 
 # Override Choices of Algorithm 
-When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.
+When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.  To do so, change the priority of the sources.
 
 # Refund Orders 
-You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo) 
+You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo).
+ 
 The MSI functionality enables you to return a product to the correct stock by using a credit memo. Click the Return to Stock checkbox to do so.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-refund-stock.png)
