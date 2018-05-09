@@ -28,15 +28,15 @@ End users do not see anything related to MSI. It only affects orders created fro
 
 ## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
 
-To manually checkout an order from the Admin panel, tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
+1. To manually checkout an order from the Admin panel, tap Sales on the Admin menu.  Then choose Orders, and the Orders page opens.
 
-Then choose an existing order if there is one, or tap Create New Order to open the Create New Order page.
+1. Then choose an existing order if there is one, or tap Create New Order to open the Create New Order page.
 
-Choose the customer whose order you need to place if the customer is there, or tap Create New Customer if not.
+1. Choose the customer whose order you need to place if the customer is there, or tap Create New Customer if not.
 
-On the Create New Order page, tap Add Products, and the products grid opens. 
+1. On the Create New Order page, tap Add Products, and the products grid opens. 
 
-Choose one of the products by clicking its checkbox, and then tap Add Selected Product(s) to Order.
+1. Choose one of the products by clicking its checkbox, and then tap Add Selected Product(s) to Order.
 
 Note that you must have a stock assigned to a source, which is 
 
