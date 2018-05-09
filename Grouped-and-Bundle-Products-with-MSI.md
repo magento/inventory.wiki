@@ -7,7 +7,7 @@ You assign the multiple sources for the simple products on the Assign Sources pa
 :--:
 *Quantity Per Source for Grouped Product*
 
-Grouped products are described in the Magento User Guide under Catalog > Creating Products > [Grouped Products](http://docs.magento.com/m2/ce/user_guide/catalog/product-create-grouped.html), and Bundle products are under Catalog > Creating Products > [Bundle Product](http://docs.magento.com/m2/ce/user_guide/catalog/product-create-bundle.html).
+Grouped products are described in the Magento User Guide under Catalog > Creating Products > [Grouped Products](http://docs.magento.com/m2/ce/user_guide/catalog/product-create-grouped.html).
 
 ## Multisource Bundle Products
 
@@ -15,4 +15,4 @@ A bundle is a build-your-own, customizable product. Items in a bundle can be bas
 
 You create Bundle Products by choosing Bundle Products from the Add Product menu on the Products page, and then adding products to the bundle.
 
-Help for creating Bundle Products is available in the Magento User Guide at Catalog > Creating Products > Bundle Product.
+Help for creating Bundle Products is available in the Magento User Guide at Catalog > Creating Products > , and Bundle products are under Catalog > Creating Products > [Bundle Product](http://docs.magento.com/m2/ce/user_guide/catalog/product-create-bundle.html).
