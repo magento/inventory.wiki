@@ -69,31 +69,57 @@ if (false === $indexer->isScheduled()) {
 2. Synchronization from LegacyCatalogInventory to MSI
 \Magento\InventoryCatalog\Plugin\CatalogInventory\UpdateSourceItemAtLegacyStockItemSavePlugin::aroundSave
 
+# Synchronization from LegacyCatalogInventory to MSI
+Plugin on `Magento\CatalogInventory\Model\ResourceModel\Stock\Item`
+
+```
+\Magento\InventoryCatalog\Plugin\CatalogInventory\UpdateSourceItemAtLegacyStockItemSavePlugin::aroundSave
+...
+// need to save configuration
+$proceed($legacyStockItem);
+
+$typeId = $this->getTypeId($legacyStockItem);
+if ($this->isSourceItemsAllowedForProductType->execute($typeId)) {
+    $this->updateSourceItemBasedOnLegacyStockItem->execute($legacyStockItem);
+}
+```
+
+```
+\Magento\InventoryCatalog\Model\UpdateSourceItemBasedOnLegacyStockItem::execute
+...
+$sourceItem->setQuantity((float)$legacyStockItem->getQty());
+$sourceItem->setStatus((int)$legacyStockItem->getIsInStock());
+$this->sourceItemsSave->execute([$sourceItem]);
+```
 
 ## Testcases
-- Update via new Inventory interfaces
+
+### Work with new Inventory interfaces
+
 Data:
-qty=0, stock_status=1
+`qty=0, stock_status=1`
+
 Steps:
-1.1. $sourceItemsSave->execute($sourceItems);
-1.2. \Magento\InventoryCatalog\Plugin\InventoryApi\SetDataToLegacyCatalogInventoryAtSourceItemsSavePlugin::afterExecute
-Results:
+1. `$sourceItemsSave->execute($sourceItems);`
+2. `\Magento\InventoryCatalog\Plugin\InventoryApi\SetDataToLegacyCatalogInventoryAtSourceItemsSavePlugin::afterExecute`
+
+Result:
 SourceItems has qty=0, stock_status=1
 LegacyStockItem has qty=0, stock_status=0
+
 The same after full reindexation
 
-1. 2. Update via legacy Inventory interfaces
+### Work with legacy Inventory interfaces
 
 Data:
-qty=0, stock_status=1
+`qty=0, stock_status=1`
 
 Steps:
-1.1. $sourceItemsSave->execute($sourceItems);
-1.2. \Magento\InventoryCatalog\Plugin\InventoryApi\SetDataToLegacyCatalogInventoryAtSourceItemsSavePlugin::afterExecute
-
-\Magento\InventoryCatalog\Model\ResourceModel\SetDataToLegacyStockStatus::execute
+1. $stockItemsRepository->save($legacyStockItem);
+2. `\Magento\InventoryCatalog\Plugin\CatalogInventory\UpdateSourceItemAtLegacyStockItemSavePlugin::aroundSave`
+3. `\Magento\InventoryCatalog\Plugin\InventoryApi\SetDataToLegacyCatalogInventoryAtSourceItemsSavePlugin::afterExecute`
 
 Results:
-SourceItems has qty=0, stock_status=1
+SourceItems has qty=0, stock_status=0
 LegacyStockItem has qty=0, stock_status=0
 The same after full reindexation
