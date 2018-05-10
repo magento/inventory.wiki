@@ -92,6 +92,11 @@ $sourceItem->setStatus((int)$legacyStockItem->getIsInStock());
 $this->sourceItemsSave->execute([$sourceItem]);
 ```
 
+## Synchronization at Import
+Synchronization should not execute at Import process
+
+Plugins on implementation???
+
 ## Testcases
 
 ### Work with new Inventory interfaces
@@ -104,8 +109,8 @@ Steps:
 2. `\Magento\InventoryCatalog\Plugin\InventoryApi\SetDataToLegacyCatalogInventoryAtSourceItemsSavePlugin::afterExecute`
 
 Result:
-SourceItems has qty=0, stock_status=1
-LegacyStockItem has qty=0, stock_status=0
+SourceItems has `qty=0, stock_status=1`.
+LegacyStockItem has `qty=0, stock_status=0`.
 
 The same after full reindexation
 
@@ -118,8 +123,9 @@ Steps:
 1. $stockItemsRepository->save($legacyStockItem);
 2. `\Magento\InventoryCatalog\Plugin\CatalogInventory\UpdateSourceItemAtLegacyStockItemSavePlugin::aroundSave`
 3. `\Magento\InventoryCatalog\Plugin\InventoryApi\SetDataToLegacyCatalogInventoryAtSourceItemsSavePlugin::afterExecute`
+(chain is broken due to SetDataToLegacyCatalogInventoryAtSourceItemsSavePlugin updates via diret SQL queries)
 
 Results:
-SourceItems has qty=0, stock_status=0
-LegacyStockItem has qty=0, stock_status=0
+SourceItems has `qty=0, stock_status=0`.
+LegacyStockItem has `qty=0, stock_status=0`.
 The same after full reindexation
