@@ -26,6 +26,7 @@
    * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
    * [Inventory Options List](https://github.com/magento-engcom/msi/wiki/Inventory-Options-List)
 5. Technical Designs:  
+    * [Open Technical Questions](https://github.com/magento-engcom/msi/wiki/Technical-Design.-Open-Questions)
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
     * [Source WebAPI](https://github.com/magento-engcom/magento2/wiki/Source-WebAPI)
