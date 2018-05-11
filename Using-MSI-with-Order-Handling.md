@@ -55,7 +55,7 @@ The Source Selection Shipment page enables you to choose a specific source for a
 
 You can also choose the quantity of stock to deduct from the source you choose in the Qty To Deduct column.  
 
-After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm to have the algorithm deduct the product from the stock.  
+After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm button to have the algorithm deduct the product from the stock.  
 
 Tap Proceed to Shipment to initiate the shipping process.
 
