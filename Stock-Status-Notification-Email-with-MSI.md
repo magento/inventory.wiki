@@ -1,6 +1,6 @@
 The MSI functionality affects email notifications by tracking the stock availability in the various sources.
 
-In MSI, there is a “Notify Quantity” field for each Product assigned to a Source.  Having fewer products in stock available for a particular Source than specified causes a notification to be sent to the admin merchant.
+In MSI, there is a Notify Quantity field for each product assigned to a source.  Having fewer products in stock available for a particular source than specified causes a notification to be sent to the admin merchant.
 
 You can see the Notify Quantity field on the Product page.
 
