@@ -1,5 +1,7 @@
-The Magento User Guide has information about reports in the Reports section.  If MSI is being used, there is a source_code column in the .csv file with the names of the sources being used.
+If MSI is being used, the only report affect by the use of multiple sources is the Low Stock report.  It shows which products are low in inventory, and which source they are being drawn on.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-low-stock-report.png)
 :--:
 *Low Stock Report*
+
+The Magento User Guide has more information about reports in the Reports section.  
