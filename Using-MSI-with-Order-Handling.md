@@ -76,3 +76,11 @@ The product returns to the specific source it came from.  You can check by looki
 
 ## Handle Stock Operations for Orders That Are Cancelled before They Are Fulfilled
 If an order has not been shipped and it is cancelled, then a compensation reservation is entered for it.  There has been no final stock deduction on the order because it was never shipped.
+
+## Concurrent Checkout Feature
+
+The Concurrent Checkout feature tracks and reserves sales, preventing sales from overselling stock, but only when each source is assigned to one stock.
+
+If you assign each source to only one stock (in other words, no sources are assigned to more than one stock), then you will never run into the situation where you could potentially oversell inventory when multiple users are checking out at the same time.
+ 
+However, if you assign one or more sources to more than one stock, then you could potentially have the problem, but it would be very rare. You would have to have two customers trying to order the last remaining inventory of the same products.
