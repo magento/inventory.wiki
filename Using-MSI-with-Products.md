@@ -147,7 +147,7 @@ You set a source as active or inactive by tapping its Enable button to Yes or No
 :--:
 *Enable Source Button*
 
-Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.  Here is the Assign Sources section of the Edit Product page, which is only present when the system is in multisource mode (there is more than one source enabled:
+Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.  Here is the Assign Sources section of the Edit Product page, which is only present when the system is in multisource mode (there is more than one source enabled):
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-multisource-setting.png)
 :--:
