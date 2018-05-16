@@ -14,7 +14,7 @@ Another feature built upon having multiple sources of inventories is that of sal
 
 You should also consider the different strategies involved with installing Magento 2.3 vs. upgrading from 2.2 to 2.3.  If you have a fresh 2.3 install, then the MSI extension is installed by default. If you upgrade from 2.2 to 2.3, you must first perform the upgrade and then follow the installation steps for MSI. This is described in the Installation section of the Magento User Guide. 
 
-##Application Programming Interfaces and Export-Import Process
+## Application Programming Interfaces and Export-Import Process
 
 Other benefits of MSI are its efficient export-import process, and its Mass Action Transfer and Application Programming Interfaces (APIs).  The latter are helpful if you have many products and inventory locations. The APIs can be helpful for moving stock, creating reports, synchronizing with external Enterprise Resource Planning (ERP) systems, and so on.  
 
