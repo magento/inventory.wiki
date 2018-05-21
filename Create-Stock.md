@@ -1,6 +1,6 @@
 After you create your sources, you need to create the stock of products you will be offering on your website or websites, and assign the sources to the product stock they will be supplying. Each website can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. 
 
-Default stock exists before the creation of websites. You make the assignment of default stock to a website or sites.
+Default stock exists before the creation of websites. You make the assignment of default stock to a website or websites.
 
 ## Creating New Stock
 
