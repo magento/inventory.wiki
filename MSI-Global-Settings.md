@@ -45,6 +45,8 @@ To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-advanced-inventory.png)
 
 Following are the inventory options and their descriptions.
+
+Note that all the Configuration Options except the Notify Qty on the Product Edit page are applied on the stock level, while the Notify Qty on the Product Edit page is applied to sources.
  
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
