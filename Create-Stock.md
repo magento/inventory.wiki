@@ -1,4 +1,4 @@
-After you create your sources, you need to create the stock of products you will be offering on your website or sites, and assign the sources to the product stock they will be supplying. Each website can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. 
+After you create your sources, you need to create the stock of products you will be offering on your website or websites, and assign the sources to the product stock they will be supplying. Each website can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. 
 
 Default stock exists before the creation of websites. You make the assignment of default stock to a website or sites.
 
@@ -20,7 +20,7 @@ You create new stock on the New Stock page.
 
     With a multisite configuration, you can tailor the stocks based upon geography.  For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse. 
 
-    Note that by default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign new stock to a sales channel, any pre-existing stock with that name in that sales channel becomes unassigned.  
+    Note that by default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.  
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-sales-channels.png)
 
