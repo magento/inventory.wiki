@@ -64,7 +64,7 @@ source.
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-address.png)
 :--:
 *Address Data*
-
+<!--
 6. Expand the Carriers section. Then, set use global Shipping configuration to one of the following:
 
 Yes: Uses the point of origin described in Shipping Settings (Stores > Settings > Configuration >  Sales > Shipping Settings) for the global configuration.
@@ -74,8 +74,8 @@ No: Uses the shipping method you choose from the list. To choose several, hold d
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-carriers.png)
 :--:
 *Carriers*
-
-7. To save your work, do one of the following:
+-->
+6. To save your work, do one of the following:
     *  To save your work and continue editing, tap Save & Continue.
     *  To save your work and return to the Manage Sources page, click the down arrow ( ) and choose Save & Close.
     *  To save your work on the current source record and enter a new source, choose Save & New.
