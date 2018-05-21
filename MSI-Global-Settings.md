@@ -13,6 +13,8 @@ The Source Selection Algorithm (SSA) receives the total number of requested stoc
 
 Based on results provided by the SSA, Magento proposes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen. 
 
+There is another procedure for Virtual and Downloadable products, which have no tangible shipping at all. In these cases, the system runs the Source Selection Algorithm (SSA) implicitly when it creates invoices, and always uses the suggested results (you could not adjust the results of the SSA for Virtual and Downloadable products, but there is no reason to).
+
 ## Setting Priority of the Source Selection Algorithm
 
 You can set the priority of the sources within a stock in the Sources area of the New or Edit Stock page and on the Source Selection Algorithm page in Shipping. 
