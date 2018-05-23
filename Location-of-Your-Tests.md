@@ -1,5 +1,5 @@
 1. In your GitHub branch you can store your MFTF Tests under the following directory:
-	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/[MODULE_NAME]/Test/Acceptance`
+	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/[MODULE_NAME]/Test/MFTF`
 	* Under `Acceptance` you need to follow the folder structure of other MFTF Test Modules:
 		* `ActionGroup`
 		* `Data`
@@ -13,5 +13,5 @@
 ***
 
 * All existing MSI Tests can be found under the following directories:
-	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Acceptance`
-	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/Acceptance`
+	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/MFTF`
+	* `[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/MFTF`
