@@ -10,8 +10,10 @@
 		* The Test is under development.
 	* **PendingAutomation**
 		* Waiting for MFTF enhancements.
+	* **PR-To-Mainline-Pendin**
+		* The Test is part of an Open PR.
 	* **Automated**
-		* The Test has been Automated.
+		* The Test has been merged to Mainline.
 	* **Manual**
 		* The Test is too complex to Automate.
 4. Go to **ZenHub**: [ZenHub - magento-engcom/MSI](https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?repos=91593797)
@@ -20,9 +22,9 @@
 		* i.e.  **[Configuration-DeleteSources] Source deleted from Manage Sources grid by Delete mass action by Admin user.**
 	2. Add the following information to the ZenHub issue:
 		* **HipTest**: https://hiptest.net/app/projects/XXXXX/test-plan/folders/XXXXXX/scenarios/XXXXXXX
-		* **GitHub Repo**: https://github.com/magento-engcom/msi/tree/XXX-Repo-Name
-		* **Test Path in MSI Repo**: `[MODULE_NAME]/Test/Acceptance/Test/TEST_NAME.xml`
 	3. Add ZenHub link to HipTest Description:
 		* **ZenHub Ticket**: https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/XXXX
-5. Once the Test Case is Automated replace the ZenHub label with “**Automated**”.
+5. Once the Test Case is part of an Open PR replace the ZenHub label with “**PR-To-Mainline-Pending**”.
+	* i.e. **AutomationStatus:PR-To-Mainline-Pending**
+6. Once the Test Case is merged to Mainline MSI replace the ZenHub label with “**Automated**”.
 	* i.e. **AutomationStatus:Automated**
