@@ -45,18 +45,16 @@ Below is a rough overview of the key steps outlined in the Official MFTF Dev Doc
    #admin password
    MAGENTO_ADMIN_PASSWORD=admin123
    ```
-8. Configure the location of the tests in the MSI modules.
-Uncomment the `#CUSTOM_MODULE_PATH` attribute. Set the comma separated **FULL PATHs** to your Modules' MFTF Test directories:
-   ```conf
-   CUSTOM_MODULE_PATHS=[PATH_TO_MAGENTO_MSI]/app/code/Magento/Inventory/Test/Acceptance,[PATH_TO_MAGENTO_MSI]/app/code/Magento/InventoryApi/Test/Acceptance
-   ```
-9. Generate the tests:
+8. Generate the tests:
     * `./vendor/bin/robo generate:tests`
 
 ***
 
 ### Run MSI Tests
 
-1. Execute the MSI group of the tests: 
+1. Execute the MSI group of the tests in *Single Source/Stock Mode*: 
    * `cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance`
-   * `./vendor/bin/robo group msi`
+   * `./vendor/bin/robo group single_mode`
+2. Execute the MSI group of the tests in *Multi Source/Stock Mode*:
+   * `cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance`
+   * `./vendor/bin/robo group multi_mode`
