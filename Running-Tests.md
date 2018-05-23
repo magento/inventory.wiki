@@ -15,6 +15,9 @@
 	2. Specific Group of Tests:
 		* **Robo**: `./vendor/bin/robo group [GROUP_NAME]`
 		* **Codeception**: `./vendor/bin/codecept run functional --debug --skip-group skip --group [GROUP_NAME]`
-	3. MSI Tests:
-		* **Robo**: `./vendor/bin/robo group msi`
-		* **Codeception**: `./vendor/bin/codecept run functional --debug --skip-group skip --group msi`
+	3. MSI Tests - Single Source/Stock Mode:
+		* **Robo**: `./vendor/bin/robo group single_mode`
+		* **Codeception**: `./vendor/bin/codecept run functional --debug --skip-group skip --group single_mode`
+	4. MSI Tests - Multi Source/Stock Mode:
+		* **Robo**: `./vendor/bin/robo group multi_mode`
+		* **Codeception**: `./vendor/bin/codecept run functional --debug --skip-group skip --group multi_mode`
