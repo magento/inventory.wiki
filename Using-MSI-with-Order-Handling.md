@@ -84,3 +84,5 @@ The Concurrent Checkout feature tracks and reserves sales, preventing sales from
 If you assign each source to only one stock (in other words, no sources are assigned to more than one stock), then you will never run into the situation where you could potentially oversell inventory when multiple users are checking out at the same time.
  
 However, if you assign one or more sources to more than one stock, then you could potentially have the problem, but it would be very rare. You would have to have two customers trying to order the last remaining inventory of the same products.
+
+This feature is transparent to the end customer.  It keeps track of the stock (product) that comes from different sources (warehouses) and keeps everything in order, including where the stock came from. It uses a reservation system when the customer places an order, but again, that is behind the scenes.  The admin will not ever get stuck selling too many products because several customers buy the same final product at the exact same time, unless the admin has assigned one or more sources to more than one stock.
