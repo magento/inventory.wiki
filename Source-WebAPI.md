@@ -1,5 +1,5 @@
 ## Description
-A Web API for Source Management is required to allow integration with external services. It provides a set of endpoints that enable Create, Read, Update, and Delete (CRUD) operations on Sources by third parties.
+A Web API for Source Management is required to allow integration with external services. The Web API provides a set of endpoints that enable Create, Read, Update, and Delete (CRUD) operations on Sources by third parties.
 
 ## Details
 [`SourceInterface` reference](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API) 
