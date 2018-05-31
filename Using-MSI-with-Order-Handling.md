@@ -79,7 +79,7 @@ The MSI functionality enables you to return a product to the correct stock by us
 The product returns to the specific source it came from.  You can check by looking at the product's page.
 
 ## Handle Stock Operations for Orders That Are Cancelled before They Are Fulfilled
-If an order has not been shipped and it is cancelled, then a compensation reservation is entered for it.  There has been no final stock deduction on the order because it was never shipped.
+If an order has not been shipped and it is cancelled, then a compensation reservation is automatically entered for it.  There has been no final stock deduction on the order because it was not shipped.
 
 ## Concurrent Checkout Feature
 
