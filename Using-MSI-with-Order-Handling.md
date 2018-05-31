@@ -41,7 +41,7 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
     1. Choose the product from the list.
     1. Tap the Submit Order button.
     1. Fill in required fields.
-    1. Click Ship on the upper menu bar. (Note that an order must be invoiced before it is shipped.)
+    1. Click Ship on the upper menu bar. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
 :--:
@@ -50,6 +50,8 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-ssa-ship.png)
 :--:
 *Source Selection Shipment Page*
+
+(Note that an order must be invoiced before it is shipped.)
 
 The Source Selection Shipment page enables you to choose a specific source for a product shipment.  You make the choice in the Source menu. 
 
