@@ -53,7 +53,7 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
 
 (Note that an order must be invoiced before it is shipped.)
 
-The Source Selection Shipment page enables you to choose a specific source for a product shipment.  You make the choice in the Source dropdown menu. 
+The Source Selection Shipment page enables you to choose a specific source for a product shipment.  You make the choice in the Source menu. 
 
 You can also choose the quantity of stock to deduct from the source you choose in the Qty To Deduct column.  
 
