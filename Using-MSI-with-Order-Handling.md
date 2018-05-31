@@ -67,7 +67,7 @@ If you need to, you can re-run the source selection algorithm for orders that ha
 The algorithm when re-run may produce a different result if priority had been changed since the last time the SSA was run, or if product quantities have changed due to other orders or inventory adjustments. It will not produce a different result if you manually adjust the quantities on this page.
 
 # Override Choices of Algorithm 
-When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.  To do so, change the priority of the sources.
+When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.  To do so, adjust the quantities to ship from each source.
 
 # Refund Orders 
 You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo).
