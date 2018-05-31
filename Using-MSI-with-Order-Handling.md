@@ -41,7 +41,7 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
     1. Choose the product from the list.
     1. Tap the Submit Order button.
     1. Fill in required fields.
-    1. Click Ship on the upper menu bar. Note that an order must be invoiced before it is shipped.
+    1. Click Ship on the upper menu bar. (Note that an order must be invoiced before it is shipped.)
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-get-to-ssa.png)
 :--:
