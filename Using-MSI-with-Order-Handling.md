@@ -64,7 +64,7 @@ Tap Proceed to Shipment to start the shipping process.
 # Re-run Source Selection Algorithm
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped. 
 
-The algorithm when re-run may produce a different result if priority had been changed since the last time the SSA was run, or if product quantities have changed due to other orders or inventory adjustments. It will not produce a different result if the you manually adjust the quantities on this page.
+The algorithm when re-run may produce a different result if priority had been changed since the last time the SSA was run, or if product quantities have changed due to other orders or inventory adjustments. It will not produce a different result if you manually adjust the quantities on this page.
 
 # Override Choices of Algorithm 
 When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.  To do so, change the priority of the sources.
