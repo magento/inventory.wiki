@@ -26,7 +26,7 @@ The priority of the sources is set by their top-to-bottom order.  The higher the
 ## Apply the Source Selection Algorithm During Checkout on the Frontend
 End users do not see anything related to MSI. It only affects orders created from the admin panel.
 
-## Apply the Source Selection Algorithm During Checkout for Admin Panel Orders
+## Apply the Source Selection Algorithm During Checkout
 
 The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
