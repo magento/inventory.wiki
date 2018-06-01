@@ -9,9 +9,9 @@ When implementing MSI with order handling, though, there are special configurati
 * How to handle stock operations for orders that are cancelled before they are fulfilled
 
 # How the SSA Is Applied at Checkout
-As described in the Global Settings section of this chapter, the SSA enables you to specify which sources supply stock to a specific web site. MSI handles all orders the same way, whether the orders are placed from the frontend or from the admin panel. 
+As described in the Global Settings section of this chapter, the SSA enables you to specify which sources supply stock to a specific web site. 
 
-For any type of checkout, you set the priority of the sources in the Assign Sources grid on the New Stock page.  
+MSI handles all orders the same way, whether the orders are placed from the frontend or from the admin panel. For any type of checkout, you set the priority of the sources in the Assign Sources grid on the New Stock page.  
 
 Here is the Assign Sources grid with only the default source:
 
