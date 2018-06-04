@@ -1,6 +1,4 @@
-There is a difference between: 
-* The Notify Quantity feature, which alerts admins when a stock is below the threshold set in the Assigned Sources grid (and the default of which is set in Configuration > Inventory). The Notify Quantity feature should not affect emails. 
-
+The Notify Quantity feature alerts admins when a stock is below the threshold set in the Assigned Sources grid (and the default of which is set in Configuration > Inventory). 
 
 In MSI, there is a Notify Quantity field for each product assigned to a source.  Having fewer products in stock available for a particular source than specified causes an alert to be sent to the admin merchant.
 
