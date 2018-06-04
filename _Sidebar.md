@@ -13,8 +13,8 @@
    * [Grouped and Bundle Products with MSI](https://github.com/magento-engcom/msi/wiki/Grouped-and-Bundle-Products-with-MSI)
    * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
    * [Notify Quantity with MSI](https://github.com/magento-engcom/msi/wiki/Notify-Quantity-with-MSI)
-<!---* [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)--->
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
+<!---* [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)--->
 <!---* [MSI with Import and Export Tools](https://github.com/magento-engcom/msi/wiki/MSI-with-Import-and-Export-Tools)--->
 
 4. User Stories
