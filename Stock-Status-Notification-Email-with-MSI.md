@@ -1,3 +1,14 @@
+The Notify Quantity feature alerts admins when a stock is below the threshold set in the Assigned Sources grid (and the default of which is set in Configuration > Inventory). 
+
+“Product Alerts” notifies frontend customers through email that stock is low.
+
+There are two types of Product Alerts
+price drop
+and product get back to stock
+out of stock -> in stock
+
+
+
 There is a difference between the 
 * Notify Quantity feature (which alerts customers on the frontend that the available quantity is low) The Notify Quantity feature should not affect emails.
 * Product Alerts feature, which emails customers when a product is back in stock.  Customers must have have subscribed to a product alert.
