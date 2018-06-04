@@ -13,11 +13,7 @@ You can see the Notify Quantity field on the Product page.
 *Assign Sources Section Showing Notify Quantity Field*
 
 ## Product Alerts
-The Product Alerts feature emails customers when a product is back in stock.  Customers must have have subscribed to a product alert. Product Alerts notify frontend customers through email that stock is low. There are two types of Product Alerts:
-
- * price drop
-and 
- * product get back to stock (out of stock now in stock)
+The Product Alerts feature emails customers when a product is back in stock or when there is a price drop.  Customers must have have subscribed to a product alert. 
 
 The Product Alerts configuration page is at Stores > Settings > Configuration > Catalog > Catalog.
 
