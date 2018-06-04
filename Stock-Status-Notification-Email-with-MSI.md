@@ -1,5 +1,5 @@
 ## Notify Quantity and Product Alerts
-Notify Quantity and Product Alerts are two separate features.
+Notify Quantity and Product Alerts are two separate features.  Notify Quantity is an MSI feature that monitors sources, while Product Alerts monitor products for end customers watching for replenishment or price drops.
 
 ## Notify Quantity
 
