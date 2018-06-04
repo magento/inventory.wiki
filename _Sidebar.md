@@ -17,16 +17,16 @@
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
 <!---* [MSI with Import and Export Tools](https://github.com/magento-engcom/msi/wiki/MSI-with-Import-and-Export-Tools)--->
 
-3. User Stories
+4. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento-engcom/msi/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
-4. User Scenarios:
+5. User Scenarios:
    * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
    * [Inventory Options List](https://github.com/magento-engcom/msi/wiki/Inventory-Options-List)
-5. Technical Designs:  
+6. Technical Designs:  
     * [Open Technical Questions](https://github.com/magento-engcom/msi/wiki/Technical-Design.-Open-Questions)
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
     * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
@@ -44,16 +44,16 @@
     * [Extension Point of Product Import/Export](https://github.com/magento-engcom/msi/wiki/Extension-Point-of-Product-Import-Export)
     * [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/Source-Selection-Algorithm)
     * [SourceItem Entity Extension](https://github.com/magento-engcom/msi/wiki/SourceItem-Entity-Extension)
-6. Admin UI
+7. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
-7. MFTF Extension Tests
+8. MFTF Extension Tests
     * [Getting Started with MFTF](https://github.com/magento-engcom/msi/wiki/Getting-Started-with-MFTF)
     * [Finding Test Cases to Automate](https://github.com/magento-engcom/msi/wiki/Finding-Test-Cases-to-Automate)
     * [Location of Your Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Your-Tests)
     * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
     * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/Tips-and-Tricks)
-8. Weekly MSI Demos
+9. Weekly MSI Demos
     * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/watch?v=RWVKe6iOXjQ&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
    
 
