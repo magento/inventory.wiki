@@ -15,7 +15,7 @@ In MSI, there is a Notify Quantity field for each product assigned to a source. 
 
 
 ## Product Alerts
-The Product Alerts feature emails customers when a product is back in stock or when there is a price drop.  Customers must have have subscribed to a product alert. 
+The Product Alerts feature emails customers when a product is back in stock or when there is a price drop.  Customers must have subscribed to a product alert. 
 
 The Product Alerts configuration page is at Stores > Settings > Configuration > Catalog > Catalog.
 
