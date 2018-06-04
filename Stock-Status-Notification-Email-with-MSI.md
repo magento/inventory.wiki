@@ -1,13 +1,6 @@
 There is a difference between: 
 * The Notify Quantity feature, which alerts admins when a stock is below the threshold set in the Assigned Sources grid (and the default of which is set in Configuration > Inventory). The Notify Quantity feature should not affect emails. 
 
-* Product Alerts feature, which emails customers when a product is back in stock.  Customers must have have subscribed to a product alert. Product Alerts notify frontend customers through email that stock is low. There are two types of Product Alerts:
-
-  * price drop
-and 
-  * product get back to stock (out of stock now in stock)
-
-The MSI functionality affects email notifications of Product Alerts by tracking the stock availability in the various sources.
 
 In MSI, there is a Notify Quantity field for each product assigned to a source.  Having fewer products in stock available for a particular source than specified causes an alert to be sent to the admin merchant.
 
@@ -16,6 +9,13 @@ You can see the Notify Quantity field on the Product page.
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 :--:
 *Assign Sources Section Showing Notify Quantity Field*
+
+* Product Alerts feature, which emails customers when a product is back in stock.  Customers must have have subscribed to a product alert. Product Alerts notify frontend customers through email that stock is low. There are two types of Product Alerts:
+
+  * price drop
+and 
+  * product get back to stock (out of stock now in stock)
+
 
 The Product Alerts configuration page is at Stores > Settings > Configuration > Catalog > Catalog.
 
