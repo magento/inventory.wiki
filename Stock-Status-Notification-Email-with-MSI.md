@@ -1,13 +1,11 @@
 There is a difference between: 
 * The Notify Quantity feature, which alerts admins when a stock is below the threshold set in the Assigned Sources grid (and the default of which is set in Configuration > Inventory). The Notify Quantity feature should not affect emails. 
 
-* Product Alerts feature, which emails customers when a product is back in stock.  Customers must have have subscribed to a product alert. “Product Alerts” notify frontend customers through email that stock is low. There are two types of Product Alerts
+* Product Alerts feature, which emails customers when a product is back in stock.  Customers must have have subscribed to a product alert. “Product Alerts” notify frontend customers through email that stock is low. There are two types of Product Alerts:
 
   * price drop
-
 and 
-
-   * product get back to stock (out of stock now in stock)
+  * product get back to stock (out of stock now in stock)
 
 The MSI functionality affects email notifications of Product Alerts by tracking the stock availability in the various sources.
 
