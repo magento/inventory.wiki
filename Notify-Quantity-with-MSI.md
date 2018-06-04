@@ -1,6 +1,6 @@
 ## Notify Quantity
 
-Notify Quantity monitors sources. You can see the Notify Quantity field on the Product page.
+Notify Quantity monitors sources of stock. You can see the Notify Quantity field on the Product page.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
 :--:
