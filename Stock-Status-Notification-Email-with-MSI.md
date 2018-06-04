@@ -7,7 +7,7 @@ There is a difference between:
 
 and 
 
-  * product get back to stock (out of stock now in stock)
+   * product get back to stock (out of stock now in stock)
 
 The MSI functionality affects email notifications of Product Alerts by tracking the stock availability in the various sources.
 
