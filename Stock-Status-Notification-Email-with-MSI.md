@@ -3,11 +3,11 @@ There is a difference between:
 
 * Product Alerts feature, which emails customers when a product is back in stock.  Customers must have have subscribed to a product alert. “Product Alerts” notify frontend customers through email that stock is low. There are two types of Product Alerts
 
-* * price drop
+  * price drop
 
 and 
 
-* * product get back to stock (out of stock now in stock)
+  * product get back to stock (out of stock now in stock)
 
 The MSI functionality affects email notifications of Product Alerts by tracking the stock availability in the various sources.
 
