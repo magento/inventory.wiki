@@ -1,3 +1,5 @@
+In MSI, there is a Notify Quantity field for each product assigned to a source.  Having fewer products in stock available for a particular source than specified causes an alert to be sent to the admin merchant.
+
 Notify Quantity monitors sources of stock. You can see the Notify Quantity field on the Assigned Sources grid on the Product page.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
