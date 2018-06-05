@@ -12,7 +12,6 @@ The Notify Quantity feature alerts admins when a stock is below the threshold se
 :--:
 *Set Default Notify Quantity in Inventory Product Stock Options*
 
-In MSI, there is a Notify Quantity field for each product assigned to a source.  Having fewer products in stock available for a particular source than specified causes an alert to be sent to the admin merchant.
 
 
 
