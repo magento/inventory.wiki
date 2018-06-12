@@ -33,9 +33,16 @@
 5. **_List Existing Files_**
 	1. _CD_ to the acceptance test directory:
 		* `cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance`
-	2. Locate a list of **Action Groups**, **Pages**, **Sections**, **Data** and **Meta Data** using the following Terminal commands:
+	2. Locate a list of **Action Groups**, **Pages**, **Sections**, **Data** and **Meta Data** in Magento2 using the following Terminal commands:
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/ActionGroup`
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Data`
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Metadata`
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Page`
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Section`
+	3. Locate a list of **Action Groups**, **Pages**, **Sections**, **Data** and **Meta Data** in MSI Modules using the following Terminal commands:
+                * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/ActionGroup`
+                * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/Data`
+                * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/Metadata`
+                * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/Page`
+                * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/Section`
+                * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/Test`
