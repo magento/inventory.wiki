@@ -39,7 +39,9 @@
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Metadata`
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Page`
 		* `ls -lG tests/functional/Magento/FunctionalTest/*/Section`
+
 	3. Locate a list of **Action Groups**, **Pages**, **Sections**, **Data** and **Meta Data** in MSI Modules using the following Terminal commands:
+
                 * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/ActionGroup`
                 * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/Data`
                 * `ls -lG ../../../app/code/Magento/Inventory*/Tests/Mftf/Metadata`
