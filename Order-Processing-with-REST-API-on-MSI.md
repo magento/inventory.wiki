@@ -1,5 +1,5 @@
 # Order Processing with REST API on MSI
-This is the simplest example of Order Processing that takes into account all the new features that are specific for Multi Source Inventory. This step-by-step guide is written in the form of a tutorial.
+This is the simplest example of Order Processing that takes into account all the new features that are specific for Multi-Source Inventory. This step-by-step guide is written in the form of a tutorial.
 ## Getting started
 ### Before you begin
 Each step in this tutorial provides the following information:
@@ -12,7 +12,7 @@ where:
 |Element|Description|
 |---|---|
 |HTTP verb|One of `GET`, `POST`, `PUT`, or `DELETE`|
-|host|The host name or IP address (and optionally, port) of the Magento installation.|
+|host|The hostname or IP address (and optionally, port) of the Magento installation.|
 |scope|Specifies which store the call affects. In this tutorial, this value is `default`.|
 |endpoint|The full URI (Uniform Resource Identifier) to the endpoint. These values always start with `/V1`. For example, `/V1/orders/4`.|
 
@@ -26,7 +26,7 @@ This section lists the information that is sent to Magento. All payload samples 
 This section lists the information that Magento sends to the REST client. These values are often referenced in other steps in the tutorial. The values Magento returns might be different than the values listed in the examples provided in this tutorial.
 
 **Complete cURL request sample**
-This section contain the code that can be copied and pasted to UNIX-like console emulator (Bourne Shell for example) with cURL support. The information that should be modified by user will be enclosed between angle brackets. Example:
+This section contains the code that can be copied and pasted to UNIX-like console emulator (Bourne Shell for example) with cURL support. The information that should be modified by user will be enclosed between angle brackets. Example:
 ```
 endpoint="http://<host>/rest"
 curl -X GET "$endpoint/V1/directory/countries" \
@@ -34,9 +34,9 @@ curl -X GET "$endpoint/V1/directory/countries" \
  -H "Authorization: Bearer $admin_token" | json_pp | grep -in -B3 -A3 "United States"
 ```
 where:  
-* `endpoint` is a temporary variable set to Bourne Shell environment. You have access to it only during this terminal session. You have no access in other tab or window or if the terminal is reopened.  
+* `endpoint` is a temporary variable set to Bourne Shell environment. You have access to it only during this terminal session. It is not reachable in other tab or window or if the terminal is reopened.  
 * `<host>` is the Magento Base URL   
-* `json_pp` is the preettyfier (only humans need it)  
+* `json_pp` is the prettifier (only humans need it)  
 * `grep` is used for search and highlighting information
 
 ### Complete these prerequisites
@@ -47,9 +47,14 @@ where:
 * Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).
 ## Tutorial
 ### Step 1. Configure the store
-If your Magento MSI was successfully deployed it doesn't mean that now you can enjoy all the benefits of the Multi Source Inventory functionality. By default Magento MSI is configured to use **Single Stock Mode**. This configuguration doesn't differs much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Chanels**.  
+If your Magento MSI was successfully deployed it doesn't mean that now you can enjoy all the benefits of the Multi-Source Inventory functionality. By default, Magento MSI is configured to use **Single Stock Mode**. This configuration doesn't differ much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Channels**.  
 The Default store needs additional configuration to run the REST calls mentioned in this tutorial.
 #### Create additional Source
+
+```curl -X POST "$endpoint/V1/inventory/source/" \
+-H 'Content-Type: application/json' \
+-H "Authorization: Bearer $admin_token" \
+-d '{"source":{"source_code":"txspeqs","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555","use_default_carrier_config":true}}'```
 
 #### Create additional Stock
 
