@@ -46,40 +46,7 @@ where:
 * [Generate a local API reference](https://devdocs.magento.com/guides/v2.3/rest/generate-local.html).
 * Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).
 ## Tutorial
-### Step 1. Configure the store
-If your Magento MSI was successfully deployed it doesn't mean that now you can enjoy all the benefits of the Multi-Source Inventory functionality. By default, Magento MSI is configured to use **Single Stock Mode**. This configuration doesn't differ much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Channels**.  
-The Default store needs additional configuration to run the REST calls mentioned in this tutorial.
-#### Create additional Source
-
-```curl -X POST "$endpoint/V1/inventory/source/" \
--H 'Content-Type: application/json' \
--H "Authorization: Bearer $admin_token" \
--d '{"source":{"source_code":"txspeqs","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555","use_default_carrier_config":true}}'```
-
-#### Create additional Stock
-
-#### Set the payment method
-
-|Payment type|Configuration name|Enabled by default?|
-|---|---|---|
-|Check/Money Order|checkmo|Yes|
-|Bank Transfer Payment|banktransfer|No|
-|Cash on Delivery|cashondelivery|No|
-|Purchase Order|purchaseorder|No|
-|Zero Subtotal Checkout|free|No|
-
-Magento default configuration is not configured to handle credit card payments out from the box. If you want to change which offline payments (or any other online payment method) are configured as a payment method, log in to Admin and select **Stores > Configuration > Sales > Payment Methods**. Then enable the payment method and click **Save**.
-#### Configure supported shipping methods (optional)
-|Shipping type|Configuration name|Enabled by default?|
-|---|---|---|
-|Flat rate|flatrate|Yes|
-|Table rate|tablerate|Yes|
-|Free shipping|freeshipping|No|
-
-If you want to change which offline shipping methods are available, select **Stores > Configuration > Sales > Shipping Methods** in Admin. Enable or disable the shipping methods as desired, then click **Save**.
-Upon clicking **Save**, a notification message states that the cache needs to be refreshed. Click the **Cache Management** link to refresh the cache.
-
-### Step 2. Get the admin token
+### Step 1. Get the admin token
 Most REST calls to Magento require an authorization token. The token allows Magento to verify that the caller is authorized to access a system resource. To get a token, you must specify the user’s username and password in the payload.
 
 By default, an admin token is valid for 4 hours. To change this value, log in to Admin and go to **Configuration > Services > OAuth > Access Token Expiration**.
@@ -112,6 +79,41 @@ admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
  -H "Content-Type: application/json" \
  -d '{"username":"admin","password":"123123q"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
 ```
+### Step 2. Configure the store
+If your Magento MSI was successfully deployed it doesn't mean that now you can enjoy all the benefits of the Multi-Source Inventory functionality. By default, Magento MSI is configured to use **Single Stock Mode**. This configuration doesn't differ much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Channels**.  
+The Default store needs additional configuration to run the REST calls mentioned in this tutorial.
+#### Create additional Source
+
+```
+curl -X POST "$endpoint/V1/inventory/source/" \
+-H 'Content-Type: application/json' \
+-H "Authorization: Bearer $admin_token" \
+-d '{"source":{"source_code":"txspeqs","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555","use_default_carrier_config":true}}'
+```
+#### Create additional Stock
+
+#### Set the payment method
+
+|Payment type|Configuration name|Enabled by default?|
+|---|---|---|
+|Check/Money Order|checkmo|Yes|
+|Bank Transfer Payment|banktransfer|No|
+|Cash on Delivery|cashondelivery|No|
+|Purchase Order|purchaseorder|No|
+|Zero Subtotal Checkout|free|No|
+
+Magento default configuration is not configured to handle credit card payments out from the box. If you want to change which offline payments (or any other online payment method) are configured as a payment method, log in to Admin and select **Stores > Configuration > Sales > Payment Methods**. Then enable the payment method and click **Save**.
+#### Configure supported shipping methods (optional)
+|Shipping type|Configuration name|Enabled by default?|
+|---|---|---|
+|Flat rate|flatrate|Yes|
+|Table rate|tablerate|Yes|
+|Free shipping|freeshipping|No|
+
+If you want to change which offline shipping methods are available, select **Stores > Configuration > Sales > Shipping Methods** in Admin. Enable or disable the shipping methods as desired, then click **Save**.
+Upon clicking **Save**, a notification message states that the cache needs to be refreshed. Click the **Cache Management** link to refresh the cache.
+
+
 
 ### Step 3. Create a customer
 ### Step 4. Create a quote
