@@ -34,7 +34,7 @@ curl -X GET "$endpoint/V1/directory/countries" \
 ```
 where:  
 * `endpoint` is a temporary variable set to Bourne Shell environment. You have access to it only during this terminal session. You have no access in other tab or window or if the terminal is reopened.  
-* `<host>` is the Magento Base URL  
+* `<host>` is the Magento Base URL   
 * `json_pp` is the preettyfier (only humans need it)  
 * `grep` is used for search and highlighting information
 
@@ -68,6 +68,38 @@ If you want to change which offline shipping methods are available, select **Sto
 Upon clicking **Save**, a notification message states that the cache needs to be refreshed. Click the **Cache Management** link to refresh the cache.
 
 ### Step 2. Get the admin token
+Most REST calls to Magento require an authorization token. The token allows Magento to verify that the caller is authorized to access a system resource. To get a token, you must specify the user’s username and password in the payload.
+
+By default, an admin token is valid for 4 hours. To change this value, log in to Admin and go to **Configuration > Services > OAuth > Access Token Expiration**.
+
+See [Token-based authentication](https://devdocs.magento.com/guides/v2.3/get-started/authentication/gs-authentication-token.html) for more information about authorization tokens.
+
+**Endpoint**  
+`POST http://<host>/rest/default/V1/integration/admin/token`  
+
+**Headers**  
+`Content-Type application/json`  
+
+**Payload**  
+`  
+{
+"username": "admin",
+"password": "123123q"
+}`
+  
+**Response**  
+Magento returns the admin’s access token.  
+`5r8cvmpr11j6gmau8990rcj2qk7unh8i`
+
+This token must be specified in the authorization header of every call that requires admin permissions. This token is not displayed in Admin.
+
+**Complete cURL request sample**
+```
+endpoint="http://<host>/rest"
+admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
+ -H "Content-Type: application/json" \
+ -d '{"username":"admin","password":"123123q"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
+```
 
 ### Step 3. Create a customer
 ### Step 4. Create a quote
@@ -77,4 +109,3 @@ Upon clicking **Save**, a notification message states that the cache needs to be
 ### Step 8. Create an invoice
 ### Step 9. Create a shipment
 ### Step 10. Issue a partial refund
-
