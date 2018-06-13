@@ -117,10 +117,10 @@ Magento returns empty array.
 
 **Complete cURL request**
 ```
-curl -X POST "$endpoint/V1/inventory/source/" \
+source_code_1="txspeqs" && curl -X POST "$endpoint/V1/inventory/source/" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"source":{"source_code":"txspeqs","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
+-d '{"source":{"source_code":"'"$source_code_1"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
 ```
 It is possible to [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) without Web API.
 ### Create additional Stock
@@ -151,7 +151,37 @@ stock_id_1=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
 -d '{"stock":{"name":"Stock 1"}}') && echo $stock_id_1
 ```
 ### Assign Source to the Stock
+**Endpoint**  
+`POST http://<host>/rest/all/V1/inventory/stock-source-link`
 
+**Headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+   "links" : [
+      {
+         "source_code" : "txspeqs",
+         "stock_id" : "2",
+         "priority" : 1
+      }
+   ]
+}
+
+```
+**Response**  
+Magento returns empty array.  
+`[]`
+ 
+**Complete cURL request**
+```
+curl -X POST "$endpoint/all/V1/inventory/stock-source-link/" \
+-H 'Content-Type: application/json' \
+-H "Authorization: Bearer $admin_token" \
+-d '{"links":[{"stock_id": "'"$stock_id_1"'","source_code":"'"$source_code_1"'","priority":1}]}'
+```
 
 ### Set the payment method
 
