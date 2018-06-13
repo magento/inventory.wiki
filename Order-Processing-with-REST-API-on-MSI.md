@@ -84,12 +84,46 @@ If your Magento MSI was successfully deployed it doesn't mean that now you can e
 The Default store needs additional configuration to run the REST calls mentioned in this tutorial.
 #### Create additional Source
 
+**Endpoint**  
+`POST http://<host>/rest/all/V1/inventory/source`
+
+**Headers**  
+`Content-Type application/json`  
+
+**Payload**  
+```
+{
+   "source" : {
+      "description" : " Source #17",
+      "source_code" : "txspeqs",
+      "phone" : "(555) 555-5555",
+      "email" : "sales@company.com",
+      "postcode" : "77010",
+      "longitude" : -95.383056,
+      "enabled" : true,
+      "contact_name" : "Ethan Carter",
+      "latitude" : 29.762778,
+      "region_id" : 57,
+      "region" : "Texas",
+      "name" : "Texas Sport Equipment Source #017",
+      "country_id" : "US",
+      "city" : "Houston"
+   }
+}
+```
+  
+**Response**  
+Magento returns empty array.  
+`[]`
+
+**Complete cURL request**
 ```
 curl -X POST "$endpoint/V1/inventory/source/" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"source":{"source_code":"txspeqs","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555","use_default_carrier_config":true}}'
+-d '{"source":{"source_code":"txspeqs","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
 ```
+It is possible to [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) without Web API.
 #### Create additional Stock
 
 #### Set the payment method
