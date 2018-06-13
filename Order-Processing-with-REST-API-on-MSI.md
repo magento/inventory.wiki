@@ -46,7 +46,12 @@ where:
 * Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).
 ## Tutorial
 ### Step 1. Configure the store
+If your Magento MSI was successfully deployed it doesn't mean that now you can enjoy all the benefits of the Multi Source Inventory functionality. By default Magento MSI is configured to use **Single Stock Mode**. This configuguration doesn't differs much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Chanels**.  
 The Default store needs additional configuration to run the REST calls mentioned in this tutorial.
+#### Create additional Source
+
+#### Create additional Stock
+
 #### Set the payment method
 |Payment type|Configuration name|Enabled by default?|
 |---|---|---|
@@ -55,7 +60,6 @@ The Default store needs additional configuration to run the REST calls mentioned
 |Cash on Delivery|cashondelivery|No|
 |Purchase Order|purchaseorder|No|
 |Zero Subtotal Checkout|free|No|
-
 Magento default configuration is not configured to handle credit card payments out from the box. If you want to change which offline payments (or any other online payment method) are configured as a payment method, log in to Admin and select **Stores > Configuration > Sales > Payment Methods**. Then enable the payment method and click **Save**.
 #### Configure supported shipping methods (optional)
 |Shipping type|Configuration name|Enabled by default?|
@@ -109,3 +113,4 @@ admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
 ### Step 8. Create an invoice
 ### Step 9. Create a shipment
 ### Step 10. Issue a partial refund
+
