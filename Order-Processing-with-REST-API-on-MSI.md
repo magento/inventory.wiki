@@ -24,6 +24,20 @@ This section lists the information that is sent to Magento. All payload samples 
 **Response**  
 This section lists the information that Magento sends to the REST client. These values are often referenced in other steps in the tutorial. The values Magento returns might be different than the values listed in the examples provided in this tutorial.
 
+**Complete cURL request sample**
+This section contain the code that can be copied and pasted to UNIX-like console emulator (Bourne Shell for example) with cURL support. The information that should be modified by user will be enclosed between angle brackets. Example:
+```
+endpoint="http://<host>/rest"
+curl -X GET "$endpoint/V1/directory/countries" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" | json_pp | grep -in -B3 -A3 "United States"
+```
+where:  
+* `endpoint` is a temporary variable set to Bourne Shell environment. You have access to it only during this terminal session. You have no access in other tab or window or if the terminal is reopened.  
+* `<host>` is the Magento Base URL  
+* `json_pp` is the preettyfier (only humans need it)  
+* `grep` is used for search and highlighting information
+
 ### Complete these prerequisites
 * Install a Magento 2.3.0 MSI (or later) instance.
 * Install a REST client. You can use any REST client to send calls to Magento. [Postman](https://www.getpostman.com/) is recommended.
@@ -54,3 +68,13 @@ If you want to change which offline shipping methods are available, select **Sto
 Upon clicking **Save**, a notification message states that the cache needs to be refreshed. Click the **Cache Management** link to refresh the cache.
 
 ### Step 2. Get the admin token
+
+### Step 3. Create a customer
+### Step 4. Create a quote
+### Step 5. Add items to the cart
+### Step 6. Prepare for checkout
+### Step 7. Create an order
+### Step 8. Create an invoice
+### Step 9. Create a shipment
+### Step 10. Issue a partial refund
+
