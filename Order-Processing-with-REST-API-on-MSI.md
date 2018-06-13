@@ -7,7 +7,8 @@ Each step in this tutorial provides the following information:
 **Endpoint**  
 This section lists the HTTP verb and full path to the endpoint. The basic structure of a REST call in Magento is  
 `<HTTP verb> http://<host>/rest/<scope>/<endpoint>`  
-where:  
+where:
+
 |Element|Description|
 |---|---|
 |HTTP verb|One of `GET`, `POST`, `PUT`, or `DELETE`|
@@ -53,6 +54,7 @@ The Default store needs additional configuration to run the REST calls mentioned
 #### Create additional Stock
 
 #### Set the payment method
+
 |Payment type|Configuration name|Enabled by default?|
 |---|---|---|
 |Check/Money Order|checkmo|Yes|
@@ -60,6 +62,7 @@ The Default store needs additional configuration to run the REST calls mentioned
 |Cash on Delivery|cashondelivery|No|
 |Purchase Order|purchaseorder|No|
 |Zero Subtotal Checkout|free|No|
+
 Magento default configuration is not configured to handle credit card payments out from the box. If you want to change which offline payments (or any other online payment method) are configured as a payment method, log in to Admin and select **Stores > Configuration > Sales > Payment Methods**. Then enable the payment method and click **Save**.
 #### Configure supported shipping methods (optional)
 |Shipping type|Configuration name|Enabled by default?|
