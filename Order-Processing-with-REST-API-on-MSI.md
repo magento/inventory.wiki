@@ -150,7 +150,9 @@ stock_id_1=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
 -H "Authorization: Bearer $admin_token" \
 -d '{"stock":{"name":"Stock 1"}}') && echo $stock_id_1
 ```
-### Assign Source to the Stock
+Don't forget to perform full reindex and flush cache **after** this step is complete!  
+```php bin/magento indexer:reindex && php bin/magento cache:flush```
+
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/stock-source-link`
 
@@ -204,6 +206,55 @@ Magento default configuration is not configured to handle credit card payments o
 If you want to change which offline shipping methods are available, select **Stores > Configuration > Sales > Shipping Methods** in Admin. Enable or disable the shipping methods as desired, then click **Save**.
 Upon clicking **Save**, a notification message states that the cache needs to be refreshed. Click the **Cache Management** link to refresh the cache.
 ## Step 3. Create a customer
+**Endpoint**  
+`POST http://<host>/rest/all/V1/customers`
+
+**Headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+   "password" : "Password1",
+   "customer" : {
+      "lastname" : "Doe",
+      "email" : "jdoe@example.com",
+      "firstname" : "Jane",
+      "addresses" : [
+         {
+            "postcode" : "10755",
+            "firstname" : "Jane",
+            "region" : {
+               "regionCode" : "NY",
+               "regionId" : 43,
+               "region" : "New York"
+            },
+            "defaultBilling" : true,
+            "defaultShipping" : true,
+            "city" : "Purchase",
+            "telephone" : "512-555-1111",
+            "countryId" : "US",
+            "street" : [
+               "123 Oak Ave"
+            ],
+            "lastname" : "Doe"
+         }
+      ]
+   }
+}
+```
+**Response**  
+Magento assigned this user id value of 1.
+
+**Complete cURL request**
+```
+curl -X POST $endpoint/V1/customers \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer $admin_token" \
+-d '{"customer":{"default_billing":true,"default_shipping":true,"email":"jdoe@example.com","firstname":"Jane","lastname":"Doe","store_id":1,"website_id":1,"addresses":[{"defaultShipping":true,"defaultBilling":true,"firstname":"Jane","lastname":"Doe","region":{"regionCode":"NY","region":"New York","regionId":43},"postcode":"10755","street":["123 Oak Ave"],"city":"Purchase","telephone":"512-555-1111","countryId":"US"}]},"password":"Password1"}' | json_pp
+```
+
 ## Step 4. Create a quote
 ## Step 5. Add items to the cart
 ## Step 6. Prepare for checkout
