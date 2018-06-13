@@ -1,6 +1,29 @@
 # Order Processing with REST API on MSI
 This is the simplest example of Order Processing that takes into account all the new features that are specific for Multi Source Inventory. This step-by-step guide is written in the form of a tutorial.
 ## Getting started
+### Before you begin
+Each step in this tutorial provides the following information:
+
+**Endpoint**  
+This section lists the HTTP verb and full path to the endpoint. The basic structure of a REST call in Magento is  
+`<HTTP verb> http://<host>/rest/<scope>/<endpoint>`  
+where:  
+|Element|Description|
+|---|---|
+|HTTP verb|One of `GET`, `POST`, `PUT`, or `DELETE`|
+|host|The host name or IP address (and optionally, port) of the Magento installation.|
+|scope|Specifies which store the call affects. In this tutorial, this value is `default`.|
+|endpoint|The full URI (Uniform Resource Identifier) to the endpoint. These values always start with `/V1`. For example, `/V1/orders/4`.|
+
+**HTTP headers**  
+This section indicates which key/value pairs you must specify in the HTTP headers. All calls require one or more HTTP headers.
+
+**Payload**  
+This section lists the information that is sent to Magento. All payload samples are valid and can be copied and pasted into your calls, but you might need to change the id values that Magento returns.
+
+**Response**  
+This section lists the information that Magento sends to the REST client. These values are often referenced in other steps in the tutorial. The values Magento returns might be different than the values listed in the examples provided in this tutorial.
+
 ### Complete these prerequisites
 * Install a Magento 2.3.0 MSI (or later) instance.
 * Install a REST client. You can use any REST client to send calls to Magento. [Postman](https://www.getpostman.com/) is recommended.
@@ -28,3 +51,6 @@ Magento default configuration is not configured to handle credit card payments o
 |Free shipping|freeshipping|No|
 
 If you want to change which offline shipping methods are available, select **Stores > Configuration > Sales > Shipping Methods** in Admin. Enable or disable the shipping methods as desired, then click **Save**.
+Upon clicking **Save**, a notification message states that the cache needs to be refreshed. Click the **Cache Management** link to refresh the cache.
+
+### Step 2. Get the admin token
