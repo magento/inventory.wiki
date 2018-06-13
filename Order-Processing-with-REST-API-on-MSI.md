@@ -19,3 +19,10 @@ Cash on Delivery|cashondelivery|No
 Purchase Order|purchaseorder|No
 Zero Subtotal Checkout|free|No
 #### Configure supported shipping methods (optional)
+Shipping type|Configuration name|Enabled by default?
+---|---|---
+Flat rate|flatrate|Yes
+Table rate|tablerate|Yes
+Free shipping|freeshipping|No
+
+If you want to change which offline shipping methods are available, select **Stores > Configuration > Sales > Shipping Methods** in Admin. Enable or disable the shipping methods as desired, then click **Save**.
