@@ -1,65 +1,64 @@
-One of the first actions you need to take when setting up Magento Multisource Inventory is to create new inventory sources, such as warehouse locations and facilities, and define them as being sources for your stocks of products.  
+Sources represent locations holding available product stock. Any place with available stock tracked by Magento and capable of order fulfillment can be added as a source. These locations can include warehouses, manufacturers with stock, and brick-and-mortar stores. 
 
-You create sources on the New Sources page.  After you create sources, you create stocks and assign your sources to the stocks.
+Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source. You can edit this source for a default location for all or a majority of your stock.
+
+We recommend creating new sources for each location fulfilling shipped orders. After creating sources, you can start assigning product stock.
 
 ## Adding a New Inventory Source
 
-1. On the Admin sidebar, tap Stores. Then under Settings, choose Manage Sources. 
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources.png)
 :----:
 *Manage Sources*
 
-2. In the upper-right corner, tap Add New Source. The New Source page opens.
+2. In the upper-right corner, tap **Add New Source**.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source1.png)
 :--:
 *New Source*
 
-3. Under General, do the following:
+3. Enter **General** information for the source:
 
-    a. Enter a unique name to identify the inventory source.
+    * (Required) Enter a unique **Name** to identify the inventory source. 
 
-    b. Enter a unique code in lowercase characters. If necessary, you can use a hyphen instead of a space.
+    * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is used when allocating stock to a source.
 
-    c. If you would like this source to be able to fulfill orders as soon as products are assigned, and it has been assigned to a stock for one or more websites, select Enable.
+    * Select **Enable** if this source will fulfill orders as soon as products are assigned. The source must have  assigned stock for one or more websites.
 
-    d. Enter a brief description of this inventory source for reference by Admin users.
+    * Enter a brief **Description** of this inventory source for reference. This can be helpful if you have multiple warehouses or stores in a city or country.
 
-    e. In the Latitude and Longitude fields, enter the Global Positioning System (GPS) coordinates of the facility location.
-
-    To find the GPS coordinates with Google Maps, enter the address in the Search box. Then, right-click the marker on the map, and choose What’s here? The GPS coordinates appear in the details box below the street address.
+    * Enter the **Latitude** and **Longitude** for the Global Positioning System (GPS) coordinates of the facility location. You can use [Google Maps](https://support.google.com/maps/answer/18539?co=GENIE.Platform%3DDesktop&hl=en) to find the GPS coordinates. In Google Maps, enter the address in the Search box. Right-click the marker on the map and choose **What’s here?** The GPS coordinates appear in the details box below the street address.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-general.png)
 :--:
 *General*
 
-4. Under Contact Info, do the following:
+4. Enter **Contact Info** for a primary contact at the location:
 
-    a. In the Contact Name field, enter the full name of the primary contact at the inventory
-source.
+    * Enter the **Contact Name** of the primary contact.
 
-    b. Enter the Email address of the primary contact.
+    * Enter the **Email** address of the primary contact.
 
-    c. In the Phone field, enter the area code and phone number of the primary contact.
+    * In the **Phone** field, enter the area code and phone number of the primary contact.
 
-    d. In the Fax field, enter the area code and phone number of the fax, if available.
+    * In the **Fax** field, enter the area code and phone number of the fax if available.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-contactinfo.png)
 :--:
 *Contact Info*
 
-5. Under Address Data, do the following:
+5. Enter the physical Address Data for the location:
 
-    a. Choose the Country where the inventory source is located.
+    * (Required) Choose the **Country** where the inventory source is located.
 
-    b. In the State/Province field, enter the standard abbreviation for the state or province where the inventory source is located.
+    * In the **State/Province** field, enter the two-letter abbreviation for the state or province where the inventory source is located.
 
-    c. Enter the City where the inventory source is located.
+    * Enter the **City**.
 
-    d. Enter the Street address of the inventory source.
+    * Enter the physical **Street** address.
 
-    e. In the Postcode field, enter the ZIP or postal code where the inventory source is located.
+    * In the **Postcode** field, enter the ZIP or postal code.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-address.png)
 :--:
@@ -75,8 +74,9 @@ No: Uses the shipping method you choose from the list. To choose several, hold d
 :--:
 *Carriers*
 -->
-6. To save your work, do one of the following:
-    *  To save your work and continue editing, tap Save & Continue.
-    *  To save your work and return to the Manage Sources page, click the down arrow ( ) and choose Save & Close.
-    *  To save your work on the current source record and enter a new source, choose Save & New.
+6. Save your work:
+    *  To save your work and continue editing, tap **Save & Continue**.
+    *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
+    *  To save your work on the current source record and enter a new source, choose **Save & New**.
 
+With the source added, you can start allocating stock.
