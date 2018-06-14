@@ -226,7 +226,7 @@ To follow this tutorial check that you have the same codes website, store and st
 curl -X PUT "$endpoint/all/V1/inventory/stock/1" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"stock":{"stock_id":1,"extension_attributes":{"sales_channels":[{"code":"test"}]}}}'
+-d '{"stock":{"stock_id":"'"$stock_id_1"'","extension_attributes":{"sales_channels":[{"code":"test"}]}}}'
 ```
 
 ### Set the payment method
