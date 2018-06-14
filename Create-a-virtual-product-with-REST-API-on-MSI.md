@@ -1,0 +1,1 @@
+# Create a virtual product with REST API on MSI
