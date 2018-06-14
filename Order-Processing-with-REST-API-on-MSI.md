@@ -145,10 +145,10 @@ Magento returns a number.
  
 **Complete cURL request**
 ```
-stock_id_1=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
+stock_name_1="Stock 1" && stock_id_1=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"stock":{"name":"Stock 1"}}') && echo $stock_id_1
+-d '{"stock":{"name":"'"$stock_name_1"'"}}') && echo $stock_id_1
 ```
 ### Assign Source to Stock
 Don't forget to perform full reindex and flush cache **after** this step is complete!  
@@ -209,6 +209,7 @@ To follow this tutorial check that you have the same codes website, store and st
 {
   "stock": {
     "stock_id": 1,
+    "name": "Stock 1",
     "extension_attributes": {
       "sales_channels": [
         {
@@ -226,7 +227,7 @@ To follow this tutorial check that you have the same codes website, store and st
 curl -X PUT "$endpoint/all/V1/inventory/stock/1" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"stock":{"stock_id":"'"$stock_id_1"'","extension_attributes":{"sales_channels":[{"code":"test"}]}}}'
+-d '{"stock":{"stock_id":"'"$stock_id_1"'","name":"'"$stock_name_1"'","extension_attributes":{"sales_channels":[{"code":"test"}]}}}'
 ```
 
 ### Set the payment method
@@ -252,7 +253,10 @@ Upon clicking **Save**, a notification message states that the cache needs to be
 ## Step 3. Create a customer
 **Endpoint**  
 `POST http://<host>/rest/all/V1/customers`
-
+curl -X PUT "$endpoint/all/V1/inventory/stock/1" \
+-H 'Content-Type: application/json' \
+-H "Authorization: Bearer $admin_token" \
+-d '{"stock":{"stock_id":"'"$stock_id_1"'","extension_attributes":{"sales_channels":[{"code":"test"}]}}}'
 **Headers**  
 `Content-Type application/json`  
 `Authorization: Bearer <admin_token>`
@@ -308,11 +312,12 @@ To get a  customer token, you must specify the user’s username and password in
 `Content-Type application/json`  
 
 **Payload**  
-`  
+``` 
 {
 "username": "jdoe@example.com",
 "password": "Password1"
-}`
+}
+```
   
 **Response**  
 Magento returns the customer's access token.  
