@@ -80,9 +80,14 @@ admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
  -d '{"username":"admin","password":"123123q"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
 ```
 ## Step 2. Configure the store
-If your Magento MSI was successfully deployed it doesn't mean that now you can enjoy all the benefits of the Multi-Source Inventory functionality. By default, Magento MSI is configured to use **Single Stock Mode**. This configuration doesn't differ much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Channels**.  
+If your Magento MSI was successfully deployed, it doesn't mean that now you can enjoy all the benefits of the Multi-Source Inventory functionality. By default, Magento MSI is configured to use **Single Stock Mode**. This configuration doesn't differ much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Channels**. 
+ 
 The Default store needs additional configuration to run the REST calls mentioned in this tutorial.
+
 ### Create additional Source
+
+The `name`, `source_code`, `country_id`, and `postcode` attributes are required.
+
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/source`
 
@@ -112,7 +117,7 @@ The Default store needs additional configuration to run the REST calls mentioned
 }
 ```
 **Response**  
-Magento returns empty array.  
+Magento returns an empty array.  
 `[]`
 
 **Complete cURL request**
@@ -122,7 +127,7 @@ source_code_1="txspeqs" && curl -X POST "$endpoint/V1/inventory/source/" \
 -H "Authorization: Bearer $admin_token" \
 -d '{"source":{"source_code":"'"$source_code_1"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
 ```
-It is possible to [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) without Web API.
+You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 ### Create additional Stock
 
 **Endpoint**  
@@ -141,7 +146,7 @@ It is possible to [Create a Source](https://github.com/magento-engcom/msi/wiki/C
 }
 ```
 **Response**  
-Magento returns a number.
+Magento returns the `stock_id`, which is an integer.
  
 **Complete cURL request**
 ```
@@ -151,9 +156,9 @@ stock_name_1="Stock 1" && stock_id_1=$(curl -X POST "$endpoint/all/V1/inventory/
 -d '{"stock":{"name":"'"$stock_name_1"'"}}') && echo $stock_id_1
 ```
 ### Assign Source to Stock
-Don't forget to perform full reindex and flush cache **after** this step is complete!  
-```php bin/magento indexer:reindex && php bin/magento cache:flush```
 
+To assign a source to a stock, you must specify a `source_code`, `stock_id`, and `priority`. The `priority` value indicates where the stock ranks in the list of stocks that can used for fulfilling orders.
+ 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/stock-source-link`
 
@@ -185,12 +190,20 @@ curl -X POST "$endpoint/all/V1/inventory/stock-source-link/" \
 -H "Authorization: Bearer $admin_token" \
 -d '{"links":[{"stock_id": "'"$stock_id_1"'","source_code":"'"$source_code_1"'","priority":1}]}'
 ```
+### Reindex and flush cache
+
+After you have assigned a source to stock, use the following command to perform a full reindex and flush the cache.
+ 
+```php bin/magento indexer:reindex && php bin/magento cache:flush```
+
+
 ### Create another Website
 The purpose of this step is to demonstrate the meaning of Sales Channels.  
 Unfortunately, we can not create a Website using Web API so if you haven't created an additional website then go ahead and create one. Later we will show you how to turn things back and work with only one website. Log in to Admin and select **Stores > Settings > All Stores** and click **Create Website** button. Also, create Store and Store View.
 
 **Verify this step**
 To follow this tutorial check that you have the same codes website, store and storeview as in the table below.
+
 |Web Site|Store|Store View|
 |---|---|---|
 |Main Website  (Code: base)|Main Website Store  (Code: main_website_store)|Default Store View  (Code: default)|
@@ -242,6 +255,7 @@ curl -X PUT "$endpoint/all/V1/inventory/stock/1" \
 
 Magento default configuration is not configured to handle credit card payments out from the box. If you want to change which offline payments (or any other online payment method) are configured as a payment method, log in to Admin and select **Stores > Configuration > Sales > Payment Methods**. Then enable the payment method and click **Save**.
 ### Configure supported shipping methods (optional)
+
 |Shipping type|Configuration name|Enabled by default?|
 |---|---|---|
 |Flat rate|flatrate|Yes|
