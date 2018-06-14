@@ -309,6 +309,7 @@ This article shows how to add a simple product, a configurable product, a downlo
 [#459](https://github.com/magento-engcom/msi/issues/459)   
 There are also some known bugs with products of this type in Multi-Stock Mode when products are assigned to non-default stock.
 ### Add a simple product to a cart
+To add a simple product to a cart, you must provide a `sku`, the `quantity`, and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfill the requirements otherwise we assume that you followed these instructions to [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI). The following example adds a `Simple Product MSM 1` to the cart.
 
 ### Add a configurable product to a cart
 
