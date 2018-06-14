@@ -254,12 +254,58 @@ curl -X POST $endpoint/V1/customers \
 -H "Authorization: Bearer $admin_token" \
 -d '{"customer":{"default_billing":true,"default_shipping":true,"email":"jdoe@example.com","firstname":"Jane","lastname":"Doe","store_id":1,"website_id":1,"addresses":[{"defaultShipping":true,"defaultBilling":true,"firstname":"Jane","lastname":"Doe","region":{"regionCode":"NY","region":"New York","regionId":43},"postcode":"10755","street":["123 Oak Ave"],"city":"Purchase","telephone":"512-555-1111","countryId":"US"}]},"password":"Password1"}' | json_pp
 ```
+## Step 4. Get the customer token
+To get a  customer token, you must specify the user’s username and password in the payload.
 
-## Step 4. Create a quote
-## Step 5. Add items to the cart
-## Step 6. Prepare for checkout
-## Step 7. Create an order
-## Step 8. Create an invoice
-## Step 9. Create a shipment
-## Step 10. Issue a partial refund
+**Endpoint**  
+`POST http://<host>/rest/default/V1/integration/customer/token`  
+
+**Headers**  
+`Content-Type application/json`  
+
+**Payload**  
+`  
+{
+"username": "jdoe@example.com",
+"password": "Password1"
+}`
+  
+**Response**  
+Magento returns the customer's access token.  
+`5r8cvmpr11j6gmau8990rcj2qk7unh8i`
+
+**Complete cURL request sample**
+```
+customer_token=$(curl -X POST "$endpoint/default/V1/integration/customer/token" \
+ -H "Content-Type: application/json" \
+ -d '{"username":"jdoe@example.com","password":"Password1"}') && echo $customer_token $ && customer_token=$(echo $customer_token | tr -d '"')
+```
+
+## Step 5. Create a quote
+**Endpoint**  
+`POST http://<host>/rest/default/V1/carts/mine`
+
+**Headers**  
+`Content-Type application/json`
+`Authorization Bearer <customer token>`
+
+**Payload**  
+None
+
+**Response**
+The response is the `1`
+
+**Complete cURL request sample**
+```
+curl -X POST "$endpoint/default/V1/carts/mine" \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer $customer_token"
+```
+
+## Step 6. Add items to the cart
+## Step 7. Prepare for checkout
+## Step 8. Create an order
+## Step 9. Create an invoice
+## Step 10. Create a shipment
+## Step 11. Issue a partial refund
 
