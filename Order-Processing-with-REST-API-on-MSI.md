@@ -185,6 +185,16 @@ curl -X POST "$endpoint/all/V1/inventory/stock-source-link/" \
 -H "Authorization: Bearer $admin_token" \
 -d '{"links":[{"stock_id": "'"$stock_id_1"'","source_code":"'"$source_code_1"'","priority":1}]}'
 ```
+### Create another Website
+The purpose of this step is to demonstrate the meaning of Sales Channels.  
+Unfortunately, we can not create a Website using Web API so if you haven't created an additional website then go ahead and create one. Later we will show you how to turn things back and work with only one website. Log in to Admin and select **Stores > Settings > All Stores** and click **Create Website** button. Also, create Store and Store View.
+
+**Verify this step**
+
+|Web Site|Store|Store View|
+|---|---|---|
+|Main Website (Code: base)|Main Website Store (Code: main_website_store)|Default Store View (Code: default)|
+|Test Website (Code: additional)|Test Website Store (Code: test_website_store)|Test Store View (Code: test)|
 
 ### Set the payment method
 
