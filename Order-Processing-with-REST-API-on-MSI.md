@@ -26,7 +26,7 @@ This section lists the information that is sent to Magento. All payload samples 
 This section lists the information that Magento sends to the REST client. These values are often referenced in other steps in the tutorial. The values Magento returns might be different than the values listed in the examples provided in this tutorial.
 
 **Complete cURL request sample**
-This section contains the code that can be copied and pasted to UNIX-like console emulator (Bourne Shell for example) with cURL support. The information that should be modified by user will be enclosed between angle brackets. Example:
+This section contains the code that can be copied and pasted to UNIX-like console emulator (Bourne Shell for example) with cURL support. The information that should be modified by the user will be enclosed between angle brackets. Example:
 ```
 endpoint="http://<host>/rest"
 curl -X GET "$endpoint/V1/directory/countries" \
@@ -309,13 +309,16 @@ This article shows how to add a simple product, a configurable product, a downlo
 [#459](https://github.com/magento-engcom/msi/issues/459)   
 There are also some known bugs with products of this type in Multi-Stock Mode when products are assigned to non-default stock.
 ### Add a simple product to a cart
-To add a simple product to a cart, you must provide a `sku`, the `quantity`, and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfill the requirements otherwise we assume that you followed these instructions to [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI). The following example adds a `Simple Product MSM 1` to the cart.
+To add a simple product to a cart, you must provide `SKU`, the `quantity`, and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI). The following example adds a `Simple Product MSM 1` to the cart.
 
 ### Add a configurable product to a cart
+To add a configurable product to a cart, you must provide `SKU`, the `quantity`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-with-REST-API-on-MSI). The following example adds a `Configurable Product MSM 1` to the cart.
 
 ### Add a downloadable product to a cart
+To add a downloadable product to a cart, you must provide `SKU`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a downloadable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-with-REST-API-on-MSI). The following example adds a `Downloadable Product MSM 1` to the cart.
 
 ### Add a virtual product to a cart
+To add a virtual product to a cart, you must provide `SKU`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-with-REST-API-on-MSI). The following example adds a `Virtual Product MSM 1` to the cart.
 
 ## Step 7. Prepare for checkout
 ## Step 8. Create an order
