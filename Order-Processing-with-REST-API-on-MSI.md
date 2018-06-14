@@ -150,6 +150,7 @@ stock_id_1=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
 -H "Authorization: Bearer $admin_token" \
 -d '{"stock":{"name":"Stock 1"}}') && echo $stock_id_1
 ```
+### Assign Source to Stock
 Don't forget to perform full reindex and flush cache **after** this step is complete!  
 ```php bin/magento indexer:reindex && php bin/magento cache:flush```
 
