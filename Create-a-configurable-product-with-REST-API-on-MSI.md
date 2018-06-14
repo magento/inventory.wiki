@@ -1,0 +1,1 @@
+# Create a configurable product with REST API on MSI
