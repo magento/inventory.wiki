@@ -1,24 +1,59 @@
-The Multisource Inventory (MSI) extension to Magento enables you to specify the locations, or sources, of your products. You use these sources to fulfill customers’ orders that you sell through your websites. 
- 
-# Choosing Whether to Use MSI
- 
-If you have a Magento installation that uses multiple websites, fed by multiple warehouses of sources, then the Multisource feature is advantageous and a good choice.  If you currently only have a single source of products feeding one or more web sites, then the MSI extension would have more limited use. Its immediate advantage would be that of concurrent checkout, which tracks and reserves sales, preventing concurrent sales from overselling stock. And, if you installed MSI now you could have it available in the future if you expand to using multiple warehouses.
+**Guide Info:** This guide provides information on Magento Multi Source Inventory (MSI). This information is in-progress for the MSI extension and Magento v2.3 Alpha. As features and updates are completed, additional information will be added to this guide.
+
+***
+
+The Magento Multi Source Inventory (MSI) extension enables you to manage your inventory across multiple locations and websites. MSI algorithms and features support single and multisite configurations with multiple inventory sources fulfilling orders. As your business expands and changes, add more sources, update inventory, and extend to new sales channels as you need. 
+
    
 There are several reasons for having multiple sources for your products.  One of these is geography; any merchant who keeps inventory in more than one physical location would benefit from configuring multiple sources in Magento.
 
+MSI gives you the ability to:
+
+* Create sources with specific locations (like warehouses and brick-and-mortar stores) and available shipping options
+* Create stock and assign them to sources and Sales Channels
+* Assign products and allocate inventory to stock
+* Link source locations to Magento stores and websites
+* Prioritize sources for order fulfillment  
+
+MSI includes advanced algorithms and a concurrent checkout feature to automatically manage incoming orders and outgoing shipments. With concurrent checkout, MSI tracks and reserves sales, preventing concurrent sales from overselling your available stock.
+
+## Understanding MSI features
+
+**Stock** connects your sources to sales channels (or websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Through the stock, you can modify the prioritization of sources used as orders come through a website. For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States.
+
+**Sources** are the physical locations where product inventory is managed and shipped for order fulfillment. These locations can include warehouses, manufacturers that ship for you, and brick-and-mortar stores. You allocate product inventory amounts to these sources. You may have multiple sources in different geographic locations by country and continent, multiple stores in a city, and so on. You may also create sources based on the type and on-hand inventory. For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses.
+
+**Reservations** track stock requests when adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory when the customers enters a product amount and adds to cart. These reservations place a temporary hold for that amount of inventory. When the checkout completes and payment is processed, the reservations remain in place. Inventory amounts change when during fulfillment with the completed invoice. Merchants can modify sources during fulfillment as stock changes and updates. Reservations may not be entered when a customer enters an order amount exceeding available inventory.
+
 ## Sales Channels 
 
-Another feature built upon having multiple sources of inventories is that of sales channels. You can design and build your sales channels using different sources of products tailored for different markets.
+Sales Channels are your store websites, selling specific products and inventory to those locations. By connecting sources to sales channels, you can directly set the available sources for available inventory and order fulfillment. 
+
+You may have a single sales channel selling all of your products with a number of warehouses and stores as sources. With a single stock you can connect the sales channel with multiple sources for warehouses, storefronts, and manufacturers. When you add additional websites, you can add new stocks and edit this one to expand your business.
+
+For a multisite configuration, you may have websites for the United States, Germany, France, and Brazil. You may want to create stock for European based sources (warehouses and stores) to provide inventory to your Germany and France sales channels. A second stock may connect the US sales channels to sources in North America and Canada. And a third connecting your Brazil sales channel to sources in Brazil and Mexico. 
 
 ## Application Programming Interfaces and Export-Import Process
 
 Other benefits of MSI are its efficient export-import process, and its Mass Action Transfer and Application Programming Interfaces (APIs).  The latter are helpful if you have many products and inventory locations. The APIs can be helpful for moving stock, creating reports, synchronizing with external Enterprise Resource Planning (ERP) systems, and so on.  
 
-MSI has its own inventory export-import mechanism that provides the ability to export and import data from different sources independently, without affecting other existing data. An example could be having sources in Los Angeles, Austin, and New York; you could export or import data for the Austin warehouse without affecting other sources.
+MSI has its own inventory export-import mechanism that provides the ability to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
 
-So, once you make the decision to use the MSI extension, your first step is to install it or enable it.  Once installed, you need to set it up (configure it).  The first step in configuration is to create sources.
+## Install and upgrade MSI
 
-## Fresh Installation versus Upgrade
+MSI is supported in Magento Open Source v2.3 (Alpha) and Magento Commerce v2.3 (Alpha). You can install a fresh Magento v2.3 Alpha version or upgrade to v2.3 Alpha and install the MSI extension. The MSI extension is installed by default in Magento v2.3 Alpha. 
 
-You should also consider the different strategies involved with installing Magento 2.3 vs. upgrading from 2.2 to 2.3.  If you have a fresh 2.3 install, then the MSI extension is installed by default. If you upgrade from 2.2 to 2.3, you must first perform the upgrade and then follow the installation steps for MSI. This is described in the Installation section of the Magento User Guide. 
+As an extension, MSI may have updates and releases apart from Magento Open Source and Magento Commerce.
+
+For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html). 
+
+**Note:** Additional information will be available for installs and upgrades of Magento and MSI code.
  
+## Get started with MSI
+
+When you first install or upgrade to MSI, your store will have one Default Source and Default Stock. To get started using MSI:
+
+* Review and update configuration settings.
+* Create sources for each location with stock, such as warehouses.
+* Create stock to connect your sources and sales channels. Review and set the priority for sources.
+* Allocate product inventory to sources.
