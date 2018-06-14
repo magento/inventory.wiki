@@ -2,7 +2,7 @@ Sources represent locations holding available product stock. Any place with avai
 
 Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source. You can edit this source for a default location for all or a majority of your stock.
 
-We recommend creating new sources for each location fulfilling shipped orders. After creating sources, you can start assigning product stock.
+We recommend creating new sources for each location fulfilling shipped orders. After creating sources, you can start [assigning product stock](https://github.com/magento-engcom/msi/wiki/Create-Stock).
 
 ## Adding a New Inventory Source
 
@@ -78,5 +78,3 @@ No: Uses the shipping method you choose from the list. To choose several, hold d
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
-
-With the source added, you can start allocating stock.
