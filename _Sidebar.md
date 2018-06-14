@@ -12,11 +12,11 @@
    * [Configurable Products with MSI](https://github.com/magento-engcom/msi/wiki/Configurable-Products-with-MSI)
    * [Grouped and Bundle Products with MSI](https://github.com/magento-engcom/msi/wiki/Grouped-and-Bundle-Products-with-MSI)
    * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
-   * [Order Processing with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Order-Processing-with-REST-API-on-MSI)
    * [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI)
    * [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-with-REST-API-on-MSI)
    * [Create a downloadable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-with-REST-API-on-MSI)
-   * [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi)
+   * [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-with-REST-API-on-MSI)
+   * [Order Processing with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Order-Processing-with-REST-API-on-MSI)
    * [Notify Quantity with MSI](https://github.com/magento-engcom/msi/wiki/Notify-Quantity-with-MSI)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
 <!---* [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)--->
