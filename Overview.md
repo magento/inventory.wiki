@@ -19,7 +19,7 @@ MSI includes advanced algorithms and a concurrent checkout feature to automatica
 
 ## Understanding MSI features
 
-**Stock** connects your sources to sales channels (or websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Through the stock, you can modify the prioritization of sources used as orders come through a website. For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States.
+**Stock** connects your sources to sales channels / websites. Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States.
 
 **Sources** are the physical locations where product inventory is managed and shipped for order fulfillment. These locations can include warehouses, manufacturers that ship for you, and brick-and-mortar stores. You allocate product inventory amounts to these sources. You may have multiple sources in different geographic locations by country and continent, multiple stores in a city, and so on. You may also create sources based on the type and on-hand inventory. For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses.
 
