@@ -122,10 +122,10 @@ Magento returns an empty array.
 
 **Complete cURL request**
 ```
-source_code_1="txspeqs" && curl -X POST "$endpoint/V1/inventory/source/" \
+source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/source/" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"source":{"source_code":"'"$source_code_1"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
+-d '{"source":{"source_code":"'"$source_code_2"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
 ```
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 ### Create additional Stock
@@ -141,24 +141,25 @@ You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create
 ```
 {
    "stock" : {
-      "name" : "Stock 1"
+      "name" : "Stock 2"
    }
 }
 ```
 **Response**  
-Magento returns the `stock_id`, which is an integer.
+Magento returns the `stock_id`, which is an integer:
+`2`
 
  
 **Complete cURL request**
 ```
-stock_name_1="Stock 1" && stock_id_1=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
+stock_name_2="Stock 2" && stock_id_2=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"stock":{"name":"'"$stock_name_1"'"}}') && echo $stock_id_1
+-d '{"stock":{"name":"'"$stock_name_2"'"}}') && echo $stock_id_2
 ```
 ### Assign Source to Stock
 
-To assign a source to a stock, you must specify a `source_code`, `stock_id`, and `priority`. The `priority` value indicates where the stock ranks in the list of stocks that can used for fulfilling orders.
+To assign a source to a stock, you must specify a `source_code`, `stock_id`, and `priority`. The `priority` value indicates where the stock ranks in the list of stocks that can be used for fulfilling orders.
  
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/stock-source-link`
@@ -189,14 +190,13 @@ Magento returns empty array.
 curl -X POST "$endpoint/all/V1/inventory/stock-source-link/" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"links":[{"stock_id": "'"$stock_id_1"'","source_code":"'"$source_code_1"'","priority":1}]}'
+-d '{"links":[{"stock_id": "'"$stock_id_2"'","source_code":"'"$source_code_2"'","priority":1}]}'
 ```
 ### Reindex and flush cache
 
 After you have assigned a source to stock, use the following command to perform a full reindex and flush the cache.
  
 ```php bin/magento indexer:reindex && php bin/magento cache:flush```
-
 
 ### Create another Website
 The purpose of this step is to demonstrate the meaning of Sales Channels.  
@@ -212,7 +212,7 @@ To follow this tutorial check that you have the same codes website, store and st
 
 ### Make Test Website to be the Sales Channel for Stock 1.
 **Endpoint**  
-`PUT http://<host>/rest/all/V1/inventory/stock/1`
+`PUT http://<host>/rest/all/V1/inventory/stock/2`
 
 **Headers**  
 `Content-Type application/json`  
@@ -222,8 +222,8 @@ To follow this tutorial check that you have the same codes website, store and st
 ```
 {
   "stock": {
-    "stock_id": 1,
-    "name": "Stock 1",
+    "stock_id": 2,
+    "name": "Stock 2",
     "extension_attributes": {
       "sales_channels": [
         {
@@ -239,10 +239,10 @@ To follow this tutorial check that you have the same codes website, store and st
  
 **Complete cURL request**
 ```
-curl -X PUT "$endpoint/all/V1/inventory/stock/1" \
+curl -X PUT "$endpoint/all/V1/inventory/stock/2" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"stock":{"stock_id":"'"$stock_id_1"'","name":"'"$stock_name_1"'","extension_attributes":{"sales_channels":[{"type":"website","code":"test"}]}}}'
+-d '{"stock":{"stock_id":"'"$stock_id_2"'","name":"'"$stock_name_2"'","extension_attributes":{"sales_channels":[{"type":"website","code":"test"}]}}}'
 ```
 
 ### Set the payment method
@@ -269,10 +269,7 @@ Upon clicking **Save**, a notification message states that the cache needs to be
 ## Step 3. Create a customer
 **Endpoint**  
 `POST http://<host>/rest/all/V1/customers`
-curl -X PUT "$endpoint/all/V1/inventory/stock/1" \
--H 'Content-Type: application/json' \
--H "Authorization: Bearer $admin_token" \
--d '{"stock":{"stock_id":"'"$stock_id_1"'","extension_attributes":{"sales_channels":[{"code":"test"}]}}}'
+
 **Headers**  
 `Content-Type application/json`  
 `Authorization: Bearer <admin_token>`
@@ -313,7 +310,7 @@ Magento assigned this user id value of 1.
 
 **Complete cURL request**
 ```
-curl -X POST $endpoint/V1/customers \
+curl -X POST $endpoint/all/V1/customers \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer $admin_token" \
 -d '{"customer":{"default_billing":true,"default_shipping":true,"email":"jdoe@example.com","firstname":"Jane","lastname":"Doe","store_id":1,"website_id":1,"addresses":[{"defaultShipping":true,"defaultBilling":true,"firstname":"Jane","lastname":"Doe","region":{"regionCode":"NY","region":"New York","regionId":43},"postcode":"10755","street":["123 Oak Ave"],"city":"Purchase","telephone":"512-555-1111","countryId":"US"}]},"password":"Password1"}' | json_pp
