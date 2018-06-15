@@ -239,7 +239,7 @@ To follow this tutorial check that you have the same codes website, store and st
  
 **Complete cURL request**
 ```
-curl -X PUT "$endpoint/all/V1/inventory/stock/2" \
+curl -X PUT "$endpoint/all/V1/inventory/stock/$stock_id_2" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
 -d '{"stock":{"stock_id":"'"$stock_id_2"'","name":"'"$stock_name_2"'","extension_attributes":{"sales_channels":[{"type":"website","code":"test"}]}}}'
