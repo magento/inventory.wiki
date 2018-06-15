@@ -1,42 +1,42 @@
-After you create your sources, you need to create the stock of products you will be offering on your website or websites, and assign the sources to the product stock they will be supplying. Each website can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. 
+After you [create your sources](https://github.com/magento-engcom/msi/wiki/Create-Sources), you can create stock. Stock connects your sources and sales channels/websites:
 
-Default stock exists before the creation of websites. You make the assignment of default stock to a website or websites.
+* Currently, Sales Channels offered are websites.
+* Each website can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. 
+* When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned. 
+
+With a multisite configuration, you can tailor the stocks based on geography. For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse.   
+
+For new installations, you start with a Default Stock. We recommend creating new stock as needed for your sales channels and sources. When you add a new website, MSI automatically creates a new stock. Review and manage your stocks for the new site when you create it. 
 
 ## Creating New Stock
 
-You create new stock on the New Stock page.
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Stocks**. 
 
-1. Open the New Stock page by tapping Stores on the Admin menu, choosing Manage Stocks under Settings, and then tapping Add New Stock.
+2. In the upper-right corner, tap **Add New Stock**.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-stock.png) 
 :--:
 *New Stock Page*
 
-2. Assign a unique name to this stock in the General area. 
+2. (Required) Enter a unique **Name** for the stock. 
 
-3. In the Sales Channels area you assign stock to sales channels.  Currently, sales channels are websites. Choose one of the websites in the Websites menu to host this stock.
-
-    You can assign stock to any of multiple websites if you have a multisite installation; this is part of the built-in Sales Channels functionality. 
-
-    With a multisite configuration, you can tailor the stocks based upon geography.  For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse. 
-
-    Note that by default, the system creates new stock when new websites are created.  However, the system does not assign that new stock to any of your websites; where you assign that stock is your decision. Also, when you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.  
+3. In **Sales Channels**, assign the stock to one or more listed websites.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-sales-channels.png)
 
-4. Use the Sources area to match your sources to this stock.  
+4. In **Sources**, click **Assign Sources** to add a source to this stock. 
 
-    Click Assign Sources.  On the Assign Sources page that opens, click the check boxes for the sources you want to apply to the new stock. Then click Done.
+5. On the **Assign Sources** page, click the checkboxes for the sources you want to apply to the new stock. Click **Done** to add.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
 :--:
 *Assign Sources Page* 
 
-In the Assigned Sources grid, you can use the drag and drop functionality to influence source priority, which the Source Selection by Priority Algorithm uses.
+6. Set the prioritization of the sources in the **Assigned Sources** grid. The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority. This priority is used by the Source Selection by Priority Algorithm uses.
 
 The following image shows four sources assigned to Stock1. The Assign Sources Algorithm tries to fulfill the order using Default first, then Test1, Test2, and Test3.
 
-(Note that this Assigned Sources grid does not influence the Assigned Sources grid on the Edit Product page. The Sources on that grid are ordered by when they are added.  The first one added is on the top of the list, the next one added is second, and so on.  They can be removed by tapping the unassign icon.)
+Note: The Assigned Sources priority only affects the stock. It does not influence the Assigned Sources on the per products (which are ordered by when they are added). 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-drag-n-drop.png)
 :--:
