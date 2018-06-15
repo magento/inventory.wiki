@@ -12,7 +12,7 @@ MSI gives you the ability to:
 * Create stock to aggregate all inventory from sources for Sales Channels
 * Assign products and allocate inventory to sources, including configurable product options across multiple locations
 * Prioritize sources for order fulfillment, used by MSI algorithms to ensure best selections of sources 
-* Support for handling concurrent checkouts 
+* Support for handling concurrent checkouts and source shipment prioritization
 
 At the heart of MSI are advanced algorithms and features to ensure smooth stock tracking and order fulfillment across your multiples sources and websites. With concurrent checkout, MSI tracks and reserves sales, preventing concurrent sales from overselling your available stock. The source selection algorithm manages the reservation of stock, prioritizes the fulfillment across your sources using warehouse stock prior to store inventory, and finally depreciates the inventory for a source when creating a shipment.
 
