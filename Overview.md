@@ -4,7 +4,6 @@
 
 The Magento Multi Source Inventory (MSI) extension enables you to manage your inventory across multiple locations and websites. MSI algorithms and features support single and multisite configurations with multiple inventory sources fulfilling orders. As your business expands and changes, add more sources, update inventory, and extend to new sales channels as you need. 
 
-   
 There are several reasons for having multiple sources for your products.  One of these is geography; any merchant who keeps inventory in more than one physical location would benefit from configuring multiple sources in Magento.
 
 MSI gives you the ability to:
@@ -19,11 +18,11 @@ MSI includes advanced algorithms and a concurrent checkout feature to automatica
 
 ## Understanding MSI features
 
-**Stock** connects your sources to sales channels / websites. Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States.
+**Stock** connects your sources to sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States.
 
 **Sources** are the physical locations where product inventory is managed and shipped for order fulfillment. These locations can include warehouses, manufacturers that ship for you, and brick-and-mortar stores. You allocate product inventory amounts to these sources. You may have multiple sources in different geographic locations by country and continent, multiple stores in a city, and so on. You may also create sources based on the type and on-hand inventory. For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses.
 
-**Reservations** track stock requests when adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory when the customers enters a product amount and adds to cart. These reservations place a temporary hold for that amount of inventory. When the checkout completes and payment is processed, the reservations remain in place. Inventory amounts change when during fulfillment with the completed invoice. Merchants can modify sources during fulfillment as stock changes and updates. Reservations may not be entered when a customer enters an order amount exceeding available inventory.
+**Reservations** track stock requests when adding products to cart, completing checkout, and managing refunds.  For available inventory and stock, reservations enter against the aggregated inventory when the customers enters a product amount and adds to cart without reducing the actual inventory amount. These reservations place a temporary hold for that amount of inventory. When the checkout completes and payment is processed, the reservations remain in place. Inventory amounts change during fulfillment with the completed invoice. Merchants can modify sources during fulfillment as stock changes and updates. 
 
 ## Sales Channels 
 
