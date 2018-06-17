@@ -55,7 +55,7 @@ Multi source merchants have multiple locations managing on-hand inventory and fu
 To get started, we recommend:
 
 * Add a source per location
-* Add Stocks as needed for your websites and other sales channels for one or more sources
+* Add stocks as needed for your websites and other sales channels for one or more sources
 * Associate products to your sources (bulk options supported)
 * Configure thresholds, backorders, etc to provide Quantity per Source and accurate Salable Quantity
 
