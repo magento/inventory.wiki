@@ -210,7 +210,7 @@ To follow this tutorial check that you have the same codes website, store and st
 |Main Website  (Code: base)|Main Website Store  (Code: main_website_store)|Default Store View  (Code: default)|
 |Test Website  (Code: additional)|Test Website Store  (Code: test_website_store)|Test Store View  (Code: test)|
 
-### Make Test Website to be the Sales Channel for Stock 1.
+### Make Test Website to be the Sales Channel for Stock 2.
 **Endpoint**  
 `PUT http://<host>/rest/all/V1/inventory/stock/2`
 
