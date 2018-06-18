@@ -62,8 +62,8 @@ See [Token-based authentication](https://devdocs.magento.com/guides/v2.3/get-sta
 **Payload**  
 `  
 {
-"username": "admin",
-"password": "123123q"
+"username": "<admin username>",
+"password": "<admin password>"
 }`
   
 **Response**  
@@ -75,9 +75,11 @@ This token must be specified in the authorization header of every call that requ
 **Complete cURL request sample**
 ```
 endpoint="http://<host>/rest"
+username="<admin username>"
+password="<admin password>"
 admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
  -H "Content-Type: application/json" \
- -d '{"username":"admin","password":"123123q"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
+ -d '{"username":"'"$username"'","password":"'"$password"'"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
 ```
 ## Step 2. Configure the store
 If your Magento MSI was successfully deployed, it doesn't mean that now you can enjoy all the benefits of the Multi-Source Inventory functionality. By default, Magento MSI is configured to use **Single Stock Mode**. This configuration doesn't differ much from usual Magento Open Source. The most recognizable difference of Magento MSI in Single Stock Mode is [Salable Quantity](http://link.is/missing). The main goal of this tutorial is to show Magento MSI working with different **Sources**, **Stocks** and **Sales Channels**. 
@@ -89,7 +91,7 @@ The Default store needs additional configuration to run the REST calls mentioned
 The `name`, `source_code`, `country_id`, and `postcode` attributes are required.
 
 **Endpoint**  
-`POST http://<host>/rest/all/V1/inventory/source`
+`POST http://<host>/rest/all/V1/inventory/sources`
 
 **Headers**  
 `Content-Type application/json`  
@@ -122,7 +124,7 @@ Magento returns an empty array.
 
 **Complete cURL request**
 ```
-source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/source/" \
+source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
 -d '{"source":{"source_code":"'"$source_code_2"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
@@ -131,7 +133,7 @@ You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create
 ### Create additional Stock
 
 **Endpoint**  
-`POST http://<host>/rest/all/V1/inventory/stock`
+`POST http://<host>/rest/all/V1/inventory/stocks`
 
 **Headers**  
 `Content-Type application/json`  
@@ -152,7 +154,7 @@ Magento returns the `stock_id`, which is an integer:
  
 **Complete cURL request**
 ```
-stock_name_2="Stock 2" && stock_id_2=$(curl -X POST "$endpoint/all/V1/inventory/stock/" \
+stock_name_2="Stock 2" && stock_id_2=$(curl -X POST "$endpoint/all/V1/inventory/stocks" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
 -d '{"stock":{"name":"'"$stock_name_2"'"}}') && echo $stock_id_2
