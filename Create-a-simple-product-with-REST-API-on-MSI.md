@@ -226,8 +226,7 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
 {
 	"product": {
 		"sku": "Simple Running Backpack",
-		"name": "Simple Run
-ning Backpack",
+		"name": "Simple Running Backpack",
 		"attribute_set_id": 4,
 		"price": 70,
 		"status": 1,
