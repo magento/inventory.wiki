@@ -260,8 +260,8 @@ backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id
 -d '{"product":{"sku":"'"$productSKU"'","name":"'"$productSKU"'","attribute_set_id":4,"price":70,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
 
-## Unassign the product to another source
-At the moment of writing this tutorial any product that is created is automatically assigned to the Default Source. It is normal and expected behavior but this is not what we want.
+## Unassign the product from the default source
+At the moment of writing this tutorial any product that is created is automatically assigned to the Default Source. It is normal and expected behaviour but this is not what we want.
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/source-items-delete`  
