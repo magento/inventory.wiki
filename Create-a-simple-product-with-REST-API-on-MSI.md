@@ -83,10 +83,10 @@ admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
  -d '{"username":"'"$username"'","password":"'"$password"'"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
 ```
 
-## Step 2. Create a category
+## Step 2. Create a category Sport Equipment
 
 **Endpoint**  
-POST http://<host>/rest/all/V1/categories"
+`POST http://<host>/rest/all/V1/categories"`
 
 **HTTP headers**  
 `Content-Type application/json`  
@@ -97,19 +97,19 @@ POST http://<host>/rest/all/V1/categories"
 {
 	"category": {
 		"parent_id": 2,
-		"name": "Hoodies & Sweatshirts",
+		"name": "Sport Equipment",
 		"is_active": true,
 		"level": 2,
 		"include_in_menu": true,
 		"custom_attributes": [{
 			"attribute_code": "is_anchor",
-			"value": "1"
+			"value":Backpacks "1"
 		}, {
 			"attribute_code": "url_key",
-			"value": "hoodies-sweatshirts"
+			"value": "sport-equipment"
 		}, {
 			"attribute_code": "url_path",
-			"value": "hoodies-sweatshirts"
+			"value": "sport-equipment"
 		}]
 	}
 }
@@ -120,13 +120,56 @@ Full information about the category that was created
 
 **Complete cURL request sample**
 ```
-curl -X POST "$endpoint/all/V1/categories" \
+default_category_id=2 && curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"category":{"parent_id":2,"name":"Hoodies & Sweatshirts","is_active":true,"level":2,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"hoodies-sweatshirts"},{"attribute_code":"url_path","value":"hoodies-sweatshirts"}]}}' | json_pp
+ -d '{"category":{"parent_id":"'"$default_category_id"'","name":"Sport Equipment","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"sport-equipment"},{"attribute_code":"url_path","value":"sport-equipment"}]}}' | json_pp
 ```
 
-## Step 3. Create the product
+## Step 3. Create a category Backpacks
+
+**Endpoint**  
+`POST http://<host>/rest/all/V1/categories"`
+
+**HTTP headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+	"category": {
+		"parent_id": 3,
+		"name": "Backpacks",
+		"is_active": true,
+		"level": 3,
+		"include_in_menu": true,
+		"custom_attributes": [{
+			"attribute_code": "is_anchor",
+			"value": "1"
+		}, {
+			"attribute_code": "url_key",
+			"value": "backpacks"
+		}, {
+			"attribute_code": "url_path",
+			"value": "backpacks"
+		}]
+	}
+}
+```
+
+**Response**  
+Full information about the category that was created
+
+**Complete cURL request sample**
+```
+sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"category":{"parent_id":"'"$sports_equipment_category_id"'","name":"Backpacks","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"backpacks"},{"attribute_code":"url_path","value":"backpacks"}]}}' | json_pp
+```
+
+## Step 4. Create the product
 **Endpoint**  
 `POST http://<host>/rest/test/V1/products`  
 
@@ -135,10 +178,39 @@ curl -X POST "$endpoint/all/V1/categories" \
 `Authorization: Bearer <admin_token>`
 
 **Payload**  
+```
+{
+	"product": {
+		"sku": "Simple Running Backpack",
+		"name": "Simple Running Backpack",
+		"attribute_set_id": 4,
+		"price": 10,
+		"status": 1,
+		"visibility": 4,
+		"type_id": "simple",
+		"weight": 0.8,
+		"extension_attributes": {
+			"website_ids": ["2"],
+			"category_links": [{
+				"position": 0,
+				"category_id": "3"
+			}],
+			"stock_item": {
+				"qty": 250,
+				"is_in_stock": true,
+				"is_qty_decimal": false
+			}
+		}
+	}
+}
+```
 
 **Response**  
 
 **Complete cURL request sample**
 ```
-
+backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id="2" && curl -X POST "$endpoint/test/V1/products" \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer $admin_token" \
+-d '{"product":{"sku":"'"$productSKU"'","name":"'"$productSKU"'","attribute_set_id":4,"price":10,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
