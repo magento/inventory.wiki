@@ -1,14 +1,14 @@
 If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 3. Create categories](#step-3-create-categories)
 
-## Contents
-[Getting started](#getting-started)
-[Complete these prerequisites](#complete-these-prerequisites)
-[Step 1. Get the admin token](#step-1-get-the-admin-token)
-[Step 2. Create additional Source](#step-2-create-additional-source)
-[Step 3. Create categories](#step-3-create-categories)
-[Step 4. Create a product](#step-4-create-a-product)
-[Step 5. Unassign the product from the default source](#step-5-unassign-the-product-from-the-default-source)
-[Step 6. Assign the product to another source](#step-6-assign-the-product-to-another-source)
+## Contents  
+[Getting started](#getting-started)  
+[Complete these prerequisites](#complete-these-prerequisites)  
+[Step 1. Get the admin token](#step-1-get-the-admin-token)  
+[Step 2. Create additional Source](#step-2-create-additional-source)  
+[Step 3. Create categories](#step-3-create-categories)  
+[Step 4. Create a product](#step-4-create-a-product)  
+[Step 5. Unassign the product from the default source](#step-5-unassign-the-product-from-the-default-source)  
+[Step 6. Assign the product to another source](#step-6-assign-the-product-to-another-source)  
 
 ## Getting started
 Each step in this tutorial provides the following information:
