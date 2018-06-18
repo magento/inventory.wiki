@@ -1,4 +1,4 @@
-If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 2. Create a category](#step-2-create-a-category)
+If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 3. Create a category](#step-3-create-a-category)
 
 ## Getting started
 Each step in this tutorial provides the following information:
@@ -50,7 +50,8 @@ Most REST calls to Magento require an authorization token. The token allows Mage
 
 By default, an admin token is valid for 4 hours. To change this value, log in to Admin and go to **Configuration > Services > OAuth > Access Token Expiration**.
 
-See [Token-based authentication](https://devdocs.magento.com/guides/v2.3/get-started/authentication/gs-authentication-token.html) for more information about authorization tokens.
+See [Token-based authentication](https://devdocs.magento.com/guides/v2.3/get-started/authentication/gs-authentication-token.html) for more information abo
+ut authorization tokens.
 
 **Endpoint**  
 `POST http://<host>/rest/default/V1/integration/admin/token`  
@@ -82,8 +83,51 @@ admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
  -H "Content-Type: application/json" \
  -d '{"username":"'"$username"'","password":"'"$password"'"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
 ```
+## Step 2. Create additional Source
+The `name`, `source_code`, `country_id`, and `postcode` attributes are required.
 
-## Step 2. Create a category Sport Equipment
+**Endpoint**  
+`POST http://<host>/rest/all/V1/inventory/sources`
+
+**Headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+   "source" : {
+      "description" : " Source #17",
+      "source_code" : "txspeqs",
+      "phone" : "(555) 555-5555",
+      "email" : "sales@company.com",
+      "postcode" : "77010",
+      "longitude" : -95.383056,
+      "enabled" : true,
+      "contact_name" : "Ethan Carter",
+      "latitude" : 29.762778,
+      "region_id" : 57,
+      "region" : "Texas",
+      "name" : "Texas Sport Equipment Source #017",
+      "country_id" : "US",
+      "city" : "Houston"
+   }
+}
+```
+**Response**  
+Magento returns an empty array.  
+`[]`
+
+**Complete cURL request**
+```
+source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
+ -H 'Content-Type: application/json' \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"source":{"source_code":"'"$source_code_2"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
+```
+You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
+
+## Step 3. Create a category Sport Equipment
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/categories"`
@@ -182,7 +226,8 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
 {
 	"product": {
 		"sku": "Simple Running Backpack",
-		"name": "Simple Running Backpack",
+		"name": "Simple Run
+ning Backpack",
 		"attribute_set_id": 4,
 		"price": 10,
 		"status": 1,
@@ -212,5 +257,68 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
 backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id="2" && curl -X POST "$endpoint/test/V1/products" \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer $admin_token" \
--d '{"product":{"sku":"'"$productSKU"'","name":"'"$productSKU"'","attribute_set_id":4,"price":10,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
+-d '{"product":{"sku":"'"$productSKU"'","name":"'"$productSKU"'","attribute_set_id":4,"price":70,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
+```
+
+## Unassign the product to another source
+At the moment of writing this tutorial any product that is created is automatically assigned to the Default Source. It is normal and expected behavior but this is not what we want.
+
+**Endpoint**  
+`POST http://<host>/rest/all/V1/inventory/source-items-delete`  
+
+**HTTP headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+	"sourceItems": [{
+		"sku": "Simple Running Backpack",
+		"source_code": "default"
+	}]
+}
+```
+
+**Response**  
+Magento returns an empty array.  
+`[]`
+
+**Complete cURL request sample**
+```
+source_code_1="default" && curl -X POST "$endpoint/all/V1/inventory/source-items-delete" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"sourceItems":[{"sku":"'"$productSKU"'","source_code":"'"$source_code_1"'"}]}'
+```
+
+## Assign the product to another source
+
+**Endpoint**  
+`POST http://<host>/rest/all/V1/inventory/source-items-delete`  
+
+**HTTP headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+	"sourceItems": [{
+		"sku": "Simple Running Backpack",
+		"source_code": "default"
+	}]
+}
+```
+
+**Response**  
+Magento returns an empty array.  
+`[]`
+
+**Complete cURL request sample**
+```
+source_code_1="default" && curl -X POST "$endpoint/all/V1/inventory/source-items-delete" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"sourceItems":[{"sku":"'"$productSKU"'","source_code":"'"$source_code_1"'"}]}'
 ```
