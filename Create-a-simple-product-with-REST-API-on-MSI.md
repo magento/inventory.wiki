@@ -1,7 +1,4 @@
-If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 3. Create categories](#step-3-create-categories)
-
-
-## Step 3. Create categories
+## Create categories
 at this point we are going to create 2 categories: ** Sports Equipment** and **Backpacks**  
 
 **Endpoint**  
@@ -73,7 +70,7 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
  -d '{"category":{"parent_id":"'"$sports_equipment_category_id"'","name":"Backpacks","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"backpacks"},{"attribute_code":"url_path","value":"backpacks"}]}}' | json_pp
 ```
 
-## Step 4. Create a product
+## Create a Simple product
 **Endpoint**  
 `POST http://<host>/rest/test/V1/products`  
 
