@@ -1,4 +1,14 @@
-If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 3. Create categories](#step-3-create-a-category)
+If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 3. Create categories](#step-3-create-categories)
+
+## Contents
+[Getting started](#getting-started)
+[Complete these prerequisites](#complete-these-prerequisites)
+[Step 1. Get the admin token](#step-1-get-the-admin-token)
+[Step 2. Create additional Source](#step-2-create-additional-source)
+[Step 3. Create categories](#step-3-create-categories)
+[Step 4. Create a product](#step-4-create-a-product)
+[Step 5. Unassign the product from the default source](#step-5-unassign-the-product-from-the-default-source)
+[Step 6. Assign the product to another source](#step-6-assign-the-product-to-another-source)
 
 ## Getting started
 Each step in this tutorial provides the following information:
@@ -128,7 +138,7 @@ source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 
 ## Step 3. Create categories
-at this poing we are going to create 2 categories: **Sport Equipment** and **Backpacks**  
+at this point we are going to create 2 categories: ** Sports Equipment** and **Backpacks**  
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/categories"`
@@ -142,7 +152,7 @@ at this poing we are going to create 2 categories: **Sport Equipment** and **Bac
 {
 	"category": {
 		"parent_id": 2,
-		"name": "Sport Equipment",
+		"name": "Sports Equipment",
 		"is_active": true,
 		"level": 2,
 		"include_in_menu": true,
@@ -151,10 +161,10 @@ at this poing we are going to create 2 categories: **Sport Equipment** and **Bac
 			"value":Backpacks "1"
 		}, {
 			"attribute_code": "url_key",
-			"value": "sport-equipment"
+			"value": "sports-equipment"
 		}, {
 			"attribute_code": "url_path",
-			"value": "sport-equipment"
+			"value": "sports-equipment"
 		}]
 	}
 }
@@ -191,7 +201,7 @@ Full information about the category that was created
 default_category_id=2 && curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"category":{"parent_id":"'"$default_category_id"'","name":"Sport Equipment","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"sport-equipment"},{"attribute_code":"url_path","value":"sport-equipment"}]}}' | json_pp
+ -d '{"category":{"parent_id":"'"$default_category_id"'","name":"Sport Equipment","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"sports-equipment"},{"attribute_code":"url_path","value":"sports-equipment"}]}}' | json_pp
 
 sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
@@ -199,7 +209,7 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
  -d '{"category":{"parent_id":"'"$sports_equipment_category_id"'","name":"Backpacks","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"backpacks"},{"attribute_code":"url_path","value":"backpacks"}]}}' | json_pp
 ```
 
-## Step 4. Create the product
+## Step 4. Create a product
 **Endpoint**  
 `POST http://<host>/rest/test/V1/products`  
 
