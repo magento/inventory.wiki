@@ -125,9 +125,9 @@ Magento returns an empty array.
 **Complete cURL request**
 ```
 source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
--H 'Content-Type: application/json' \
--H "Authorization: Bearer $admin_token" \
--d '{"source":{"source_code":"'"$source_code_2"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
+ -H 'Content-Type: application/json' \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"source":{"source_code":"'"$source_code_2"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
 ```
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 ### Create additional Stock
@@ -155,9 +155,9 @@ Magento returns the `stock_id`, which is an integer:
 **Complete cURL request**
 ```
 stock_name_2="Stock 2" && stock_id_2=$(curl -X POST "$endpoint/all/V1/inventory/stocks" \
--H 'Content-Type: application/json' \
--H "Authorization: Bearer $admin_token" \
--d '{"stock":{"name":"'"$stock_name_2"'"}}') && echo $stock_id_2
+ -H 'Content-Type: application/json' \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"stock":{"name":"'"$stock_name_2"'"}}') && echo $stock_id_2
 ```
 ### Assign Source to Stock
 
@@ -190,9 +190,9 @@ Magento returns empty array.
 **Complete cURL request**
 ```
 curl -X POST "$endpoint/all/V1/inventory/stock-source-links" \
--H 'Content-Type: application/json' \
--H "Authorization: Bearer $admin_token" \
--d '{"links":[{"stock_id": "'"$stock_id_2"'","source_code":"'"$source_code_2"'","priority":1}]}'
+ -H 'Content-Type: application/json' \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"links":[{"stock_id": "'"$stock_id_2"'","source_code":"'"$source_code_2"'","priority":1}]}'
 ```
 ### Reindex and flush cache
 
@@ -242,9 +242,9 @@ To follow this tutorial check that you have the same codes website, store and st
 **Complete cURL request**
 ```
 curl -X PUT "$endpoint/all/V1/inventory/stocks/$stock_id_2" \
--H 'Content-Type: application/json' \
--H "Authorization: Bearer $admin_token" \
--d '{"stock":{"stock_id":"'"$stock_id_2"'","name":"'"$stock_name_2"'","extension_attributes":{"sales_channels":[{"type":"website","code":"test"}]}}}'
+ -H 'Content-Type: application/json' \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"stock":{"stock_id":"'"$stock_id_2"'","name":"'"$stock_name_2"'","extension_attributes":{"sales_channels":[{"type":"website","code":"test"}]}}}'
 ```
 
 ### Set the payment method
@@ -316,9 +316,9 @@ Magento assigned this user id value of 1.
 **Complete cURL request**
 ```
 store_id=2 && website_id=2 && store_view_code="test" && curl -X POST $endpoint/$store_view_code/V1/customers \
--H "Content-Type: application/json" \
--H "Authorization: Bearer $admin_token" \
--d '{"customer":{"store_id":2,"website_id":2,"lastname":"Doe","firstname":"Jane","email":"jdoe@example.com","addresses":[{"defaultBilling":true,"defaultShipping":true,"firstname":"Jane","lastname":"Doe","region":{"regionCode":"NY","regionId":43,"region":"New York"},"countryId":"US","postcode":"10755","city":"Purchase","street":["123 Oak Ave"],"telephone":"512-555-1111"}]},"password":"Password1"}' | json_pp
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"customer":{"store_id":2,"website_id":2,"lastname":"Doe","firstname":"Jane","email":"jdoe@example.com","addresses":[{"defaultBilling":true,"defaultShipping":true,"firstname":"Jane","lastname":"Doe","region":{"regionCode":"NY","regionId":43,"region":"New York"},"countryId":"US","postcode":"10755","city":"Purchase","street":["123 Oak Ave"],"telephone":"512-555-1111"}]},"password":"Password1"}' | json_pp
 ```
 ## Step 4. Get the customer token
 To get a  customer token, you must specify the user’s username and password in the payload.
@@ -332,8 +332,8 @@ To get a  customer token, you must specify the user’s username and password in
 **Payload**  
 ``` 
 {
-"username": "jdoe@example.com",
-"password": "Password1"
+    "username": "jdoe@example.com",
+    "password": "Password1"
 }
 ```
   
@@ -360,7 +360,7 @@ customer_token=$(curl -X POST "$endpoint/$store_view_code/V1/integration/custome
 None
 
 **Response**
-The response is the `1`
+Magento returns the `quote_id`, which is an integer: `1`
 
 **Complete cURL request sample**
 ```
