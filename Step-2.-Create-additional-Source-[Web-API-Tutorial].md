@@ -41,4 +41,4 @@ source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
 ```
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 
-[<< back ](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5Den) | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)
+[<< back](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D) | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)
