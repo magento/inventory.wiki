@@ -214,7 +214,7 @@ To follow this tutorial check that you have the same codes website, store and st
 
 ### Make Test Website to be the Sales Channel for Stock 2.
 **Endpoint**  
-`PUT http://<host>/rest/all/V1/inventory/stock/2`
+`PUT http://<host>/rest/all/V1/inventory/stocks/2`
 
 **Headers**  
 `Content-Type application/json`  
@@ -241,7 +241,7 @@ To follow this tutorial check that you have the same codes website, store and st
  
 **Complete cURL request**
 ```
-curl -X PUT "$endpoint/all/V1/inventory/stock/$stock_id_2" \
+curl -X PUT "$endpoint/all/V1/inventory/stocks/$stock_id_2" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
 -d '{"stock":{"stock_id":"'"$stock_id_2"'","name":"'"$stock_name_2"'","extension_attributes":{"sales_channels":[{"type":"website","code":"test"}]}}}'
@@ -269,8 +269,9 @@ Magento default configuration is not configured to handle credit card payments o
 If you want to change which offline shipping methods are available, select **Stores > Configuration > Sales > Shipping Methods** in Admin. Enable or disable the shipping methods as desired, then click **Save**.
 Upon clicking **Save**, a notification message states that the cache needs to be refreshed. Click the **Cache Management** link to refresh the cache.
 ## Step 3. Create a customer
+In this step, we assume that you started our tutorial with fresh Magento installation, otherwise you should check whether you have the same `store_id` and `website_id`as we have or replace with your values in the payload. 
 **Endpoint**  
-`POST http://<host>/rest/all/V1/customers`
+`POST http://<host>/rest/test/V1/customers`
 
 **Headers**  
 `Content-Type application/json`  
@@ -279,32 +280,34 @@ Upon clicking **Save**, a notification message states that the cache needs to be
 **Payload**  
 ```
 {
-   "password" : "Password1",
    "customer" : {
+      "store_id" : 2,
+      "website_id" : 2,
       "lastname" : "Doe",
-      "email" : "jdoe@example.com",
       "firstname" : "Jane",
+      "email" : "jdoe@example.com",
       "addresses" : [
          {
-            "postcode" : "10755",
+            "defaultBilling" : true,
+            "defaultShipping" : true,
             "firstname" : "Jane",
+            "lastname" : "Doe",
             "region" : {
                "regionCode" : "NY",
                "regionId" : 43,
                "region" : "New York"
             },
-            "defaultBilling" : true,
-            "defaultShipping" : true,
-            "city" : "Purchase",
-            "telephone" : "512-555-1111",
             "countryId" : "US",
+            "postcode" : "10755",
+            "city" : "Purchase",
             "street" : [
                "123 Oak Ave"
             ],
-            "lastname" : "Doe"
+            "telephone" : "512-555-1111"
          }
       ]
-   }
+   },
+   "password" : "Password1"
 }
 ```
 **Response**  
@@ -312,10 +315,10 @@ Magento assigned this user id value of 1.
 
 **Complete cURL request**
 ```
-curl -X POST $endpoint/all/V1/customers \
+store_id=2 && website_id=2 && store_view_code="test" && curl -X POST $endpoint/$store_view_code/V1/customers \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer $admin_token" \
--d '{"customer":{"default_billing":true,"default_shipping":true,"email":"jdoe@example.com","firstname":"Jane","lastname":"Doe","store_id":1,"website_id":1,"addresses":[{"defaultShipping":true,"defaultBilling":true,"firstname":"Jane","lastname":"Doe","region":{"regionCode":"NY","region":"New York","regionId":43},"postcode":"10755","street":["123 Oak Ave"],"city":"Purchase","telephone":"512-555-1111","countryId":"US"}]},"password":"Password1"}' | json_pp
+-d '{"customer":{"store_id":2,"website_id":2,"lastname":"Doe","firstname":"Jane","email":"jdoe@example.com","addresses":[{"defaultBilling":true,"defaultShipping":true,"firstname":"Jane","lastname":"Doe","region":{"regionCode":"NY","regionId":43,"region":"New York"},"countryId":"US","postcode":"10755","city":"Purchase","street":["123 Oak Ave"],"telephone":"512-555-1111"}]},"password":"Password1"}' | json_pp
 ```
 ## Step 4. Get the customer token
 To get a  customer token, you must specify the user’s username and password in the payload.
@@ -336,11 +339,11 @@ To get a  customer token, you must specify the user’s username and password in
   
 **Response**  
 Magento returns the customer's access token.  
-`5r8cvmpr11j6gmau8990rcj2qk7unh8i`
+`8mu1d2tm0pqojd2vp7fy0mpa3uqv5p2q`
 
 **Complete cURL request sample**
 ```
-customer_token=$(curl -X POST "$endpoint/default/V1/integration/customer/token" \
+customer_token=$(curl -X POST "$endpoint/$store_view_code/V1/integration/customer/token" \
  -H "Content-Type: application/json" \
  -d '{"username":"jdoe@example.com","password":"Password1"}') && echo $customer_token $ && customer_token=$(echo $customer_token | tr -d '"')
 ```
