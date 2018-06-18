@@ -1,6 +1,5 @@
 ## Contents  
-[Getting started](#getting-started)  
-[Complete these prerequisites](#complete-these-prerequisites)  
+[Before you begin](https://github.com/magento-engcom/msi/wiki/Before-you-begin-%5BWeb-API-Tutorial%5D)
 [Step 1. Get the admin token](#step-1-get-the-admin-token)  
 [Step 2. Create additional Source](#step-2-create-additional-source)  
 [Step 3. Create categories](#step-3-create-categories)  
