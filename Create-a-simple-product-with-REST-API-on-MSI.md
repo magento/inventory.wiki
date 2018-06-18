@@ -229,7 +229,7 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
 		"name": "Simple Run
 ning Backpack",
 		"attribute_set_id": 4,
-		"price": 10,
+		"price": 70,
 		"status": 1,
 		"visibility": 4,
 		"type_id": "simple",
@@ -328,4 +328,4 @@ source_code_1="default" && curl -X POST "$endpoint/all/V1/inventory/source-items
  -d '{"sourceItems":[{"sku":"'"$productSKU"'","source_code":"'"$source_code_2"'","quantity":250,"status":1}]}'
 ```
 
-![Products Catalog](http://d9cb23e6.ngrok.io/admin_catalog_simple_product.png)
+![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi_admin_catalog_simple_product_on_non_default_stock.png)
