@@ -1,4 +1,4 @@
-If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 3. Create a category](#step-3-create-a-category)
+If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 3. Create categories](#step-3-create-a-category)
 
 ## Getting started
 Each step in this tutorial provides the following information:
@@ -127,7 +127,8 @@ source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
 ```
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 
-## Step 3. Create a category Sport Equipment
+## Step 3. Create categories
+at this poing we are going to create 2 categories: **Sport Equipment** and **Backpacks**  
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/categories"`
@@ -158,28 +159,8 @@ You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create
 	}
 }
 ```
-
-**Response**  
-Full information about the category that was created
-
-**Complete cURL request sample**
-```
-default_category_id=2 && curl -X POST "$endpoint/all/V1/categories" \
- -H "Content-Type: application/json" \
- -H "Authorization: Bearer $admin_token" \
- -d '{"category":{"parent_id":"'"$default_category_id"'","name":"Sport Equipment","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"sport-equipment"},{"attribute_code":"url_path","value":"sport-equipment"}]}}' | json_pp
-```
-
-## Step 3. Create a category Backpacks
-
-**Endpoint**  
-`POST http://<host>/rest/all/V1/categories"`
-
-**HTTP headers**  
-`Content-Type application/json`  
-`Authorization: Bearer <admin_token>`
-
-**Payload**  
+Repeat this with another payload:  
+**Payload**
 ```
 {
 	"category": {
@@ -207,6 +188,11 @@ Full information about the category that was created
 
 **Complete cURL request sample**
 ```
+default_category_id=2 && curl -X POST "$endpoint/all/V1/categories" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"category":{"parent_id":"'"$default_category_id"'","name":"Sport Equipment","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"sport-equipment"},{"attribute_code":"url_path","value":"sport-equipment"}]}}' | json_pp
+
 sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
@@ -259,7 +245,7 @@ backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id
 -d '{"product":{"sku":"'"$productSKU"'","name":"'"$productSKU"'","attribute_set_id":4,"price":70,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
 
-## Unassign the product from the default source
+## Step 5. Unassign the product from the default source
 At the moment of writing this tutorial any product that is created is automatically assigned to the Default Source. It is normal and expected behaviour but this is not what we want.
 
 **Endpoint**  
@@ -291,7 +277,7 @@ source_code_1="default" && curl -X POST "$endpoint/all/V1/inventory/source-items
  -d '{"sourceItems":[{"sku":"'"$productSKU"'","source_code":"'"$source_code_1"'"}]}'
 ```
 
-## Assign the product to another source
+## Step 6. Assign the product to another source
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/source-items`  
