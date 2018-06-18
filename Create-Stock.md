@@ -37,7 +37,7 @@ For new installations, you start with a Default Stock. We recommend creating new
 7. When done, tap **Save & Continue** to return to the Manage Stock page.
 
 ## Assigned Sources
-The following image shows four sources assigned to Stock1. The Assign Sources Algorithm tries to fulfill the order using Default first, then Test1, Test2, and Test3.
+The following image shows four sources assigned to Stock1. The Assign Sources Algorithm tries to fulfil the order using Default first, then Test1, Test2, and Test3.
 
 **Note:** The Assigned Sources priority only affects the stock. It does not influence the Assigned Sources on the per products (which are ordered by when they are added). 
 
