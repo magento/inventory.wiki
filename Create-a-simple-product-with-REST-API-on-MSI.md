@@ -24,7 +24,7 @@ This section lists the information that is sent to Magento. All payload samples 
 **Response**  
 This section lists the information that Magento sends to the REST client. These values are often referenced in other steps in the tutorial. The values Magento returns might be different than the values listed in the examples provided in this tutorial.
 
-**Complete cURL request sample**
+**Complete cURL request sample**  
 This section contains the code that can be copied and pasted to UNIX-like console emulator (Bourne Shell for example) with cURL support. The information that should be modified by the user will be enclosed between angle brackets. Example:
 ```
 endpoint="http://<host>/rest"
