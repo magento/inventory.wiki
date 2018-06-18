@@ -1,4 +1,4 @@
-If you were redirected to this page from another tutorial then skip sections **Getting started** and **Complete these prerequisites** right to [Step 2. Create the product]
+If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 2. Create the product](#step-2-create-the-product)
 
 ## Getting started
 Each step in this tutorial provides the following information:
