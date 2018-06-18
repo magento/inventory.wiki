@@ -1,6 +1,6 @@
 This is the simplest example of Order Processing that takes into account all the new features that are specific for Multi-Source Inventory. This step-by-step guide is written in the form of a tutorial.
 
-## Before you begin
+## Getting started
 Each step in this tutorial provides the following information:
 
 **Endpoint**  
@@ -59,11 +59,12 @@ See [Token-based authentication](https://devdocs.magento.com/guides/v2.3/get-sta
 `Authorization: Bearer <admin_token>`
 
 **Payload**  
-`  
+```  
 {
 "username": "<admin username>",
 "password": "<admin password>"
-}`
+}
+```
   
 **Response**  
 Magento returns the admin’s access token.  
