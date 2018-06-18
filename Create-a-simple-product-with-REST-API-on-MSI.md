@@ -1,4 +1,4 @@
-If you were redirected to this page from another tutorial then skip sections **Getting started** and **Complete these prerequisites** right to [Step 2. Create the product]
+If you were redirected to this page from another tutorial then skip sections [Getting started](#getting-started) and [Complete these prerequisites](#complete-these-prerequisites) right to [Step 2. Create a category](#step-2-create-a-category)
 
 ## Getting started
 Each step in this tutorial provides the following information:
@@ -83,7 +83,50 @@ admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
  -d '{"username":"'"$username"'","password":"'"$password"'"}') && echo $admin_token && admin_token=$(echo $admin_token | tr -d '"')
 ```
 
-## Step 2. Create the product
+## Step 2. Create a category
+
+**Endpoint**  
+POST http://<host>/rest/all/V1/categories"
+
+**HTTP headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+	"category": {
+		"parent_id": 2,
+		"name": "Hoodies & Sweatshirts",
+		"is_active": true,
+		"level": 2,
+		"include_in_menu": true,
+		"custom_attributes": [{
+			"attribute_code": "is_anchor",
+			"value": "1"
+		}, {
+			"attribute_code": "url_key",
+			"value": "hoodies-sweatshirts"
+		}, {
+			"attribute_code": "url_path",
+			"value": "hoodies-sweatshirts"
+		}]
+	}
+}
+```
+
+**Response**  
+Full information about the category that was created
+
+**Complete cURL request sample**
+```
+curl -X POST "$endpoint/all/V1/categories" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"category":{"parent_id":2,"name":"Hoodies & Sweatshirts","is_active":true,"level":2,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"hoodies-sweatshirts"},{"attribute_code":"url_path","value":"hoodies-sweatshirts"}]}}' | json_pp
+```
+
+## Step 3. Create the product
 **Endpoint**  
 `POST http://<host>/rest/test/V1/products`  
 
@@ -96,3 +139,6 @@ admin_token=$(curl -X POST "$endpoint/V1/integration/admin/token" \
 **Response**  
 
 **Complete cURL request sample**
+```
+
+```
