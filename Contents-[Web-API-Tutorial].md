@@ -8,7 +8,7 @@
 [Step 6. Create another Website]()  
 [Step 7. Make the additional website to be the Sales Channel for additional stock]()  
 [Step 8. Configure shipping and payment methods]()  
-[Step 9. Create a product](https://github.com/magento-engcom/msi/wiki/Step-4.-Create-a-product-%5BWeb-API-Tutorial%5D)  
+[Step 9. Create a product](https://github.com/magento-engcom/msi/wiki/Step-9.-Create-a-product-%5BWeb-API-Tutorial%5D)  
 [Step 10. Unassign the product from the default source](https://github.com/magento-engcom/msi/wiki/Step-5.-Unassign-the-product-from-the-default-source)  
 [Step 11. Assign the product to another source](#step-6-assign-the-product-to-another-source)  
 [Step 12. Register customer for the storeview associated with additional website]()  
