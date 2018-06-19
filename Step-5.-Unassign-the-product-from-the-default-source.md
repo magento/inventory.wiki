@@ -1,1 +1,0 @@
-Step 5. Unassign the product from the default source
