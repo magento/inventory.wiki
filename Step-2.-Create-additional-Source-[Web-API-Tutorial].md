@@ -42,11 +42,11 @@ source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 
 <table width="100%" align="center">
-<tbody width="100%" style="display: block; width: 100%;">
-  <tr width="100%">
-  <td>a
-  <td>f
-  <td>g
-  </tr>
+<tbody width="100%" style="display: block;">
+  <tr width="100%" style="display: block;">
+  <td style="display: inline-block; width: 33%">a
+  <td style="display: inline-block; width: 33%">a
+  <td style="display: inline-block; width: 33%">a
+</tr>
 </tbody>
 </table>
