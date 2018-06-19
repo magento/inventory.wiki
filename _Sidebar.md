@@ -56,8 +56,9 @@
 9. Weekly MSI Demos
     * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/watch?v=RWVKe6iOXjQ&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
 10. Web Api Tutorial
-    * [Contents [Web API Tutorial]](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D)
-
+    * [Contents](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D)
+    * [Before you begin](https://github.com/magento-engcom/msi/wiki/Before-you-begin-%5BWeb-API-Tutorial%5D)
+    * [Step 1. Get the admin token](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)
     * [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI)
     * [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-with-REST-API-on-MSI)
     * [Create a downloadable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-with-REST-API-on-MSI)
