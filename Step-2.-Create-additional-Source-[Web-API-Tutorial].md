@@ -40,13 +40,3 @@ source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
  -d '{"source":{"source_code":"'"$source_code_2"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
 ```
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
-
-<table width="100%" align="center">
-<tbody width="100%" style="display: block !important;">
-  <tr width="100%" style="display: block !important;">
-  <td style="display: inline-block; width: 33%">a
-  <td style="display: inline-block; width: 33%">a
-  <td style="display: inline-block; width: 33%">a
-</tr>
-</tbody>
-</table>
