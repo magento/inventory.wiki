@@ -43,7 +43,6 @@ where:
 * [Generate a local API reference](https://devdocs.magento.com/guides/v2.3/rest/generate-local.html).
 * Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).  
 
-<p align="center">
+
 [<< back ](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)
----|---|---
-</p>
+---|:---:|---
