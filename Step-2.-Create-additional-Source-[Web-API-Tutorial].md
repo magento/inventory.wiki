@@ -43,8 +43,10 @@ You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create
 
 <p align="center">
     <table align="center" width="100%">
-        <tr width="100%">
-            <td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td><td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">Table of Contents</a></td><td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Step-3.-Create-additional-Stock-%5BWb-API-Tutorial%5D">:arrow_forward: Next Step</a></td>
-        </tr>
+        <tbody width="100%">
+	        <tr>
+	            <td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td><td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">Table of Contents</a></td><td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Step-3.-Create-additional-Stock-%5BWb-API-Tutorial%5D">:arrow_forward: Next Step</a></td>
+	        </tr>
+        </tbody>
     </table>
 </p>
