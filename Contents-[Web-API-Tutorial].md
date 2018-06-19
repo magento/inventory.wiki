@@ -4,5 +4,5 @@
 [Step 2. Create additional Source](#step-2-create-additional-source)  
 [Step 3. Create categories](#step-3-create-categories)  
 [Step 4. Create a product](https://github.com/magento-engcom/msi/wiki/Step-4.-Create-a-product-%5BWeb-API-Tutorial%5D)  
-[Step 5. Unassign the product from the default source](#step-5-unassign-the-product-from-the-default-source)  
+[Step 5. Unassign the product from the default source](https://github.com/magento-engcom/msi/wiki/Step-5.-Unassign-the-product-from-the-default-source)  
 [Step 6. Assign the product to another source](#step-6-assign-the-product-to-another-source)  
