@@ -41,12 +41,10 @@ source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
 ```
 You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
 
-[:arrow_backward: Previous Step](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D) | [Table of Contents](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [Next Step :arrow_forward:](https://github.com/magento-engcom/msi/wiki/Step-3.-Create-additional-Stock-%5BWb-API-Tutorial%5D)
-
 <p align="center">
-    <table>
-        <tr>
-            <td>a</td><td>b</td><td>c</td>
+    <table align="center" width="100%">
+        <tr width="100%">
+            <td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td><td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">Table of Contents</a></td><td width="33.333333%"><a href="https://github.com/magento-engcom/msi/wiki/Step-3.-Create-additional-Stock-%5BWb-API-Tutorial%5D">:arrow_forward: Next Step</a></td>
         </tr>
     </table>
 </p>
