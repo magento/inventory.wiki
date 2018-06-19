@@ -386,9 +386,4 @@ To add a downloadable product to a cart, you must provide `SKU`, ..., and the `q
 ### Add a virtual product to a cart
 To add a virtual product to a cart, you must provide `SKU`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-with-REST-API-on-MSI). The following example adds a `Virtual Product MSM 1` to the cart.
 
-## Step 7. Prepare for checkout
-## Step 8. Create an order
-## Step 9. Create an invoice
-## Step 10. Create a shipment
-## Step 11. Issue a partial refund
 
