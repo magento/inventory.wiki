@@ -1,3 +1,5 @@
+This is the simplest example of Order Processing that takes into account all the new features that are specific for Multi-Source Inventory. This step-by-step guide is written in the form of a tutorial.
+
 ## Getting started
 Each step in this tutorial provides the following information:
 
