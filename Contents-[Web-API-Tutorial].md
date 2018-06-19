@@ -10,7 +10,7 @@
 [Step 8. Configure shipping and payment methods]()  
 [Step 9. Create a product](https://github.com/magento-engcom/msi/wiki/Step-9.-Create-a-product-%5BWeb-API-Tutorial%5D)  
 [Step 10. Unassign the product from the default source](https://github.com/magento-engcom/msi/wiki/Step-10.-Unassign-the-product-from-the-default-source-%5BWeb-API-Tutorial%5D)  
-[Step 11. Assign the product to another source](https://github.com/magento-engcom/msi/wiki/Step-10.-Assign-the-product-to-another-source)  
+[Step 11. Assign the product to another source](https://github.com/magento-engcom/msi/wiki/Step-10.-Assign-the-product-to-another-source-%5BWeb-API-Tutorial%5D)  
 [Step 12. Register customer for the storeview associated with additional website]()  
 [Step 13. Get the customer token]()  
 [Step 14. Create a cart and add products to it]()  
