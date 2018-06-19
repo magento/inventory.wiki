@@ -5,7 +5,7 @@
 [Step 3. Create additional Stock](https://github.com/magento-engcom/msi/wiki/Step-3.-Create-additional-Stock-%5BWb-API-Tutorial%5D)  
 [Step 4. Assign Source to Stock](https://github.com/magento-engcom/msi/wiki/Step-4.-Assign-Source-to-Stock-%5BWeb-API-Tutorial%5D)  
 [Step 5. Reindex and flush cache](https://github.com/magento-engcom/msi/wiki/Step-5.-Reindex-and-flush-cache-%5BWeb-API-Tutorial%5D)  
-[Step 6. Create another Website]()  
+[Step 6. Create another Website](https://github.com/magento-engcom/msi/wiki/Step-6.-Create-another-Website-%5BWeb-API-Tutorial%5D)  
 [Step 7. Make the additional website to be the Sales Channel for additional stock]()  
 [Step 8. Configure shipping and payment methods]()  
 [Step 9. Create a product](https://github.com/magento-engcom/msi/wiki/Step-9.-Create-a-product-%5BWeb-API-Tutorial%5D)  
