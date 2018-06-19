@@ -6,7 +6,7 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 
 * [Assigning Products to Sources in the Admin](#assigning-products-to-sources-in-the-admin)
 * [Modifying Quantities and Notifications in the Admin](#modifying-quantities-and-notifications-in-the-admin)
-* Transferring Quantity between Sources
+* [Transferring Quantity between Sources for a Product](#transfers)
 * Modifying Source Assignment and Quantity During Import
 * Exporting Source Information
 * Mass Action Transfer
@@ -57,7 +57,7 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 
 5. To save, in the upper-right corner, tap **Save** or **Save and Close**.
 
-## Transferring Quantity between Sources for a Product
+## Transferring Quantity between Sources for a Product {#transfers}
 To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin.
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**. 
