@@ -1,4 +1,13 @@
 #### Navigation
+<table align="right">
+<tbody>
+<tr>
+<td>back
+<td>next
+</tr>
+</tbody>
+</table>
+
 [<< back ](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)
 ---|:------:|---
 
