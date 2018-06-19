@@ -1,116 +1,117 @@
-The following information describes the special configurations to consider when implementing MSI with products.
+Before assigning products to your source location(s), you need [Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) and [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources). By default, you start with a Default Source and Stock. We recommend adding sources prior to assigning your products. In order to sell products through your website, you must have the source, such as a warehouse, assigned to the stock.
 
-For basic information about working with products in Magento, see the Products documentation (Catalog > Products in the Magento User Guide) that describes how to create and maintain stocks of products.  
+For basic information about working with products in Magento, see our [Products](https://docs.magento.com/m2/ce/user_guide/catalog/product-types.html) documentation.
 
-# Sources and Stock
-If you do not create stock in your website, you will not be able to connect your products to their sources in your inventory.  In order to sell products, or stock, from your website, you must have the source, such as a warehouse, assigned to the stock.
+Assign products to your sources through the Magento Admin or in bulk. You can edit products to modify the Source and inventory quantity.  the default Source for products from the product edit page, and update the quantity on the same Sources grid on that page. You can see the new source and quantity in the Default Source row in the Sources section of the product when you save it.
 
-As described in the Assign Stock to Sites part of this chapter, new stock is created by default when you create a new website, and you can then assign that stock (or any other stock) to any of multiple websites if you have a multisite installation. 
-
-The remainder of this section describes how you can update the default Source for products from the product edit page, and update the quantity on the same Sources grid on that page. You can see the new source and quantity in the Default Source row in the Sources section of the product when you save it.
-
-Specifically, the following subjects are described in this section:
-
-* Assigning Products to Sources
-* Modifying Quantity for Products by Source
-* Transferring Quantity between Sources for a Product
-* Modifying Other Settings by Source for a Product
+* [Assigning Products to Sources in the Admin](#assigning-products-to-sources-in-the-admin)
+* [Modifying Quantities and Notifications in the Admin](#modifying-quantities-and-notifications-in-the-admin)
+* Transferring Quantity between Sources
 * Modifying Source Assignment and Quantity During Import
 * Exporting Source Information
 * Mass Action Transfer
 
-# Assigning Products to Sources
-To assign products to sources, open the Products page by tapping Catalog on the Admin menu and then choosing Products. 
+## Assigning Products to Sources in the Admin
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-products.png)
-:--:
-*Products Page*
+1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**. 
 
-Then open the Edit Product page for the particular product you want by clicking Edit in the Action column for the product. The Edit Product page opens.  Scroll down the Edit Product page to the Sources area.
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-products.png)
+    :--:
+    *Products Page*
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
-:--:
-*Sources Area of Edit Product Page*  
+2. Select a product to edit. Scroll down the page to the **Sources** area.
+    This section allows you to modify the source, update inventory quantities, and more. 
 
-To assign a source to the product, tap the Assign Sources button, and the Assign Sources page opens.  
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
+    :--:
+    *Sources Area of Edit Product Page*  
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
-:--:
-*Assign Sources Page*
+3. To add a source, tap **Assign Sources**. The **Assign Sources** page displays.
 
-Assign a source by tapping the checkbox next to the source you want.  Then tap the Done button, the Assign Sources page closes, and you are returned to the Edit Product page. There you can see the new sources assigned to the product.  
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources2.png)
+    :--:
+    *Assign Sources Page*
 
-# Modifying Quantity for Products by Source
+4. Browse or search for a source you want to add. Click the checkbox next to the source(s) you want to add for the product. 
 
-To change the quantity of product in stock, change the number in the Qty field for the source.  
+5. Tap **Done** to save.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
-:--:
-*Assigned Sources*
+6. See the next section to review and update the quantity of inventory at each source.  
 
-When you are done, tap the Save button.
+## Modifying Quantities and Notifications in the Admin
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-save-button.png)
-:--:
-*Edit Product Save Button*
+1. If the product page is not open, on the Admin sidebar, tap **Catalog**. Then, choose **Products**. Select a product to edit. and scroll down the page to the **Sources** area.
+    
+2. To change the available quantity of product per source, update the **Qty** field.  
 
-# Transferring Quantity between Sources for a Product
-To transfer stock between sources, go to the Sources area of the Edit Product page, tap the Assign Sources button, and assign to the product the sources between which you want to transfer stock.  Then return to the Sources area of the Edit Product page and change the numbers in the Qty column as necessary. When you are done, tap Save.
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
+    :--:
+    *Quantity per Source*
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
-:--:
-*Multiple Sources Available to Transfer Stock*
+3. To send a notification for inventory quantities, do one of the following:
 
-# Modifying Other Settings by Source for a Product
+    * To configure a specific amount, enter an inventory amount for **Notify Quantity** and leave the checkbox unchecked.
+    * To use the system default, click **Notify Quantity Use default**. The default is set in the **Notify for Quantity Below** in the [**Advanced Inventory** page](https://docs.magento.com/m2/ee/user_guide/catalog/inventory.html).
 
-You can also adjust other settings in the Assign Sources grid. These include the Source Item Status, the Notify Quantity, and whether to use the default setting for notification.  
+4. To hide a source's inventory from shipments without removing the source, select **Out of Stock** for **Source Item Status**. The SSA and shipment options only access sources listed as **In Stock** with available inventory quantity.
 
-Source Item Status: This is either In Stock or Out of Stock.
+5. To save, in the upper-right corner, tap **Save** or **Save and Close**.
 
-Notify Quantity: The number of items left in stock before notifications are sent warning of low quantity. 
+## Transferring Quantity between Sources for a Product
+To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin.
 
-Notify Quantity Use Default: If the checkbox is checked, then the system uses the default, which is set in the Notify for Quantity Below text box in the Advanced Inventory page. 
+1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**. 
 
-See the Notification section of this chapter for more about configuring product notifications. 
+2. Select a product to edit. and scroll down the page to the **Sources** area.
 
-For general information about notifications, see Getting Started > Basic Configuration > Store Admin > Message Inbox in the Magento User Guide.
+3. If you need to add another source, click **Assign Source**. Locate and add the source(s).
+    
+4. For the source you are removing the inventory from, deduct the amount from the **Qty** field.
 
-# Import-Export
+5. For the source receiving the new stock, add the amount to the **Qty** field.
 
-Magento has functionality to enable you to import and export data files of your inventory.  The MSI extension has extended features enabling import and export of data describing the sources of your stock, and MSI also has the Mass Action Transfer utility (see [Using Mass Action Transfer](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products#using-mass-action-transfer) below).  
+6. To save, in the upper-right corner, tap **Save** or **Save and Close**.
 
-For a description of the standard Magento import-export functionality, see Operations > System > Data Transfer in the Magento User Guide. 
+## Export - Import for Product Updates
 
-##  Modifying Source Assignment and Quantity During Import
+For catalogs with a large amount of products, you may want to use the Export and Import features of Magento. MSI expands by allowing you to export and import products by source. For example, you can export products for a source in Germany without affecting product information for sources in France, England, or the US. 
 
-You import inventory data with the utility on the Import page. To open the Import page, tap System on the Admin panel, then under Data Transfer choose Import.
+For information on basic Magento Import-Export functionality, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/system/data-transfer.html). 
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import.png)
-:--:
-*Import Page*
+The export-import file include the following information according to source:
 
-When importing data with MSI, the source_code and quantity columns in the input file enable you to describe the source assignment and quantity of your stock. This allows you to update and correct any inaccuracies in inventory records regarding sources and quantities of stock in a spreadsheet rather than one at a time through the application interface.  You can also export the same type of information as needed. 
+* `source_code`- The code for sources in Magento. You will see a row for each source and SKU.
+* `sku` - The SKU for the product in Magento. The SKU must match a product in your store to properly update MSI data. 
+* `status` - 0 for Out of Stock. 1 for In Stock. This value must be 1 to purchase stock from this source.
+* `quantity` - The total amount of inventory available for this SKU and source. 
+
+Use this option to quickly update multiple products and assigned sources to update and correct any inaccuracies in inventory records rather than one at a time through the application interface. For a base file, export first and update as needed.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import-export-data.png)
 :--:
 *Import-Export Data*
 
-For general information about importing data into Magento, see Operations > System > Data Transfer > Import in the Magento User Guide.
+### Export Source Product data
 
-##  Exporting Source Information
+1. On the Admin sidebar, tap **System**. Under Data Transfer, choose **Export**.
 
-To open the Export page, tap System on the Admin panel, and then under Data Transfer choose Export.
+2. From the **Entity Type** drop-down menu, select **Stock Sources**. The export only extracts data for products with a SKU. 
 
-To specifically export source information, choose Stock Sources from the Entity Type menu.
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
+    :--:
+    *Export Stock Sources*
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-export-stock-sources.png)
-:--:
-*Export Stock Sources*
+###  Modifying Source Assignment and Quantity During Import
 
-Note that if a product does not have an SKU, information for that product is not exported. 
+1. On the Admin sidebar, tap **System**. Under Data Transfer, choose **Import**.
 
-For general information about exporting data from Magento, see Operations > System > Data Transfer > Export in the Magento User Guide.  
+2. From the **Entity Type** drop-down menu, select **Stock Sources**. 
 
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import.png)
+    :--:
+    *Import Page*
+
+<!--  did not find this anywhere in the UI
 ##  Using Mass Action Transfer
 
 You can use the use the Mass Action feature when you want to transfer inventory between sources, but do not want  to edit each product individually. This can save you a great deal of time with large inventories.  
@@ -122,12 +123,27 @@ You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Man
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action1.png)
 :--:
 *Mass Action Transfer*
+-->
 
-###  Single Source and Multisource Modes
+##  Single and Multi Source Modes
 
-Whether the system runs in single source or multisource mode depends on how many active sources there are. If there is more than one active source, then the system is in multisource mode. 
+When you create an additional source beyond the default, MSI enters Multi Source mode. The system runs in a Single or Multi Source mode depending on the number of active sources in the Magento Admin. 
 
-Here are the sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode:
+Configurations with one source do not need to prioritize or manage salable products across multiple sources. If you have a single warehouse, you should only edit the Default Source. If you created additional sources and only have one warehouse, edit and disable the additional sources.
+
+The Product and Shipping pages provide additional options for Multi Source mode stores. See the following for those additional features and differences.
+
+* **Quantity per Source** - On the Products page, each product displays the inventory per source, based on available inventory regardless of thresholds and source assignments.
+
+* **Assign Sources for Products** - When editing products, an Assign Sources section displays to assign inventory per source.  Currently, only Simple, Configurable, Virtual, and Downloadable products support multi-sourcing.  Bundle and Grouped products can be created and managed with only the default source and stock. 
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-multisource-setting.png)
+    :--:
+    *Assign Sources Grid Present on Edit Product Page when System Is in Multisource Mode* 
+
+* **Source Selection for Shipments** - This page allows you to rerun the SSA or override source selections for fulfilling an order. 
+
+<!-- Here are the sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources-enabled2.png)
 :--:
@@ -146,12 +162,4 @@ You set a source as active or inactive by tapping its Enable button to Yes or No
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-source-enable.png)
 :--:
 *Enable Source Button*
-
-Whether the system is in single source or multisource mode affects the functionality of the Product and Shipping pages. In single-source mode you see the standard pages, without multisource functionality. In multisource mode, the Product pages add source item management items.  
-
-Here is the Assign Sources section of the Edit Product page, which is only present when the system is in multisource mode (there is more than one source enabled).  Currently, only Simple, Configurable, Virtual, and Downloadable products support multisourcing.  Bundle and Grouped products can be created and managed with only the default source and stock. Also, this release does not allow disabling of the default source.
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-multisource-setting.png)
-:--:
-*Assign Sources Grid Present on Edit Product Page when System Is in Multisource Mode* 
-
+-->
