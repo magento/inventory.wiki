@@ -2,13 +2,14 @@
 Let keep the Default attribute set from changing and create one new attribute set where we can add anything we will need.
 
 **Endpoint**  
-`POST http://<host>/rest/all/V1/products/attribute-sets
+`POST http://<host>/rest/all/V1/products/attribute-sets`
 
 **HTTP headers**  
 `Content-Type application/json`  
 `Authorization: Bearer <admin_token>`
 
-**Payload**
+**Payload**  
+```
 {
   "attributeSet": {
     "attribute_set_name": "Configurable Hoodies and Sweatshirts",
@@ -16,7 +17,7 @@ Let keep the Default attribute set from changing and create one new attribute se
   },
   "skeletonId": 4
 }
-
+```
 **Response**  
 Full information about the attribute set that was created
 
