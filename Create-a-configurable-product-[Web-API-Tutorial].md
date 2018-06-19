@@ -57,7 +57,7 @@ POST /V1/products/attribute-sets/attributes
 `Authorization: Bearer <admin_token>`
 
 **Payload**
-```
+```json
 {
 	"attribute": {
 		"attribute_code": "size",
