@@ -1,7 +1,7 @@
 ## Contents  
 [Before you begin](https://github.com/magento-engcom/msi/wiki/Before-you-begin-%5BWeb-API-Tutorial%5D)  
 [Step 1. Get the admin token](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)  
-[Step 2. Create additional Source](#step-2-create-additional-source)  
+[Step 2. Create additional Source](https://github.com/magento-engcom/msi/wiki/Step-2.-Create-additional-Source-%5BWeb-API-Tutorial%5D)  
 [Step 3. Create additional Stock](https://github.com/magento-engcom/msi/wiki/Step-3.-Create-additional-Stock)  
 [Step 4. Assign Source to Stock]()  
 [Step 5. Reindex and flush cache]()  
