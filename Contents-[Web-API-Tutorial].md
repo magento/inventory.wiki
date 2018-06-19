@@ -13,7 +13,7 @@
 [Step 11. Assign the product to another source](https://github.com/magento-engcom/msi/wiki/Step-10.-Assign-the-product-to-another-source-%5BWeb-API-Tutorial%5D)  
 [Step 12. Register customer for the storeview associated with additional website](https://github.com/magento-engcom/msi/wiki/Step-12.-Register-customer-for-the-storeview-associated-with-additional-website-%5BWeb-API-Tutorial%5D)  
 [Step 13. Get the customer token](https://github.com/magento-engcom/msi/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D)  
-[Step 14. Create a cart and add products to it]()  
+[Step 14. Create a cart and add products to it](https://github.com/magento-engcom/msi/wiki/Step-14.-Create-a-cart-and-add-products-to-it-%5BWeb-API-Tutorial%5D)  
 [Step 15. Prepare for checkout]()  
 [Step 16. Create an order]()  
 [Step 17. Create an invoice]()  
