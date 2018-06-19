@@ -39,13 +39,14 @@ POST /V1/products/attribute-sets/groups
   }
 }
 ```
-
+## Assign attributes
 POST /V1/products/attribute-sets/attributes
 ```
 {
   "attributeSetId": 9,
-  "attributeGroupId": 7,
+  "attributeGroupId": 30,
   "attributeCode": "size",
+  "sortOrder": 0
 }
 ```
 ## Create an attribute
