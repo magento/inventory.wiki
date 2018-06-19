@@ -19,7 +19,7 @@ Let keep the Default attribute set from changing and create one new attribute se
 }
 ```
 **Response**  
-Full information about the attribute set that was created
+Full information about the attribute set that was created with assigned `attribute_set_id` equal to `9`
 
 **Complete cURL request sample**
 ```
