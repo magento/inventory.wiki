@@ -1,4 +1,4 @@
-## Create an attribute set for our configurations
+## Create an attribute set for configurations
 Let keep the Default attribute set from changing and create one new attribute set where we can add anything we will need.
 
 **Endpoint**  
@@ -22,20 +22,22 @@ Let keep the Default attribute set from changing and create one new attribute se
 Full information about the attribute set that was created with assigned `attribute_set_id` equal to `9`
 
 **Complete cURL request sample**
-```
+```shell
 curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"attributeSet":{"attribute_set_name":"Configurable Hoodies and Sweatshirts","entity_type_id":4},"skeletonId":4}' | json_pp
 ```
-POST /V1/products/attribute-sets/groups
+
+Place an attribute to the correct group
+**Endpoint**  
+` PUT /V1/products/attribute-sets/9/groups`
 ```
 {
   "group": {
-    "attribute_group_id": "7",
+    "attribute_group_id": "30",
     "attribute_group_name": "Product Details",
-    "attribute_set_id": 4
-    
+    "attribute_set_id": 9
   }
 }
 ```
