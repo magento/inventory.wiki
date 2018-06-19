@@ -5,7 +5,7 @@
 [Step 3. Create additional Stock]()  
 [Step 4. Assign Source to Stock]()  
 [Step 5. Reindex and flush cache]()  
-[Step 6. Create another Website]()
+[Step 6. Create another Website]()  
 [Step 7. Make the additional website to be the Sales Channel for additional stock]()  
 [Step 8. Configure shipping and payment methods]()  
 [Step 9. Create a product](https://github.com/magento-engcom/msi/wiki/Step-4.-Create-a-product-%5BWeb-API-Tutorial%5D)  
