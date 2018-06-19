@@ -14,7 +14,7 @@ MSI gives you the ability to:
 * Assign products and allocate inventory across all sources 
 * Prioritize sources for order fulfillment
 * Ship partial and distributed shipments from multiple locations to fulfill an order
-* Automate salable and available inventory amounts 
+* Track salable and available inventory quantities, including thresholds 
 * Receive notifications for low available inventory, low salable inventory, and backorders
 * Integrate with ERP systems for order and inventory management
 
@@ -60,16 +60,20 @@ For example, you may have a single website selling and shipping all products fro
 
 To get started, we recommend:
 
-1. Add a source per location
-2. Add stocks as needed for your websites and other sales channels for one or more sources
-3. Associate products to your sources (bulk options supported)
-4. Configure thresholds, backorders, etc to provide Quantity per Source and accurate Salable Quantity
+1. Add a source per location.
+2. Add stocks as needed for your websites and other sales channels for one or more sources.
+3. Associate products to your sources (bulk options supported).
+4. Configure thresholds, backorders, etc to provide Quantity per Source and accurate Salable Quantity.
 
-## Application Programming Interfaces and Export-Import Process
+## Export-Import for Products
 
-Other benefits of MSI are its efficient export-import process, and its Mass Action Transfer and Application Programming Interfaces (APIs).  The latter are helpful if you have many products and inventory locations. The APIs can be helpful for moving stock, creating reports, synchronizing with external Enterprise Resource Planning (ERP) systems, and so on.  
+For large catalogs, assigning Mass Action Transfer and Application Programming Interfaces (APIs).  The latter are helpful if you have many products and inventory locations. 
 
-MSI has its own inventory export-import mechanism that provides the ability to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
+MSI has its own inventory export-import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
+
+## APIs
+
+MSI provides APIs for moving stock, creating reports, synchronizing with external Enterprise Resource Planning (ERP) systems, and so on. See documentation in this wiki for API information. We'll add tutorials and documentation as available.
 
 ## Install and upgrade MSI
 
