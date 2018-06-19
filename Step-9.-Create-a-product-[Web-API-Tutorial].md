@@ -7,4 +7,4 @@ Choose what type of product you would like to create now.
 [Create a Bundle Product]()  
 [Create a Grouped Product]()  
 
-[<< back ]() | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>](https://github.com/magento-engcom/msi/wiki/Step-5.-Unassign-the-product-from-the-default-source)
+[<< back ]() | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>]()
