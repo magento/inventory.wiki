@@ -67,9 +67,9 @@ To get started, we recommend:
 
 ## Export-Import for Products
 
-For large catalogs, assigning Mass Action Transfer and Application Programming Interfaces (APIs).  The latter are helpful if you have many products and inventory locations. 
+For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. MSI supports assigning inventory amounts using the Mass Action Transfer utility and export-import. 
 
-MSI has its own inventory export-import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
+MSI has an advanced inventory export-import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
 
 ## APIs
 
