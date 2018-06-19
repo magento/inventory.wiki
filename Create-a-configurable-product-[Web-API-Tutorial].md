@@ -28,7 +28,26 @@ curl -X POST "$endpoint/all/V1/categories" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"attributeSet":{"attribute_set_name":"Configurable Hoodies and Sweatshirts","entity_type_id":4},"skeletonId":4}' | json_pp
 ```
+POST /V1/products/attribute-sets/groups
+```
+{
+  "group": {
+    "attribute_group_id": "7",
+    "attribute_group_name": "Product Details",
+    "attribute_set_id": 4
+    
+  }
+}
+```
 
+POST /V1/products/attribute-sets/attributes
+```
+{
+  "attributeSetId": 9,
+  "attributeGroupId": 7,
+  "attributeCode": "size",
+}
+```
 
 ## Step 2. Create a category
 
