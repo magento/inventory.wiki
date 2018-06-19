@@ -1,3 +1,7 @@
+#### Navigation
+[<< back ](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)
+---|:------:|---
+
 This is the simplest example of Order Processing that takes into account all the new features that are specific for Multi-Source Inventory. This step-by-step guide is written in the form of a tutorial.
 
 ## Getting started
@@ -43,8 +47,4 @@ where:
 * Install a REST client. You can use any REST client to send calls to Magento. [Postman](https://www.getpostman.com/) is recommended.
 * Know how to construct a REST call in Magento. See [Construct a request](https://devdocs.magento.com/guides/v2.3/get-started/gs-web-api-request.html) for details.
 * [Generate a local API reference](https://devdocs.magento.com/guides/v2.3/rest/generate-local.html).
-* Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).  
-
-
-[<< back ](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [content](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D) | [next >>](https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D)
----|:---:|---
+* Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).
