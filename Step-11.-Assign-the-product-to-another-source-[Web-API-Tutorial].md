@@ -1,6 +1,3 @@
-
-## Step 6. Assign the product to another source
-
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/source-items`  
 
