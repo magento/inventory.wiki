@@ -4,7 +4,10 @@ After you [create your sources](https://github.com/magento-engcom/msi/wiki/Creat
 * Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. 
 * When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned. 
 
-With a multisite configuration, you can tailor the stocks based on geography. For example, if you have a website targeted to a Swiss base of customers, you can fulfill that website from a Swiss warehouse, while feeding an American website with products from an American warehouse.   
+With a multisite configuration, you can tailor the stocks based on geography. The following are a few examples of source priority:
+
+* For a German website, you may prioritize sources as Germany to England to France with the United States as the lowest priority. These orders fulfill through Europe with a fall-back option of the US.  
+* For orders originating in New York, you may prioritize warehouses in New York to Florida to Texas. For all other orders in the US, you may have the Texas warehouse as highest priority to Florida to New York.
 
 For new installations, you start with a Default Stock. We recommend creating new stock as needed for your sales channels and sources. When you add a new website, MSI automatically creates a new stock. Review and manage your stocks for the new site when you create it.
 
