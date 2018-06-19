@@ -1,5 +1,5 @@
 ## Create categories
-at this point we are going to create 2 categories: ** Sports Equipment** and **Backpacks**  
+At this point we are going to create 2 categories: **Sports Equipment** and **Backpacks**  
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/categories"`
@@ -71,6 +71,7 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
 ```
 
 ## Create a Simple product
+After this step the simple product with `SKU` 'Simple Running Backpack' will be added to the products inventory.   
 **Endpoint**  
 `POST http://<host>/rest/test/V1/products`  
 
@@ -107,6 +108,7 @@ sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
 ```
 
 **Response**  
+Magento returns new entity.
 
 **Complete cURL request sample**
 ```
