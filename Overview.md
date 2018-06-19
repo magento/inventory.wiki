@@ -32,9 +32,11 @@ This guide introduces these concepts, examines the algorithms, and details steps
 
 **Sales Channels** represents entities selling your inventory. MSI includes Magento store websites out-of-the-box and supports extensions for additional channels (for example, B2B customers groups and store views). Connect sales channels to inventory sources through stocks. All sales channels (except websites) can only have one stock assigned. Websites support multiple assigned stocks. 
 
-**Salable quantity** provides the calculated virtual inventory of products, taking into account configured thresholds. This amount is provided through the SSA and Stock as Customers shop and fill their cart. This differs from Quantity which is the total number of products at the source.
+**Salable quantity** provides the calculated virtual inventory of products, taking into account configured thresholds. This amount is provided through the SSA and Stock as Customers shop and fill their cart. This differs from Quantity which is the total number of products at the source regardless of thresholds.
 
-## Types of configurations
+**Quantity per source** replaces the Quantity column if you add multiple sources. This column displays the total number of products available per source regardless of thresholds. If you only have the Default Source configured, the Quantity column displays. 
+
+## Types of MSI merchants
 
 MSI supports various merchant configurations for sources and sales channels. Typically, merchants fall into two categories: Single Source and Multi Source. All merchants start with a Default Stock and Default Source with options to edit the details or add more stock and sources. 
 
