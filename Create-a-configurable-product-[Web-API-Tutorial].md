@@ -59,6 +59,12 @@ Authorization: Bearer <admin_token>
 }
 ```
 
+**Response**
+
+**Complete cURL request**
+```json
+```
+
 ## Create an attribute
 **Endpoint**  
 `POST http://<host>/rest/all/V1/products/attributes`
@@ -200,7 +206,7 @@ POST http://<host>/rest/all/V1/categories"
 Full information about the category that was created
 
 **Complete cURL request sample**
-```
+```bash
 curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
@@ -212,8 +218,10 @@ curl -X POST "$endpoint/all/V1/categories" \
 `POST http://<host>/rest/test/V1/products`  
 
 **HTTP headers**  
-`Content-Type application/json`  
-`Authorization: Bearer <admin_token>`
+```http
+Content-Type application/json  
+Authorization: Bearer <admin_token>
+```
 
 **Payload**  
 
