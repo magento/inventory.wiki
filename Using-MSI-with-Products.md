@@ -1,6 +1,6 @@
 Before assigning products to your source location(s), you need [Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) and [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources). By default, you start with a Default Source and Stock. We recommend adding sources prior to assigning your products. In order to sell products through your website, you must have the source, such as a warehouse, assigned to the stock.
 
-For basic information about working with products in Magento, see our [Products](https://docs.magento.com/m2/ce/user_guide/catalog/product-types.html) documentation.
+For basic information about working with products in Magento, see the [Magento User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/product-types.html).
 
 Assign products to your sources through the Magento Admin or in bulk. You can edit products to modify the Source and inventory quantity.  the default Source for products from the product edit page, and update the quantity on the same Sources grid on that page. You can see the new source and quantity in the Default Source row in the Sources section of the product when you save it.
 
