@@ -39,9 +39,18 @@ POST /V1/products/attribute-sets/groups
   }
 }
 ```
-## Assign attributes
-POST /V1/products/attribute-sets/attributes
+## Assign attribute to an attribute set
+**Endpoint**  
+`POST /V1/products/attribute-sets/attributes`
+
+**HTTP headers**  
+```http
+Content-Type: application/json 
+Authorization: Bearer <admin_token>
 ```
+
+**Payload**  
+```json
 {
   "attributeSetId": 9,
   "attributeGroupId": 30,
@@ -49,13 +58,16 @@ POST /V1/products/attribute-sets/attributes
   "sortOrder": 0
 }
 ```
+
 ## Create an attribute
 **Endpoint**  
 `POST http://<host>/rest/all/V1/products/attributes`
 
 **HTTP headers**  
-`Content-Type application/json`  
-`Authorization: Bearer <admin_token>`
+```http
+Content-Type: application/json 
+Authorization: Bearer <admin_token>
+```
 
 **Payload**
 ```json
