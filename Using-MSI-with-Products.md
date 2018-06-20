@@ -4,12 +4,29 @@ For basic information about working with products in Magento, see the [Magento U
 
 Assign products to your sources through the Magento Admin or in bulk. You can edit products to modify the Source and inventory quantity.  the default Source for products from the product edit page, and update the quantity on the same Sources grid on that page. You can see the new source and quantity in the Default Source row in the Sources section of the product when you save it.
 
+* [Single and Multi Source Modes](#single-and-multi-source-modes)
 * [Assigning Products to Sources in the Admin](#assigning-products-to-sources-in-the-admin)
 * [Modifying Quantities and Notifications in the Admin](#modifying-quantities-and-notifications-in-the-admin)
 * [Transferring Quantity between Sources for a Product](#transferring-quantity-between-sources-for-a-product)
 * [Export - Import for Product Updates](#export---import-for-product-updates)
-* [Single and Multi Source Modes](#single-and-multi-source-modes)
 
+##  Single and Multi Source Modes
+
+Before allocating product inventory with sources, keep in mind a couple differences you will see in the Magento Admin interface when working with a Single or Multi Source mode. When you create an additional source beyond the default, MSI enters Multi Source mode. The system runs in a Single or Multi Source mode depending on the number of active sources in the Magento Admin. 
+
+Configurations with one source do not need to prioritize or manage salable products across multiple sources. If you have a single warehouse, you should only edit the Default Source. If you created additional sources and only have one warehouse, edit and disable the additional sources.
+
+The Product and Shipping pages provide additional options for Multi Source mode stores. See the following for those additional features and differences.
+
+* **Quantity per Source** - On the Products page, each product displays the inventory per source, based on available inventory regardless of thresholds and source assignments.
+
+* **Assign Sources for Products** - When editing products, an Assign Sources section displays to assign inventory per source.  Currently, only Simple, Configurable, Virtual, and Downloadable products support multi-sourcing.  Bundle and Grouped products can be created and managed with only the default source and stock. 
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-multisource-setting.png)
+    :--:
+    *Assign Sources Grid Present on Edit Product Page when System Is in Multisource Mode* 
+
+* **Source Selection for Shipments** - This page allows you to rerun the SSA or override source selections for fulfilling an order. 
 ## Assigning Products to Sources in the Admin
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**. 
@@ -111,7 +128,6 @@ Use this option to quickly update multiple products and assigned sources to upda
     :--:
     *Import Page*
 
-<!--  did not find this anywhere in the UI
 ##  Using Mass Action Transfer
 
 You can use the use the Mass Action feature when you want to transfer inventory between sources, but do not want  to edit each product individually. This can save you a great deal of time with large inventories.  
@@ -119,29 +135,6 @@ You can use the use the Mass Action feature when you want to transfer inventory 
 Also, if you need to transfer a large quantity of products, mass action is the only way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs), but many admin users are not familiar with APIs [see the REST API Reference]).
 
 You make a mass transfer by opening the Manage Stocks page (Admin > Stores > Manage Stocks), and choosing Mass Transfer from the Actions menu.
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-mass-action1.png)
-:--:
-*Mass Action Transfer*
--->
-
-##  Single and Multi Source Modes
-
-When you create an additional source beyond the default, MSI enters Multi Source mode. The system runs in a Single or Multi Source mode depending on the number of active sources in the Magento Admin. 
-
-Configurations with one source do not need to prioritize or manage salable products across multiple sources. If you have a single warehouse, you should only edit the Default Source. If you created additional sources and only have one warehouse, edit and disable the additional sources.
-
-The Product and Shipping pages provide additional options for Multi Source mode stores. See the following for those additional features and differences.
-
-* **Quantity per Source** - On the Products page, each product displays the inventory per source, based on available inventory regardless of thresholds and source assignments.
-
-* **Assign Sources for Products** - When editing products, an Assign Sources section displays to assign inventory per source.  Currently, only Simple, Configurable, Virtual, and Downloadable products support multi-sourcing.  Bundle and Grouped products can be created and managed with only the default source and stock. 
-
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-edit-product-multisource-setting.png)
-    :--:
-    *Assign Sources Grid Present on Edit Product Page when System Is in Multisource Mode* 
-
-* **Source Selection for Shipments** - This page allows you to rerun the SSA or override source selections for fulfilling an order. 
 
 <!-- Here are the sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode:
 
