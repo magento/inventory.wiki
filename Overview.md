@@ -24,23 +24,27 @@ This guide introduces these concepts, examines the algorithms, and details steps
 
 ## Understanding MSI features
 
-**Sources** are the physical locations where product inventory is managed and shipped for order fulfillment. These locations can include warehouses, manufacturers that ship for you, and brick-and-mortar stores. You allocate product inventory amounts to these sources, providing an aggregated total of available products to stocks. You may have multiple sources in different geographic locations by country and continent, multiple stores in a city, and so on. You may also create sources based on the type and on-hand inventory. For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses. You start with a Default Source you can update but not disable.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stock-diagram.png)
+:--:
+*Relation of Sources and Sales Channels to Stocks*
 
-**Stock** represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States. You start with a Default Stock you can update but not disable. 
+[**Sources**](https://github.com/magento-engcom/msi/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment. These locations can include warehouses, manufacturers that ship for you, and brick-and-mortar stores. You allocate product inventory amounts to these sources, providing an aggregated total of available products to stocks. You may have multiple sources in different geographic locations by country and continent, multiple stores in a city, and so on. You may also create sources based on the type and on-hand inventory. For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses. You start with a Default Source you can update but not disable.
+
+[**Stock**](https://github.com/magento-engcom/msi/wiki/Create-Stock) represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States. You start with a Default Stock you can update but not disable. 
 
 **Reservations** track stock requests for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory when the customers enters a product amount and adds to cart without reducing the actual inventory amount. These reservations place a temporary hold for that amount of inventory. When the checkout completes and payment is processed, the reservations remain in place. Inventory amounts change during fulfillment with the completed invoice. Merchants can modify sources during fulfillment as stock changes and updates. 
 
-**Sales Channels** represents entities selling your inventory. MSI includes Magento store websites out-of-the-box and supports extensions for additional channels (for example, B2B customers groups and store views). Connect sales channels to inventory sources through stocks. All sales channels (except websites) can only have one stock assigned. Websites support multiple assigned stocks. 
+**Sales Channels** represents entities selling your inventory. MSI includes Magento store websites out-of-the-box and supports extensions for additional channels (for example, B2B customers groups and store views). Sales Channels can only be associated to one Stock. In the case of website sales channels, you can have multiple websites associated to the same stock.
 
-**Salable quantity** provides the calculated virtual inventory of products, taking into account configured thresholds. This amount is provided through the SSA and Stock as Customers shop and fill their cart. This differs from Quantity which is the total number of products at the source regardless of thresholds.
+**Salable Quantity** provides the calculated virtual inventory of products, taking into account configured thresholds. Stocks determine the final salable amount available across all assigned sources for associated sales channels. This differs from Quantity which is the total number of products at the source regardless of thresholds.
 
-**Quantity per source** replaces the Quantity column if you add multiple sources. This column displays the total number of products available per source regardless of thresholds. If you only have the Default Source configured, the Quantity column displays. 
+**Quantity per Source** replaces the Quantity column if you add multiple sources. This column displays the total number of products available per source regardless of thresholds. If you only have the Default Source configured, the Quantity column displays. 
 
 ## Types of MSI merchants
 
 MSI supports various merchant configurations for sources and sales channels. Typically, merchants fall into two categories: Single Source and Multi Source. All merchants start with a Default Stock and Default Source with options to edit the details or add more stock and sources. 
 
-### Single source merchant
+### Single Source merchant
 
 Single source merchants have a single location that manages on-hand inventory and fulfills orders. Typically, you have multiple websites (or sales channels) selling products from the same catalog, inventory, and location. 
 
@@ -53,7 +57,7 @@ To get started, we recommend:
 3. Associate products to your Default Source (bulk options supported).
 4. Configure thresholds, backorders, etc to provide accurate Quantity.
 
-### Multi source merchant
+### Multi Source merchant
 Multi source merchants have multiple locations managing on-hand inventory and fulfilling orders. You may have one or more websites as a sales channel selling inventory through one or more of your available sources.
 
 For example, you may have a single website selling and shipping all products from multiple sources. Or you may have websites for the United States, Germany, France, and Brazil and one or more sources providing stock. You may want to create stock for European based sources (warehouses and stores) to provide inventory to your Germany and France sales channels. A second stock may connect the US sales channels to sources in North America and Canada. And a third connecting your Brazil sales channel to sources in Brazil and Mexico.
@@ -75,7 +79,7 @@ MSI has an advanced inventory export-import mechanism to export and import data 
 
 MSI provides APIs for moving stock, creating reports, synchronizing with external Enterprise Resource Planning (ERP) systems, and so on. See documentation in this wiki for API information. We'll add tutorials and documentation as available.
 
-## Install and upgrade MSI
+## Install and Upgrade MSI
 
 MSI is supported in Magento Open Source v2.3-alpha and Magento Commerce v2.3-alpha. You can install a fresh Magento version or upgrade to v2.3-alpha and install the MSI extension. The MSI extension is installed by default in Magento v2.3-alpha. 
 
