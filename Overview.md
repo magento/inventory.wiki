@@ -104,3 +104,14 @@ Add the following lines to your `composer.json`:
 When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).
 
 **Note:** If you have issues or receive an error, please provide the issue or message in the Community Engineering [MSI Slack](https://magentocommeng.slack.com/messages/C5FU5E2HY). We will verify and provide updates. For example: `The requested package magento/inventory-composer-metapackage could not be found in any version`.
+
+## Migrations and MSI
+
+When first installing or enabling MSI, the following completes:
+
+* A Default Source and Default Stock are added. 
+* All products are associated to the Default Source.
+* The Default Stock is associated with the website and Default Source.
+* Features added and available including Source Selection Algorithm and Concurrent Checkout.
+
+Depending on your websites, stores, and merchant type, you can create additional stock and sources, assigning inventory amounts, and more.
