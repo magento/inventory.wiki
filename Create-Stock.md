@@ -27,7 +27,7 @@ The merchant has four Sales Channels including an eBay Marketplace and three web
 
 The merchant creates three Stocks. Only one Sales Channel can be associated with one Stock. As all Sales Channels are websites, they can assign multiple websites to a stock, but not to more than one stock: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
 
-Each stock collects all quantities from each assigned source and deducts the **Notify for Quantity Below** and **Only X Left** amounts to aggregate the **Salable Quantity**. For example, Bicycle Shop UK Stock accesses inventory from all three sources. The salable amount per source is 40, 15, and 5 for a total of 60. The Only X Left for all stores is 5. To determine the final salable amount for Sample Product 1 through the UK webstore is 55. Customers can add the product to their carts, completing purchases, as MSI algorithms manage reservations across the sources.
+Each stock collects all quantities from each assigned source and deducts the **Notify for Quantity Below** and **Only X Left** amounts to aggregate the **Salable Quantity**. For example, Bicycle Shop UK Stock accesses inventory from all three sources. The salable amount per source is 40, 15, and 5 for a total of 60. The **Only X Left** for all stores is 5. To determine the final salable amount for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. Customers can add up to 55 of the product to their carts, completing purchases. MSI algorithms manage reservations across the sources for later shipment.
 
 ## Creating New Stock
 
