@@ -40,6 +40,8 @@ This guide introduces these concepts, examines the algorithms, and details steps
 
 **Quantity per Source** replaces the Quantity column if you add multiple sources. This column displays the total number of products available per source regardless of thresholds. If you only have the Default Source configured, the Quantity column displays. 
 
+[**Source Selection Algorithm**](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) analyzes and determines the best match for sources and shipping using order information for determining shipping costs, aggregated stock quantities, source location against destination, and additional configured settings. The algorithm then provides a list of source items with quantities to deduct per each source item.
+
 ## Types of MSI merchants
 
 MSI supports various merchant configurations for sources and sales channels. Typically, merchants fall into two categories: Single Source and Multi Source. All merchants start with a Default Stock and Default Source with options to edit the details or add more stock and sources. 
