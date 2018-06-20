@@ -8,7 +8,42 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 * [Assigning Products to Sources in the Admin](#assigning-products-to-sources-in-the-admin)
 * [Modifying Quantities and Notifications in the Admin](#modifying-quantities-and-notifications-in-the-admin)
 * [Transferring Quantity between Sources for a Product](#transferring-quantity-between-sources-for-a-product)
-* [Export - Import for Product Updates](#export---import-for-product-updates)
+* [Export - Import for Product Updates](#export---import-for-product-updates) - Recommended for bulk updates
+
+## Configure Inventory Defaults
+
+Prior to allocating inventory to sources, you may want to consider your threshold notification configurations. These amounts are deducted from the available quantity to provide the total salable quantity.
+
+The following configurations are available through the Magento Admin. 
+
+* **Only X left Threshold** - Set the stock quantity to send a notification that the product stock is nearing out of stock. The system default is 0. 
+* **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock. 
+* **Notify for Quantity Below** - Sets the stock quantity to send a notification of low stock for a product. You can override this amount per product through Assigned Sources.
+
+To modify these settings:
+
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Configuration**.
+
+2. Select the **Store View** to edit:
+
+    * To change all settings across all websites and stores, from the **Store View**, select Default Config. 
+    * To change a specific website, select the website from the list. 
+
+        **Note:** You can only modify the **Only X left** per website.
+
+3. Tap **Catalog**. Then choose **Catalog** and **Inventory**. 
+
+4. Under **Stock Options**, locate the **Only X left** threshold. Click off the **Use Default** checkbox. Enter an amount to notify when only X amount are left in inventory.
+
+5. Under **Product Stock Options**, locate the **Out-of-Stock Threshold**. Click off the **Use Default** checkbox. Enter a product amount for setting the product out-of-stock for stores.
+
+6. Under **Product Stock Options**, locate the **Notify for Quantity Below**. Click off the **Use Default** checkbox. Enter a product amount for sending a notification of low stock for products. 
+
+    **Note:** This can be overridden through each product in the Assigned Sources section.
+
+7. Click **Save Config**.
+
+For details, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
 
 ##  Single and Multi Source Modes
 
