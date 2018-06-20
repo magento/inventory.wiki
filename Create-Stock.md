@@ -1,10 +1,10 @@
-After you [create your sources](https://github.com/magento-engcom/msi/wiki/Create-Sources), you can create stock. Stock provides a virtual aggregated amount of inventory for your sources connected to sales channels:
+After you [create your sources](https://github.com/magento-engcom/msi/wiki/Create-Sources), you can create stock. Stock provides a virtual aggregated amount of inventory for your sources connected to sales channels.
 
-* Sales channels currently offer websites. 
+* Sales channels currently include websites out-of-the-box. You can extend sales channels to include custom options like B2B customers groups and store views.
 * Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. 
 * When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned. 
 
-With a multisite configuration, you can tailor the stocks based on geography. The following are a few examples of source priority:
+With a multisite configuration, you can tailor the stocks as needed, such as geography, size of warehouse, and so on. The following are a few examples of source priority:
 
 * For a German website, you may prioritize sources as Germany to England to France with the United States as the lowest priority. These orders fulfill through Europe with a fall-back option of the US.  
 * For orders originating in New York, you may prioritize warehouses in New York to Florida to Texas. For all other orders in the US, you may have the Texas warehouse as highest priority to Florida to New York.
