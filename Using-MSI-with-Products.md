@@ -41,7 +41,7 @@ To modify these settings:
 
     **Note:** This can be overridden through each product in the Assigned Sources section.
 
-7. Click **Save Config**.
+7. Tap **Save Config**.
 
 For details, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
 
@@ -102,7 +102,7 @@ The Product and Shipping pages provide additional options for Multi Source mode 
 3. To send a notification for inventory quantities, do one of the following:
 
     * To configure a specific amount, enter an inventory amount for **Notify Quantity** and leave the checkbox unchecked.
-    * To use the system default, click **Notify Quantity Use default**. The default is set in the **Notify for Quantity Below** in the [**Advanced Inventory** page](https://docs.magento.com/m2/ee/user_guide/catalog/inventory.html).
+    * To use the system default, tap **Notify Quantity Use default**. The default is set in the **Notify for Quantity Below** in the [**Advanced Inventory** page](https://docs.magento.com/m2/ee/user_guide/catalog/inventory.html).
 
 4. To hide a source's inventory from shipments without removing the source, select **Out of Stock** for **Source Item Status**. The SSA and shipment options only access sources listed as **In Stock** with available inventory quantity.
 
@@ -116,7 +116,7 @@ To transfer stock between sources, complete any physical movement of those goods
 
 2. Select a product to edit. and scroll down the page to the **Sources** area.
 
-3. If you need to add another source, click **Assign Source**. Locate and add the source(s).
+3. If you need to add another source, tap **Assign Source**. Locate and add the source(s).
     
 4. For the source you are removing the inventory from, deduct the amount from the **Qty** field.
 
@@ -155,7 +155,7 @@ Use this option to quickly update multiple products and assigned sources to upda
 
 3. To filter the exported products for a specific source, scroll to the **Entity Attributes**. For **source_code**, enter the code for the source in the filter field.
 
-4. Click **Continue**. The file generates and downloads to open and edit. 
+4. Tap **Continue**. The file generates and downloads to open and edit. 
 
 ###  Modifying Source Assignment and Quantity During Import
 
@@ -163,9 +163,15 @@ Use this option to quickly update multiple products and assigned sources to upda
 
 2. From the **Entity Type** drop-down menu, select **Stock Sources**. 
 
+3. Select configurations for the **Import Behavior**. 
+
+4. Select the .csv file to import. 
+
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import.png)
     :--:
     *Import Page*
+
+5. Tap **Check Data** and complete the import.
 
 ##  Using Mass Action Transfer
 
