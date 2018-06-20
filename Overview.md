@@ -69,11 +69,11 @@ To get started, we recommend:
 3. Associate products to your sources (bulk options supported).
 4. Configure thresholds, backorders, etc to provide Quantity per Source and accurate Salable Quantity.
 
-## Export-Import for Products
+## Bulk Editing Product Inventory
 
-For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. MSI supports assigning inventory amounts using the Mass Action Transfer utility and export-import. 
+For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. MSI supports assigning inventory amounts using the Mass Action Transfer utility and [Export - Import features](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) using `.csv` files. 
 
-MSI has an advanced inventory export-import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
+MSI has an advanced inventory Export - Import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
 
 ## APIs
 
