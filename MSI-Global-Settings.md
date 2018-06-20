@@ -10,12 +10,6 @@ See the following information to help configure your inventory and MSI:
 
 With multiple source locations and carriers with various shipping options and fees, finding the best shipment solution can be difficult. MSI uses the Source Selection Algorithm (SSA) to determine the best match for sources and shipping using order information for determining shipping costs, aggregated stock quantities, source location against destination, and additional configured settings. The algorithm then provides a list of source items with quantities to deduct per each source item.
 
-### Accept or Override SSA Selections
-
-Based on results provided by the SSA, Magento proposes a deduction for each source, inventory quantities per product, and carrier options. You can accept these deductions and shipment options, or modify the provided results. During shipment, you can adjust quantities for deduction, re-assign sources and carriers for shipment fulfillment, and even run SSA again to re-evaluate. 
-
-SSA functions differently for Virtual and Downloadable products, which may not incur shipping costs. In these cases, the system runs the algorithm implicitly when it creates invoices, and always uses the suggested results. You cannot adjust these results for Virtual and Downloadable products.
-
 ### What Affects SSA
 
 When configuring stock, you specify sources and priority to supply stock for sales channels. A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order. 
@@ -23,6 +17,12 @@ When configuring stock, you specify sources and priority to supply stock for sal
 As the Salable Quantity depletes by reservations and shipment deductions, the algorithms works through the prioritized sources for the stock. Each received order per sales channel initiates the SSA to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources.
 
 As you add sources, inventory, and carriers, we recommend rerunning the SSA during order shipment to ensure the best possibly options are provided to ensure reduced costs, better inventory management across your sources, and so on.
+
+### Accept or Override SSA Selections
+
+Based on results provided by the SSA, Magento proposes a deduction for each source, inventory quantities per product, and carrier options. You can accept these deductions and shipment options, or modify the provided results. During shipment, you can adjust quantities for deduction, re-assign sources and carriers for shipment fulfillment, and even run SSA again to re-evaluate. 
+
+SSA functions differently for Virtual and Downloadable products, which may not incur shipping costs. In these cases, the system runs the algorithm implicitly when it creates invoices, and always uses the suggested results. You cannot adjust these results for Virtual and Downloadable products.
 
 ### Custom Algorithms
 
