@@ -2,6 +2,6 @@ Magento has functionality to enable you to import and export data files of your 
 
 If MSI is being used, there is a source_code column in the .csv file with the names of the sources being used.  To open the Import page, tap System on the Admin menu, and then choose Import under Data Transfer.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-import.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-import.png)
 
 For a description of the standard Magento import-export functionality, see Operations > System > Data Transfer in the Magento User Guide.

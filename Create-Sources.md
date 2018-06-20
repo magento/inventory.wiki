@@ -6,21 +6,21 @@ We recommend creating new sources for each location fulfilling shipped orders. A
 
 ## Adding a New Inventory Source
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**. 
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-manage-sources.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-sources.png)
 :----:
 *Manage Sources*
 
 2. In the upper-right corner, tap **Add New Source**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source1.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source1.png)
 :--:
 *New Source*
 
 3. Enter **General** information for the source:
 
-    * (Required) Enter a unique **Name** to identify the inventory source. 
+    * (Required) Enter a unique **Name** to identify the inventory source.
 
     * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is used when allocating stock to a source.
 
@@ -30,7 +30,7 @@ We recommend creating new sources for each location fulfilling shipped orders. A
 
     * Enter the **Latitude** and **Longitude** for the Global Positioning System (GPS) coordinates of the facility location. You can use [Google Maps](https://support.google.com/maps/answer/18539?co=GENIE.Platform%3DDesktop&hl=en) to find the GPS coordinates. In Google Maps, enter the address in the Search box. Right-click the marker on the map and choose **What’s here?** The GPS coordinates appear in the details box below the street address.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-general.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-general.png)
 :--:
 *General*
 
@@ -44,7 +44,7 @@ We recommend creating new sources for each location fulfilling shipped orders. A
 
     * In the **Fax** field, enter the area code and phone number of the fax if available.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-contactinfo.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-contactinfo.png)
 :--:
 *Contact Info*
 
@@ -60,7 +60,7 @@ We recommend creating new sources for each location fulfilling shipped orders. A
 
     * In the **Postcode** field, enter the ZIP or postal code.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-address.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-address.png)
 :--:
 *Address Data*
 <!--
@@ -70,7 +70,7 @@ Yes: Uses the point of origin described in Shipping Settings (Stores > Settings 
 
 No: Uses the shipping method you choose from the list. To choose several, hold down the Ctrl key, and click each method.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-new-source-carriers.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-carriers.png)
 :--:
 *Carriers*
 -->

@@ -2,17 +2,12 @@ Notify Quantity monitors sources of stock. In MSI, there is a Notify Quantity fi
 
 You can see the Notify Quantity field on the Assigned Sources grid on the Product page.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-assign-sources-advanced-inv.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-advanced-inv.png)
 :--:
 *Assign Sources Section Showing Notify Quantity Field*
 
-The Notify Quantity feature alerts admins when a stock is below the threshold set in the Assigned Sources grid (the default of which is set in Configuration > Inventory). 
+The Notify Quantity feature alerts admins when a stock is below the threshold set in the Assigned Sources grid (the default of which is set in Configuration > Inventory).
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi-notify-quant-options.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-notify-quant-options.png)
 :--:
 *Set Default Notify Quantity in Inventory Product Stock Options*
-
-
-
-
-
