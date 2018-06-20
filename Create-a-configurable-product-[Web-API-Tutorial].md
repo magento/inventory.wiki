@@ -231,7 +231,24 @@ Authorization: Bearer <admin_token>
 
 **Payload**  
 ```json
-
+{
+	"product": {
+		"sku": "Swim Warm-Up Hoodie",
+		"name": "Swim Warm-Up Hoodie",
+		"status": 1,
+		"type_id": "configurable",
+		"attribute_set_id": 4,
+		"extension_attributes": {
+			"category_links": [{
+				"position": 0,
+				"category_id": "3"
+			}],
+			"stock_item": {
+				"is_in_stock": true
+			}
+		}
+	}
+}
 ```
 
 **Response**  
