@@ -1,29 +1,42 @@
-A variety of settings are helpful in implementing MSI in Magento.  These include settings for the Source Selection Algorithm (SSA) and the settings in the Inventory Options List.
+MSI supports configuration settings for Inventory available at the product and global store level, and provides additional settings that affect source availability and order shipment. 
 
-# Source Selection Algorithm
-When configuring stock, you can specify which sources supply stock to specific web sites. For example, as an administrator for a site targeting Algerian customers making purchases through Algerian web sites, you can send products from Algerian warehouses. You can also specify alternative sources to supply stock to those sites, and prioritize the sources.
+See the following information to help configure your inventory and MSI:
 
-The source selection algorithm in MSI considers the priority you set on each source when shipments are created. A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses,  because the source can be re-used in different stocks.  For example, there could be a warehouse in Austin, Texas that has the highest priority in Texas stock, yet has low priority in USA stock. For another example, you could have a site targeted to Belgian customers, and could configure the sources to first use a Belgian source by default, but if that source runs out of stock, the algorithm could then use Dutch or French sources.
+* [Source Selection Algorithm](#source-selection-algorithm)
+* [Setting Priority](#setting-priority)
+* [Inventory Options](#inventory-options)
 
-It is also possible to have alternative algorithms to prioritize sources, if you extend the MSI feature with custom development. You could have one priority algorithm based upon geography, and another based upon expense of stock or a customer attribute. When the cost of stock changes, you could easily change algorithms to ensure the lowest cost.
+## Source Selection Algorithm
 
-## How the Source Selection Algorithm Works
+With multiple source locations and carriers with various shipping options and fees, finding the best shipment solution can be difficult. MSI uses the Source Selection Algorithm (SSA) to determine the best match for sources and shipping using order information for determining shipping costs, aggregated stock quantities, source location against destination, and additional configured settings. The algorithm then provides a list of source items with quantities to deduct per each source item.
 
-The Source Selection Algorithm (SSA) receives the total number of requested stock-keeping units (SKUs) and their quantities, as well as the shipping addresses and priorities you provide (highest priority first or minimal delivery cost, and so on). The algorithm then provides a list of source items with quantities to deduct per each source item.
+### Accept or Override SSA Selections
 
-Based on results provided by the SSA, Magento proposes a deduction for each source item with its specified quantity. You can then modify the provided results, adjusting quantities for deduction, or even re-assigning sources from which deliveries happen.
+Based on results provided by the SSA, Magento proposes a deduction for each source, inventory quantities per product, and carrier options. You can accept these deductions and shipment options, or modify the provided results. During shipment, you can adjust quantities for deduction, re-assign sources and carriers for shipment fulfillment, and even run SSA again to re-evaluate. 
 
-There is another procedure for Virtual and Downloadable products, which have no tangible shipping at all. In these cases, the system runs the Source Selection Algorithm (SSA) implicitly when it creates invoices, and always uses the suggested results (you could not adjust the results of the SSA for Virtual and Downloadable products, but there is no reason to).
+SSA functions differently for Virtual and Downloadable products, which may not incur shipping costs. In these cases, the system runs the algorithm implicitly when it creates invoices, and always uses the suggested results. You cannot adjust these results for Virtual and Downloadable products.
 
-## Setting Priority of the Source Selection Algorithm
+### What Affects SSA
 
-You can set the priority of the sources within a stock in the Sources area of the New or Edit Stock page and on the Source Selection Algorithm page in Shipping.
+When configuring stock, you specify sources and priority to supply stock for sales channels. A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order. 
+
+As the Salable Quantity depletes by reservations and shipment deductions, the algorithms works through the prioritized sources for the stock. Each received order per sales channel initiates the SSA to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources.
+
+As you add sources, inventory, and carriers, we recommend rerunning the SSA during order shipment to ensure the best possibly options are provided to ensure reduced costs, better inventory management across your sources, and so on.
+
+### Custom Algorithms
+
+MSI supports custom development and extensions to add alternative algorithms to prioritize sources. For example, you can have one priority algorithm based upon geography and another based upon expense of stock or a customer attribute. When the cost of stock changes, your implementation can easily change algorithms to ensure the lowest cost.
+
+## Setting Priority 
+
+You can set the priority of the sources within a stock in the Sources area of the New or Edit Stock page and on the Source Selection Algorithm page in Shipping. 
 
 ### Sources Area of the New Stock Page
 
 The Sources area of the New Stock page has a list of sources in the Assign Sources grid.  You can change the priority of the sources by dragging and dropping them to be in the order you would like.  The source at the top of the list has the highest priority, and the source at the bottom has the lowest priority.
 
-Note that the Assign Sources grid on the Product Edit Page also has a similar list of sources in priority, but you cannot adjust priority from the Product Edit page.
+**Note:** The **Assign Sources** grid on the **Product Edit** page also has a similar list of sources in priority, but you cannot adjust priority from the Product Edit page.
 
 You can get to the Assign Sources grid on the New Stock page by tapping Stores on the Admin menu, then choosing Manage Stocks, then Add New Stock, and scrolling down the page.
 
@@ -35,30 +48,51 @@ To move a source up or down, click the drag handle on the left and drag the sour
 
 ### Source Selection Algorithm Page in Shipping
 
-The Source Selection Algorithm page in the Shipping path has more configurability. It is described in the [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling) section under Apply the Source Selection Algorithm During Checkout for Admin Panel Orders.
+The Source Selection Algorithm page in the Shipping path has more configuration options. It is described in the [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling#apply-the-source-selection-algorithm-during-checkout).
 
-# Inventory Options List
-This shows the inventory options that can be set, and at what level (global vs. product).  Most of these are on the Advanced Inventory page, but some are on the Assign Sources grid.
+## Inventory Options
 
-To open the Advanced Inventory page, tap Catalog on the Admin menu, then choose Products.  On the Products page, click Edit on the Action column for the product you are interested in, and scroll the Edit Products page down to the Sources area.  There tap the Advanced Inventory button, and the Advanced Inventory page opens.
+You can modify global and product specific inventory options through the following locations in the Magento Admin:
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-advanced-inventory.png)
+* Inventory page in the **Stores** > **Configuration** settings 
+* **Sources** section > [**Assigned Sources**](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products#modifying-quantities-and-notifications-in-the-admin) grid when editing a product in **Catalog** > **Products**
+* **Advanced Inventory** page when editing a product
 
-Following are the inventory options and their descriptions. Note that all the Configuration Options except the Notify Qty on the Product Edit page are applied on the stock level, while the Notify Qty on the Product Edit page is applied to sources.
+All configuration options are applied on the stock level. The **Notify Quantity Below** on the **Assigned Sources** grid overrides the same configuration setting in **Advanced Inventory** or **Store** > **Configuration**. 
+
+**Store Configurations and Advanced Inventory** - The following table provides information on all product options and configurations, including MSI information. For additional information, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/catalog/inventory.html). 
 
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
-| :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------|
-| Manage Stock   | Y               | Y               | Global          | Stock    | Displays more options if set to Yes.
-| Quantity (Assign Sources grid) | Y               | N               | Global   | Stock | Quantity of the item.  |
-| Out-of-Stock Threshold | Y       | Y               | Global          | Stock    | Quantity to trigger notification.
-| Minimum Qty Allowed in Shopping Cart | Y       | Y | Global          | Stock    | Determines the minimum number of the product that can be purchased in a single order.
-| Maximum Qty Allowed in Shopping Cart | Y | Y       | Global          | Stock    | Determines the maximum number of the product that can be purchased in a single order.
-| Qty Uses Decimals | Y            | N               | Global          | Source and Stock | If the quantity can be a decimal value, set Qty Uses Decimals to “Yes.”
-| Allow Multiple Boxes for Shipping | Y | N | Global |                            | Determines if parts of the product can be shipped separately. Options: Yes / No.|
-| Backorders    | Y  | Y | Global  | Source   | Can be No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer.
-| Notify for Quantity Below | Y    | Y               | Global          | Source   | Enter the stock level that triggers a Quantity Below notification.
-| Enable Qty Increments | Y        | Y               | Global          | Stock    | To sell the product in quantity increments, do the following: a. Set Enable Qty Increments to “Yes.” b. In the Qty Increments field, enter the number of products that must be purchased in an incremental step.
-| Stock Status | Y  | N  | Global | Stock         | If the product is currently in stock, set Stock Status to “In Stock.”
-| Automatically Return Credit Memo Item to Stock | N | Y | Global      | Source | The system handles stock returns automatically.
+| :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
+| Manage Stock   | Y               | Y               | Global          | Stock    | Sets if inventory control is used for this product or all products in Magento. Displays more options if set to Yes. |
+| Out-of-Stock Threshold | Y       | Y               | Global          | Stock    | Quantity to trigger an "out of stock" notification. |
+| Minimum Qty Allowed in Shopping Cart | Y       | Y | Global          | Stock    | Sets the minimum quantity of the product that can be purchased in a single order.
+| Maximum Qty Allowed in Shopping Cart | Y | Y       | Global          | Stock    | Sets the maximum quantity of the product that can be purchased in a single order. |
+| Qty Uses Decimals | Y            | N               | Global          | Source and Stock | Allows decimal amounts, instead of whole numbers, for the quantity of a product. This is helpful for products sold by weight, volume, or length. |
+| Allow Multiple Boxes for Shipping | Y | N | Global | Stock    | Sets if parts of a product can be shipped separately. |
+| Backorders    | Y  | Y | Global  | Source   | Indicates if Backorders are allowed. The available options include: No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer. |
+| Notify for Quantity Below | Y    | Y               | Global          | Source   | Sets the quantity that triggers a Quantity Below notification, warning of low stock. This setting is overriden by settings in the Assigned Sources grid. |
+| Enable Qty Increments | Y        | Y               | Global          | Stock    | Sets if the product can be sold in quantity increments. If enabled, enter the quantity of products that must be purchased in an incremental step. |
+| Automatically Return Credit Memo Item to Stock | N | Y | Global      | Source | The system handles stock returns automatically. |
 
-See Catalog > Managing Inventory for information about standard Magento use of the Advanced Inventory page.
+**Assigned Sources** - The following table provides information on product options on the Assigned Sources. These override other settings, including global settings.
+
+| Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
+| :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
+| Quantity | Y               | N               | Global   | Stock | Available amount for the product. Access the amount through the Assign Sources grid. |
+| Notify for Quantity Below | Y    | Y               | Global          | Source   | Sets the quantity that triggers a Quantity Below notification, warning of low stock. |
+| Stock Status | Y  | N  | Global | Stock    | If the product is currently in stock, set Stock Status to “In Stock.” 
+
+### Advanced Inventory options
+
+To open the Advanced Inventory page:
+
+1. On the Admin sidebar, tap Catalog. Then choose Products. 
+
+2. Edit a product to configure specific product or global settings.
+
+3. Scroll down to the Sources area. Then tap Advanced Inventory.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-advanced-inventory.png)
+:--:
+*Advanced Inventory page*
