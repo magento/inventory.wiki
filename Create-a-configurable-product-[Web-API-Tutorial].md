@@ -429,3 +429,39 @@ configurable_product_SKU_V5="Swim Warm-Up Hoodie - XXL" && curl -X POST "$endpoi
  -H "Authorization: Bearer $admin_token" \
  -d '{"product":{"sku":"'"$configurable_product_SKU_V5"'","name":"'"$configurable_product_SKU_V5"'","attribute_set_id":4,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"1.12","extension_attributes":{"category_links":[],"stock_item":{"qty":"40","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"XXL"}]}}' | json_pp
 ```
+
+## Specify the attribute which is configurable
+
+**Endpoint**
+
+
+**Payload**
+```json
+{
+	"option": {
+		"attribute_id": "135",
+		"label": "Size",
+		"position": 0,
+		"is_use_default": false,
+		"values": [{
+			"value_index": 4
+		}, {
+			"value_index": 5
+		}, {
+			"value_index": 6
+		}, {
+			"value_index": 7
+		}, {
+			"value_index": 8
+		}]
+	}
+}
+```
+
+**Complete cURL request**
+```shell
+productSKUURLencoded=$(echo "$configurable_product_SKU" | sed 's/ /%20/g') && curl -X POST "$endpoint/test/V1/configurable-products/$productSKUURLencoded/options" \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer $admin_token" \
+-d '{"option":{"attribute_id":"135","label":"Size","position":0,"is_use_default":false,"values":[{"value_index":4},{"value_index":5},{"value_index":6},{"value_index":7},{"value_index":8}]}}'
+```
