@@ -6,7 +6,7 @@ Lets keep the Default attribute set from changing and create one new attribute s
 
 **HTTP headers**  
 ```http
-Content-Type application/json 
+Content-Type: application/json 
 Authorization: Bearer <admin_token>
 ```
 
@@ -180,7 +180,7 @@ curl -X GET "$endpoint/all/V1/categories/list?searchCriteria%5BpageSize%5D=100&s
 
 **HTTP headers**  
 ```http
-Content-Type application/json 
+Content-Type: application/json 
 Authorization: Bearer <admin_token>
 ```
 
@@ -208,7 +208,7 @@ Authorization: Bearer <admin_token>
 ```
 
 **Response**  
-Full information about the category that was created and `id` that was assigned to the catgory
+Full information about the category that was created and `id` that was assigned to the category
 
 **Complete cURL request sample**
 ```shell
@@ -225,7 +225,7 @@ curl -X POST "$endpoint/all/V1/categories" \
 
 **HTTP headers**  
 ```http
-Content-Type application/json  
+Content-Type: application/json  
 Authorization: Bearer <admin_token>
 ```
 
@@ -251,7 +251,8 @@ Authorization: Bearer <admin_token>
 }
 ```
 
-**Response**  
+**Response**
+Full information about the product that was created 
 
 **Complete cURL request sample**
 ```shell
