@@ -153,6 +153,10 @@ Use this option to quickly update multiple products and assigned sources to upda
     :--:
     *Export Stock Sources*
 
+3. To filter the exported products for a specific source, scroll to the **Entity Attributes**. For **source_code**, enter the code for the source in the filter field.
+
+4. Click **Continue**. The file generates and downloads to open and edit. 
+
 ###  Modifying Source Assignment and Quantity During Import
 
 1. On the Admin sidebar, tap **System**. Under Data Transfer, choose **Import**.
