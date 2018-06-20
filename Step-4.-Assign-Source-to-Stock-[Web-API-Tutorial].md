@@ -31,6 +31,7 @@ curl -X POST "$endpoint/all/V1/inventory/stock-source-links" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"links":[{"stock_id": "'"$stock_id_2"'","source_code":"'"$source_code_2"'","priority":1}]}'
 ```
+<p>
     <table width="100%">
         <tbody>
             <tr>
