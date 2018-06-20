@@ -23,7 +23,7 @@ Full information about the attribute set that was created with assigned `attribu
 
 **Complete cURL request sample**
 ```shell
-curl -X POST "$endpoint/all/V1/products/attribute-setsries" \
+curl -X POST "$endpoint/all/V1/products/attribute-sets" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"attributeSet":{"attribute_set_name":"Configurable Hoodies and Sweatshirts","entity_type_id":4},"skeletonId":4}' | json_pp
