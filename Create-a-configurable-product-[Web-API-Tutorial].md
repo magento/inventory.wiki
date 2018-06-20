@@ -29,7 +29,7 @@ curl -X POST "$endpoint/all/V1/products/attribute-sets" \
  -d '{"attributeSet":{"attribute_set_name":"Configurable Hoodies and Sweatshirts","entity_type_id":4},"skeletonId":4}' | json_pp
 ```
 
-Place an attribute to the correct group
+## Place an attribute to the correct group
 **Endpoint**  
 ` PUT /V1/products/attribute-sets/9/groups`
 ```
