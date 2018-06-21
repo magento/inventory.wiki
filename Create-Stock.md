@@ -57,7 +57,7 @@ Each stock collects all quantities from each assigned source and deducts the **N
 
 7. When done, tap **Save & Continue** to return to the Manage Stock page.
 
-## Assigned Sources
+## Assigned Sources and Priorities
 After adding sources to the stock, arrange those sources from top to bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) uses this priority from add to cart through the order shipment and management. You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when managing inventory and orders.
 
 **Note:** The configured sources priority on stocks does not influence the **Assigned Sources** configured when [editing your products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products). 
