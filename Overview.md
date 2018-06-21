@@ -9,7 +9,7 @@ MSI helps all merchants regardless of size, and scales as your business grows. I
 MSI gives you the ability to:
 
 * Create sources with specific locations (like warehouses and storefronts) and available shipping options
-* Create stock to aggregate a virtual inventory from all sources 
+* Create stock to aggregate a virtual inventory from all or some sources 
 * Associate stock to sales channels (websites and extended options) with prioritized sources
 * Override and rerun source matching for order shipments
 * Ship partial and distributed shipments from multiple locations 
