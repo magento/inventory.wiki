@@ -1,3 +1,7 @@
+**Note:** This page is planned for revision.
+
+***
+
 It is not required to assign sources for virtual and downloadable products.  However, if you have a business need to do so, you can assign these products to sources.
 
 Virtual and downloadable products are intangible items such as memberships, services, warranties, or subscriptions, and digital downloads of books, music, videos, or other products. Virtual products can be sold individually, or included as Grouped Products or Bundled Products.
