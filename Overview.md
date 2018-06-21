@@ -24,9 +24,9 @@ This guide introduces these concepts, examines the algorithms, and details steps
 
 ## Understanding MSI features
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stock-diagram.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
 :--:
-*Relation of Sources and Sales Channels to Stocks*
+*Multi Source Inventory management in Magento*
 
 [**Sources**](https://github.com/magento-engcom/msi/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, manufacturers that ship for you, and brick-and-mortar stores. You allocate inventory quantities to these sources, and MSI automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services. For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses, and services in key locations with limited availability. You start with a Default Source you can update but not disable.
 
