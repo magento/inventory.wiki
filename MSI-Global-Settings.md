@@ -8,7 +8,9 @@ See the following information to help configure your inventory and MSI:
 
 ## Source Selection Algorithm
 
-With multiple source locations and carriers with various shipping options and fees, finding the best shipment solution can be difficult. MSI uses the Source Selection Algorithm (SSA) to determine the best match for sources and shipping using order information for determining shipping costs, aggregated stock quantities, source location against destination, and additional configured settings. The algorithm then provides a list of source items with quantities to deduct per each source item.
+With multiple source locations and carriers with various shipping options and fees, finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to determine the best match for sources and shipping using order information (number of requested SKUs and destination address), aggregated stock quantities, source location, and configured settings for business needs. Merchants prioritize sources for fulfilling orders based on highest priority sources first, minimal delivery cost, and so on.
+
+The algorithm weighs all information and provides a list of source items with quantities to deduct per each source item. Using these results, Magento reserves products for purchases, 
 
 ### What Affects SSA
 
