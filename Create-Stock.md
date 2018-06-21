@@ -41,9 +41,13 @@ Each stock collects all quantities from each assigned source and deducts the **N
 
 2. (Required) Enter a unique **Name** for the stock.
 
-3. In **Sales Channels**, assign the stock to one or more listed websites.
+3. In **Sales Channels**, assign the stock to one or more listed sales channels. Out-of-the-box, it lists all Magento websites. You can select multiple websites. 
+
+    **Important:** If you select a website or sales channel assigned to another stock, it will be unassigned from that stock to this one.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-sales-channels.png)
+:--:
+*Assign Sales Channel*
 
 4. In **Sources**, click **Assign Sources** to add a source to this stock.
 
@@ -51,11 +55,11 @@ Each stock collects all quantities from each assigned source and deducts the **N
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources2.png)
 :--:
-*Assign Sources Page*
+*Assign Sources*
 
 6. Set the prioritization of the sources in the **Assigned Sources** grid. The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority. This priority is used by the Source Selection by Priority Algorithm uses.
 
-7. When done, tap **Save & Continue** to return to the Manage Stock page.
+7. When done, tap **Save & Continue** or **Save & Close** to return to the **Manage Stock** page.
 
 ## Assigned Sources and Priorities
 After adding sources to the stock, arrange those sources from top to bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) uses this priority from add to cart through the order shipment and management. You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when managing inventory and orders.
