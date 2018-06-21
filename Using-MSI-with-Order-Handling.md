@@ -12,7 +12,7 @@ MSI supports order management through Magento. When implementing MSI with order 
 
 For additional information on order management including processing orders, invoices, and shipments, see the [Magento User Guide](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html). 
 
-## Apply SSA at Checkout
+## SSA at Checkout
 
 The SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
 
@@ -24,7 +24,7 @@ The priority of the sources is set by their top-to-bottom order.  The higher the
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-after.png)
 
-## Source Selection Algorithm at Shipment
+## SSA at Shipment
 
 The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
@@ -49,7 +49,7 @@ The Source Selection Algorithm page in the Shipping path has more configurabilit
 :--:
 *Source Selection Shipment Page*
 
-(Note that an order must be invoiced before it is shipped.)
+**Note:** An order must be invoiced before it is shipped.
 
 The Source Selection Shipment page enables you to choose a specific source for a product shipment.  You make the choice in the Source menu.
 
@@ -59,15 +59,15 @@ You can also choose the quantity of stock to deduct from the source you choose i
 
 Tap Proceed to Shipment to start the shipping process.
 
-# Re-run Source Selection Algorithm
+## Re-run SSA 
 If you need to, you can re-run the source selection algorithm for orders that have not been shipped or have been partially shipped.
 
 The algorithm when re-run may produce a different result if priority had been changed since the last time the SSA was run, or if product quantities have changed due to other orders or inventory adjustments. It will not produce a different result if you manually adjust the quantities on this page.
 
-# Override Choices of Algorithm
+## Override SSA Choices 
 When creating shipments, you can override the choices of the algorithm without affecting the amount charged to the customer.  To do so, adjust the quantities to ship from each source.
 
-# Refund Orders
+## Refund Orders
 You can refund orders (via a credit memo), either in full or in part. This is described in the Magento User Guide (Sales > Order Management > Credit Memos > Issuing a Credit Memo).
 
 The MSI functionality enables you to return a product to the correct stock by using a credit memo. Click the Return to Stock checkbox to do so.
@@ -76,10 +76,10 @@ The MSI functionality enables you to return a product to the correct stock by us
 
 The product returns to the specific source it came from.  You can check by looking at the product's page.
 
-## Handle Stock Operations for Orders That Are Cancelled before They Are Fulfilled
+## Handle Cancelled Unshipped Orders
 If an order has not been shipped and it is cancelled, then a compensation reservation is automatically entered for it.  There has been no final stock deduction on the order because it was not shipped.
 
-## Concurrent Checkout Feature
+## Concurrent Checkout 
 
 The Concurrent Checkout feature tracks and reserves sales, preventing sales from overselling stock, but only when each source is assigned to one stock.
 
