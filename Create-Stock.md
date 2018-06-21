@@ -58,16 +58,18 @@ Each stock collects all quantities from each assigned source and deducts the **N
 7. When done, tap **Save & Continue** to return to the Manage Stock page.
 
 ## Assigned Sources
-The following image shows four sources assigned to Stock1. The Assign Sources Algorithm tries to fulfil the order using Default first, then Test1, Test2, and Test3.
+After adding sources to the stock, arrange those sources from top to bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) uses this priority from add to cart through the order shipment and management. You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when managing inventory and orders.
 
-**Note:** The Assigned Sources priority only affects the stock. It does not influence the Assigned Sources on the per products (which are ordered by when they are added).
+**Note:** The configured sources priority on stocks does not influence the **Assigned Sources** configured when [editing your products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products). 
+
+The following images detail assigning and prioritizing sources for stock associated with a UK website. For this stock, the merchant added the sources for Default Source, London Overflow, and London.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop.png)
 :--:
-*Changing Source Selection Algorithm Priority on the New Stock Page*
+*Initial Sources Added to the Stock*
 
-To move a source up or down, click the drag handle on the left and drag the source's rectangle.
+To move a source up or down, click the drag handle on the left and drag the source's rectangle. For this stock, the merchant wants to fulfill orders using the London > London Overflow > Default Source sources in that order. As needed, the temp location for overflow in London may be enabled or disabled as needed.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop2.png)
 :--:
-*Changed Priority of Sources on New Stock Page*
+*Updated Source Priority for the Stock*
