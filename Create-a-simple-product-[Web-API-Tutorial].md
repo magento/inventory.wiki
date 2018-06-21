@@ -118,6 +118,4 @@ backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id
 -d '{"product":{"sku":"'"$productSKU"'","name":"'"$productSKU"'","attribute_set_id":4,"price":70,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
 
-
-
 ![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi_admin_catalog_simple_product_on_non_default_stock.png)
