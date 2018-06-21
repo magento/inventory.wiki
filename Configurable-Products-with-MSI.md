@@ -1,3 +1,7 @@
+**Note:** This page is planned for revision.
+
+***
+
 Configurable Products work the same with MSI as they do in single source, except you can assign specific sources to child products if you need to.
 
 Multisource Configurable Products are different from single source only when it comes to assigning sources when you create the product.
