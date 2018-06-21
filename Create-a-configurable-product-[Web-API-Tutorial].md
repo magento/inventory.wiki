@@ -465,3 +465,6 @@ productSKUURLencoded=$(echo "$configurable_product_SKU" | sed 's/ /%20/g') && cu
 -H "Authorization: Bearer $admin_token" \
 -d '{"option":{"attribute_id":"135","label":"Size","position":0,"is_use_default":false,"values":[{"value_index":4},{"value_index":5},{"value_index":6},{"value_index":7},{"value_index":8}]}}'
 ```
+
+![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi_admin_catalog_configurable_product_on_non_default_stock.png)
+
