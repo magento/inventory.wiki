@@ -162,7 +162,7 @@ Authorization: Bearer <admin_token>
 curl -X POST "$endpoint/all/V1/products/attribute-sets/attributes" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"attributeSetId":9,"attributeGroupId":30,"attributeCode":"size","sortOrder":30}' | json_pp
+ -d '{"attributeSetId":9,"attributeGroupId":30,"attributeCode":"size","sortOrder":30}' | json_pp -json_opt allow_nonref
 ```
 
 ## Step 2. Create a category
