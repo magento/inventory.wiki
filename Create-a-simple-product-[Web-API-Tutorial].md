@@ -120,4 +120,4 @@ backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id
 
 
 
-![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/msi_admin_catalog_simple_product_on_non_default_stock.png)
+![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi_admin_catalog_simple_product_on_non_default_stock.png)
