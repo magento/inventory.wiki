@@ -10,13 +10,13 @@ MSI gives you the ability to:
 
 * Create sources with specific locations (like warehouses and storefronts) and available shipping options
 * Create stock to aggregate a virtual inventory from all sources 
-* Associate stock to sales channels (websites and extended options) 
-* Assign products and allocate inventory across all sources 
-* Prioritize sources for order fulfillment
-* Ship partial and distributed shipments from multiple locations to fulfill an order
-* Track salable and available inventory quantities, including thresholds 
-* Receive notifications for low available inventory, low salable inventory, and backorders
-* Integrate with ERP systems for order and inventory management
+* Associate stock to sales channels (websites and extended options) with prioritized sources
+* Override and rerun source matching for order shipments
+* Ship partial and distributed shipments from multiple locations 
+* Track, update, and transfer inventory quantities per source
+* Receive notifications for low available/salable inventory, out-of-stock, and backorders
+* Extend algorithms for customized source and order matching per sales channel
+* Integrate with 3rd party inventory systems, warehouses, and order management using MSI APIs
 
 At the heart of MSI are advanced algorithms and features to ensure smooth stock tracking and order fulfillment across your multiples sources and websites. With concurrent checkout, MSI tracks and reserves sales, preventing concurrent sales from overselling your available stock. The source selection algorithm manages the reservation of stock, prioritizes the fulfillment across your sources using warehouse stock prior to store inventory, and finally deducts inventory for a source when creating a shipment.
 
@@ -90,6 +90,8 @@ As an extension, MSI may have updates and releases apart from Magento Open Sourc
 For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html). 
 
 ### Beta MSI Install
+
+#### Fresh MSI and Magento Install
 You can install MSI Beta1 on top of your Magento 2.3.0-alpha. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly. 
 
 We provide the [Magento Inventory Composer Installer](https://github.com/magento-engcom/inventory-composer-installer) to install the stand-alone [Magento Inventory Metapackage](https://github.com/magento-engcom/inventory-composer-metapackage).
@@ -102,6 +104,12 @@ Add the following lines to your `composer.json`:
     "magento/inventory-composer-metapackage": "1.0.0-beta"
   },
 ```
+
+**Note for Magento Commerce 2.3.0-alpha:** The `ScalableInventory` module is no longer included with Magento Commerce 2.3. MSI replaces this module. No additional changes are required for a fresh install.
+
+### Upgrading to MSI
+
+**Important for Magento Commerce 2.3.0-alpha:** Prior to upgrading to 2.3.0-alpha and MSI Beta 1.0.0, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
 
 When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).
 
