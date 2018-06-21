@@ -1,3 +1,7 @@
+**Note:** This page is planned for revision.
+
+***
+
 ## Multisource Grouped Products
 A Grouped Product is made up of simple standalone products that are presented as a Grouped Product. Multisource Grouped Products are different from single source only when it comes to assigning sources when you create the individual simple products for the grouped product.
 
