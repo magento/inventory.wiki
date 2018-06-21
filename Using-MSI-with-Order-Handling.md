@@ -1,32 +1,30 @@
-For information about each stage of the order workflow, including how to process orders, create invoices, and make shipments, see the standard documentation (Sales > [Order Management](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html) in the Magento User Guide). That section of the User Guide also describes how to issue credit memos and manage returns.
+**Note:** This page is currently under revision! 
 
-When implementing MSI with order handling, though, there are special configurations to consider. These include the following:
+***
 
-* How the Source Selection Algorithm (SSA) is applied at checkout
+MSI supports order management through Magento. When implementing MSI with order management, consider the following:
+
+* Source Selection Algorithm (SSA) at checkout
 * How you can re-run the SSA as needed for orders that have not been shipped or have been partially shipped
 * How you can override choices of the SSA when creating shipments, but not affect the amount charged to the customer
 * How you can refund orders (via a credit memo), either in full or in part. The system can return a product to stock when that is selected on the credit memo.
 * How to handle stock operations for orders that are cancelled before they are fulfilled
 
-# How the SSA Is Applied at Checkout
-As described in the Global Settings section of this chapter, the SSA enables you to specify which sources supply stock to a specific web site.
+For additional information on order management including processing orders, invoices, and shipments, see the [Magento User Guide](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html). 
 
-MSI handles all orders the same way, whether the orders are placed from the frontend or from the admin panel. For any type of checkout, you set the priority of the sources in the Assign Sources grid on the New Stock page.
+## Apply SSA at Checkout
 
-Here is the Assign Sources grid with only the default source:
+The SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-b4.png)
+After adding a quantity of products to cart and completing checkout, the SSA runs using the priorities set in stocks. The algorithm works through the priority of sources, verifying the availability of Salable Quantity, option of backorders per product and source if positive quantities not available, and further configurations. 
 
-Here is the Assign Sources grid after assigning other sources:
+Customers never see or interact with the SSA as it runs completely in the background, automatically updating quantity amounts and setting shipment options.
+
+The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use. The following image details the source priority for a stock assigned to a UK website sales channel.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-after.png)
 
-The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use.
-
-## Apply the Source Selection Algorithm During Checkout on the Frontend
-End users do not see anything related to MSI. It only affects orders created from the admin panel.
-
-## Apply the Source Selection Algorithm During Checkout
+## Source Selection Algorithm at Shipment
 
 The Source Selection Algorithm page in the Shipping path has more configurability.  To get to it, follow these steps:
 
