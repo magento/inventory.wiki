@@ -29,7 +29,7 @@
 curl -X PUT "$endpoint/all/V1/inventory/stocks/$stock_id_2" \
  -H 'Content-Type: application/json' \
  -H "Authorization: Bearer $admin_token" \
- -d '{"stock":{"stock_id":"'"$stock_id_2"'","name":"'"$stock_name_2"'","extension_attributes":{"sales_channels":[{"type":"website","code":"test"}]}}}'
+ -d '{"stock":{"stock_id":"'"$stock_id_2"'","name":"'"$stock_name_2"'","extension_attributes":{"sales_channels":[{"type":"website","code":"additional"}]}}}'
 ```
 
 <p>
