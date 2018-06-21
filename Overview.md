@@ -107,7 +107,7 @@ Add the following lines to your `composer.json`:
 
 **Note for Magento Commerce 2.3.0-alpha:** The `ScalableInventory` module is no longer included with Magento Commerce 2.3. MSI replaces this module. No additional changes are required for a fresh install.
 
-### Upgrading to MSI
+#### Upgrading to MSI
 
 **Important for Magento Commerce 2.3.0-alpha:** Prior to upgrading to 2.3.0-alpha and MSI Beta 1.0.0, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
 
