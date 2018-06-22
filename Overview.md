@@ -42,35 +42,6 @@ This guide introduces these concepts, examines the algorithms, and details steps
 
 [**Source Selection Algorithm**](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) analyzes and determines the best match for sources and shipping using order information for determining shipping costs, aggregated stock quantities, source location against destination, and additional configured settings. The algorithm then provides a list of source items with quantities to deduct per each source item.
 
-## Types of MSI merchants
-
-MSI supports various merchant configurations for sources and sales channels. Typically, merchants fall into two categories: Single Source and Multi Source. All merchants start with a Default Stock and Default Source with options to edit the details or add more stock and sources. 
-
-### Single Source merchant
-
-Single source merchants have a single location that manages on-hand inventory and fulfills orders. Typically, you have multiple websites (or sales channels) selling products from the same catalog, inventory, and location. 
-
-For example, you may have websites for the United States, Germany, France, and Brazil all pulling products from one large warehouse. This single source manages all inventory quantities, shipments, and returns regardless of which sales channel receives the order.
-
-To get started, we recommend:
-
-1. Update the Default Source with information for your single inventory location.
-2. Add Stocks as needed for your websites and other sales channels with the Default Source.
-3. Associate products to your Default Source (bulk options supported).
-4. Configure thresholds, backorders, etc to provide accurate Quantity.
-
-### Multi Source merchant
-Multi source merchants have multiple locations managing on-hand inventory and fulfilling orders. You may have one or more websites as a sales channel selling inventory through one or more of your available sources.
-
-For example, you may have a single website selling and shipping all products from multiple sources. Or you may have websites for the United States, Germany, France, and Brazil and one or more sources providing stock. You may want to create stock for European based sources (warehouses and stores) to provide inventory to your Germany and France sales channels. A second stock may connect the US sales channels to sources in North America and Canada. And a third connecting your Brazil sales channel to sources in Brazil and Mexico.
-
-To get started, we recommend:
-
-1. Add a source per location.
-2. Add stocks as needed for your websites and other sales channels for one or more sources.
-3. Associate products to your sources (bulk options supported).
-4. Configure thresholds, backorders, etc to provide Quantity per Source and accurate Salable Quantity.
-
 ## Bulk Editing Product Inventory
 
 For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. MSI supports assigning inventory amounts using the Mass Action Transfer utility and [Export - Import features](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) using `.csv` files. 
@@ -115,13 +86,6 @@ When upgrading an existing Magento installation, MSI modules will be disabled by
 
 **Note:** If you have issues or receive an error, please provide the issue or message in the Community Engineering [MSI Slack](https://magentocommeng.slack.com/messages/C5FU5E2HY). We will verify and provide updates. For example: `The requested package magento/inventory-composer-metapackage could not be found in any version`.
 
-## Migrations and MSI
+## Get Started with MSI
 
-When first installing or enabling MSI, the following completes:
-
-* A Default Source and Default Stock are added. 
-* All products are associated to the Default Source.
-* The Default Stock is associated with the website and Default Source.
-* Features added and available including Source Selection Algorithm and Concurrent Checkout.
-
-Depending on your websites, stores, and merchant type, you can create additional stock and sources, assigning inventory amounts, and more.
+With MSI installed, you can get started! See [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI) for initial changes, migration, and recommended steps for Single and Multi Source merchants.
