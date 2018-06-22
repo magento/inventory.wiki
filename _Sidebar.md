@@ -4,6 +4,7 @@
 2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
 3. MSI User Guide
    * [Overview](https://github.com/magento-engcom/msi/wiki/Overview)
+   * [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI)
    * [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
    * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) 
