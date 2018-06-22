@@ -54,3 +54,13 @@ curl -X POST "$endpoint/all/V1/categories" \
 **Response**  
 
 **Complete cURL request sample**
+```shell
+wget https://magento.com/sites/all/themes/mag_redesign/images/magento-adobe-logo.svg
+base64_encode() {   php -r 'print(base64_encode(file_get_contents($argv[1])));' $1; }
+file_data=$(base64_encode $PWD/magento-adobe-logo.svg)
+file_data=${file_data////\\/}
+echo $file_data
+ 
+
+ curl -X POST "$endpoint/test/V1/products"  -H "Content-Type: application/json"  -H "Authorization: Bearer $admin_token"  -d '{"product":{"sku":"sku-test-product-downloadable3","name":"sku-test-product-downloadable3","type_id":"downloadable","price":10,"attribute_set_id":4,"extension_attributes":{"downloadable_product_links":[{"title":"link1","sort_order":10,"is_shareable":1,"price":2,"number_of_downloads":0,"link_type":"file","link_file_content":{"name":"link1_content.svg","file_data":"'"$file_data"'"},"sample_type":"file","sample_file_content":{"name":"link1_sample.svg","file_data":"'"$file_data"'"}},{"title":"link2","sort_order":20,"is_shareable":0,"price":3,"number_of_downloads":100,"link_type":"url","link_url":"http://www.example.com/link2.jpg","sample_type":"url","sample_url":"http://www.example.com/link2.jpg"}],"downloadable_product_samples":[{"title":"sample1","sort_order":10,"sample_type":"url","sample_url":"http://www.example.com/sample1.jpg"},{"title":"sample2","sort_order":20,"sample_type":"file","sample_file_content":{"name":"sample2.svg","file_data":"'"$file_data"'"}}]}}}'
+```
