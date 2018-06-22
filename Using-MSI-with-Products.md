@@ -9,7 +9,7 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 * [Modifying Quantities and Notifications in the Admin](#modifying-quantities-and-notifications-in-the-admin)
 * [Transferring Quantity between Sources for a Product](#transferring-quantity-between-sources-for-a-product)
 * [Export - Import for Product Updates](#export---import-for-product-updates) - Recommended for bulk updates
-* Mass Action tool (coming soon!)
+<!-- * [Mass Action Tool](#mass-action-tool) -->
 
 ## Configure Inventory Defaults
 
@@ -177,9 +177,9 @@ https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/mass_assign.gif
 
 <!-- https://github.com/magento-engcom/msi/issues/863 for details and updates
 
-##  Using Mass Action Transfer
+## Mass Action Tool
 
-You can use the use the Mass Action feature when you want to update the inventory for multiple products. This is helpful for adding new inventory or transferring inventory between sources without editing each product individually or using import/export options.]
+You can use the use the Mass Action tool when you want to update the inventory for multiple products. This is helpful for adding new inventory or transferring inventory between sources without editing each product individually or using import/export options.]
 
 The actions include:
 
