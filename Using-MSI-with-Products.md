@@ -13,6 +13,8 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 
 ## Configure Inventory Defaults
 
+For full details on inventory configurations, see [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
+
 Prior to allocating inventory to sources, you may want to consider your threshold notification configurations. These amounts are deducted from the available quantity to provide the total salable quantity.
 
 The following configurations are available through the Magento Admin.
@@ -48,6 +50,8 @@ For details, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_gu
 
 ##  Single and Multi Source Modes
 
+When first accessing MSI, all products are assigned to the Default Source by default. For Single Source merchants, you do not need to modify the source. Multi Source merchants may want to modify product assigned sources and update quantities per source. All merchants can configure inventory settings at the product and global level, including quantities, threshold settings, and so on. 
+
 Before allocating product inventory with sources, keep in mind a couple differences you will see in the Magento Admin interface when working with a Single or Multi Source mode. When you create an additional source beyond the default, MSI enters Multi Source mode. The system runs in a Single or Multi Source mode depending on the number of active sources in the Magento Admin.
 
 Configurations with one source do not need to prioritize or manage salable products across multiple sources. If you have a single warehouse, you should only edit the Default Source. If you created additional sources and only have one warehouse, edit and disable the additional sources.
@@ -63,6 +67,7 @@ The Product and Shipping pages provide additional options for Multi Source mode 
     *Assign Sources Grid Present on Edit Product Page when System Is in Multisource Mode*
 
 * **Source Selection for Shipments** - This page allows you to rerun the SSA or override source selections for fulfilling an order.
+
 ## Assigning Products to Sources in the Admin
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
