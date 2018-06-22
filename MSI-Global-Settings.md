@@ -1,9 +1,11 @@
 MSI supports configuration settings for Inventory available at the product and global store level, and provides additional settings that affect source availability and order shipment. 
 
-See the following information to help configure your inventory and MSI:
+All configurations affect the aggregated salable inventory of products available to sales channels for customer purchase. MSI tracks, calculates, and matches inventory to sales using the Source Selection Algorithm (SSA) and ensures a smooth checkout using Concurrent Checkout.
+
+See the following information to understand SSA and to configure your inventory and MSI:
 
 * [Source Selection Algorithm](#source-selection-algorithm)
-* [Setting Priority](#setting-priority)
+* [Setting Source Priority](#setting-source-priority)
 * [Inventory Options](#inventory-options)
 
 ## Source Selection Algorithm
@@ -30,9 +32,17 @@ SSA functions differently for Virtual and Downloadable products, which may not i
 
 MSI supports custom development and extensions to add alternative algorithms to prioritize sources. For example, you can have one priority algorithm based upon geography and another based upon expense of stock or a customer attribute. When the cost of stock changes, your implementation can easily change algorithms to ensure the lowest cost.
 
-## Setting Priority 
+### Concurrent Checkout 
 
-You can set the priority of the sources within a stock in the Sources area of the New or Edit Stock page and on the Source Selection Algorithm page in Shipping. 
+The Concurrent Checkout feature tracks and reserves sales, preventing sales from overselling stock, but only when each source is assigned to one stock. As products are added to cart and checkout completes, MSI enters a reservation against the aggregated product quantity. This protects the inventory through to shipment, ensuring customers correctly receive their ordered products. Reservations clear when the order is invoiced (deducting quantities) or an order is cancelled before invoice and shipment.
+
+This feature, reservations, and the entire process is transparent to customers. They see information on stock quantities as normal through the product page and notifications through checkout. 
+
+If you assign each source to only one stock, then you will never run into the situation where you could potentially oversell inventory when multiple users are checking out at the same time. In rare cases, you potentially have issues with overselling when you assign one or more sources to more than one stock. The situation may occur when customers compete for the last remaining stock of a product.
+
+## Setting Source Priority 
+
+You can set the priority of the sources through the Stock page and during shipment of an order. 
 
 ### Sources Area of the New Stock Page
 
@@ -48,9 +58,9 @@ You can get to the Assign Sources grid on the New Stock page by tapping Stores o
 
 To move a source up or down, click the drag handle on the left and drag the source's rectangle up or down.
 
-### Source Selection Algorithm Page in Shipping
+### SSA in Shipment
 
-The Source Selection Algorithm page in the Shipping path has more configuration options. It is described in the [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling#apply-the-source-selection-algorithm-during-checkout).
+When shipping an order, you have additional options for rerunning or overriding the Source Selection Algorithm. For more information, see [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling#apply-the-source-selection-algorithm-during-checkout).
 
 ## Inventory Options
 
