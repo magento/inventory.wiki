@@ -9,6 +9,7 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 * [Modifying Quantities and Notifications in the Admin](#modifying-quantities-and-notifications-in-the-admin)
 * [Transferring Quantity between Sources for a Product](#transferring-quantity-between-sources-for-a-product)
 * [Export - Import for Product Updates](#export---import-for-product-updates) - Recommended for bulk updates
+* Mass Action tool (coming soon!)
 
 ## Configure Inventory Defaults
 
