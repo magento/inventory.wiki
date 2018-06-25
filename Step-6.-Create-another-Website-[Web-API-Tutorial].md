@@ -20,3 +20,5 @@ To follow this tutorial check that you have the same codes website, store and st
         </tbody>
     </table>
 </p>
+
+After this step, you will need to perform a full reindex and flush the cache again.
