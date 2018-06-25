@@ -29,7 +29,7 @@ When first accessing MSI, all products are assigned to the Default Source by def
 
 Before allocating product inventory with sources, keep in mind a couple differences you will see in the Magento Admin interface when working with a Single or Multi Source mode. When you create an additional source beyond the default, MSI enters Multi Source mode. The system runs in a Single or Multi Source mode depending on the number of active sources in the Magento Admin.
 
-The Product and Shipping pages provide additional options for Multi Source mode stores. See the following for those additional features and differences.
+The Product and Shipping pages provide additional options for Multi Source stores. See the following for those additional features and differences.
 
 * **Quantity per Source** - On the Products page, each product displays the inventory per source, based on available inventory regardless of thresholds and source assignments.
 
@@ -37,7 +37,7 @@ The Product and Shipping pages provide additional options for Multi Source mode 
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-edit-product-multisource-setting.png)
     :--:
-    *Assign Sources Grid Present on Edit Product Page when System Is in Multisource Mode*
+    *Assign Sources Grid on Product Pages*
 
 * **Source Selection for Shipments** - This page allows you to rerun the SSA or override source selections for fulfilling an order.
 
@@ -89,17 +89,18 @@ The Product and Shipping pages provide additional options for Multi Source mode 
 
 ## Transferring Quantity between Sources for a Product
 
-To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin.
+To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin. Later releases will provide additional features for transferring products between sources. <!-- https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1404 -->
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
 
-2. Select a product to edit. and scroll down the page to the **Sources** area.
+2. Select a product to edit. Scroll down the product page to the **Sources** area.
 
-3. If you need to add another source, tap **Assign Source**. Locate and add the source(s).
+3. If you need to add another source, tap **Assign Source**. Locate and add the source(s). The list of assigned sources does not affect the priority used by SSA for order fulfillment.
 
-4. For the source you are removing the inventory from, deduct the amount from the **Qty** field.
+4. Update the product quantities per source:
 
-5. For the source receiving the new stock, add the amount to the **Qty** field.
+    * For the source you are removing the inventory from, deduct the amount from the **Qty** field.
+    * For the source receiving the new stock, add the amount to the **Qty** field.
 
 6. To save, in the upper-right corner, tap **Save** or **Save and Close**.
 
