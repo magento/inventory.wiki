@@ -47,7 +47,30 @@ Authorization: Bearer <admin_token>
 ```json
 {
 	"attribute": {
-
+		"attribute_code": "format",
+		"entity_type_id": "4",
+		"default_frontend_label": "Format",
+		"is_required": false,
+		"default_value": "",
+		"frontend_input": "select",
+		"is_visible_on_front": "1",
+		"is_searchable": "0",
+		"is_visible_in_advanced_search": "0",
+		"is_filterable": true,
+		"is_filterable_in_search": false,
+		"options": [{
+				"label": " ",
+				"value": ""
+			},
+			{
+				"label": "Download",
+				"value": "option-download"
+			},
+			{
+				"label": "DVD",
+				"value": "option-dvd"
+			}
+		]
 	}
 }
 ```
@@ -57,7 +80,7 @@ Authorization: Bearer <admin_token>
 curl -X POST "$endpoint/all/V1/products/attributes" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"attribute":{}}' | json_pp
+ -d '{"attribute":{"attribute_code":"format","entity_type_id":"4","default_frontend_label":"Format","is_required":false,"default_value":"","frontend_input":"select","is_visible_on_front":"1","is_searchable":"0","is_visible_in_advanced_search":"0","is_filterable":true,"is_filterable_in_search":false,"options":[{"label":" ","value":""},{"label":"Download","value":"option-download"},{"label":"DVD","value":"option-dvd"}]}}' | json_pp
 ```
 
 ### Create attribute `activity`
