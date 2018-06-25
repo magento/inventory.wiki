@@ -75,11 +75,15 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Stock Item Configuration API  **(L)** 
 * Add Support of Multi-Sourcing for Bundle product **(L)**
 * Add Support of Multi-Sourcing for Grouped product **(L)**
+* Add an ability to assign additional sources to Default Stock **(M)** (has dependencies on Bundle and Grouped product support)
 * Mass Inventory action (re-assign Source Items from/to different sources) [epic link](https://github.com/magento-engcom/msi/issues/863)  **(M)**
 * Make Default Source/Stock switchable **(M)** (has dependencies on Bundle and Grouped product support)
 * Reservation on the level of Source **(M)**
 * Store pickup support for Multi-Source Inventory **(L)**
 * “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
+* Performance improvements, cover MSI with PAT scenarious **(M)**
+* Support Negative Threshold for Backorder functionality **(S)**
+
 
 ## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
 ![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
