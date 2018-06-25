@@ -32,6 +32,34 @@ curl -X POST "$endpoint/all/V1/eav/attribute-sets" \
  -d '{"entityTypeCode":"catalog_product","attributeSet":{"attribute_set_name":"Downloadable","entity_type_id":4},"skeletonId":4}' | json_pp
 ```
 
+## Create an attribute
+**Endpoint**  
+`POST http://<host>/rest/all/V1/products/attributes`
+
+**HTTP headers**  
+```http
+Content-Type: application/json 
+Authorization: Bearer <admin_token>
+```
+
+**Payload**
+```json
+{
+	"attribute": {
+
+	}
+}
+```
+
+**Complete cUrl request**
+```
+curl -X POST "$endpoint/all/V1/products/attributes" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"attribute":{}}' | json_pp
+```
+
+
 ## Step 2. Create a category
 
 **Endpoint**  
