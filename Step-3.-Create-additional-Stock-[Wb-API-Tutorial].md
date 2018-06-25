@@ -1,3 +1,5 @@
+The `stock.name` attribute is required.
+
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/stocks`
 
