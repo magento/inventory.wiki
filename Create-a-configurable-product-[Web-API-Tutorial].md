@@ -2,7 +2,7 @@
 Lets keep the Default attribute set from changing and create one new attribute set where we can add anything we will need.
 
 **Endpoint**  
-`POST http://<host>/rest/all/V1/products/attribute-sets`
+`POST http://<host>/rest/all/V1/eav/attribute-sets`
 
 **HTTP headers**  
 ```http
@@ -21,11 +21,11 @@ Authorization: Bearer <admin_token>
 }
 ```
 **Response**  
-Full information about the attribute set that was created with assigned `attribute_set_id` equal to `9`
+Full information about the attribute set that was created with assigned `attribute_set_id`
 
 **Complete cURL request sample**
 ```shell
-curl -X POST "$endpoint/all/V1/products/attribute-sets" \
+curl -X POST "$endpoint/all/V1/eav/attribute-sets" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"attributeSet":{"attribute_set_name":"Configurable Hoodies and Sweatshirts","entity_type_id":4},"skeletonId":4}' | json_pp
