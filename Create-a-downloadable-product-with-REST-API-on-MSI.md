@@ -21,7 +21,7 @@ Authorization: Bearer <admin_token>
 }
 ```
 **Response**  
-Full information about the attribute set that was created with assigned `attribute_set_id` equal to `9`
+Full information about the attribute set that was created with assigned `attribute_set_id`
 
 **Complete cURL request sample**
 ```shell
