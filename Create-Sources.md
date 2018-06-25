@@ -6,7 +6,7 @@ Sources represent locations holding available product stock. Any location with a
 
 Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source. You can edit this source for a default location for all or a majority of your stock. 
 
-## Source Recommendations 
+## Sources and Merchant Types
 
 If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered. 
 
