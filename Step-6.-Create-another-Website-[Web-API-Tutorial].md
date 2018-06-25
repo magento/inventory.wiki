@@ -9,6 +9,8 @@ To follow this tutorial check that you have the same codes website, store and st
 |Main Website  (Code: base)|Main Website Store  (Code: main_website_store)|Default Store View  (Code: default)|
 |Test Website  (Code: additional)|Test Website Store  (Code: test_website_store)|Test Store View  (Code: test)|
 
+After this step, you will need to perform a full reindex and flush the cache again.  
+
 <p>
     <table width="100%">
         <tbody>
@@ -20,5 +22,3 @@ To follow this tutorial check that you have the same codes website, store and st
         </tbody>
     </table>
 </p>
-
-After this step, you will need to perform a full reindex and flush the cache again.
