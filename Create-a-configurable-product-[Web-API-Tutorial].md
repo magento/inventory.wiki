@@ -146,7 +146,7 @@ The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attribute
 Here is how the request looks like in Postman  
 ![Example in Postman](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/postman-searchcriteria-for-attributegroupid.png)
 
-**Response**
+**Response**  
 Magento returns the item with `attribute_group_id` by given `attribute_group_name` and `attribute_set_id`
 
 **Complete cURL request**  
