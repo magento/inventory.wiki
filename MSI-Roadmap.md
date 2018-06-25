@@ -83,6 +83,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
 * Performance improvements, cover MSI with PAT scenarious **(M)**
 * Support Negative Threshold for Backorder functionality **(S)**
+* Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection  **(S)**
 
 
 ## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
