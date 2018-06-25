@@ -89,7 +89,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | **S** | Support Negative Threshold for Backorder functionality |  | | |
 |  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | | |
 |  | **S** | MSI + Product GraphQL API integration |  | | |
-|  | 10 | MFTF Test Coverage of S0/S1 scenarious  | | |  |
+|  | **L** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
 
 ## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
 ![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
