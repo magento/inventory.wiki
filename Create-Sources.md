@@ -1,6 +1,6 @@
-Sources represent locations holding available product stock. Any place with available stock and capable of order fulfillment can be added as a source. These locations can include warehouses, manufacturers, and brick-and-mortar stores. MSI manages your inventory and allocates specific sources to fulfill orders based on algorithms and configurations. For example, orders fulfill against warehouses stock before stores.
+Sources represent locations holding available product stock. Any place with available stock and capable of order fulfillment can be added as a source. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. MSI manages your inventory and allocates specific sources to fulfill orders based on algorithms and configurations. For example, orders fulfill against warehouses stock before stores.
 
-Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source. You can edit this source for a default location for all or a majority of your stock. A single source merchant should use the Default Source, updating the settings as needed.
+Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source. You can edit this source for a default location for all or a majority of your stock. A Single Source merchant should use the Default Source, updating the settings as needed. If you create additional sources, you become a Multi Source Merchant. 
 
 We recommend creating new sources for each location fulfilling shipped orders. After creating sources, you can start [assigning product stock](https://github.com/magento-engcom/msi/wiki/Create-Stock).
 
