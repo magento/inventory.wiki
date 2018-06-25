@@ -311,6 +311,8 @@ configurable_product_SKU="Swim Warm-Up Hoodie"; category_id="3" && curl -X POST 
 ```
 
 ## Create configurations
+Send each payload as a seperate request on the same endpoint with the same headers.
+
 **Endpoint**
 `POST http://<host>/rest/test/V1/products` 
 
