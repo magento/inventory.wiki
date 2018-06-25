@@ -34,6 +34,7 @@ curl -X POST "$endpoint/all/V1/eav/attribute-sets" \
 
 ## Create attributes
 ### Create attribute `format`
+
 **Endpoint**  
 `POST http://<host>/rest/all/V1/products/attributes`
 
@@ -72,7 +73,7 @@ Authorization: Bearer <admin_token>
 }
 ```
 
-**Complete cUrl request**
+**Complete cURL request**
 ```
 curl -X POST "$endpoint/all/V1/products/attributes" \
  -H "Content-Type: application/json" \
@@ -146,7 +147,7 @@ Authorization: Bearer <admin_token>
 }
 ```
 
-**Complete cUrl request**
+**Complete cURL request**
 ```
 curl -X POST "$endpoint/all/V1/products/attributes" \
  -H "Content-Type: application/json" \
@@ -155,7 +156,8 @@ curl -X POST "$endpoint/all/V1/products/attributes" \
 ```
 
 
-## Step 2. Create a category
+## Create categories
+
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/categories"`
