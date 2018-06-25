@@ -7,9 +7,9 @@ To follow this tutorial check that you have the same codes website, store and st
 |Web Site|Store|Store View|
 |---|---|---|
 |Main Website|Main Website Store|Default Store View|
-|(Code: base)|(Code: main_website_store)|(Code: default)|
+|(Code: _base_)|(Code: _main_website_store_)|(Code: _default_)|
 |Test Website|Test Website Store|Test Store View|
-|(Code: additional)|(Code: test_website_store)|(Code: test)|
+|(Code: _additional_)|(Code: _test_website_store_)|(Code: _test_)|
 
 After this step, you will need to perform a full reindex and flush the cache again.  
 
