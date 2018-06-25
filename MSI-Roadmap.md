@@ -90,6 +90,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | | |
 |  | **S** | MSI + Product GraphQL API integration |  | | |
 |  | **L** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
+|  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support)  | | |  |
 
 ## Milestone 3: 
 ![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
