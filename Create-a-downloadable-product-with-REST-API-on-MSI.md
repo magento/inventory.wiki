@@ -93,9 +93,56 @@ Authorization: Bearer <admin_token>
 **Payload**
 ```json
 {
-	"attribute": {
-
-	}
+    "attribute": {
+        "attribute_code": "activity",
+        "default_frontend_label": "Activity",
+        "default_value": "",
+        "entity_type_id": "4",
+        "frontend_input": "multiselect",
+        "is_filterable": true,
+        "is_filterable_in_grid": false,
+        "is_filterable_in_search": false,
+        "is_required": false,
+        "is_searchable": "0",
+        "is_visible_in_advanced_search": "0",
+        "is_visible_on_front": "1",
+        "options": [
+            {
+                "label": "Running",
+                "value": "Running"
+            },
+            {
+                "label": "Warmup",
+                "value": "Warmup"
+            },
+            {
+                "label": "Yoga",
+                "value": "Yoga"
+            },
+            {
+                "label": "Gym",
+                "value": "Gym"
+            },
+            {
+                "label": "Cycling",
+                "value": "Cycling"
+            },
+            {
+                "label": "Athletic",
+                "value": "Athletic"
+            },
+            {
+                "label": "Sports",
+                "value": "Sports"
+            },
+            {
+                "label": "Hiking",
+                "value": "Hiking"
+            }
+        ],
+        "scope": "global",
+        "used_in_product_listing": "0"
+    }
 }
 ```
 
@@ -104,7 +151,7 @@ Authorization: Bearer <admin_token>
 curl -X POST "$endpoint/all/V1/products/attributes" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"attribute":{}}' | json_pp
+ -d '{"attribute":{"attribute_code":"activity","default_frontend_label":"Activity","default_value":"","entity_type_id":"4","frontend_input":"multiselect","is_filterable":true,"is_filterable_in_grid":false,"is_filterable_in_search":false,"is_required":false,"is_searchable":"0","is_visible_in_advanced_search":"0","is_visible_on_front":"1","options":[{"label":"Running","value":"Running"},{"label":"Warmup","value":"Warmup"},{"label":"Yoga","value":"Yoga"},{"label":"Gym","value":"Gym"},{"label":"Cycling","value":"Cycling"},{"label":"Athletic","value":"Athletic"},{"label":"Sports","value":"Sports"},{"label":"Hiking","value":"Hiking"}],"scope":"global","used_in_product_listing":"0"}}' | json_pp
 ```
 
 
