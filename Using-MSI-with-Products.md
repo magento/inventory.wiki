@@ -11,6 +11,8 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 * [Export - Import for Product Updates](#export---import-for-product-updates) - Recommended for bulk updates
 <!-- * [Mass Action Tool](#mass-action-tool) -->
 
+For information on product types, see [MSI and Magento Product Types](https://github.com/magento-engcom/msi/wiki/MSI-and-Magento-Product-Types)
+
 ## Configure Inventory Defaults
 
 All merchants can configure inventory settings at the product and global level, including quantities, threshold settings, and so on. For full details on inventory configurations, see [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
