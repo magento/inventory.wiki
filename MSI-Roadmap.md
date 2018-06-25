@@ -91,7 +91,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | **S** | MSI + Product GraphQL API integration |  | | |
 |  | **L** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
 
-## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
+## Milestone 3: 
 ![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
@@ -115,5 +115,3 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Separate sales related business logic from Catalog Inventory module **(M)**
 * Improve modularity of Inventory. Make it agnostic to Sales, Checkout, Quote.  **(M)**
 * Integrate Source Selection Algorithm to Checkout process  **(M)**
-
-_The initial plan is to work on **Source Management** and **Source Selection Algorithm**, and when these tracks would be ready for delivery start to integrate new Inventory solution into existing Catalog and Checkout functionality substituting CatalogInventory API we have now._
