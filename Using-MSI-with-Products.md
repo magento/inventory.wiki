@@ -154,7 +154,6 @@ Use this option to quickly update multiple products and assigned sources to upda
     *Import Page*
 
 5. Tap **Check Data** and complete the import.
-https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/mass_assign.gif
 
 <!-- https://github.com/magento-engcom/msi/issues/863 for details and updates
 
