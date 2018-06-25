@@ -111,9 +111,9 @@ To open the **Advanced Inventory** page:
 
 4. Make changes as needed. 
 
-### Configure Inventory Defaults
+### Configure Global Inventory Defaults
 
-You can configure global settings for all inventory through the Stores > Configuration > Inventory Defaults page.
+You can configure global settings for all inventory through the **Stores** > **Configuration** > **Inventory Defaults** page.
 
 1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Configuration**.
 
@@ -122,18 +122,26 @@ You can configure global settings for all inventory through the Stores > Configu
     * To change all settings across all websites and stores, from the **Store View**, select Default Config.
     * To change a specific website, select the website from the list.
 
-        **Note:** You can only modify the **Only X left** per website.
+        **Note:** You can only modify the **Only X left** per website or store view.
 
 3. Tap **Catalog**. Then choose **Catalog** and **Inventory**.
 
-4. Under **Stock Options**, locate the **Only X left** threshold. Click off the **Use Default** checkbox. Enter an amount to notify when only X amount are left in inventory.
+4. Under **Stock Options**, locate the **Only X left** threshold. Click off the **Use Default** checkbox. Enter a positive amount to notify when only X amount are left in inventory. For example, enter 5 to send a notification when the quantity reaches 10 or below.
 
-5. Under **Product Stock Options**, locate the **Out-of-Stock Threshold**. Click off the **Use Default** checkbox. Enter a product amount for setting the product out-of-stock for stores.
+5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox. Enter a positive amount for notifying when out of stock. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. This amount is ignored if backorders are enabled. <!-- milestone 2 - negative amount supported -->
 
-6. Under **Product Stock Options**, locate the **Notify for Quantity Below**. Click off the **Use Default** checkbox. Enter a product amount for sending a notification of low stock for products.
+6. Under **Product Stock Options**, locate **Notify for Quantity Below**. Click off the **Use Default** checkbox. Enter a product amount for sending a notification of low stock for products.
 
     **Note:** This can be overridden through each product in the Assigned Sources section.
 
-7. Tap **Save Config**.
+7. Under **Product Stock Options**, locate **Backorders**. Click off the **Use Default** checkbox. Select an option from the drop-down menu:
 
-For details, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
+    * No Backorders
+    * Allow Qty Below 0
+    * Allow Qty Below 0 and Notify Customer
+
+    **Note:** Backorders allow for an infinite quantity below 0, ignoring any configuration entered for **Out-of-Stock Threshold**. A negative threshold will be supported at a later time. <!-- milestone 2 - backorders allowed see https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1436 -->
+
+8. Tap **Save Config**.
+
+For details on these settings, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
