@@ -66,34 +66,38 @@ See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o
 |  | 10 | Add MSI content to Merchant documentation  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/543) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/543) |
 |  | 10 | MFTF Test Coverage  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
 
-## Milestone 2: StockItem Configuration, Shipping and Source Selection Algorithm Improvement
+## Milestone 2: StockItem Configuration, Source Selection Algorithm Improvement, Complex product types support
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
-* Source Item Configuration Command API **(L)** _(moved from MLS1)_
-* Stock Item Configuration Query API  **(L)** _(moved from MLS1)_
+* Source Item Configuration API **(L)**
+* Stock Item Configuration API  **(L)** 
+* Add Support of Multi-Sourcing for Bundle product **(L)**
+* Add Support of Multi-Sourcing for Grouped product **(L)**
+* Mass Inventory action (re-assign Source Items from/to different sources) [epic link](https://github.com/magento-engcom/msi/issues/863)  **(M)**
+* Make Default Source/Stock switchable **(M)** (has dependencies on Bundle and Grouped product support)
+* Reservation on the level of Source **(M)**
+* Store pickup support for Multi-Source Inventory **(L)**
+* “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
+
+## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
+![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
+
+_Story Size Estimation: S=1, M=3, L=10, XL=20_
+
+
 * Eliminate EE functionality of ScalableInventory [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/400)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/400) **(S)** _(moved from MLS1)_
 * Make Source Selection Algorithm to be compatible with: Bundle product  [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/458)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/458) **(L)** _(moved from MLS1)_
 * Make Source Selection Algorithm to be compatible with: Grouped product [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/459)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/459) **(L)** _(moved from MLS1)_
 * Configuration of the Shipping Options per source  **(M)** _(moved from MLS1)_
 * Indexation of StockItem Configuration (Aggregation)  **(M)** _(moved from MLS1)_
 * Admin UI for Source/Stock Item configuration  **(M)** _(moved from MLS1)_
-* Return Shipping address for MSI  **(M)** _(moved from MLS1)_
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(M)** **(Postponed)**
-
-* Introduce extension points to current checkout flow **(L)**
-* Prioritization sources for delivery products **(M)**
 * Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
-* “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) **(L)**
 * ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
 * Make Source Selection Algorithm to be compatible with Backorders functionality **(M)**
 * Multi Shipping Addresses support (?) **(M)**
-
-## Milestone 3: Refactoring of Catalog Inventory and integrate new APIs into M2
-![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
-
-_Story Size Estimation: S=1, M=3, L=10, XL=20_
 * Provide Integration tests covering current CatalogInventory behavior **(L)**
 * Apply CQRS approach using Query Interface (StockItem) for read scenarios (front-end usage)  **(XL)**
 * Apply CQRS approach using Command (SourceItem) for write scenarios (checkout, synchronization, import)  **(XL)**
