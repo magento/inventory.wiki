@@ -1,15 +1,21 @@
-After you [create your sources](https://github.com/magento-engcom/msi/wiki/Create-Sources), you can create stock. Stock provides a virtual aggregated amount of inventory for your sources connected to sales channels.
+After you [create your sources](https://github.com/magento-engcom/msi/wiki/Create-Sources), you can create stock to map locations and inventory to sales channels. The stock determines the aggregated inventory amount for all assigned sources. As customers add products to cart and complete checkout, the sales channel checks against the stock for available salable quantities.
 
-* Sales channels currently include websites out-of-the-box. You can extend sales channels to include custom options like B2B customers groups and store views.
-* Each sales channel can only have a single stock assigned to it. A single stock can be assigned to multiple websites.
-* When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
+* **Sales Channel Support** - Sales channels currently include websites out-of-the-box. You can extend sales channels to include custom options like B2B customers groups and store views. Each sales channel can only have a single stock assigned to it. A single stock can be assigned to multiple websites.
+* **Map to Sources** - Each stock can have one or more enabled or disabled sources assigned, calculating the virtual aggregated inventory per product.
+* **Priority Order Fulfillment** - The out-of-the-box Priority algorithm for the Source Selection Algorithm uses the stock's source list from top-to-bottom when fulfilling orders.
 
-With a multisite configuration, you can tailor the stocks as needed, such as geography, size of warehouse, and so on. The following are a few examples of source priority:
+All stores begin with a Default Stock. Create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
+
+With a multisite configuration, configure your stocks according to priority based on geography, size of warehouses, and so on. The following are a few examples of source priority:
 
 * For a German website, you may prioritize sources as Germany to England to France with the United States as the lowest priority. These orders fulfill through Europe with a fall-back option of the US.
 * For orders originating in New York, you may prioritize warehouses in New York to Florida to Texas. For all other orders in the US, you may have the Texas warehouse as highest priority to Florida to New York.
 
-For new installations, you start with a Default Stock. We recommend creating new stock as needed for your sales channels and sources. When you add a new website, MSI automatically creates a new stock. Review and manage your stocks for the new site when you create it.
+## Stocks and Merchant Types
+
+If you are a Single Source merchant, meaning you have a single source fulfilling orders to multiple sales channels, edit and use the Default Stock. This stock will have all websites and custom sales channels assigned to the Default Source. ou may have multiple websites and sales channels assigned to the Default Source. Modify the Default 
+
+If you are a Multi Source merchant, meaning you have one or more sales channels with one or more sources fulfilling orders, create new stocks as needed. Each sales channel can only be assigned to one stock, with one or more sources as needed. You can edit the Default Stock or leave it alone.
 
 ## How Stock Works
 
@@ -28,6 +34,14 @@ The merchant has four Sales Channels including an eBay Marketplace and three web
 The merchant creates three Stocks. Only one Sales Channel can be associated with one Stock. As all Sales Channels are websites, they can assign multiple websites to a stock, but not to more than one stock: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
 
 Each stock collects all quantities from each assigned source and deducts the **Notify for Quantity Below** and **Only X Left** amounts to aggregate the **Salable Quantity**. For example, Bicycle Shop UK Stock accesses inventory from all three sources. The salable amount per source is 40, 15, and 5 for a total of 60. The **Only X Left** for all stores is 5. To determine the final salable amount for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. Customers can add up to 55 of the product to their carts, completing purchases. MSI algorithms manage reservations across the sources for later shipment.
+
+## Sources and Merchant Types
+
+If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered. 
+
+If you are a Multi Source merchant, meaning you ship products from multiple locations, create new sources for each location. You can edit the Default Source or leave it alone.
+
+After creating sources, you can [assign product stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) and set [inventory amounts](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products).
 
 ## Creating New Stock
 
