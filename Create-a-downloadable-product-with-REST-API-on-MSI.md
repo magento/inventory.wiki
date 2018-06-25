@@ -29,6 +29,7 @@ curl -X POST "$endpoint/all/V1/eav/attribute-sets" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"attributeSet":{"attribute_set_name":"Downloadable","entity_type_id":4},"skeletonId":4}' | json_pp
+```
 
 ## Step 2. Create a category
 
