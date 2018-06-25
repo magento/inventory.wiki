@@ -13,7 +13,7 @@ Assign products to your sources through the Magento Admin or in bulk. You can ed
 
 ## Configure Inventory Defaults
 
-For full details on inventory configurations, see [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
+All merchants can configure inventory settings at the product and global level, including quantities, threshold settings, and so on. For full details on inventory configurations, see [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
 
 Prior to allocating inventory to sources, you may want to consider your threshold notification configurations. These amounts are deducted from the available quantity to provide the total salable quantity.
 
@@ -23,13 +23,11 @@ The following configurations are available through the Magento Admin.
 * **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock.
 * **Notify for Quantity Below** - Sets the stock quantity to send a notification of low stock for a product. You can override this amount per product through Assigned Sources.
 
-##  Single and Multi Source Modes
+##  Single and Multi Source Merchants
 
-When first accessing MSI, all products are assigned to the Default Source by default. For Single Source merchants, you do not need to modify the source. Multi Source merchants may want to modify product assigned sources and update quantities per source. All merchants can configure inventory settings at the product and global level, including quantities, threshold settings, and so on. 
+When first accessing MSI, all products are assigned to the Default Source by default. Single Source merchants do not need to modify the quantities as the default source provides all inventory. Multi Source merchants can assign multiple sources and quantities per product. 
 
 Before allocating product inventory with sources, keep in mind a couple differences you will see in the Magento Admin interface when working with a Single or Multi Source mode. When you create an additional source beyond the default, MSI enters Multi Source mode. The system runs in a Single or Multi Source mode depending on the number of active sources in the Magento Admin.
-
-Configurations with one source do not need to prioritize or manage salable products across multiple sources. If you have a single warehouse, you should only edit the Default Source. If you created additional sources and only have one warehouse, edit and disable the additional sources.
 
 The Product and Shipping pages provide additional options for Multi Source mode stores. See the following for those additional features and differences.
 
