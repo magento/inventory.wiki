@@ -210,10 +210,10 @@ Authorization: Bearer <admin_token>
 **Payload**  
 ```json
 {
-  "attributeSetId": 9,
-  "attributeGroupId": 30,
+  "attributeSetId": 10,
+  "attributeGroupId": 40,
   "attributeCode": "activity",
-  "sortOrder": 30
+  "sortOrder": 40
 }
 ```
 
@@ -224,7 +224,7 @@ Authorization: Bearer <admin_token>
 curl -X POST "$endpoint/all/V1/products/attribute-sets/attributes" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"attributeSetId":9,"attributeGroupId":30,"attributeCode":"size","sortOrder":30}' | json_pp -json_opt allow_nonref
+ -d '{"attributeSetId":10,"attributeGroupId":40,"attributeCode":"activity","sortOrder":40}' | json_pp -json_opt allow_nonref
 ```
 
 ## Create categories
