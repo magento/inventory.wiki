@@ -20,9 +20,7 @@ curl -X POST "$endpoint/default/V1/carts/mine" \
 ```
 
 ### Add items to the cart
-This article shows how to add a simple product, a configurable product, a downloadable product and a virtual product to the cart. Magento MSI has no full support for bundle product and grouped product until these issues are not resolved:  
-[#458](https://github.com/magento-engcom/msi/issues/458)  
-[#459](https://github.com/magento-engcom/msi/issues/459)   
+This article shows how to add a simple product, a configurable product, a downloadable product and a virtual product to the cart. Magento MSI has no full support for bundle product and grouped product until these issues are not resolved: [#458](https://github.com/magento-engcom/msi/issues/458), [#459](https://github.com/magento-engcom/msi/issues/459)   
 There are also some known bugs with products of this type in Multi-Stock Mode when products are assigned to non-default stock.
 
 [Add a simple product to a cart](https://github.com/magento-engcom/msi/wiki/Add-a-simple-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
