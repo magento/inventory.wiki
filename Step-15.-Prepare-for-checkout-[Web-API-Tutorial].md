@@ -1,0 +1,1 @@
+# Step 15. Prepare for checkout [Web API Tutorial]
