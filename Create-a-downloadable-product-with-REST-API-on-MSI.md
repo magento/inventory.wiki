@@ -196,7 +196,39 @@ Full information about the category that was created
 curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"category":{"parent_id":2,"name":"Training","is_active":true,"level":2,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"training"},{"attribute_code":"url_path","value":"training"}]}}' | json_pp
+ -d '{"category":{"parent_id":2,"name":"Training","is_active":true,"level":2,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"training"},{"attribute_code":"url_path","value":"training"}]}}' | json_pp | grep -i '"id"'
+```
+Create category Video Download
+
+**Payload**  
+```
+{
+	"category": {
+		"parent_id": 4,
+		"name": "Video Download",
+		"is_active": true,
+		"level": 3,
+		"include_in_menu": true,
+		"custom_attributes": [{
+			"attribute_code": "is_anchor",
+			"value": "1"
+		}, {
+			"attribute_code": "url_key",
+			"value": "video-download"
+		}, {
+			"attribute_code": "url_path",
+			"value": "video-download"
+		}]
+	}
+}
+```
+
+**Complete cURL request sample**
+```
+curl -X POST "$endpoint/all/V1/categories" \
+ -H "Content-Type: application/json" \
+ -H "Authorization: Bearer $admin_token" \
+ -d '{"category":{"parent_id":4,"name":"Video Download","is_active":true,"level":3,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"video-download"},{"attribute_code":"url_path","value":"video-download"}]}}' | json_pp
 ```
 
 ## Step 3. Create the product
