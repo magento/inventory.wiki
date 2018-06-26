@@ -291,7 +291,6 @@ Authorization: Bearer <admin_token>
 		"type_id": "simple",
 		"weight": "0.6",
 		"extension_attributes": {
-			"category_links": [],
 			"stock_item": {
 				"qty": "70",
 				"is_in_stock": true
@@ -317,7 +316,6 @@ Authorization: Bearer <admin_token>
 		"type_id": "simple",
 		"weight": "0.72",
 		"extension_attributes": {
-			"category_links": [],
 			"stock_item": {
 				"qty": "80",
 				"is_in_stock": true
@@ -343,7 +341,6 @@ Authorization: Bearer <admin_token>
 		"type_id": "simple",
 		"weight": "0.8",
 		"extension_attributes": {
-			"category_links": [],
 			"stock_item": {
 				"qty": "100",
 				"is_in_stock": true
@@ -369,7 +366,6 @@ Authorization: Bearer <admin_token>
 		"type_id": "simple",
 		"weight": "1",
 		"extension_attributes": {
-			"category_links": [],
 			"stock_item": {
 				"qty": "75",
 				"is_in_stock": true
@@ -395,7 +391,6 @@ Authorization: Bearer <admin_token>
 		"type_id": "simple",
 		"weight": "1.12",
 		"extension_attributes": {
-			"category_links": [],
 			"stock_item": {
 				"qty": "40",
 				"is_in_stock": true
@@ -413,27 +408,27 @@ Authorization: Bearer <admin_token>
 configurable_product_SKU_V1="Swim Warm-Up Hoodie - S" && curl -X POST "$endpoint/test/V1/products" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"product":{"sku":"'"$configurable_product_SKU_V1"'","name":"'"$configurable_product_SKU_V1"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"0.6","extension_attributes":{"category_links":[],"stock_item":{"qty":"70","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"4"}]}}' | json_pp
+ -d '{"product":{"sku":"'"$configurable_product_SKU_V1"'","name":"'"$configurable_product_SKU_V1"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"0.6","extension_attributes":{"stock_item":{"qty":"70","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"4"}]}}' | json_pp
 
 configurable_product_SKU_V2="Swim Warm-Up Hoodie - M" && curl -X POST "$endpoint/test/V1/products" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"product":{"sku":"'"$configurable_product_SKU_V2"'","name":"'"$configurable_product_SKU_V2"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"0.72","extension_attributes":{"category_links":[],"stock_item":{"qty":"80","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"5"}]}}' | json_pp
+ -d '{"product":{"sku":"'"$configurable_product_SKU_V2"'","name":"'"$configurable_product_SKU_V2"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"0.72","extension_attributes":{"stock_item":{"qty":"80","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"5"}]}}' | json_pp
 
 configurable_product_SKU_V3="Swim Warm-Up Hoodie - L" && curl -X POST "$endpoint/test/V1/products" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"product":{"sku":"'"$configurable_product_SKU_V3"'","name":"'"$configurable_product_SKU_V3"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"0.8","extension_attributes":{"category_links":[],"stock_item":{"qty":"100","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"6"}]}}' | json_pp
+ -d '{"product":{"sku":"'"$configurable_product_SKU_V3"'","name":"'"$configurable_product_SKU_V3"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"0.8","extension_attributes":{"stock_item":{"qty":"100","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"6"}]}}' | json_pp
 
 configurable_product_SKU_V4="Swim Warm-Up Hoodie - XL" && curl -X POST "$endpoint/test/V1/products" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"product":{"sku":"'"$configurable_product_SKU_V4"'","name":"'"$configurable_product_SKU_V4"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"1","extension_attributes":{"category_links":[],"stock_item":{"qty":"75","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"7"}]}}' | json_pp
+ -d '{"product":{"sku":"'"$configurable_product_SKU_V4"'","name":"'"$configurable_product_SKU_V4"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"1","extension_attributes":{"stock_item":{"qty":"75","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"7"}]}}' | json_pp
 
 configurable_product_SKU_V5="Swim Warm-Up Hoodie - XXL" && curl -X POST "$endpoint/test/V1/products" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"product":{"sku":"'"$configurable_product_SKU_V5"'","name":"'"$configurable_product_SKU_V5"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"1.12","extension_attributes":{"category_links":[],"stock_item":{"qty":"40","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"8"}]}}' | json_pp
+ -d '{"product":{"sku":"'"$configurable_product_SKU_V5"'","name":"'"$configurable_product_SKU_V5"'","attribute_set_id":9,"price":90,"status":1,"visibility":1,"type_id":"simple","weight":"1.12","extension_attributes":{"stock_item":{"qty":"40","is_in_stock":true}},"custom_attributes":[{"attribute_code":"size","value":"8"}]}}' | json_pp
 ```
 
 ## Specify the attribute which is configurable
