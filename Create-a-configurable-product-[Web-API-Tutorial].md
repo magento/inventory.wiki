@@ -137,7 +137,7 @@ curl -X POST "$endpoint/all/V1/products/attributes" \
 ```
 
 ## Assign attribute to an attribute set
-The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes?
+The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes? Read about [Data preparation before assigning attribute to an attribute set]()
 
 ### Get the value for `attributeGroupId` attribute
 **Endpoint**  
