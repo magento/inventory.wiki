@@ -28,3 +28,15 @@ There are also some known bugs with products of this type in Multi-Stock Mode wh
 [Add a downloadable product to a cart](https://github.com/magento-engcom/msi/wiki/Add-a-downloadable-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
 [Add a virtual product to a cart](https://github.com/magento-engcom/msi/wiki/Add-a-virtual-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
 
+
+<p align="center">
+    <table width="100%">
+        <tbody>
+            <tr>
+                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+            </tr>
+        </tbody>
+    </table>
+</p>
