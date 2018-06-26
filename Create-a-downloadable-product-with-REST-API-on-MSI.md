@@ -187,54 +187,7 @@ curl -X POST "$endpoint/all/V1/products/attribute-sets/attributes" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"attributeSetId":9,"attributeGroupId":30,"attributeCode":"size","sortOrder":30}' | json_pp -json_opt allow_nonref
 ```
-        "frontend_input": "multiselect",
-        "is_filterable": true,
-        "is_filterable_in_grid": false,
-        "is_filterable_in_search": false,
-        "is_required": false,
-        "is_searchable": "0",
-        "is_visible_in_advanced_search": "0",
-        "is_visible_on_front": "1",
-        "options": [
-            {
-                "label": "Running",
-                "value": "Running"
-            },
-            {
-                "label": "Warmup",
-                "value": "Warmup"
-            },
-            {
-                "label": "Yoga",
-                "value": "Yoga"
-            },
-            {
-                "label": "Gym",
-                "value": "Gym"
-            },
-            {
-                "label": "Cycling",
-                "value": "Cycling"
-            },
-            {
-                "label": "Athletic",
-                "value": "Athletic"
-            },
-            {
-                "label": "Sports",
-                "value": "Sports"
-            },
-            {
-                "label": "Hiking",
-                "value": "Hiking"
-            }
-        ],
-        "scope": "global",
-        "used_in_product_listing": "0"
-    }
-}
-```
-
+       
 **Complete cURL request**
 ```
 curl -X POST "$endpoint/all/V1/products/attributes" \
