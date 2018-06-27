@@ -1,6 +1,11 @@
 To add a simple product to a cart, you must provide `SKU`, the `quantity`, and the `quote ID`, which was generated when the cart was created.
 
-
+```
+curl -X POST "$endpoint/test/V1/carts/mine/items" \
+-H "Content-Type: application/json" \
+-H "Authorization: Bearer $customer_token_tw" \
+-d '{"cartItem":{"sku":"'"$simple_product_SKU"'","qty":1,"quote_id":"'"$cart_id"'"}}' | json_pp
+```
 
 <p align="center">
     <table width="100%">
