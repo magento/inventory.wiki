@@ -1,4 +1,6 @@
-To add a simple product to a cart, you must provide `SKU`, the `quantity`, and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI). The following example adds a `Simple Product MSM 1` to the cart.
+To add a simple product to a cart, you must provide `SKU`, the `quantity`, and the `quote ID`, which was generated when the cart was created.
+
+
 
 <p align="center">
     <table width="100%">
