@@ -19,7 +19,7 @@ At this point we are going to create 2 categories: **Sports Equipment** and **Ba
 		"include_in_menu": true,
 		"custom_attributes": [{
 			"attribute_code": "is_anchor",
-			"value":Backpacks "1"
+			"value": "1"
 		}, {
 			"attribute_code": "url_key",
 			"value": "sports-equipment"
