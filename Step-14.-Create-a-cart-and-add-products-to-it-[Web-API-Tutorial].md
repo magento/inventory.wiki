@@ -30,9 +30,7 @@ There are also some known bugs with products of this type in Multi-Stock Mode wh
 
 
 <p align="center">
-    <table width="100%">cart_id_tw=$(curl -X POST "$endpoint/test/V1/carts/mine" \
--H "Content-Type: application/json" \
--H "Authorization: Bearer $customer_token_tw") && echo $cart_id_tw && cart_id_tw=$(echo $cart_id_tw | tr -d '"')
+    <table width="100%">
         <tbody>
             <tr>
                 <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
