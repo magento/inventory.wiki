@@ -60,7 +60,7 @@ After this step the virtual product with `SKU` '20% Discount' will be added to t
 		"price": 100,
 		"status": 1,
 		"visibility": 4,
-		"type_id": "simple",
+		"type_id": "virtual",
 		"weight": 0.8,
 		"extension_attributes": {
 			"website_ids": ["2"],
@@ -83,8 +83,8 @@ Magento returns new entity.
 
 **Complete cURL request sample**
 ```
-backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id="2" && curl -X POST "$endpoint/test/V1/products" \
+discounts_category_id="3"; productSKU="Simple Running Backpack"; test_website_id="2" && curl -X POST "$endpoint/test/V1/products" \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer $admin_token" \
--d '{"product":{"sku":"20% Discount","name":"20% Discount","attribute_set_id":4,"price":100,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["2"],"category_links":[{"position":0,"category_id":"3"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
+-d '{"product":{"sku":"20% Discount","name":"20% Discount","attribute_set_id":4,"price":100,"status":1,"visibility":4,"type_id":"virtual","weight":0.8,"extension_attributes":{"website_ids":["2"],"category_links":[{"position":0,"category_id":"3"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
