@@ -38,12 +38,7 @@ Full information about the category that was created
 default_category_id=2 && curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"category":{"parent_id":"'"$default_category_id"'","name":"Sport Equipment","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"sports-equipment"},{"attribute_code":"url_path","value":"sports-equipment"}]}}' | json_pp
-
-sports_equipment_category_id=3 && curl -X POST "$endpoint/all/V1/categories" \
- -H "Content-Type: application/json" \
- -H "Authorization: Bearer $admin_token" \
- -d '{"category":{"parent_id":"'"$sports_equipment_category_id"'","name":"Backpacks","is_active":true,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"backpacks"},{"attribute_code":"url_path","value":"backpacks"}]}}' | json_pp
+ -d '{"category":{"parent_id":2,"name":"Promo Codes & Discounts","is_active":true,"level":2,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"promo-codes-discounts"},{"attribute_code":"url_path","value":"promo-codes-discounts"}]}}' | json_pp
 ```
 
 ## Create a Simple product
