@@ -41,8 +41,8 @@ default_category_id=2 && curl -X POST "$endpoint/all/V1/categories" \
  -d '{"category":{"parent_id":2,"name":"Promo Codes & Discounts","is_active":true,"level":2,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"promo-codes-discounts"},{"attribute_code":"url_path","value":"promo-codes-discounts"}]}}' | json_pp
 ```
 
-## Create a Simple product
-After this step the simple product with `SKU` 'Simple Running Backpack' will be added to the products inventory.   
+## Create a Virtual product
+After this step the virtual product with `SKU` '20% Discount' will be added to the products inventory.   
 **Endpoint**  
 `POST http://<host>/rest/test/V1/products`  
 
@@ -54,10 +54,10 @@ After this step the simple product with `SKU` 'Simple Running Backpack' will be 
 ```
 {
 	"product": {
-		"sku": "Simple Running Backpack",
-		"name": "Simple Running Backpack",
+		"sku": "20% Discount",
+		"name": "20% Discount",
 		"attribute_set_id": 4,
-		"price": 70,
+		"price": 100,
 		"status": 1,
 		"visibility": 4,
 		"type_id": "simple",
@@ -86,5 +86,5 @@ Magento returns new entity.
 backpacks_category_id="3"; productSKU="Simple Running Backpack"; test_website_id="2" && curl -X POST "$endpoint/test/V1/products" \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer $admin_token" \
--d '{"product":{"sku":"'"$productSKU"'","name":"'"$productSKU"'","attribute_set_id":4,"price":70,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
+-d '{"product":{"sku":"20% Discount","name":"20% Discount","attribute_set_id":4,"price":100,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["2"],"category_links":[{"position":0,"category_id":"3"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
