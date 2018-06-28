@@ -1,20 +1,22 @@
-Sources represent locations holding available product stock. Any location with available stock and capable of order fulfillment can be added as a source. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. 
+Sources represent locations storing and shipping available product stock. Any location with available stock and capable of order fulfillment can be added as a source. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. 
 
 * **Location Information** - Each source includes the name, country, physical address of the location, and a point of contact. Future releases for MSI will include additional types and information for sources.
 * **Enabling Resources** - You can enable and disable sources as needed. Only enable a source if it accepts and fulfills orders and backorders. 
 * **Available Inventory** - Assign and update inventory quantities for each source through the product page. The inventory quantities are calculated, provided, and reserved through the source and stock mapping. 
 
-Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source. You can edit this source for a default location for all or a majority of your stock. 
+Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source that must remain enabled: 
 
-## Sources and Merchant Types
+* It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
+* It is used by Single Source merchants for their single point of stored and shipments.
+* Bundle and Grouped products currently do not support multi-sourcing, requiring the default source and stock.
+
+## Sources and merchant types
 
 If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered. 
 
 If you are a Multi Source merchant, meaning you ship products from multiple locations, create new sources for each location. You can edit the Default Source or leave it alone.
 
-After creating sources, you can [assign product stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) and set [inventory amounts](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products).
-
-## Adding a New Inventory Source
+## Adding a new source
 
 1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
 
@@ -32,7 +34,7 @@ After creating sources, you can [assign product stock](https://github.com/magent
 
     * (Required) Enter a unique **Name** to identify the inventory source.
 
-    * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is used when allocating stock to a source.
+    * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is used when allocating stock and exporting-importing data. **Note:** You cannot change the code after initially saving the source. 
 
     * Select **Enable** if this source will fulfill orders as soon as products are assigned. The source must have  assigned stock for one or more websites.
 
@@ -68,7 +70,7 @@ After creating sources, you can [assign product stock](https://github.com/magent
 
     * Enter the physical **Street** address.
 
-    * In the **Postcode** field, enter the ZIP or postal code.
+    * (Required) In the **Postcode** field, enter the ZIP or postal code.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-address.png)
 :--:
@@ -89,4 +91,4 @@ After creating sources, you can [assign product stock](https://github.com/magent
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
 
-With your sources created, you can [create stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) and set [inventory amounts](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products).
+With your sources created, you can [create stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) and [assign inventory amounts](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
