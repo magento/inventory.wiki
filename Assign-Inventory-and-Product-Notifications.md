@@ -3,8 +3,6 @@ When first accessing MSI, all products and quantities are assigned to the Defaul
 * Single Source merchants can update product quantities for the Default Source; this is the total amount of products available for sale. 
 * Multi Source merchants can assign multiple sources and quantities per product. We recommend having [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) added prior to setting inventory amounts.
 
-For basic information about working with products in Magento, see the [Magento User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/product-types.html).
-
 You have a few options when updating these totals:
 
 * Per Product Page - One-by-one, edit or create a product, [assign sources](#assigning-products-to-sources-in-the-admin), and [set quantities](#modifying-quantities-and-notifications-in-the-admin). 
