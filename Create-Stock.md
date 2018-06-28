@@ -60,6 +60,8 @@ As a result, customers can purchase up to 55 of the product from UK stock. As pr
 
 5. On the **Assign Sources** page, click the checkboxes for the sources you want to apply to the new stock. Click **Done** to add.
 
+    **Note:** You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when aggregating virtual quantities and determining shipments.
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources2.png)
 :--:
 *Assign Sources*
@@ -68,22 +70,20 @@ As a result, customers can purchase up to 55 of the product from UK stock. As pr
 
     The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority. 
 
-    **Note:** This priority is used by the Source Selection Algorithm - Priority when determining shipment from source stock.
-
 7. When done, tap **Save & Continue** or **Save & Close** to return to the **Manage Stock** page.
 
 ## Assigned Sources and Priorities
-After adding sources to the stock, arrange those sources from top to bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) uses this priority from add to cart through the order shipment and management. You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when managing inventory and orders.
+After adding sources to the stock, arrange those sources from top-to-bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) provides an algorithm Priority using this order when determining shipment and inventory deductions. 
 
-**Note:** The configured sources priority on stocks does not influence the **Assigned Sources** configured when [editing your products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products). 
+**Note:** The source priority on stocks does not influence [assigned sources](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) when editing product inventories. 
 
-The following images detail assigning and prioritizing sources for stock associated with a UK website. For this stock, the merchant added the sources for Default Source, London Overflow, and London.
+In this example, the UK Stock has sources assigned out of order for a store and two warehouses in London and a warehouse in Berlin.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop.png)
 :--:
 *Initial Sources Added to the Stock*
 
-To move a source up or down, click the drag handle on the left and drag the source's rectangle. For this stock, the merchant wants to fulfill orders using the London > London Overflow > Default Source sources in that order. As needed, the temp location for overflow in London may be enabled or disabled as needed.
+The merchant prefers to have shipments prioritized from the larger Berlin warehouse, then the London warehouse, the London overflow location, and finally the storefront in London. To reorder, the entries are dragged and dropped in order. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop2.png)
 :--:
