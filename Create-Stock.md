@@ -4,16 +4,16 @@ After you [create your sources](https://github.com/magento-engcom/msi/wiki/Creat
 * **Map to Sources** - Each stock can have one or more enabled or disabled sources assigned, calculating the virtual aggregated inventory per product.
 * **Priority Order Fulfillment** - The out-of-the-box Priority algorithm for the Source Selection Algorithm uses the stock's source list from top-to-bottom when fulfilling orders.
 
-All stores begin with a Default Stock. Create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
+All stores start with a Default Stock. You cannot add additional sources beyond the Default Source to this stock. It is required and used by Single Source merchants, Bundle products, and Grouped products. For Multi Source merchants, create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
 
-With a multisite configuration, configure your stocks according to priority based on geography, size of warehouses, and so on. The following are a few examples of source priority:
+With a multisite configuration, drag-and-drop your sources per stock in a prioritized order based on your needs: geography, size of warehouses, overstock, and so on. The following are a few examples of source priority:
 
 * For a German website, you may prioritize sources as Germany to England to France with the United States as the lowest priority. These orders fulfill through Europe with a fall-back option of the US.
 * For orders originating in New York, you may prioritize warehouses in New York to Florida to Texas. For all other orders in the US, you may have the Texas warehouse as highest priority to Florida to New York.
 
 ## Stocks and Merchant Types
 
-If you are a Single Source merchant, meaning you have a single source fulfilling orders to multiple sales channels, edit and use the Default Stock. This stock will have all websites and custom sales channels assigned to the Default Source. ou may have multiple websites and sales channels assigned to the Default Source. Modify the Default 
+If you are a Single Source merchant, meaning you have a single source fulfilling orders to multiple sales channels, you can edit the Default Stock. Assign your sales channels to this stock. 
 
 If you are a Multi Source merchant, meaning you have one or more sales channels with one or more sources fulfilling orders, create new stocks as needed. Each sales channel can only be assigned to one stock, with one or more sources as needed. You can edit the Default Stock or leave it alone.
 
