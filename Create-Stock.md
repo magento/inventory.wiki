@@ -4,12 +4,13 @@ After you [create your sources](https://github.com/magento-engcom/msi/wiki/Creat
 * **Map to Sources** - Each stock can have one or more enabled or disabled sources assigned, calculating the virtual aggregated inventory per product.
 * **Priority Order Fulfillment** - The out-of-the-box Priority algorithm for the Source Selection Algorithm uses the stock's source list from top-to-bottom when fulfilling orders.
 
-All stores start with a Default Stock. You cannot add additional sources beyond the Default Source to this stock. It is required and used by Single Source merchants, Bundle products, and Grouped products. For Multi Source merchants, create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
+All stores start with a Default Stock that must be enabled:
 
-With a multisite configuration, drag-and-drop your sources per stock in a prioritized order based on your needs: geography, size of warehouses, overstock, and so on. The following are a few examples of source priority:
+* It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
+* You cannot add additional sources beyond the Default Source to this stock. 
+* It is required and used by Single Source merchants, Bundle products, and Grouped products. 
 
-* For a German website, you may prioritize sources as Germany to England to France with the United States as the lowest priority. These orders fulfill through Europe with a fall-back option of the US.
-* For orders originating in New York, you may prioritize warehouses in New York to Florida to Texas. For all other orders in the US, you may have the Texas warehouse as highest priority to Florida to New York.
+For Multi Source merchants, create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
 
 ## Stocks and Merchant Types
 
@@ -25,17 +26,15 @@ The following diagram helps define how a Stock works in relation to Sources and 
 :--:
 *Relation of Sources and Sales Channels to Stocks*
 
-The example tracks the inventory of Sample Product 1 at three Sources with a configured **Notify for Quantity Below** through the **Assigned Sources**. For example, the Warehouse source has an available quantity of 50 with a notify threshold of 10, giving a source salable quantity of 40.
+The example tracks the inventory of Sample Product 1 in MSI. The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
 
-The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
+For example, Bicycle Shop UK Stock accesses inventory from all three sources. MSI aggregates totals and handles inventory reservations through the stock:
 
-For example, Bicycle Shop UK Stock accesses inventory from all three sources:
-
-* The salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
+* For the UK Stock, the salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
 * The **Only X Left** for all stores is 5.
 * To determine the final salable quantity for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. 
 
-As a result, customers can purchase up to 55 of the product from UK stock. 
+As a result, customers can purchase up to 55 of the product from UK stock. As products add to carts, reservations track through purchase and deduct inventory at shipment from specified source linked to the stock.
 
 ## Creating New Stock
 
@@ -61,6 +60,8 @@ As a result, customers can purchase up to 55 of the product from UK stock.
 
 5. On the **Assign Sources** page, click the checkboxes for the sources you want to apply to the new stock. Click **Done** to add.
 
+    **Note:** You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when aggregating virtual quantities and determining shipments.
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources2.png)
 :--:
 *Assign Sources*
@@ -69,22 +70,20 @@ As a result, customers can purchase up to 55 of the product from UK stock.
 
     The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority. 
 
-    **Note:** This priority is used by the Source Selection Algorithm - Priority when determining shipment from source stock.
-
 7. When done, tap **Save & Continue** or **Save & Close** to return to the **Manage Stock** page.
 
 ## Assigned Sources and Priorities
-After adding sources to the stock, arrange those sources from top to bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) uses this priority from add to cart through the order shipment and management. You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when managing inventory and orders.
+After adding sources to the stock, arrange those sources from top-to-bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) provides an algorithm Priority using this order when determining shipment and inventory deductions. 
 
-**Note:** The configured sources priority on stocks does not influence the **Assigned Sources** configured when [editing your products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products). 
+**Note:** The source priority on stocks does not influence [assigned sources](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) when editing product inventories. 
 
-The following images detail assigning and prioritizing sources for stock associated with a UK website. For this stock, the merchant added the sources for Default Source, London Overflow, and London.
+In this example, the UK Stock has sources assigned out of order for a store and two warehouses in London and a warehouse in Berlin.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop.png)
 :--:
 *Initial Sources Added to the Stock*
 
-To move a source up or down, click the drag handle on the left and drag the source's rectangle. For this stock, the merchant wants to fulfill orders using the London > London Overflow > Default Source sources in that order. As needed, the temp location for overflow in London may be enabled or disabled as needed.
+The merchant prefers to have shipments prioritized from the larger Berlin warehouse, then the London warehouse, the London overflow location, and finally the storefront in London. To reorder, the entries are dragged and dropped in order. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop2.png)
 :--:
