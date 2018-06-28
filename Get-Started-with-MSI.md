@@ -18,7 +18,7 @@ When first installing or upgrading and enabling MSI, the following initial chang
 
 All MSI features are available out-of-the-box including Source Selection Algorithm and Concurrent Checkout to match order quantities to sources and order fulfillment. Depending on your websites, stores, and merchant type, you can create additional stock and sources, assigning inventory amounts, and more.
 
-MSI supports Magento [import/export](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products#export---import-for-product-updates) features for modifying SKU associated sources, inventory quantities, and stock status (in/out of stock). 
+MSI supports Magento [import/export](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) features for modifying SKU associated sources, inventory quantities, and stock status (in/out of stock). 
 
 <!-- Possible migration tool, caveats, best practices. Add [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products#mass-action-tool) info -->
 
