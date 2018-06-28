@@ -35,6 +35,8 @@ To get started, we recommend:
 3. [Add Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) as needed for your websites and other sales channels with the Default Source.
 4. Complete any further configurations per product for quantity thresholds, backorders, and so on.
 
+**Note:** If you add new locations to ship products such as a warehouse, store, distribution center, and so on,  you add sources and stocks anytime in Magento. MSI scales with your expanding business out-of-the-box. 
+
 ## Multi Source merchant
 Multi source merchants have multiple locations managing on-hand inventory and fulfilling orders. You may have one or more websites as a sales channel selling inventory through one or more of your available sources.
 
