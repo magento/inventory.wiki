@@ -84,7 +84,9 @@ To modify quantity and notifications:
 
 5. To save, in the upper-right corner, tap **Save** or **Save and Close**.
 
-After updating amounts, each product displays the inventory per source, based on available inventory regardless of thresholds and source assignments. Single Source merchants see normal columns and content per product.
+After updating amounts, each product displays the inventory quantity (total available for sale) and salable inventory (quantity minus threshold amounts). 
+
+Single Source merchants see normal columns and content per product.
 
 Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock. 
 
