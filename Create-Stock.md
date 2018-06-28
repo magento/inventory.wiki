@@ -4,12 +4,13 @@ After you [create your sources](https://github.com/magento-engcom/msi/wiki/Creat
 * **Map to Sources** - Each stock can have one or more enabled or disabled sources assigned, calculating the virtual aggregated inventory per product.
 * **Priority Order Fulfillment** - The out-of-the-box Priority algorithm for the Source Selection Algorithm uses the stock's source list from top-to-bottom when fulfilling orders.
 
-All stores start with a Default Stock. You cannot add additional sources beyond the Default Source to this stock. It is required and used by Single Source merchants, Bundle products, and Grouped products. For Multi Source merchants, create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
+All stores start with a Default Stock that must be enabled:
 
-With a multisite configuration, drag-and-drop your sources per stock in a prioritized order based on your needs: geography, size of warehouses, overstock, and so on. The following are a few examples of source priority:
+* It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
+* You cannot add additional sources beyond the Default Source to this stock. 
+* It is required and used by Single Source merchants, Bundle products, and Grouped products. 
 
-* For a German website, you may prioritize sources as Germany to England to France with the United States as the lowest priority. These orders fulfill through Europe with a fall-back option of the US.
-* For orders originating in New York, you may prioritize warehouses in New York to Florida to Texas. For all other orders in the US, you may have the Texas warehouse as highest priority to Florida to New York.
+For Multi Source merchants, create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
 
 ## Stocks and Merchant Types
 
@@ -25,17 +26,15 @@ The following diagram helps define how a Stock works in relation to Sources and 
 :--:
 *Relation of Sources and Sales Channels to Stocks*
 
-The example tracks the inventory of Sample Product 1 at three Sources with a configured **Notify for Quantity Below** through the **Assigned Sources**. For example, the Warehouse source has an available quantity of 50 with a notify threshold of 10, giving a source salable quantity of 40.
+The example tracks the inventory of Sample Product 1 in MSI. The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
 
-The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
+For example, Bicycle Shop UK Stock accesses inventory from all three sources. MSI aggregates totals and handles inventory reservations through the stock:
 
-For example, Bicycle Shop UK Stock accesses inventory from all three sources:
-
-* The salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
+* For the UK Stock, the salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
 * The **Only X Left** for all stores is 5.
 * To determine the final salable quantity for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. 
 
-As a result, customers can purchase up to 55 of the product from UK stock. 
+As a result, customers can purchase up to 55 of the product from UK stock. As products add to carts, reservations track through purchase and deduct inventory at shipment from specified source linked to the stock.
 
 ## Creating New Stock
 
