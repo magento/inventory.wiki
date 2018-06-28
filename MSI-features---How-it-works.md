@@ -1,0 +1,88 @@
+**Note:** This page is in progress and will detail MSI features and workflow.
+
+***
+
+When configuring stock, you specify sources and priority to supply stock for sales channels. A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order. 
+
+Received orders per sales channel initiates the SSA to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources.
+
+As you add sources, inventory, and carriers, we recommend rerunning the SSA during order shipment to ensure the best possibly options are provided to ensure reduced costs, better inventory management across your sources, and so on.
+
+## How it works!
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
+:--:
+*Multi Source Inventory management in Magento*
+
+A high-level look at the process:
+
+1. A customer shops in a sales channel, like a website.
+2. Products add to the cart, verifying the total available inventory for added products.
+3. Reservations save as products are purchased, setting aside products for the order.
+4. When invoicing and shipping the product, you verify the inventory and recommendations for shipment. Fulfill the order by shipping from one or more sources, using MSI recommendations or overriding to send partial amounts, and so on.
+5. Reservations deduct from the product inventory at invoicing and shipment.
+
+## Sources
+
+Sources are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and MSI automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services. 
+
+For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses, and services in key locations with limited availability. 
+
+You start with a Default Source you can update but not disable. This source is used by Single Source Merchants and for product migration. You always need a default source. <!-- default role will be available in Milestone2 -->
+
+## Stock
+
+Stock represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. 
+
+For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States. 
+
+You start with a Default Stock you can update but not disable. This stock is used by Single Source Merchants and for product migration. You always need a default stock. <!-- default role will be available in Milestone2 -->
+
+Sales Channels represent entities selling your inventory. MSI includes Magento store websites out-of-the-box and supports extensions for additional channels (for example, B2B customers groups and store views). Sales Channels can only be associated to one Stock. In the case of website sales channels, you can have multiple websites associated to the same stock.
+
+## Source Selection Algorithm
+
+With multiple source locations and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you, calculating the best methods and making recommendations.
+
+**Track Inventory:** Using stocks and sources, the SSA checks the sales channel of incoming product requests and determines available inventory:
+
+* Gets the list of all sources for the associated stock per sales channel
+* Calculates the total salable quantity by pulling the amounts from all sources, deducting all threshold values
+* Allows adding the amount of products to the cart if enough inventory exists or backorders are enabled
+
+**Manage Shipments:** The algorithm helps again when you ship orders. You can rerun the algorithm to get recommendations on the best sources for shipping the product. Or override the selections to:
+
+* Ship partial shipments, sending only a few products from specific locations and completing the full order at a later date.
+* Ship the entire order from one source.
+* Break the shipments across multiple sources in different amounts to keep a balanced stock across all warehouses and stores.
+
+**Note:** SSA functions differently for Virtual and Downloadable products, which may not incur shipping costs. In these cases, the system runs the algorithm implicitly when it creates invoices, and always uses the suggested results. You cannot adjust these results for Virtual and Downloadable products.
+
+<!-- long term, more algorithms will be added, carriers, etc. overrides will allow for carrier changes -->
+
+### Priority Algorithm
+
+MSI comes with the SSA Priority algorithm out-of-the-box. The algorithm primarily recommends product deductions per source when invoicing and shipping the order.
+
+This algorithm considers the configured priority set at the stock level when fulfilling orders:
+
+* Works through the list of sources in order from top to bottom
+* If the source has a virtual aggregated available stock, it recommends deductions and shipments from that source first.
+* Continues down the list until the order shipment is filled.
+* Skips disabled sources if found in the list 
+
+### Custom Algorithms
+
+MSI supports custom development and extensions to add alternative algorithms to prioritize sources. For example, you can have one priority algorithm based upon geography and another based upon expense of stock or a customer attribute. When the cost of stock changes, your implementation can easily change algorithms to ensure the lowest cost.
+
+### Concurrent Checkout 
+
+The Concurrent Checkout feature tracks and reserves sales, preventing sales from overselling stock, but only when each source is assigned to one stock. As products are added to cart and checkout completes, MSI enters a reservation against the aggregated product quantity. This protects the inventory through to shipment, ensuring customers correctly receive their ordered products. Reservations clear when the order is invoiced (deducting quantities) or an order is cancelled before invoice and shipment.
+
+This feature, reservations, and the entire process is transparent to customers. They see information on stock quantities as normal through the product page and notifications through checkout. 
+
+If you assign each source to only one stock, then you will never run into the situation where you could potentially oversell inventory when multiple users are checking out at the same time. In rare cases, you potentially have issues with overselling when you assign one or more sources to more than one stock. The situation may occur when customers compete for the last remaining stock of a product.
+
+## Reservations 
+
+Reservations track stock requests for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory when the customers enters a product amount and adds to cart without reducing the actual inventory amount. These reservations place a temporary hold for that amount of inventory. When the checkout completes and payment is processed, the reservations remain in place. Inventory amounts change during fulfillment with the completed invoice. Merchants can modify sources during fulfillment as stock changes and updates.
