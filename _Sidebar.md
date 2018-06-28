@@ -12,7 +12,6 @@
    * [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data)
    <!-- * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) -->
    * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
-   * [Notify Quantity with MSI](https://github.com/magento-engcom/msi/wiki/Notify-Quantity-with-MSI)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
 <!---* [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)--->
 <!---* [MSI with Import and Export Tools](https://github.com/magento-engcom/msi/wiki/MSI-with-Import-and-Export-Tools)--->
