@@ -16,7 +16,7 @@ For example, multiple sizes and colors of a t-shirt may be available through thr
 
 The following images provides an example of configurable products.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-config-prod.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-config-product.png)
 :--:
 *Quantities and Multiple Sources for Configurable Products*
 
