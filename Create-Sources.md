@@ -4,7 +4,7 @@ Sources represent locations storing and shipping available product stock. Any lo
 * **Enabling Resources** - You can enable and disable sources as needed. Only enable a source if it accepts and fulfills orders and backorders. 
 * **Available Inventory** - Assign and update inventory quantities for each source through the product page. The inventory quantities are calculated, provided, and reserved through the source and stock mapping. 
 
-Add and manage sources through the **Manage Sources** page, available through the **Stores** menu. All stores begin with a Default Source that must remain enabled: 
+All stores begin with a Default Source that must remain enabled: 
 
 * It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
 * It is used by Single Source merchants for their single point of stored and shipments.
