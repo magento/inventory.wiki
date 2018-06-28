@@ -49,7 +49,7 @@ The following configurations are available through the Magento Admin.
 
 2. Select a product to edit. Scroll down the page to the **Sources** area. This section allows you to modify the source, update inventory quantities, and more.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-advanced-inv.png)
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
     :--:
     *Sources Area of Edit Product Page*
 
@@ -61,9 +61,7 @@ The following configurations are available through the Magento Admin.
 
 4. Browse or search for a source you want to add. Click the checkbox next to the source(s) you want to add for the product.
 
-5. Tap **Done** to save.
-
-6. See the next section to review and update the quantity of inventory at each source.
+5. Tap **Done** to save. See the next section to review and update the quantity of inventory at each source.
 
 ## Modifying Quantities and Notifications in the Admin
 
