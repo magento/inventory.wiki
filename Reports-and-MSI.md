@@ -1,11 +1,15 @@
-**Note:** This page is planned for revision.
+With MSI enabled, you can review the Low Stock report to review notifications. To view the Low Stock report, tap **Reports** and choose **Low Stock Report**.
 
-***
+This report includes updates for the following information:
 
-If MSI is being used, the only report affected by the use of multiple sources is the Low Stock report.  It shows which products are low in inventory, and which sources those products use.
+* List products (name and SKU) at or below the Notify 
+* Current quantity 
+* Code for the source indicating the low stock amount
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-low-stock-report.png)
 :--:
 *Low Stock Report*
 
-The Magento User Guide has more information about reports in the Reports section.
+The notifications may fire when the product uses the global or an product specific setting. For more information, see [Modifying quantities and notifications in the Admin](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#modifying-quantities-and-notifications-in-the-admin).
+
+
