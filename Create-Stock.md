@@ -27,26 +27,15 @@ The following diagram helps define how a Stock works in relation to Sources and 
 
 The example tracks the inventory of Sample Product 1 at three Sources with a configured **Notify for Quantity Below** through the **Assigned Sources**. For example, the Warehouse source has an available quantity of 50 with a notify threshold of 10, giving a source salable quantity of 40.
 
-The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured.
+The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
 
-**Note:** The **Salable Quantity** displayed on the product page deducts all thresholds for at a glance aggregated totals.
+For example, Bicycle Shop UK Stock accesses inventory from all three sources:
 
-The merchant creates three Stocks. Only one Sales Channel can be associated with one Stock. As all Sales Channels are websites, they can assign multiple websites to a stock, but not to more than one stock: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
-
-Each stock collects all quantities from each assigned source and deducts the **Notify for Quantity Below** and **Only X Left** amounts to aggregate the **Salable Quantity**. For example, Bicycle Shop UK Stock accesses inventory from all three sources:
-
-* The salable amount per source is 40, 15, and 5 for a total of 60. 
+* The salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
 * The **Only X Left** for all stores is 5.
+* To determine the final salable quantity for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. 
 
-To determine the final salable amount for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. Customers can add up to 55 of the product to their carts, completing purchases. 
-
-## Sources and Merchant Types
-
-If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered. 
-
-If you are a Multi Source merchant, meaning you ship products from multiple locations, create new sources for each location. You can edit the Default Source or leave it alone.
-
-After creating sources, you can [assign product stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) and set [inventory amounts](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products).
+As a result, customers can purchase up to 55 of the product from UK stock. 
 
 ## Creating New Stock
 
