@@ -5,9 +5,9 @@ When first accessing MSI, all products and quantities are assigned to the Defaul
 
 You have a few options when updating these totals:
 
-* Per Product Page - One-by-one, edit or create a product, [assign sources](#assigning-products-to-sources-in-the-admin), and [set quantities](#modifying-quantities-and-notifications-in-the-admin). 
-* [Import and Export Tool](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) - Export a CSV of MSI product data, updating information per source and SKU, and importing to update. 
-* Mass Action Tool - Available in a later release, you will be able to mass assign and unassign sources to products and transfer inventory through the Magento Admin. For now, you can manually [transfer product quantites between sources](#transferring-quantity-between-sources-for-a-product). <!-- * [Mass Action Tool](#mass-action-tool) -->
+* **Per Product in Admin** - One-by-one, edit or create a product, [assign sources](#assigning-products-to-sources-in-the-admin), and [set quantities](#modifying-quantities-and-notifications-in-the-admin). 
+* [**Import and Export Tool**](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) - Export a CSV of MSI product data, updating information per source and SKU, and importing to update. 
+* **Mass Action Tool** - Available in a later release, you will be able to mass assign and unassign sources to products and transfer inventory through the Magento Admin. For now, you can manually [transfer product quantities between sources](#transferring-product-inventory-between-sources). <!-- * [Mass Action Tool](#mass-action-tool) -->
 
 For information on supported product types, see [Magento product types](#magento-product-types).
 
@@ -39,7 +39,7 @@ The following configurations are available through the Magento Admin.
 * **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock.
 * **Notify for Quantity Below** - Sets the stock quantity to send a notification of low stock for a product. You can override this amount per product through Assigned Sources.
 
-## Assigning Products to Sources in the Admin
+## Assigning products to sources in the Admin
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
 
@@ -63,7 +63,9 @@ The following configurations are available through the Magento Admin.
 
 5. Tap **Done** to save. See the next section to review and update the quantity of inventory at each source.
 
-## Modifying Quantities and Notifications in the Admin
+## Modifying quantities and notifications in the Admin
+
+To modify quantity and notifications:
 
 1. If the product page is not open, on the Admin sidebar, tap **Catalog**. Then, choose **Products**. Select a product to edit. and scroll down the page to the **Sources** area.
 
@@ -82,7 +84,15 @@ The following configurations are available through the Magento Admin.
 
 5. To save, in the upper-right corner, tap **Save** or **Save and Close**.
 
-## Transferring Quantity between Sources for a Product
+After updating amounts, each product displays the inventory per source, based on available inventory regardless of thresholds and source assignments. Single Source merchants see normal columns and content per product.
+
+Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock. 
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
+:--:
+*Quantity per Source*
+
+## Transferring product inventory between sources
 
 To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin. The Mass Action Tool will include product stock transfer features in a later release. <!-- https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1404 -->
 
