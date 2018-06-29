@@ -172,7 +172,7 @@ Authorization: Bearer <admin_token>
 ```json
 {
   "attributeSetId": 10,
-  "attributeGroupId": 30,
+  "attributeGroupId": 40,
   "attributeCode": "format",
   "sortOrder": 30
 }
@@ -185,7 +185,7 @@ Authorization: Bearer <admin_token>
 curl -X POST "$endpoint/all/V1/products/attribute-sets/attributes" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"attributeSetId":10,"attributeGroupId":30,"attributeCode":"format","sortOrder":30}' | json_pp -json_opt allow_nonref
+ -d '{"attributeSetId":10,"attributeGroupId":40,"attributeCode":"format","sortOrder":30}' | json_pp -json_opt allow_nonref
 ```
        
 **Complete cURL request**
