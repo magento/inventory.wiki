@@ -305,12 +305,12 @@ Authorization: Bearer <admin_token>
 ```
 Send this payload 4 more times, but modify all of these values each time:
 
-sku & name|qty|value
+sku & name|qty|attribute_code|value
 ---|---|---
-Swim Warm-Up Hoodie - M|80|5
-Swim Warm-Up Hoodie - L|100|6
-Swim Warm-Up Hoodie - XL|75|7
-Swim Warm-Up Hoodie - XXL|40|8
+Swim Warm-Up Hoodie - M|80|size|5
+Swim Warm-Up Hoodie - L|100|size|6
+Swim Warm-Up Hoodie - XL|75|size|7
+Swim Warm-Up Hoodie - XXL|40|size|8
 
 
 **Complete cURL request**  
