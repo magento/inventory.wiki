@@ -1,3 +1,5 @@
+One of the most significant parts of MSI is Source Selection Algorithm(**SSA**). At moment of writing, there is only one available SSA in MSI. You can get the list of all available algorithms this way:
+ 
 **Endpoint**  
 `GET V1/inventory/source-selection-algorithm-list`
 
@@ -27,6 +29,8 @@ curl -X GET "$endpoint/V1/inventory/source-selection-algorithm-list" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" | json_pp
 ```
+
+The goal of any SSA is to provide the best source item selection computed by the algorithm. We get the list of SKU and QTY per Stock as a result.
 
 **Endpoint**  
 `POST V1/inventory/source-selection-algorithm-result`
