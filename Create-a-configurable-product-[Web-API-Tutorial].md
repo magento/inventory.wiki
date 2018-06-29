@@ -176,7 +176,7 @@ In case you are confused with `searchCriteria` you may try to run this snippet:
 ```shell
 curl -X GET "$endpoint/all/V1/categories/list?searchCriteria%5BpageSize%5D=100&searchCriteria%5BcurrentPage%5D=1" \
  -H "Content-Type: application/json" \
- -H "Authorization: Bearer $admin_token" | grep -i ',{"id"'
+ -H "Authorization: Bearer $admin_token" | grep -i '"id"'
 ```
 
 **Endpoint**  
