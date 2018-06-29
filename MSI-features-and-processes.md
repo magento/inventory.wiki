@@ -34,11 +34,25 @@ You start with a Default Source you can update but not disable. This source is u
 
 Stock represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. 
 
-For example, you may want to connect sources located in Europe to a website for France, not including sources from China or the United States. 
-
 You start with a Default Stock you can update but not disable. This stock is used by Single Source Merchants and for product migration. You always need a default stock. <!-- default role will be available in Milestone2 -->
 
 Sales Channels represent entities selling your inventory. MSI includes Magento store websites out-of-the-box and supports extensions for additional channels (for example, B2B customers groups and store views). Sales Channels can only be associated to one Stock. In the case of website sales channels, you can have multiple websites associated to the same stock.
+
+The following diagram helps define how a Stock works in relation to Sources and Sales Channels for a Bicycle Shop merchant.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stock-diagram.png)
+:--:
+*Relation of Sources and Sales Channels to Stocks*
+
+The example tracks the inventory of Sample Product 1 in MSI. The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
+
+For example, Bicycle Shop UK Stock accesses inventory from all three sources. MSI aggregates totals and handles inventory reservations through the stock:
+
+* For the UK Stock, the salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
+* The **Only X Left** for all stores is 5.
+* To determine the final salable quantity for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. 
+
+As a result, customers can purchase up to 55 of the product from UK stock. As products add to carts, reservations track through purchase and deduct inventory at shipment from specified source linked to the stock.
 
 ## Source Selection Algorithm
 
