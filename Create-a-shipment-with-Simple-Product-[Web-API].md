@@ -1,1 +1,0 @@
-Create a shipment with Simple Product [Web API]
