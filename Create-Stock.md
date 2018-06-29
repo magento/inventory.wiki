@@ -1,8 +1,10 @@
-After you [create your sources](https://github.com/magento-engcom/msi/wiki/Create-Sources), you can create stock to map locations and inventory to sales channels. The stock determines the aggregated inventory amount for all assigned sources. As customers add products to cart and complete checkout, the sales channel checks against the stock for available salable quantities.
+Stocks map your sources to sales channels, providing a direct link to salable quantities and inventories. As orders come in from a sales channel, this stock provides the sources for aggregating inventory amounts for all requested products. 
 
 * **Sales Channel Support** - Sales channels currently include websites out-of-the-box. You can extend sales channels to include custom options like B2B customers groups and store views. Each sales channel can only have a single stock assigned to it. A single stock can be assigned to multiple websites.
 * **Map to Sources** - Each stock can have one or more enabled or disabled sources assigned, calculating the virtual aggregated inventory per product.
 * **Priority Order Fulfillment** - The out-of-the-box Priority algorithm for the Source Selection Algorithm uses the stock's source list from top-to-bottom when fulfilling orders.
+
+For an overview of features, see [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes).
 
 All stores start with a Default Stock that must be enabled:
 
@@ -17,24 +19,6 @@ For Multi Source merchants, create and configure stocks as needed to best fit yo
 If you are a Single Source merchant, meaning you have a single source fulfilling orders to multiple sales channels, you can edit the Default Stock. Assign your sales channels to this stock. 
 
 If you are a Multi Source merchant, meaning you have one or more sales channels with one or more sources fulfilling orders, create new stocks as needed. Each sales channel can only be assigned to one stock, with one or more sources as needed. You can edit the Default Stock or leave it alone.
-
-## How Stock Works
-
-The following diagram helps define how a Stock works in relation to Sources and Sales Channels for a Bicycle Shop merchant.
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stock-diagram.png)
-:--:
-*Relation of Sources and Sales Channels to Stocks*
-
-The example tracks the inventory of Sample Product 1 in MSI. The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
-
-For example, Bicycle Shop UK Stock accesses inventory from all three sources. MSI aggregates totals and handles inventory reservations through the stock:
-
-* For the UK Stock, the salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
-* The **Only X Left** for all stores is 5.
-* To determine the final salable quantity for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. 
-
-As a result, customers can purchase up to 55 of the product from UK stock. As products add to carts, reservations track through purchase and deduct inventory at shipment from specified source linked to the stock.
 
 ## Creating New Stock
 
