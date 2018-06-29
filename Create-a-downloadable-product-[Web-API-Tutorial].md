@@ -325,5 +325,14 @@ echo $file_data
 curl -X POST "$endpoint/test/V1/products" -H "Content-Type: application/json" -H "Authorization: Bearer $admin_token" -d '{"product":{"sku":"sku-test-product-downloadable3","name":"sku-test-product-downloadable3","type_id":"downloadable","price":10,"attribute_set_id":10,"extension_attributes":{"category_links":[{"position":0,"category_id":"7"}],"downloadable_product_links":[{"title":"link1","sort_order":10,"is_shareable":1,"price":2,"number_of_downloads":0,"link_type":"file","link_file_content":{"name":"link1_content.svg","file_data":"'"$file_data"'"},"sample_type":"file","sample_file_content":{"name":"link1_sample.svg","file_data":"'"$file_data"'"}},{"title":"link2","sort_order":20,"is_shareable":0,"price":3,"number_of_downloads":100,"link_type":"url","link_url":"http://www.example.com/link2.jpg","sample_type":"url","sample_url":"http://www.example.com/link2.jpg"}],"downloadable_product_samples":[{"title":"sample1","sort_order":10,"sample_type":"url","sample_url":"http://www.example.com/sample1.jpg"},{"title":"sample2","sort_order":20,"sample_type":"file","sample_file_content":{"name":"sample2.svg","file_data":"'"$file_data"'"}}]},"custom_attributes": [{"attribute_code":"format","value":"9"},{"attribute_code":"activity","value":"14,16,17"}]}}'
 ```
 
-
-https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-%5BWeb-API-Tutorial%5D
+<p>
+    <table width="100%">
+        <tbody>
+            <tr>
+                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+            </tr>
+        </tbody>
+    </table>
+</p>
