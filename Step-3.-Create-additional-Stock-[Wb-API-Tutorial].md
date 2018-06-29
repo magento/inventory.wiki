@@ -4,8 +4,10 @@ The `stock.name` attribute is required.
 `POST http://<host>/rest/all/V1/inventory/stocks`
 
 **Headers**  
-`Content-Type application/json`  
-`Authorization: Bearer <admin_token>`
+```http
+Content-Type: application/json
+Authorization: Bearer <admin_token>
+```
 
 **Payload**  
 ```
