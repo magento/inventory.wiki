@@ -4,8 +4,6 @@ Stocks map your sources to sales channels, providing a direct link to salable qu
 * **Map to Sources** - Each stock can have one or more enabled or disabled sources assigned, calculating the virtual aggregated inventory per product.
 * **Priority Order Fulfillment** - The out-of-the-box Priority algorithm for the Source Selection Algorithm uses the stock's source list from top-to-bottom when fulfilling orders.
 
-For an overview of features, see [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes).
-
 All stores start with a Default Stock that must be enabled:
 
 * It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
@@ -13,6 +11,8 @@ All stores start with a Default Stock that must be enabled:
 * It is required and used by Single Source merchants, Bundle products, and Grouped products. 
 
 For Multi Source merchants, create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
+
+For an overview of features, see [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes).
 
 ## Stocks and Merchant Types
 
