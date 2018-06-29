@@ -222,7 +222,7 @@ curl -X POST "$endpoint/all/V1/categories" \
  -d '{"category":{"parent_id":2,"name":"Hoodies & Sweatshirts","is_active":true,"level":2,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"hoodies-sweatshirts"},{"attribute_code":"url_path","value":"hoodies-sweatshirts"}]}}' | json_pp | grep -i '"id"' 
 ```
 
-## Step 3. Create the product
+## Create the product
 
 **Endpoint**  
 `POST http://<host>/rest/test/V1/products`  
