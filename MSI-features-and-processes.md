@@ -109,7 +109,11 @@ If you assign each source to only one stock, then you will never run into the si
 
 ## Reservations 
 
-Reservations set aside inventory quantities for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory at the stock level. The reservations remain in place, counting against the salable quantity without deducting from the actual inventory quantity.
+Instead of immediately deducting or adding product inventory quantities, reservations hold inventory updates until order shipment or product refunds. Reservations work entirely in the backend to automatically update inventory totals. Understanding these holds is helpful for MSI processes.
+
+### Order reservations
+
+Reservations place holds on inventory quantities for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory at the stock level. The reservations remain in place, counting against the salable quantity without deducting from the actual inventory quantity.
 
 The reservations are at the stock level, counting against quantities until the order is invoiced and shipped. When shipping the order, you can use the SSA recommendation or override to manually override the deductions per source. The reservations automatically deducts from the product quantity for the selected source(s). 
 
@@ -117,10 +121,22 @@ The following diagram helps define the process of reservations during an order a
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-reservations.png)
 :--:
-*Reservations *
+*Reservations for an Order*
 
 In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves quantities temporarily for the order. If additional customers add similar products, the salable quantity does not include the reserved quantity.
 
 As the order is invoiced, you determine the sources and inventory quantities to deduct and ship. The shipment continues from those sources, sent to the customer. The quantities automatically deduct from the source inventory quantity.
 
-when the customers enters a product amount and adds to cart without reducing the actual inventory amount. These reservations place a temporary hold for that amount of inventory. When the checkout completes and payment is processed, the reservations remain in place. Inventory amounts change during fulfillment with the completed invoice. Merchants can modify sources during fulfillment as stock changes and updates.
+### Canceled orders
+
+If a customer cancels their order prior to shipment, a new reservation is entered to return the inventory amount to the source. The reservations effectively cancel each other out, not deducting the quantity from any sources.  Other customers can actively purchase those product quantities through the associated stocks and sales channels. 
+
+### Refunded orders
+
+If a customer refunds and returns a shipped order, you normally enter a credit memo to handle the returns. You can also enter a credit memo to restore the inventory quantity. The credit memo generates a reservation for the refunded products and quantities back to the source that originally shipped the product.
+
+When the return is processed, the reservation converts into added inventory quantities.
+
+### Credit memo reservations
+
+If a customer 
