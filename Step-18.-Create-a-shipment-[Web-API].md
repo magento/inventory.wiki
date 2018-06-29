@@ -28,11 +28,10 @@ curl -X GET "$endpoint/V1/inventory/source-selection-algorithm-list" \
 -H "Authorization: Bearer $admin_token" | json_pp
 ```
 
-[Create a shipment with Simple Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Simple-Product-%5BWeb-API%5D)
-[Create a shipment with Configurable Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Configurable-Product-%5BWeb-API-Tutorial%5D)
-[Create a shipment with Downloadable Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Downloadable-Product-%5BWeb-API-Tutorial%5D)
-[Create a shipment with Virtual Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Virtual-Product-%5BWeb-API-Tutorial%5D)
-
+[Create a shipment with Simple Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Simple-Product-%5BWeb-API-Tutorial%5D)  
+[Create a shipment with Configurable Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Configurable-Product-%5BWeb-API-Tutorial%5D)  
+[Create a shipment with Downloadable Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Downloadable-Product-%5BWeb-API-Tutorial%5D)  
+[Create a shipment with Virtual Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Virtual-Product-%5BWeb-API-Tutorial%5D)  
 
 **Endpoint**  
 `POST V1/inventory/source-selection-algorithm-result`
