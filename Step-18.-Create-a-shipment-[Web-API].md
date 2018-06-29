@@ -10,6 +10,9 @@ Authorization: Bearer <admin_token>
 **Payload**  
 None
 
+**Response**  
+
+
 **Complete cURL request**
 ```
 curl -X GET "$endpoint/V1/inventory/source-selection-algorithm-list" \
@@ -39,6 +42,9 @@ Authorization: Bearer <admin_token>
 	"algorithmCode": "priority"
 }
 ```
+
+**Response**  
+
 
 **Complete cURL request**
 ```
