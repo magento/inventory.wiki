@@ -476,7 +476,7 @@ productSKUURLencoded=$(echo "$configurable_product_SKU" | sed 's/ /%20/g') && cu
             <tr>
                 <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
                 <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-with-REST-API-on-MSI">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>
