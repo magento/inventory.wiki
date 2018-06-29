@@ -275,7 +275,7 @@ Create category Video Download
 ```
 {
 	"category": {
-		"parent_id": 4,
+		"parent_id": 6,
 		"name": "Video Download",
 		"is_active": true,
 		"level": 3,
@@ -299,7 +299,7 @@ Create category Video Download
 curl -X POST "$endpoint/all/V1/categories" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"category":{"parent_id":4,"name":"Video Download","is_active":true,"level":3,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"video-download"},{"attribute_code":"url_path","value":"video-download"}]}}' | json_pp
+ -d '{"category":{"parent_id":6,"name":"Video Download","is_active":true,"level":3,"include_in_menu":true,"custom_attributes":[{"attribute_code":"is_anchor","value":"1"},{"attribute_code":"url_key","value":"video-download"},{"attribute_code":"url_path","value":"video-download"}]}}' | json_pp
 ```
 
 ### Create the product
