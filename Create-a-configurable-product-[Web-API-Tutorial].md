@@ -303,6 +303,7 @@ Authorization: Bearer <admin_token>
 	}
 }
 ```
+Send this payload 4 more times, but modify all of these values each time:
 
 ```json
 {
