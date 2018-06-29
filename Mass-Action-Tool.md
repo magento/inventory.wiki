@@ -45,10 +45,10 @@ Also, if you need to transfer a large quantity of products, mass action is the o
 
 5. Tap **Unassign Sources**. The sources are added to the products. 
 
-<!--  ### Mass Transfer Quantities
+### Mass Transfer Quantities
 Notes from story:
 
     This option is used to transfer some or all of the inventory from the selected products to a specified source. After 'Transfer Inventory' is selected, the user must be prompted for the name of the Source they want to transfer inventory quantity to using a drop-down list of available sources.
     A second option is also presented to the user: 'From Default Source Only'. This option should be a checkbox.
     If the 'From Default Source Only' option is NOT selected, all inventory quantity (aggregate across all sources for each product) for each selected product should be assigned to the specified source. It should remain assigned to any existing sources, but the quantity should be zero to reflect the inventory transfer took place.
-    If the 'From Default Source Only' option is selected, all inventory quantity on the Default Source only for each selected product should be assigned to the specified source. It should remain assigned to any existing sources. The quantity on the Default Source should be zero to reflect the inventory transfer took place. -->
+    If the 'From Default Source Only' option is selected, all inventory quantity on the Default Source only for each selected product should be assigned to the specified source. It should remain assigned to any existing sources. The quantity on the Default Source should be zero to reflect the inventory transfer took place.
