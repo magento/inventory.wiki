@@ -245,7 +245,7 @@ Authorization: Bearer <admin_token>
 		"extension_attributes": {
 			"category_links": [{
 				"position": 0,
-				"category_id": "3"
+				"category_id": "5"
 			}],
 			"stock_item": {
 				"is_in_stock": true
@@ -260,7 +260,7 @@ Full information about the product that was created
 
 **Complete cURL request sample**
 ```shell
-configurable_product_SKU="Swim Warm-Up Hoodie"; category_id="3" && curl -X POST "$endpoint/test/V1/products" \
+configurable_product_SKU="Swim Warm-Up Hoodie"; category_id="5" && curl -X POST "$endpoint/test/V1/products" \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer $admin_token" \
 -d '{"product":{"sku":"'"$configurable_product_SKU"'","name":"'"$configurable_product_SKU"'","status":1,"type_id":"configurable","attribute_set_id":9,"extension_attributes":{"category_links":[{"position":0,"category_id":"'"$category_id"'"}],"stock_item":{"is_in_stock":true}}}}'
