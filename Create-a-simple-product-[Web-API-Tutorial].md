@@ -119,3 +119,17 @@ backpacks_category_id="3"; simple_product_SKU="Simple Running Backpack"; test_we
 ```
 
 ![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi_admin_catalog_simple_product_on_non_default_stock.png)
+
+
+
+<p>
+    <table width="100%">
+        <tbody>
+            <tr>
+                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-9.-Create-a-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+            </tr>
+        </tbody>
+    </table>
+</p>
