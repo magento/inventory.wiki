@@ -4,8 +4,6 @@
 
 Multi Source Inventory introduces new features to Magento to better support multiple sources, sales channels, and sources to clearly track available and salable quantities. This information details the important concepts, features, and process for MSI. 
 
-## How it works!
-
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
 :--:
 *Multi Source Inventory management in Magento*
