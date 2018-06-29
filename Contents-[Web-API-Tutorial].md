@@ -18,4 +18,4 @@
 [Step 16. Create an order](https://github.com/magento-engcom/msi/wiki/Step-16.-Create-an-order-%5BWeb-API-Tutorial%5D)  
 [Step 17. Create an invoice](https://github.com/magento-engcom/msi/wiki/Step-17.-Create-an-invoice-%5BWeb-API-Tutorial%5D)  
 [Step 18. Create a shipment](https://github.com/magento-engcom/msi/wiki/Step-18.-Create-a-shipment-%5BWeb-API%5D)  
-[Step 19. Issue a partial refund]()  
+[Step 19. Issue a partial refund](https://github.com/magento-engcom/msi/wiki/Step-19.-Issue-a-partial-refund-%5BWeb-API-Tutorial%5D)  
