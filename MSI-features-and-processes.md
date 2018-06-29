@@ -136,7 +136,3 @@ If a customer cancels their order prior to shipment, a new reservation is entere
 If a customer refunds and returns a shipped order, you normally enter a credit memo to handle the returns. You can also enter a credit memo to restore the inventory quantity. The credit memo generates a reservation for the refunded products and quantities back to the source that originally shipped the product.
 
 When the return is processed, the reservation converts into added inventory quantities.
-
-### Credit memo reservations
-
-If a customer 
