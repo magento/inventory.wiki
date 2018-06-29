@@ -26,6 +26,20 @@ For example, you may have a limited number of products available from your brick
 
 You start with a Default Source you can update but not disable. This source is used by Single Source Merchants and for product migration. You always need a default source. <!-- default role will be available in Milestone2 -->
 
+The following diagram helps define the Sources for a Bicycle Shop merchant, available to stocks and accessible by the SSA.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/sources.png)
+:--:
+*Sources with Products in MSI*
+
+The example tracks the quantities, thresholds, and calculated salable quantities for a sample product across multiple locations. These include two stores, a warehouse, and a distribution center. 
+
+* The sources are assigned to the products through the catalog.
+* Quantities are tracked per source.
+* All sources use the default Notify for Quantity Below amount of 5. The UK Distribution center overrides the notification amount through the source with a setting of 20.
+
+These sources can be assigned to stocks, all quantities available to the SSA for aggregating salable quantities per sales channel.
+
 ## Stock
 
 Stock represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. 
