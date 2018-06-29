@@ -1,3 +1,5 @@
+Replace the value of `sku` property to adapt this to your needs.
+
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/source-items`  
 
