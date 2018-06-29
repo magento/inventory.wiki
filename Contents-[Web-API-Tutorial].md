@@ -15,7 +15,7 @@
 [Step 13. Get the customer token](https://github.com/magento-engcom/msi/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D)  
 [Step 14. Create a cart and add products to it](https://github.com/magento-engcom/msi/wiki/Step-14.-Create-a-cart-and-add-products-to-it-%5BWeb-API-Tutorial%5D)  
 [Step 15. Prepare for checkout](https://github.com/magento-engcom/msi/wiki/Step-15.-Prepare-for-checkout-%5BWeb-API-Tutorial%5D)  
-[Step 16. Create an order]()  
+[Step 16. Create an order](https://github.com/magento-engcom/msi/wiki/Step-16.-Create-an-order-%5BWeb-API-Tutorial%5D)  
 [Step 17. Create an invoice](https://github.com/magento-engcom/msi/wiki/Step-17.-Create-an-invoice-%5BWeb-API-Tutorial%5D)  
 [Step 18. Create a shipment](https://github.com/magento-engcom/msi/wiki/Step-18.-Create-a-shipment-%5BWeb-API%5D)  
 [Step 19. Issue a partial refund]()  
