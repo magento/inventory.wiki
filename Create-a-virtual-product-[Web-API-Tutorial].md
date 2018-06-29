@@ -88,3 +88,16 @@ discounts_category_id="3"; productSKU="Simple Running Backpack"; test_website_id
 -H "Authorization: Bearer $admin_token" \
 -d '{"product":{"sku":"20% Discount","name":"20% Discount","attribute_set_id":4,"price":100,"status":1,"visibility":4,"type_id":"virtual","weight":0.8,"extension_attributes":{"website_ids":["2"],"category_links":[{"position":0,"category_id":"3"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
+
+
+<p>
+    <table width="100%">
+        <tbody>
+            <tr>
+                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-10.-Unassign-the-product-from-the-default-source-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+            </tr>
+        </tbody>
+    </table>
+</p>
