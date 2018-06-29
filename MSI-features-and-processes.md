@@ -82,7 +82,6 @@ With multiple source locations and carriers with various shipping options and fe
 * Break the shipments across multiple sources in different amounts to keep a balanced stock across all warehouses and stores.
 
 **Note:** SSA functions differently for Virtual and Downloadable products, which may not incur shipping costs. In these cases, the system runs the algorithm implicitly when it creates invoices, and always uses the suggested results. You cannot adjust these results for Virtual and Downloadable products.
-
 <!-- long term, more algorithms will be added, carriers, etc. overrides will allow for carrier changes -->
 
 ### Priority Algorithm
@@ -112,6 +111,16 @@ If you assign each source to only one stock, then you will never run into the si
 
 Reservations set aside inventory quantities for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory at the stock level. The reservations remain in place, counting against the salable quantity without deducting from the actual inventory quantity.
 
+The reservations are at the stock level, counting against quantities until the order is invoiced and shipped. When shipping the order, you can use the SSA recommendation or override to manually override the deductions per source. The reservations automatically deducts from the product quantity for the selected source(s). 
 
+The following diagram helps define the process of reservations during an order and through to shipment.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-reservations.png)
+:--:
+*Reservations *
+
+In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves quantities temporarily for the order. If additional customers add similar products, the salable quantity does not include the reserved quantity.
+
+As the order is invoiced, you determine the sources and inventory quantities to deduct and ship. The shipment continues from those sources, sent to the customer. The quantities automatically deduct from the source inventory quantity.
 
 when the customers enters a product amount and adds to cart without reducing the actual inventory amount. These reservations place a temporary hold for that amount of inventory. When the checkout completes and payment is processed, the reservations remain in place. Inventory amounts change during fulfillment with the completed invoice. Merchants can modify sources during fulfillment as stock changes and updates.
