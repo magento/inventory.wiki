@@ -27,6 +27,7 @@ Authorization: Bearer <admin_token>
 ```
 
 **Payload**  
+```json
 {
 	"inventoryRequest": {
 		"stock_id": 0,
@@ -37,6 +38,7 @@ Authorization: Bearer <admin_token>
 	},
 	"algorithmCode": "priority"
 }
+```
 
 **Complete cURL request**
 ```
