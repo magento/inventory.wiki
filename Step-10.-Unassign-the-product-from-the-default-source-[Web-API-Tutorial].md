@@ -26,7 +26,7 @@ Magento returns an empty array.
 source_code_1="default" && curl -X POST "$endpoint/all/V1/inventory/source-items-delete" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"sourceItems":[{"sku":"'"$productSKU"'","source_code":"'"$source_code_1"'"}]}'
+ -d '{"sourceItems":[{"sku":"'"$simple_product_SKU"'","source_code":"'"$source_code_1"'"}]}'
 ```
 
 <p>
