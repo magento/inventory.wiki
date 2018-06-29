@@ -11,7 +11,15 @@ Authorization: Bearer <admin_token>
 None
 
 **Response**  
-
+```
+[                                                                                                                                                                                                      
+   {                                                                                                                                                                                                   
+      "title" : "Source Priority",                                                                                                                                                                     
+      "code" : "priority",                                                                                                                                                                             
+      "description" : "Algorithm which provides Source Selections based on predefined priority of Source"                                                                                              
+   }                                                                                                                                                                                                   
+]
+```
 
 **Complete cURL request**
 ```
