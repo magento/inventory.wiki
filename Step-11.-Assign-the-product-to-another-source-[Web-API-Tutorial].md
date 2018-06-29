@@ -28,7 +28,7 @@ Magento returns an empty array.
 source_code_1="default" && curl -X POST "$endpoint/all/V1/inventory/source-items" \
  -H "Content-Type: application/json" \
  -H "Authorization: Bearer $admin_token" \
- -d '{"sourceItems":[{"sku":"'"$productSKU"'","source_code":"'"$source_code_2"'","quantity":250,"status":1}]}'
+ -d '{"sourceItems":[{"sku":"'"$simpleproductSKU"'","source_code":"'"$source_code_2"'","quantity":250,"status":1}]}'
 ```
 
 <p>
