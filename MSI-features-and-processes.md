@@ -2,11 +2,7 @@
 
 ***
 
-When configuring stock, you specify sources and priority to supply stock for sales channels. A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order. 
-
-Received orders per sales channel initiates the SSA to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources.
-
-As you add sources, inventory, and carriers, we recommend rerunning the SSA during order shipment to ensure the best possibly options are provided to ensure reduced costs, better inventory management across your sources, and so on.
+Multi Source Inventory introduces new features to Magento to better support multiple sources, sales channels, and sources to clearly track available and salable quantities. This information details the important concepts, features, and process for MSI. 
 
 ## How it works!
 
@@ -18,13 +14,15 @@ A high-level look at the process:
 
 1. A customer shops in a sales channel, like a website.
 2. Products add to the cart, verifying the total available inventory for added products.
-3. Reservations save as products are purchased, setting aside products for the order.
+3. Reservations generate and set aside inventory quantities as products are purchased. Actual inventories are not deducted yet.
 4. When invoicing and shipping the product, you verify the inventory and recommendations for shipment. Fulfill the order by shipping from one or more sources, using MSI recommendations or overriding to send partial amounts, and so on.
-5. Reservations deduct from the product inventory at invoicing and shipment.
+5. Reservations deduct from the product inventory at invoicing and shipment, updating inventory quantities for all affected sources.
 
 ## Sources
 
 Sources are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and MSI automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services. 
+
+A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order.
 
 For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses, and services in key locations with limited availability. 
 
@@ -56,7 +54,8 @@ As a result, customers can purchase up to 55 of the product from UK stock. As pr
 
 ## Source Selection Algorithm
 
-With multiple source locations and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you, calculating the best methods and making recommendations.
+With multiple source locations and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you, calculating the best methods and making recommendations. 
+<!-- SSA primarily aggregates virtual quantities for all products for a sales channel through the stock and assigned sources and recommends product deductions per source when invoicing and shipping the order. Received orders per sales channel initiates the Source Selection Algorithm (SSA) to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources. -->
 
 **Track Inventory:** Using stocks and sources, the SSA checks the sales channel of incoming product requests and determines available inventory:
 
