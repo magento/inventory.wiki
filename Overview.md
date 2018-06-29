@@ -1,4 +1,4 @@
-**Guide Info:** This guide provides information on Magento Multi Source Inventory (MSI). This information is in-progress for the MSI extension (Alpha and Beta), supported on Magento v2.3 (Alpha). As features and updates are completed, additional information will be added to this guide.
+**Guide Info:** This guide provides merchant information on Magento Multi Source Inventory (MSI). This information is in-progress for the MSI extension (Beta 1.0.0), supported on Magento v2.3-Alpha. As features and updates are completed, additional information will be added to this guide.
 
 ***
 
