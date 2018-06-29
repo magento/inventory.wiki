@@ -73,7 +73,7 @@ curl -X POST "$endpoint/V1/inventory/source-selection-algorithm-result" \
             <tr>
                 <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-17.-Create-an-invoice-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
                 <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-4.-Assign-Source-to-Stock-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-19.-Issue-a-partial-refund-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>
