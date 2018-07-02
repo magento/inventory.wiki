@@ -34,7 +34,7 @@ The following table provides information on all product options and configuratio
 
 ## Assigned sources and quantities
 
-The following table provides information on product options in the Assigned Sources grid of product pages. These override other settings, including global settings.
+The following table provides information on product options in the **Assigned Sources** grid of product pages. You can enter inventory quantities and configure **Notify Quantity Use default** per source for Multi Source merchants.
 
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
@@ -42,31 +42,37 @@ The following table provides information on product options in the Assigned Sour
 | Notify for Quantity Below | Y    | Y               | Global          | Source   | Sets the quantity that triggers a Quantity Below notification, warning of low stock. |
 | Stock Status | Y  | N  | Global | Stock    | If the product is currently in stock, set Stock Status to “In Stock.” 
 
-## Configure Advanced Inventory options
+## Configure per product settings
 
-To open the **Advanced Inventory** page:
+You can override specific configuration settings per product. When modifying configuration settings per product, you access update the **Advanced Inventory** page when editing a product. The settings override all global settings, and must be maintained through this page. At any time, you can edit the settings back to the global by selecting the **Use config options** checkbox.
+
+To modify settings per product:
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**. 
 
 2. Edit a product to configure specific product or global settings.
 
-3. Scroll down to the **Sources** area. Then tap **Advanced Inventory**.
+3. Scroll down to the **Sources** area. Then tap **Advanced Inventory**. Any setting listed as *global* displays the current global setting for the store. 
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-advanced-inventory.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-adv-inventory.png)
 :--:
 *Advanced Inventory page*
 
-4. Make changes as needed. 
+4. Make changes as needed. As you make changes to these settings, they save strictly to this specific product affecting all thresholds and amounts across all sources and stocks for the product.
+
+    **Note:** To assign **Notify Quantity Use default** per source (Multi Source merchants), use the **Assigned Sources** grid of product pages.
+
+5. Tap **Save** when done.
 
 ## Configure Global Inventory Defaults
 
-You can configure global settings for all inventory through the **Stores** > **Configuration** > **Inventory Defaults** page.
+You can configure global settings for all inventory through the **Stores** > **Configuration** > **Inventory Defaults** page. The configurations set the default behavior and amounts used by all products per selected store view or as the default configuration for all stores.
 
 1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Configuration**.
 
 2. Select the **Store View** to edit:
 
-    * To change all settings across all websites and stores, from the **Store View**, select Default Config.
+    * To change all settings across all websites and stores, from the **Store View**, select **Default Config**.
     * To change a specific website, select the website from the list.
 
         **Note:** You can only modify the **Only X left** per website or store view.
