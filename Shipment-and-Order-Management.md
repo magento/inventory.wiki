@@ -4,10 +4,12 @@
 
 MSI supports order management through Magento. When implemented, MSI manages all inventory updates for invoiced and shipped, refunded, and cancelled orders. The following information details SSA and processes for managing your orders.
 
-* [SSA at Checkout](#ssa-at-checkout) 
-* [SSA at Shipment](#ssa-at-shipment) - rerunning and overriding SSA
-* [Refund Orders](#refund-orders)
-* [Cancel Unshipped Orders](#cancel-unshipped-orders)
+* [SSA at Checkout](#ssa-at-checkout)
+* [SSA at Shipment](#ssa-at-shipment)
+* [Rerun SSA and ship](#rerun-ssa-and-ship)
+* [Override SSA recommendations and ship](#override-ssa-recommendations-and-ship)
+* [Refund orders and update inventory](#refund-orders)
+* [Cancel unshipped orders](#cancel-unshipped-orders)
 
 For additional information on order management including processing orders, invoices, and shipments, see the [Magento User Guide](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html). 
 
@@ -39,7 +41,7 @@ To complete and ship an order, it must have completed payment and be invoiced. A
 5. Tap the checkbox for products and enter quantities. Add products and amounts that require multiple sources.
 6. Complete order information for a test order, and tap **Submit Order**. The order needs to submit. Invoices and payment are not required to review the SSA options in a test order. -->
 
-### Rerun SSA for an Order
+## Rerun SSA and ship
 
 Before proceeding to shipment, you should rerun the SSA. You can run the algorithm and complete shipping for entire orders ready for shipment or partially shipped orders. If you manually change the deductions and rerun SSA, it clears your changes and presents the latest best matches according to the algorithm.
 
@@ -71,7 +73,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 
 6. Complete shipment. If not enough products are available through sources, MSI alerts with messages. You may need to send partial shipments and update amounts in the **New Shipment** page.
 
-### Override SSA Recommendations
+## Override SSA recommendations and ship
 
 You can manually override and set each source and quantity of products in an order directly through the **Ship** option. This option is helpful when you want to control every product deduction or when fulfilling partial shipments.
 
@@ -101,7 +103,7 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 <!--After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm button to have the algorithm deduct the product from the stock. -->
 
-## Refund Orders
+## Refund orders and update inventory
 
 You can refund orders (via a credit memo), either in full or in part. For more information on refund credit memos, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/sales/credit-memo-create.html). 
 
@@ -121,7 +123,8 @@ After the order is refunded, enter another credit memo to return the product qua
 :--:
 *Credit Memo for Returning Stock*
 
-## Cancel Unshipped Orders
+## Cancel unshipped orders
+
 If an order has not been shipped and is cancelled, MSI automatically returns the product stock to the salable quantity. Until invoice and shipping, purchased products are reserved against the salable quantity, not deducted from the actual quantity. Invoicing and shipping converts the reservation to an inventory deduction.
 
 Behind the scenes, MSI automatically enters a compensation reservation removing the hold on the product quantity. The quantity returns to the aggregated virtual salable quantity.
