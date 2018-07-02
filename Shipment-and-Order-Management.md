@@ -25,9 +25,9 @@ The Source Selection Algorithm is accessible during Shipment procedures for an o
 
 To complete and ship an order, it must have completed payment and be invoiced. At this time, you can rerun the SSA and ship, or override the SSA options and manually set the sources and quantities to fulfill shipment.
 
-* We recommend [rerunning the SSA](#rerun-ssa-for-an-order) to review recommendations. 
-* If you want to change the selections, you can [override](#override-ssa-recommendations) with manual source deductions. 
-* You should use the [override](#override-ssa-recommendations) option when shipping a partial order, completing the rest of the shipment at a later date.
+* We recommend [rerunning the SSA](#rerun-ssa-and-ship) to review recommendations. 
+* If you want to change the selections, you can [override](#override-ssa-recommendations-and-ship) with manual source deductions. 
+* You should use the [override](#override-ssa-recommendations-and-ship) option when shipping a partial order, completing the rest of the shipment at a later date.
 <!-- To generate a test order for viewing the SSA options:
 
 1. On the Admin sidebar, tap **Sales**. Then, choose **Orders**.
