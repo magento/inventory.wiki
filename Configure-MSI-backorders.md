@@ -53,6 +53,10 @@ To enable backorders strictly per product:
     * Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
     * Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
 
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-setting.png)
+    :--:
+    *Backorders Setting Enabled*
+
     **Note:** Backorders allow for an infinite quantity below 0, ignoring any configuration entered for **Out-of-Stock Threshold**. A negative threshold will be supported at a later time. <!-- milestone 2 - backorders allowed see https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1436 -->
 <!-- milestone 2 -  5. Under **Product Stock Options**, locate  **Out-of-Stock Threshold**. Click off the **Use Default** checkbox. Enter a negative threshold to notify when backorders reducing the salable quantity to a specific negative threshold. For example, if you set this to -50, a notification sends when the quantity reaches this amount. -->
 
