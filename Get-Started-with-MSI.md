@@ -47,5 +47,5 @@ To get started, we recommend:
 1. [Configure global settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) for your store's inventory as needed.
 2. [Add Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) for your inventory locations: warehouses, stores, drop shipments, and distribution centers.
 3. [Add Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) for your websites and other sales channels for one or more sources. Configure sources in priority from top-to-bottom.
-4. [Associate products](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) to your sources (bulk options supported).
+4. [Associate products](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) to your sources ([bulk options](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) supported).
 5. Complete any further configurations per product for quantity thresholds, backorders, and so on to calculate accurate Salable Quantity.
