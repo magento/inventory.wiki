@@ -66,7 +66,7 @@ As a result, customers can purchase up to 55 of the product from UK stock. As pr
 
 ## Source Selection Algorithm
 
-With multiple source locations and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you, calculating the best methods and making recommendations. 
+With multiple source locations and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you, calculating the best methods and making recommendations. Customers never see or interact with the SSA as it runs completely in the background, automatically updating quantity amounts and setting shipment options.
 <!-- SSA primarily aggregates virtual quantities for all products for a sales channel through the stock and assigned sources and recommends product deductions per source when invoicing and shipping the order. Received orders per sales channel initiates the Source Selection Algorithm (SSA) to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources. -->
 
 **Track Inventory:** Using stocks and sources, the SSA checks the sales channel of incoming product requests and determines available inventory:
