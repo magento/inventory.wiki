@@ -10,6 +10,7 @@
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
    * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) 
    * [Assign Inventory and Product Notifications](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications)
+   * [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders)
    * [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data)
    <!-- * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) -->
    * [Using MSI with Order Handling](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Order-Handling)
