@@ -1,7 +1,3 @@
-**Note:** This page is currently under revision! 
-
-***
-
 MSI supports order management through Magento. When implemented, MSI manages all inventory updates for invoiced and shipped, refunded, and cancelled orders. The following information details SSA and processes for managing your orders.
 
 * [SSA at Checkout](#ssa-at-checkout)
