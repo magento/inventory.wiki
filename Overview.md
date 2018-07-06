@@ -13,6 +13,7 @@ MSI gives you the ability to:
 * Associate stock to sales channels (websites and extended options) with prioritized sources
 * Override and rerun source matching for order shipments
 * Ship partial and distributed shipments from multiple locations 
+* Support orders for multiaddress shipping
 * Track, update, and transfer inventory quantities per source
 * Receive notifications for low available/salable inventory, out-of-stock, and backorders
 * Extend algorithms for customized source and order matching per sales channel
