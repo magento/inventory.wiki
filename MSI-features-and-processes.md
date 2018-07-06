@@ -11,10 +11,11 @@ Multi Source Inventory introduces new features to Magento to better support mult
 A high-level look at the process:
 
 1. A customer shops in a sales channel, like a website.
-2. Products add to the cart, verifying the total available inventory for added products.
+2. Products add to the cart. MSI verifies the total available inventory for added products across all sources.
 3. Reservations generate and set aside inventory quantities as products are purchased. Actual inventories are not deducted yet.
-4. When invoicing and shipping the product, you verify the inventory and recommendations for shipment. Fulfill the order by shipping from one or more sources, using MSI recommendations or overriding to send partial amounts, and so on.
-5. Reservations deduct from the product inventory at invoicing and shipment, updating inventory quantities for all affected sources.
+5. Single orders generate into Magento for single and multiaddress orders (many single orders per address).
+6. When invoicing and shipping the product, you verify the inventory and recommendations for shipment. Fulfill the order by shipping from one or more sources, using MSI recommendations or overriding to send partial amounts, and so on.
+7. Reservations deduct from the product inventory at invoicing and shipment, updating inventory quantities for all affected sources.
 
 ## Sources
 
