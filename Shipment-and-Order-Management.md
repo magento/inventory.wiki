@@ -1,5 +1,6 @@
 MSI supports order management through Magento. When implemented, MSI manages all inventory updates for invoiced and shipped, refunded, and cancelled orders. The following information details [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#source-selection-algorithm) (SSA) and processes for managing and shipping your orders.
 
+* [MSI supported orders](#msi-supported-orders)
 * [SSA at Checkout](#ssa-at-checkout)
 * [SSA at Shipment](#ssa-at-shipment)
 * [Rerun SSA and ship](#rerun-ssa-and-ship)
@@ -8,6 +9,14 @@ MSI supports order management through Magento. When implemented, MSI manages all
 * [Cancel unshipped orders](#cancel-unshipped-orders)
 
 For additional information on order management including processing orders, invoices, and shipments, see the [Magento User Guide](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html). 
+
+## MSI supported orders
+
+MSI supports single orders and multiaddress orders without additional configurations, out-of-the-box. As customers or your staff enter orders, MSI tracks inventory using reservations against the salable quantity, deducting from inventory quantity when invoicing and shipping the products.
+
+For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shipping-multiaddress.html), a series of single orders are generated in Magento grouped according to the multiple destination addresses. During checkout, customers select each set of products associated per address during checkout generates as single orders according to the destination address. Each order includes the products associated per address. 
+
+MSI manages inventory for these multiaddress orders exactly like single orders, allowing for SSA or overrides during shipment, partial shipments, canceling orders, and refunding with stock updates. See the following sections for details.
 
 ## SSA at Checkout
 
@@ -101,6 +110,8 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 ## Refund orders and update inventory
 
+**Note:** This information is being revised/in-progress!
+
 You can refund orders (via a credit memo), either in full or in part. For more information on refund credit memos, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/sales/credit-memo-create.html). 
 
 After the order is refunded, enter another credit memo to return the product quantity to the originating source:
@@ -111,13 +122,15 @@ After the order is refunded, enter another credit memo to return the product qua
 
 3. In the button bar at the top of the page, tap **Credit Memo**. The button appears only after an order is invoiced.
 
-4. Tap the **Return to Stock** checkbox. The product quantity will return to the specific source. For example, if the product came from a warehouse in New York, the SKU quantity updates at that location. 
+4. Complete any additions and changes needed for handling refunds in your business.
+
+4. Tap the **Return to Stock** checkbox. The product quantity will return to the specific source. For example, if the product came from a warehouse in New York, the quantity adds back to that source. 
 
 5. Complete the credit memo. You can verify the update in stock through the product page.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-refund-stock.png)
+<!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-refund-stock.png)
 :--:
-*Credit Memo for Returning Stock*
+*Credit Memo for Returning Stock* -->
 
 ## Cancel unshipped orders
 
