@@ -1,7 +1,7 @@
 To add a simple product to a cart, you must provide `SKU`, the `quantity`, and the `quote ID`, which was generated when the cart was created.
 
 **Endpoint**  
-`POST http://<host>/rest/default/V1/carts/mine`
+`POST http://<host>/rest/test/V1/carts/mine`
 
 **Headers**  
 `Content-Type application/json`
@@ -17,7 +17,7 @@ Magento returns the `quote_id`, which is an integer: `1`
 ```
 curl -X POST "$endpoint/test/V1/carts/mine/items" \
 -H "Content-Type: application/json" \
--H "Authorization: Bearer $customer_token_tw" \
+-H "Authorization: Bearer $customer_token" \
 -d '{"cartItem":{"sku":"'"$simple_product_SKU"'","qty":1,"quote_id":"'"$cart_id"'"}}' | json_pp
 ```
 
