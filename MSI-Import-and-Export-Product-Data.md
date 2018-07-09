@@ -1,8 +1,11 @@
-For catalogs with a large amount of products, you may want to use the Export and Import features of Magento. These features allow you to export strictly MSI information for inventory and sources by SKU for mass updates.
+For catalogs with a large amount of products, you may want to use the Export and Import features of Magento. These features allow you to export and import MSI data for inventory and sources by SKU for mass updates. With these options, you can add new sources and change inventory quantities for all or specific sources.
 
 MSI expands by allowing you to export and import products across all sources or by source. For example, you can export products for a source in Germany without affecting product information for sources in France, England, or the US.
 
+You cannot add or update stocks using import-export features.
+
 * [CSV file contents](#csv-files-contents)
+* [Mass product updates](#mass-product-updates)
 * [Export all source product data](#export-all-source-product-data)
 * [Export specific source product data](#export-specific-source-product-data)
 * [Import product updates](#import-product-updates)
@@ -23,6 +26,21 @@ Use this option to quickly update multiple products and assigned sources to upda
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-import-export-data.png)
 :--:
 *Import-Export Data*
+
+## Mass product updates
+
+Use export and import options to modify sources and inventory for large amounts of products. This method gives Single and Multu Source merchants a fast, scalable way of updating quantities or modifying sources.
+
+When first installing and using MSI, all products are assigned to the Default Source and Default Stock. Use the import and export method to update all of these products.
+
+Single Source merchants will not change the source, but can update the quantities across all products quickly. Each row provides a quantity for the SKU. As you add new products to your catalog, they automatically are added to your Default Source and Stock.
+
+Multi Source merchants can add multiple rows per SKU to add sources and update quantities. You need the source's code when adding a new source and adding quantities of stock. 
+
+* When adding new products, update source and quantities after creating the products in your catalog. 
+* Enter a new row per SKU using the source code and entering an inventory quantity.
+* Update product information for one or more sources. You can add or reduce stock for a specific source, without affecting other sources.
+* When removing source inventory for a product, we recommend using the mass action - product transfer option (coming in a later release). 
 
 ## Export all source product data
 
@@ -76,4 +94,4 @@ This option fully imports all data from the CSV file. You can further [modify so
     :--:
     *Import Page*
 
-5. Tap **Check Data** and complete the import.
+5. Tap **Check Data** and complete the import. 
