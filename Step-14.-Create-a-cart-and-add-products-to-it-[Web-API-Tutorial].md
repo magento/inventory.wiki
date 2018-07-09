@@ -1,6 +1,6 @@
 ### Create a cart
 **Endpoint**  
-`POST http://<host>/rest/default/V1/carts/mine`
+`POST http://<host>/rest/test/V1/carts/mine`
 
 **Headers**  
 `Content-Type application/json`
@@ -14,7 +14,7 @@ Magento returns the `quote_id`, which is an integer: `1`
 
 **Complete cURL request sample**
 ```
-cart_id=$(curl -X POST "$endpoint/default/V1/carts/mine" \
+cart_id=$(curl -X POST "$endpoint/test/V1/carts/mine" \
 -H "Content-Type: application/json" \
 -H "Authorization: Bearer $customer_token") && echo $cart_id && cart_id=$(echo $cart_id | tr -d '"')
 ```
