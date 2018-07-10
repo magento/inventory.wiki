@@ -1,7 +1,6 @@
 MSI supports order management through Magento. When implemented, MSI manages all inventory updates for invoiced and shipped, refunded, and cancelled orders. The following information details [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#source-selection-algorithm) (SSA) and processes for managing and shipping your orders.
 
 * [MSI supported orders](#msi-supported-orders)
-* [SSA at Checkout](#ssa-at-checkout)
 * [SSA at Shipment](#ssa-at-shipment)
 * [Rerun SSA and ship](#rerun-ssa-and-ship)
 * [Override SSA recommendations and ship](#override-ssa-recommendations-and-ship)
@@ -18,7 +17,7 @@ For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shi
 
 MSI manages inventory for these multiaddress orders exactly like single orders, allowing for SSA or overrides during shipment, partial shipments, canceling orders, and refunding with stock updates. See the following sections for details.
 
-## SSA at Checkout
+<!-- ## SSA at Checkout
 
 SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
 
@@ -26,7 +25,7 @@ After adding a quantity of products to cart and completing checkout, the SSA run
 
 Customers never see or interact with the SSA as it runs completely in the background, automatically updating quantity amounts and setting shipment options. The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use. The following image details the source priority for a stock assigned to a UK website sales channel.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-after.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-after.png) -->
 
 ## SSA at Shipment
 
