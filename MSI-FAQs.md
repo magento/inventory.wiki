@@ -14,7 +14,7 @@ Yes, MSI does support it. When a customer completes checkout using the option **
 
 You have many options for maintaining stock and not overselling products in MSI. The entire system is built to ensure your staff, stocks, and customers always see the status of product inventory.
 
-**Inventory thresholds are important.** MSI leverage global and per product thresholds to keep from overselling: 
+**Inventory thresholds are important.** MSI leverages global and per product thresholds to keep from overselling: 
 
 * Only X left Threshold: Alerts when you only have a specific quantity of physical items in-stock
 * Out-of-Stock Threshold: Alerts when you are nearly out of stock
