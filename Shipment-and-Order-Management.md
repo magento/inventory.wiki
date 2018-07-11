@@ -15,6 +15,10 @@ MSI supports single orders and multiaddress orders without additional configurat
 
 For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shipping-multiaddress.html), a series of single orders are generated in Magento grouped according to the multiple destination addresses. During checkout, customers select each set of products associated per address during checkout generates as single orders according to the destination address. Each order includes the products associated per address. 
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-multiship.png)
+:--:
+*Multi Address Shipping - MultiShipping*
+
 MSI manages inventory for these multiaddress orders exactly like single orders, allowing for SSA or overrides during shipment, partial shipments, canceling orders, and refunding with stock updates. See the following sections for details.
 
 <!-- ## SSA at Checkout
