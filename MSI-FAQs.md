@@ -31,3 +31,5 @@ Learn more about [product thresholds and settings](https://github.com/magento-en
 When an order is processed and shipped, the reservation quantity is deducted from the product quantity per source you select. If you ship partial amounts, each shipment deducts that amount from your product quantity while the remaining reservations stay in place. 
 
 Learn more about [reservations](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#reservations).
+
+MSI also includes [Concurrent Checkout](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#concurrent-checkout)! It works in the background to keep incoming orders from overwhelming your inventory.
