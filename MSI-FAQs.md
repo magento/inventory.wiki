@@ -14,6 +14,8 @@ Yes, MSI does support it. When a customer completes checkout using the option **
 
 You have many options for maintaining stock and not overselling products in MSI. The entire system is built to ensure your staff, stocks, and customers always see the status of product inventory.
 
+[Concurrent Checkout](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#concurrent-checkout) works in the background to keep incoming orders from overwhelming your inventory. Keep reading for the basics!
+
 **Inventory thresholds are important.** MSI leverages global and per product thresholds to keep from overselling: 
 
 * Only X left Threshold: Alerts when you only have a specific quantity of physical items in-stock
@@ -31,5 +33,3 @@ Learn more about [product thresholds and settings](https://github.com/magento-en
 When an order is processed and shipped, the reservation quantity is deducted from the product quantity per source you select. If you ship partial amounts, each shipment deducts that amount from your product quantity while the remaining reservations stay in place. 
 
 Learn more about [reservations](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#reservations).
-
-MSI also includes [Concurrent Checkout](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#concurrent-checkout)! It works in the background to keep incoming orders from overwhelming your inventory.
