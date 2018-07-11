@@ -22,15 +22,15 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
 1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-sources.png)
-:----:
-*Manage Sources*
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-sources.png)
+    :----:
+    *Manage Sources*
 
 2. In the upper-right corner, tap **Add New Source**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source1.png)
-:--:
-*New Source*
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source1.png)
+    :--:
+    *New Source*
 
 3. Enter **General** information for the source:
 
@@ -42,11 +42,13 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * Enter a brief **Description** of this inventory source for reference. This can be helpful if you have multiple warehouses or stores in a city or country.
 
-    * Enter the **Latitude** and **Longitude** for the Global Positioning System (GPS) coordinates of the facility location. You can use [Google Maps](https://support.google.com/maps/answer/18539?co=GENIE.Platform%3DDesktop&hl=en) to find the GPS coordinates. In Google Maps, enter the address in the Search box. Right-click the marker on the map and choose **What’s here?** The GPS coordinates appear in the details box below the street address.
+    * Enter the **Latitude** and **Longitude** for the Global Positioning System (GPS) coordinates of the facility location. 
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-general.png)
-:--:
-*General*
+        You can use [Google Maps](https://support.google.com/maps/answer/18539?co=GENIE.Platform%3DDesktop&hl=en) to find the GPS coordinates. In Google Maps, enter the address in the Search box. Right-click the marker on the map and choose **What’s here?** The GPS coordinates appear in the details box below the street address.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-general.png)
+    :--:
+    *General*
 
 4. Enter **Contact Info** for a primary contact at the location:
 
@@ -58,9 +60,9 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * In the **Fax** field, enter the area code and phone number of the fax if available.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-contactinfo.png)
-:--:
-*Contact Info*
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-contactinfo.png)
+    :--:
+    *Contact Info*
 
 5. Enter the physical Address Data for the location:
 
@@ -74,23 +76,57 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * (Required) In the **Postcode** field, enter the ZIP or postal code.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-address.png)
-:--:
-*Address Data*
-<!--
-6. Expand the Carriers section. Then, set use global Shipping configuration to one of the following:
-
-    * Yes: Uses the point of origin described in Shipping Settings (Stores > Settings > Configuration >  Sales > Shipping Settings) for the global configuration.
-
-    * No: Uses the shipping method you choose from the list. To choose several, hold down the Ctrl key, and click each method.
-
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-carriers.png)
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-address.png)
     :--:
-    *Carriers*
--->
+    *Address Data*
+
 6. Save your work:
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
 
 With your sources created, you can [create stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) and [assign inventory amounts](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
+
+## Manage sources
+
+Sources may not be deleted to ensure all order data retains in Magento. Sources, orders, and shipments are directly connected to each other. You can disable sources and modify information including location and point of contact.
+
+### Disable sources
+
+Depending on the status of your locations, you may need to disable a source. A disabled source retains all assignments per stocks and products. Any associated inventory quantities are not included in aggregated totals. Order shipments cannot be assigned to these locations. When MSI determines inventory totals and shipment requirements during order processing, disabled sources are ignored.
+
+You can enable sources at any time.
+
+This option is helpful for the following situations:
+
+* **Adding a new store or warehouse**: As you open new storefronts or bring new warehouses and shipment locations online, add a source entry to set up product inventory using [import](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) and connect to potential [stocks](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#stock).
+* **Seasonal shipments**: Holidays can be an extremely busy time of the year. You may want to restrict shipping only from specific shipment locations such as warehouses to keep brick-and-mortar locations well stocked and focused on local shoppers. Or you may add new shipment locations for a limited time to handle higher rates of sales and incoming orders. 
+* **Closing a location**: When closing a location for movement to new facilities or permanently, disable to stop new shipments from the location. 
+
+**Note:** The Default Source cannot be disabled. 
+
+To disable a source:
+
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
+
+2. Locate a source and tap **Edit**.
+
+3. In the General section, toggle **Is Enabled** to **No**.
+
+    To reenable, edit and change Is Enabled to Yes.
+
+4. Select **Save and Close**.
+
+### Modify source data
+
+All entered information for all sources can be modified except the code. This value cannot be changed through the Admin. It connects the source to inventory, stocks, orders, shipments, and much more. 
+
+As your business grows and changes, you may need to update the GPS location, the point of contact, and physical address. MSI uses this information for current and planned features, and help you monitor and manage your locations. 
+
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**. 
+
+2. Locate a source and tap **Edit**.
+
+3. Make changes as needed.
+
+4. Select **Save and Close**.
