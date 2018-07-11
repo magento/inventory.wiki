@@ -38,7 +38,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is used when allocating stock and exporting-importing data. 
 
-       ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Note:** You cannot change the code after initially saving the source. 
+       ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot change the code after initially saving the source. 
 
     * Select **Enable** if this source will fulfill orders as soon as products are assigned. The source must have  assigned stock for one or more websites.
 
@@ -105,7 +105,7 @@ This option is helpful for the following situations:
 * **Seasonal shipments**: Holidays can be an extremely busy time of the year. You may want to restrict shipping only from specific shipment locations such as warehouses to keep brick-and-mortar locations well stocked and focused on local shoppers. Or you may add new shipment locations for a limited time to handle higher rates of sales and incoming orders. 
 * **Closing a location**: When closing a location for movement to new facilities or permanently, disable to stop new shipments from the location. 
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Note:** The Default Source cannot be disabled. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) The Default Source cannot be disabled. 
 
 To disable a source:
 
