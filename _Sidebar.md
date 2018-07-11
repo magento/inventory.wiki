@@ -6,7 +6,7 @@
    * [Overview](https://github.com/magento-engcom/msi/wiki/Overview)
    * [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI)
    * [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes)
-   * [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
+   * [Global and Product Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
    * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) 
    * [Assign Inventory and Product Notifications](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications)
@@ -15,6 +15,7 @@
    <!-- * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) -->
    * [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
+   * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
 <!---* [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)--->
 <!---* [MSI with Import and Export Tools](https://github.com/magento-engcom/msi/wiki/MSI-with-Import-and-Export-Tools)--->
 
