@@ -23,7 +23,7 @@ MSI supports inventory and order management for all product types in Magento. Th
 | Bundle   | No | Default Source, Default Stock only | Supports automatic SSA at checkout and shipping |
 | Grouped   | No | Default Source, Default Stock only | Supports automatic SSA at checkout and shipping |
 
-**Note:** In MSI Beta 1.0.0, Bundle and Grouped products do not support multi-sourcing, supporting only assignment to the Default Source and Stock. Multi-sourcing will be supported in a later release.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) In MSI Beta 1.0.0, Bundle and Grouped products do not support multi-sourcing, supporting only assignment to the Default Source and Stock. Multi-sourcing will be supported in a later release.
 
 For information creating products, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/catalog/product-create.html).
 
@@ -49,7 +49,7 @@ The following configurations are available through the Magento Admin.
 
 2. Select a product to edit. Scroll down the page to the **Sources** area. This section allows you to modify the source, update inventory quantities, and more.
 
-    **Note:** Currently, only Simple, Configurable, Virtual, and Downloadable products support multiple sources.  Bundle and Grouped products can be created and managed with only the Default Source and Stock.
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently, only Simple, Configurable, Virtual, and Downloadable products support multiple sources.  Bundle and Grouped products can be created and managed with only the Default Source and Stock.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
     :--:
