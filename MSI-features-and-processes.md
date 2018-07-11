@@ -124,9 +124,17 @@ The following diagram helps define the process of reservations during an order a
 :--:
 *Reservations for an Order*
 
-In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves quantities temporarily for the order. If additional customers add similar products, the salable quantity does not include the reserved quantity.
+In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves that quantity temporarily for the order, deducting it from the salable quantity. 
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/salable-qty.png)
+:--:
+*Reservations and Salable Quantity*
 
 As the order is invoiced, you determine the sources and inventory quantities to deduct and ship. The shipment continues from those sources, sent to the customer. The quantities automatically deduct from the source inventory quantity.
+
+### Partial shipments
+
+If you send partial shipments, each shipment deducts that amount from your product quantity. Any remaining reservations remain in place until they are also shipped at a later time. This keeps your salable amount current. 
 
 ### Canceled orders
 
