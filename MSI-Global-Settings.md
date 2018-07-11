@@ -1,7 +1,3 @@
-**Note:** This page in under revision.
-
-***
-
 MSI supports Magento inventory configuration settings at the product and global level, and provides additional settings that affect source availability and order shipment. As you modify these settings, you affect the calculated totals for salable quantities per source and sales channel.  
 
 * [Inventory Options](#inventory-options)
@@ -9,7 +5,7 @@ MSI supports Magento inventory configuration settings at the product and global 
 * [Configure global inventory defaults](#configure-global-inventory-defaults)
 * [Configure per product settings](#configure-per-product-settings)
 
-**Note:** Some of these settings may only be available in a Multi Source environment, such as inventory and notifications per source.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Some of these settings may only be available in a Multi Source environment, such as inventory and notifications per source.
 
 ## Inventory Options
 
