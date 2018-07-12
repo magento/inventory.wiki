@@ -95,9 +95,15 @@ Sources may not be deleted to ensure all order data retains in Magento. Sources,
 
 ### Disable sources
 
-Depending on the status of your locations, you may need to disable a source. A disabled source retains all assignments per stocks and products. Any associated inventory quantities are not included in aggregated totals. Order shipments cannot be assigned to these locations. When MSI determines inventory totals and shipment requirements during order processing, disabled sources are ignored.
+Depending on the status of your locations, you may need to disable a source. A disabled source retains all assignments per stocks and products but is not accessed for inventory and orders:
 
-You can enable sources at any time.
+When disabled: 
+* MSI ignores and does not list the source for shipment or order processing 
+* Stocks do not access inventory quantities from the source for aggregated inventory totals
+* Order shipments cannot be assigned to disabled locations. 
+
+(https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
+<!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) We recommend completing orders active for your sources during this time. -->
 
 This option is helpful for the following situations:
 
