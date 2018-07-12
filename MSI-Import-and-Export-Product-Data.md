@@ -40,7 +40,12 @@ Multi Source merchants can add multiple rows per SKU to add sources and update q
 * When adding new products, update source and quantities after creating the products in your catalog. 
 * Enter a new row per SKU using the source code and entering an inventory quantity.
 * Update product information for one or more sources. You can add or reduce stock for a specific source, without affecting other sources.
-* When removing source inventory for a product, we recommend using the mass action - product transfer option (coming in a later release). 
+
+### Mass Actions tool
+
+If you need to unassign multiple sources from products or transfer inventory between sources, we recommend using the Mass Actions tool. You cannot use the import-export options for mass removing sources.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) More information will be posted and linked. This tool is in-progress.
 
 ## Export all source product data
 
