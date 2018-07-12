@@ -76,14 +76,14 @@ With multiple source locations, global customers, and carriers with various ship
 * Deducts threshold quantities from salable quantity to protect against overselling and support concurrent checkout
 * Reserves inventory quantities at checkout, deducting from in-stock inventory at order processing and shipment
 * Supports backorders with enhanced options for negative thresholds
-* Provides recommendations at shipment for enhanced performance
-* Extensible for third party support and custom algorithms for recommending cost effective shipments
 
-**Manage Shipments:** The algorithm helps again when you ship orders. You can rerun the algorithm to get recommendations on the best sources for shipping the product. Or override the selections to:
+**Manage Shipments:** The algorithm helps when you process and ship orders. You can run the algorithm to get recommendations on the best sources for shipping the product or override the selections to:
 
 * Ship partial shipments, sending only a few products from specific locations and completing the full order at a later date.
 * Ship the entire order from one source.
 * Break the shipments across multiple sources in different amounts to keep a balanced stock across all warehouses and stores.
+
+SSA is able extensible for third party support and custom algorithms for recommending cost effective shipments.
 
 **Note:** SSA functions differently for Virtual and Downloadable products, which may not incur shipping costs. In these cases, the system runs the algorithm implicitly when it creates invoices, and always uses the suggested results. You cannot adjust these results for Virtual and Downloadable products.
 <!-- long term, more algorithms will be added, carriers, etc. overrides will allow for carrier changes -->
