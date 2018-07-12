@@ -67,14 +67,17 @@ As a result, customers can purchase up to 55 of the product from UK stock. As pr
 
 ## Source Selection Algorithm
 
-With multiple source locations and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you, calculating the best methods and making recommendations. Customers never see or interact with the SSA as it runs completely in the background, automatically updating quantity amounts and setting shipment options.
+With multiple source locations, global customers, and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you from tracking inventory salable quantities across all sources to calculating and making recommendations for shipments. 
 <!-- SSA primarily aggregates virtual quantities for all products for a sales channel through the stock and assigned sources and recommends product deductions per source when invoicing and shipping the order. Received orders per sales channel initiates the Source Selection Algorithm (SSA) to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources. -->
 
 **Track Inventory:** Using stocks and sources, the SSA checks the sales channel of incoming product requests and determines available inventory:
 
-* Gets the list of all sources for the associated stock per sales channel
-* Calculates the total salable quantity by pulling the amounts from all sources, deducting all threshold values
-* Allows adding the amount of products to the cart if enough inventory exists or backorders are enabled
+* Calculates the total virtual salable quantity for a sales channel through stocks
+* Deducts threshold quantities from salable quantity to protect against overselling and support concurrent checkout
+* Reserves inventory quantities at checkout, deducting from in-stock inventory at order processing and shipment
+* Supports backorders with enhanced options for negative thresholds
+* Provides recommendations at shipment for enhanced performance
+* Extensible for third party support and custom algorithms for recommending cost effective shipments
 
 **Manage Shipments:** The algorithm helps again when you ship orders. You can rerun the algorithm to get recommendations on the best sources for shipping the product. Or override the selections to:
 
