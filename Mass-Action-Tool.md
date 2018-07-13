@@ -1,5 +1,5 @@
 <!-- https://github.com/magento-engcom/msi/issues/863 for details and updates -->
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** These features are IN DEVELOPMENT. The features are not available in MSI Beta 1.0.0.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/warning.png) **Important:** These features are IN DEVELOPMENT. Steps and screenshots will change as we continue development. The features are not available in MSI Beta 1.0.0.
 
 ***
 
