@@ -40,6 +40,6 @@ Sources are part of product inventories, orders, shipment data and much more. Yo
 
 If you need to manage a source, removing it from SSA calculations and MSI order processing as a location, you can disable the source. Disabled sources retain all data, assigned products and inventory quantities, and may be re-enabled any time to begin shipping again.
 
-The code is vital for connecting the source to orders. We do not allow for editing this value.
+The code is vital for connecting the source to orders. This is a unique ID for the source and is disabled from editing.
 
 Learn more about [managing sources](https://github.com/magento-engcom/msi/wiki/Create-Sources#manage-sources).
