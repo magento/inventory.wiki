@@ -34,11 +34,12 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
 3. In **Sales Channels**, assign the stock to one or more listed sales channels. Out-of-the-box, it lists all Magento websites. You can select multiple websites. 
 
-    **Important:** If you select a website or sales channel assigned to another stock, it will be unassigned from that stock to this one.
+    * If you select a website or sales channel assigned to another stock, it will be unassigned from that stock to this one. 
+    * Any Sales Channels not assigned to a custom stock are assigned to the Default Stock.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-sales-channels.png)
-:--:
-*Assign Sales Channel*
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-sales-channels.png)
+    :--:
+    *Assign Sales Channel*
 
 4. In **Sources**, click **Assign Sources** to add a source to this stock.
 
@@ -46,9 +47,9 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when aggregating virtual quantities and determining shipments.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources2.png)
-:--:
-*Assign Sources*
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources2.png)
+    :--:
+    *Assign Sources*
 
 6. Set the prioritization of the sources in the **Assigned Sources** grid. 
 
@@ -72,3 +73,41 @@ The merchant prefers to have shipments prioritized from the larger Berlin wareho
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop2.png)
 :--:
 *Updated Source Priority for the Stock*
+
+## Manage stock
+
+Stock may be deleted and modified as needed in Magento. Stocks may not be disabled, but any sales channels and sources can be reassigned as needed.
+
+### Delete stock
+
+**Important:** Deleting a stock can affect salable quantities and unprocessed orders for a sales channel. If you continue using a sales channel, please add the sales channel to another existing or new stock.
+
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Stocks**.
+
+2. Select one or more stocks you want to delete. Browse or search and select those checkboxes.
+
+3. From the **Actions** drop-down menu, select **Delete**.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-stock-delete1.png)
+    :--:
+    *Select and delete stock*
+
+4. A verification displays. Tap **OK**. The stock is deleted and any assigned sales channels are unmapped.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-stock-delete2.png)
+    :--:
+    *Verify deletion*
+
+### Modify stock
+
+You can edit a stock changing the name, associated sales channels, and the assigned sources. 
+
+If you add a sales channel already associated with another stock to this stock, it is unassigned from that stock. This will affect the mapped sources and salable quantities for the sales channel. For example, moving a sales channel from a US Stock to a UK Stock may have different sources for all inventory.
+
+If you unassign a sales channel without adding it to another custom stock, it will be assigned to the Default Stock. (New development)
+
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Stocks**.
+
+2. Select **Edit** for a stock.
+
+3. Modify the settings. You can add or remove Sales Channels and assign or unassin
