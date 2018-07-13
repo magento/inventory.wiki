@@ -12,7 +12,7 @@
    * [Assign Inventory and Product Notifications](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications)
    * [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders)
    * [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data)
-   <!-- * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) -->
+   * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) 
    * [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
