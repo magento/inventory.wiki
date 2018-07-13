@@ -1,39 +1,51 @@
 <!-- https://github.com/magento-engcom/msi/issues/863 for details and updates -->
-**Important:** This content is for a future release. The features are not available in MSI Beta 1.0.0.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** These features are IN DEVELOPMENT. The features are not available in MSI Beta 1.0.0.
 
 ***
 
+You can use the use the Mass Action tool to make quick updates across multiple products. This is helpful for transferring inventory between sources and removing a source without editing each product individually.
 
-## Mass Action Tool
+* [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
+* [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 
-You can use the use the Mass Action tool when you want to update the inventory for multiple products. This is helpful for adding new inventory or transferring inventory between sources without editing each product individually or using import/export options.]
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) If you need to add new sources and inventory to products, we recommend using the import-export features of Magento. See [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) for details.
+<!-- Also, if you need to transfer a large quantity of products, mass action is the only way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs), but many admin users are not familiar with APIs [see the REST API Reference]). -->
 
-The actions include:
+## Transfer inventory to source
 
-* Assign Inventory Source - Add sources to the products. This does not modify the quantity assigned to those sources.
-* Unassign Inventory Source - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
-* Transfer Inventory
+Depending on your business needs and status of location, Multi Source merchants may need to transfer product inventory from one source location to another. For example, you may be closing a warehouse location or no longer ship specific products from a location, moving all operations for those products to a new location. 
 
-Also, if you need to transfer a large quantity of products, mass action is the only way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs), but many admin users are not familiar with APIs [see the REST API Reference]).
+This option allows you to select one or more products, the origin source to transfer inventory, and the destination source to receive quantities:
 
-### Mass Assign Sources 
+* Only inventory quantities for the selected source are moved.
+* If a product does not have that source, it is skipped.
+* All product inventory for the source is moved.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/mass_assign.gif)
-:--:
-*Mass Assign Sources*
+After transfer, use the [Unassign Source](#unassign-product-sources) feature to remove those unused sources from the products.
 
-1. On the Admin sidebar, tap Catalog. Then choose Products.
+To transfer inventory:
 
-2. Select the products you want to add sources. Browse or search to find the products and select those checkboxes.
+1. On the Admin sidebar, tap **Catalog**. Then choose **Products**.
 
-3. Tap the **Actions** drop-down menu, and choose **Assign Inventory Source**. Tap **OK to** verify the Mass Action tool.
+2. Select products you want to transfer inventory. Browse or search to find the products and select those checkboxes.
 
-4. Select the sources you want to add to the product. 
+3. Tap the **Actions** drop-down menu, and choose **Transfer Inventory**. Tap **OK** to verify the Mass Action tool.
 
-5. Tap **Assign Sources**. The sources are added to the products. 
+4. Select the origin source to transfer products to a new destination. Tap **Continue**. 
 
+5. Select the destination source to transfer products to a new destination. Tap **Transfer**. All product quantities are deducted from the origin source and added to the destination source. The Quantity and Salable Quantity automatically update.
 
-### Mass Unassign Sources 
+6. Recommended, use the [Unassign Source](#unassign-product-sources) feature to remove those unused sources from those products.
+<!--     This option is used to transfer some or all of the inventory from the selected products to a specified source. After 'Transfer Inventory' is selected, the user must be prompted for the name of the Source they want to transfer inventory quantity to using a drop-down list of available sources.
+    A second option is also presented to the user: 'From Default Source Only'. This option should be a checkbox.
+    If the 'From Default Source Only' option is NOT selected, all inventory quantity (aggregate across all sources for each product) for each selected product should be assigned to the specified source. It should remain assigned to any existing sources, but the quantity should be zero to reflect the inventory transfer took place.
+    If the 'From Default Source Only' option is selected, all inventory quantity on the Default Source only for each selected product should be assigned to the specified source. It should remain assigned to any existing sources. The quantity on the Default Source should be zero to reflect the inventory transfer took place. -->
+
+## Unassign product sources 
+
+**Important:** When you unassign a source from a product, all source data including inventory amounts is removed from that product. This can affect salable quantities and reservations for unprocessed orders. After checkout and before shipment, all product quantities in the order have associated reservations. If you unassign a source, you can cause issues with reservations and processing orders. 
+
+We strongly recommend completing all orders and shipments for those products prior to removing the source. 
 
 1. On the Admin sidebar, tap **Catalog**. Then choose **Products**.
 
@@ -44,11 +56,3 @@ Also, if you need to transfer a large quantity of products, mass action is the o
 4. Select the sources you want to add to the product. 
 
 5. Tap **Unassign Sources**. The sources are added to the products. 
-
-### Mass Transfer Quantities
-Notes from story:
-
-    This option is used to transfer some or all of the inventory from the selected products to a specified source. After 'Transfer Inventory' is selected, the user must be prompted for the name of the Source they want to transfer inventory quantity to using a drop-down list of available sources.
-    A second option is also presented to the user: 'From Default Source Only'. This option should be a checkbox.
-    If the 'From Default Source Only' option is NOT selected, all inventory quantity (aggregate across all sources for each product) for each selected product should be assigned to the specified source. It should remain assigned to any existing sources, but the quantity should be zero to reflect the inventory transfer took place.
-    If the 'From Default Source Only' option is selected, all inventory quantity on the Default Source only for each selected product should be assigned to the specified source. It should remain assigned to any existing sources. The quantity on the Default Source should be zero to reflect the inventory transfer took place.
