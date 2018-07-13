@@ -34,10 +34,12 @@ When an order is processed and shipped, the reservation quantity is deducted fro
 
 Learn more about [reservations](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#reservations).
 
-### Q: I can't delete a source? What can I do?
+### Q: I can't delete a source or change the code? What can I do?
 
 Sources are part of product inventories, orders, shipment data and much more. You can remove a source from a product, transferring the inventory or dropping the product from all shipments at a location. But removing a source entirely can cause issues with order data.
 
 If you need to manage a source, removing it from SSA calculations and MSI order processing as a location, you can disable the source. Disabled sources retain all data, assigned products and inventory quantities, and may be re-enabled any time to begin shipping again.
+
+The code is vital for connecting the source to orders. We do not allow for editing this value.
 
 Learn more about [managing sources](https://github.com/magento-engcom/msi/wiki/Create-Sources#manage-sources).
