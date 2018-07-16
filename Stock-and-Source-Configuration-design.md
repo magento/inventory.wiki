@@ -213,3 +213,23 @@ interface GetBackorderStatusInterface
 ```
 
 ### Command Interfaces for Configuration option Specified on the level of StockItem
+
+Command to specify Safety stock threshold which affects salability quantity.
+
+```php
+/**
+ * @api
+ */
+interface SetSafetyQuantityInterface
+{
+    /**
+     * @param string $sku
+     * @param int $stockId
+     * @param float $safetyQty
+     * @return void
+     */
+    public function execute(string $sku, int $stockId, float $safetyQty): void;
+}
+```
+
+Please, pay attention that in this case there is no Service to retrieve data, as data retrieval could be done via Query API.
