@@ -252,8 +252,10 @@ interface SetBackorderStatusGlobalValueInterface
      * @return void
      */
     public function execute(int $backorderStatus): void;
-}
 ```
+
+Pay attention to the interface of setter commands, if admin wants to reset value for particular option he set NULL value, that's why setter commands accept `?int`.
+But getters return pure value `int`, as getters apply fallback to retrieve value from Source and Global scopes corespondingly.
 
 ### Command Interfaces for Configuration option Specified on the level of StockItem
 
