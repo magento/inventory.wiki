@@ -259,6 +259,19 @@ interface SetSafetyQuantityInterface
      */
     public function execute(string $sku, int $stockId, float $safetyQty): void;
 }
+
+/**
+ * @api
+ */
+interface SetSafetyQuantityGlobalValueInterface
+{
+    /**
+     * @param int $stockId
+     * @param float $safetyQty
+     * @return void
+     */
+    public function execute(int $stockId, float $safetyQty): void;
+}
 ```
 
 Please, pay attention that in this case there is no Service to retrieve data, as data retrieval could be done via Query API.
