@@ -254,6 +254,19 @@ interface SetBackorderStatusGlobalValueInterface
      * @return void
      */
     public function execute(int $backorderStatus): void;
+}
+
+/**
+ * Get Backorder configuration globally
+ * @api
+ */
+interface GetBackorderStatusGlobalValueInterface
+{
+    /**
+     * @return int
+     */
+    public function execute(): int;
+}
 ```
 
 Pay attention to the interface of setter commands, if admin wants to reset value for particular option he set NULL value, that's why setter commands accept `?int`.
