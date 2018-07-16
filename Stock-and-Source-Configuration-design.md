@@ -1,8 +1,10 @@
 ## Table of Contents
 * [CQRS in Source and Stock APIs](#cqrs-in-source-and-stock-apis-for-configuration)
 * [Inventory Options](#inventory-options)
-* [Programming Interfaces for Inventory Configuration Query API](#programming-interface-query-api)
-* [Programming Interfaces for Inventory Configuration Command API](#programming-interface-command-api)
+* [Programming Interfaces for Inventory Configuration Query API. Option 1 - Granular Commands](#command-interfaces-for-configuration-option-specified-on-the-level-of-sourceitem-option-1---granular-commands)
+* [Programming Interfaces for Inventory Configuration Query API. Option 2 - Commands Facade](#command-interfaces-for-configuration-option-specified-on-the-level-of-sourceitem-option-2---commands-facade)
+* [Programming Interfaces for Inventory Configuration Command API. Option 1 - Granular Commands](#command-interfaces-for-configuration-option-specified-on-the-level-of-stockitem-option-1---granular-commands)
+* [Programming Interfaces for Inventory Configuration Command API. Option 2 - Commands Facade](#command-interfaces-for-configuration-option-specified-on-the-level-of-stockitem-option-2---commands-facade)
 
 ## CQRS in Source and Stock APIs for Configuration 
 
@@ -170,7 +172,7 @@ interface StockItemConfigurationInterface
 
 Command APIs should be represented as a set of Interfaces corresponding each particular command modifying or retrieving data for given the particular Configuration value.
 
-### Command Interfaces for Configuration option Specified on the level of SourceItem
+### Command Interfaces for Configuration option Specified on the level of SourceItem Option 1 - Granular Commands
 
 Backorders are a good example of configuration option which supposed to be specified on the Source level (i.e. warehouse), and based on the Sources assigned to given Stock, the configuration value of StockItemConfiguration should be calculated.
 For example, there are next Sources:
@@ -255,9 +257,70 @@ interface SetBackorderStatusGlobalValueInterface
 ```
 
 Pay attention to the interface of setter commands, if admin wants to reset value for particular option he set NULL value, that's why setter commands accept `?int`.
-But getters return pure value `int`, as getters apply fallback to retrieve value from Source and Global scopes corespondingly.
+But getters return pure value `int`, as getters apply fallback to retrieve value from Source and Global scopes correspondingly.
 
-### Command Interfaces for Configuration option Specified on the level of StockItem
+### Command Interfaces for Configuration option Specified on the level of SourceItem Option 2 - Commands Facade
+
+```php
+
+/**
+ * All APIs to retrieve Backorder Config Value on the level of SourceItem/Source/Globally 
+ * @api
+ */
+interface GetBackorderStatusConfigurationValue
+{
+    /**
+     * @param string $sku
+     * @param string $sourceCode
+     * @return ?int
+     */
+    public function forSourceItem(string $sku, string $sourceCode): ?int;
+
+    /**
+     * @param string $sourceCode
+     * @return ?int
+     */
+    public function forSource(string $sourceCode): ?int;
+
+    /**
+     * @param string $sourceCode
+     * @return int
+     */
+    public function forGlobal(): int;
+}
+
+
+/**
+ * All APIs to specify Backorder Config Value on the level of SourceItem/Source/Globally
+ * @api
+ */
+interface SetBackorderStatusConfigurationValue
+{
+    /**
+     * @param string $sku
+     * @param string $sourceCode Backorder
+     * @param int $backorderStatus if NULL is set that means fallback to Source configuration would be used
+     * @return void
+     */
+    public function forSourceItem(string $sku, string $sourceCode, ?int $backorderStatus): void;
+
+    /**
+     * @param string $sourceCode
+     * @param int $backorderStatus if NULL is set that means fallback to Global configuration would be used
+     * @return void
+     */
+    public function forSource(string $sourceCode, ?int $backorderStatus): void;
+
+    /**
+     * @param int $backorderStatus Backorder configuration applied globally
+     * @return void
+     */
+    public function forGlobal(int $backorderStatus): void;
+}
+
+```
+
+### Command Interfaces for Configuration option Specified on the level of StockItem Option 1 - Granular Commands
 
 Command to specify Safety Stock threshold which affects salability quantity.
 
@@ -303,5 +366,52 @@ interface SetSafetyQuantityGlobalValueInterface
      * @return void
      */
     public function execute(int $stockId, float $safetyQty): void;
+}
+```
+
+### Command Interfaces for Configuration option Specified on the level of StockItem Option 2 - Commands Facade
+
+```php
+/**
+ * Get the safety stock value on the level of StockItem/Stock
+ * @api
+ */
+interface GetSafetyStockQuantityConfigurationValue
+{
+    /**
+     * @param string $sku
+     * @param int $stockId
+     * @return ?float
+     */
+    public function forStockItem(string $sku, int $stockId): ?float;
+
+    /**
+     * @param int $stockId
+     * @return float
+     */
+    public function forStock(int $stockId): float;
+}
+
+
+/**
+ * Set the safety stock value on the level of StockItem/Stock
+ * @api
+ */
+interface SetSafetyStockQuantityConfigurationValue
+{
+    /**
+     * @param string $sku
+     * @param int $stockId
+     * @param float $safetyQty if NULL is set, fallback to Stock configuration would be used
+     * @return void
+     */
+    public function forStockItem(string $sku, int $stockId, ?float $safetyQty): void;
+
+    /**
+     * @param int $stockId
+     * @param float $safetyQty
+     * @return void
+     */
+    public function forStock(int $stockId, float $safetyQty): void;
 }
 ```
