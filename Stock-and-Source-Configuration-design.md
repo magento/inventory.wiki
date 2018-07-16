@@ -193,10 +193,10 @@ interface SetBackorderStatusInterface
     /**
      * @param string $sku
      * @param string $sourceCode Backorder is specified on the level of SourceItem and calculated on the level of Stock
-     * @param int $backorderStatus
+     * @param int $backorderStatus if NULL is set that means fallback to Source configuration would be used
      * @return void
      */
-    public function execute(string $sku, string $sourceCode, int $backorderStatus): void;
+    public function execute(string $sku, string $sourceCode, ?int $backorderStatus): void;
 }
 
 /**
@@ -208,7 +208,7 @@ interface GetBackorderStatusInterface
     /**
      * @param string $sku
      * @param string $sourceCode Backorder is specified on the level of SourceItem and calculated on the level of Stock
-     * @return int
+     * @return int  If backorderStatus is NULL fallback to Backorder Status for Source is used
      */
     public function execute(string $sku, string $sourceCode): int;
 }
@@ -221,11 +221,25 @@ interface SetBackorderStatusForSourceInterface
 {
     /**
      * @param string $sourceCode Backorder is specified on the level of Source and applied for all SourceItems assigned to this Source
-     * @param int $backorderStatus
+     * @param int $backorderStatus if NULL is set that means fallback to Global configuration would be used
      * @return void
      */
-    public function execute(string $sourceCode, int $backorderStatus): void;
+    public function execute(string $sourceCode, ?int $backorderStatus): void;
 }
+
+/**
+ * Get Backorder status for Source
+ * @api
+ */
+interface GetBackorderStatusForSourceInterface
+{
+    /**
+     * @param string $sourceCode Backorder is specified on the level of Source and applied for all SourceItems assigned to this Source
+     * @return int If backorderStatus is NULL Fallback to Global level is used 
+     */
+    public function execute(string $sourceCode): int;
+}
+
 
 /**
  * Set Backorder configuration globally
@@ -255,10 +269,24 @@ interface SetSafetyQuantityInterface
     /**
      * @param string $sku
      * @param int $stockId
-     * @param float $safetyQty
+     * @param float $safetyQty if NULL is set, fallback to Stock configuration would be used
      * @return void
      */
-    public function execute(string $sku, int $stockId, float $safetyQty): void;
+    public function execute(string $sku, int $stockId, ?float $safetyQty): void;
+}
+
+/**
+ * Get the safety stock value on the level of Product in Stock (StockItem)
+ * @api
+ */
+interface GetSafetyQuantityInterface
+{
+    /**
+     * @param string $sku
+     * @param int $stockId
+     * @return float
+     */
+    public function execute(string $sku, int $stockId): float;
 }
 
 /**
