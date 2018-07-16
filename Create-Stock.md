@@ -1,3 +1,7 @@
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This page includes content currently in development. Some features may not be available in Beta 1.0.0.
+
+***
+
 Stocks map your sources to sales channels, providing a direct link to salable quantities and inventories. As orders come in from a sales channel, this stock provides the sources for aggregating inventory amounts for all requested products. 
 
 * **Sales Channel Support** - Sales channels currently include websites out-of-the-box. You can extend sales channels to include custom options like B2B customers groups and store views. Each sales channel can only have a single stock assigned to it. A single stock can be assigned to multiple websites.
@@ -102,12 +106,16 @@ Stock may be deleted and modified as needed in Magento. Stocks may not be disabl
 
 You can edit a stock changing the name, associated sales channels, and the assigned sources. 
 
-If you add a sales channel already associated with another stock to this stock, it is unassigned from that stock. This will affect the mapped sources and salable quantities for the sales channel. For example, moving a sales channel from a US Stock to a UK Stock may have different sources for all inventory.
+If moving sales channels between stocks, we recommend completing any open orders and shipments that may need access to the assigned sources.
 
-If you unassign a sales channel without adding it to another custom stock, it will be assigned to the Default Stock. (New development)
+If you add a sales channel already associated with another stock, it is unassigned from the previous stock. This will affect the available, mapped sources and inventory salable quantities for the sales channel. For example, moving a sales channel from a US Stock to a UK Stock may have different sources for all inventory.
+
+If you unassign a sales channel without adding it to another custom stock, it will be assigned to the Default Stock. 
 
 1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Stocks**.
 
 2. Select **Edit** for a stock.
 
-3. Modify the settings. You can add or remove Sales Channels and assign or unassin
+3. To add or remove sales channels, only select the Sales Channels you want associated with this stock. 
+
+4. To add a source, tap **Assign Source** and select one or more sources. To remove a source, tap the trashcan icon.
