@@ -259,7 +259,7 @@ But getters return pure value `int`, as getters apply fallback to retrieve value
 
 ### Command Interfaces for Configuration option Specified on the level of StockItem
 
-Command to specify Safety stock threshold which affects salability quantity.
+Command to specify Safety Stock threshold which affects salability quantity.
 
 ```php
 /**
