@@ -1,7 +1,8 @@
 ## Table of Contents
-* [CQRS in Source and Stock APIs](#cqrs-in-source-and-stock-apis)
+* [CQRS in Source and Stock APIs](#cqrs-in-source-and-stock-apis-for-configuration)
+* [Inventory Options](#inventory-options)
 
-## CQRS in Source and Stock APIs 
+## CQRS in Source and Stock APIs for Configuration 
 
 The main technical concept we follow in MSI architecture is to segregate Command and Query APIs. 
 In our case, the role of Query APIs play StockItem related interfaces and services as the StockItem entity is an aggregated indexed data among the physical locations (Sources)plus additional business rules on top of it, so that StockItem data is calculated based on the raw data we have on Source level. A customer working with front-end does not update StockItem data directly, he just exposes commands which would be processed by the system later (the role of such commands play [Reservation mechanism](https://github.com/magento-engcom/msi/wiki/Reservations)).
@@ -9,4 +10,31 @@ This concept has been used for Quantity and Salability status calculation, that'
 In contrary to this, an Admin workin in Magento Admin panel updates data on the level of SourceItem which would lead to re-building the StockItem data index. 
 You can get more details about this concept from [CQRS and EventSourcing webinar] video recording (https://www.youtube.com/watch?v=K1jLOiIXL2M).
 
-The similar principle should be applied for StockItem configuration as well so that Front-end would work with StockItem configuration only which is built based on SourceItem configuration. But the things here are a bit more complicated than in comparison to stock availability and salable quantity calculation, because there are different configuration options and some of them could be specified on the level of Source, others on the level of Stock.
+The similar principle should be applied for StockItem configuration as well so that Front-end would work with StockItem configuration only which is built based on SourceItem configuration. But the things here are a bit more complicated than in comparison to stock availability and salable quantity calculation because there are different configuration options and some of them could be specified on the level of Source, others on the level of Stock.
+
+Here is a list of all Stock/Source configuration options.
+
+## Inventory Options
+
+You can modify global and product specific inventory options through the following locations in the Magento Admin:
+
+* Inventory page in the **Stores** > **Configuration** settings 
+* **Sources** section > [**Assigned Sources**](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#assigning-products-to-sources-in-the-admin) grid when editing a product in **Catalog** > **Products**
+* **Advanced Inventory** page when editing a product
+
+
+The following table provides information on all product options and configurations, including MSI information. For additional information, see the [Magento User Guide, MSI Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings). 
+
+| Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
+| :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
+| Manage Stock   | Y | Y  | Global | Stock  | Sets if inventory control is used for this product or all products in Magento. Displays more options if set to Yes. |
+| Only X left Threshold | Y | Y  | Global  | Stock | Sets a quantity amount to notify when a specific amount is left available for purchase. This amount is tracked at the stock level. |
+| Out-of-Stock Threshold | Y | Y | Global  | Stock | Quantity to trigger an "out of stock" notification. |
+| Minimum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the minimum quantity of the product that can be purchased in a single order.
+| Maximum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the maximum quantity of the product that can be purchased in a single order. |
+| Qty Uses Decimals | Y | N | Global | Source | Allows decimal amounts, instead of whole numbers, for the quantity of a product. This is helpful for products sold by weight, volume, or length. Specified on the level of Source, calculated on the Stock level based on assigned Sources |
+| Allow Multiple Boxes for Shipping | Y | N | Global | Stock | Sets if parts of a product can be shipped separately. |
+| Backorders    | Y  | Y | Global  | Source | Indicates if Backorders are allowed. The available options include: No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer. Specified on the level of Source, calculated on the Stock level based on assigned Sources |
+| Notify for Quantity Below | Y | Y | Global | Source | Sets the quantity that triggers a Quantity Below notification, warning of low stock. This setting is overriden by settings in the Assigned Sources grid. |
+| Enable Qty Increments | Y  | Y | Global | Stock | Sets if the product can be sold in quantity increments. If enabled, enter the quantity of products that must be purchased in an incremental step. |
+| Automatically Return Credit Memo Item to Stock | N | Y | Global | Stock | The system handles stock returns automatically. |
