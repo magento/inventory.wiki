@@ -12,7 +12,7 @@ This concept has been used for Quantity and Salability status calculation, that'
 In contrary to this, an Admin workin in Magento Admin panel updates data on the level of SourceItem which would lead to re-building the StockItem data index. 
 You can get more details about this concept from [CQRS and EventSourcing webinar] video recording (https://www.youtube.com/watch?v=K1jLOiIXL2M).
 
-The similar principle should be applied for StockItem configuration as well so that Front-end would work with StockItem configuration only which is built based on SourceItem configuration. But the things here are a bit more complicated than in comparison to stock availability and salable quantity calculation because there are different configuration options and some of them could be specified on the level of Source, others on the level of Stock.
+The similar principle should be applied for StockItem configuration as well so that Front-end would work with StockItem configuration only which is built based on SourceItem configuration. But the things here are a bit more complicated than in comparison to stock availability and salable quantity calculation because there are different configuration options and some of them could be specified on the level of Source, others on the level of Stock. Thus, the process of Indexation and Aggregation data for StockItemConfiguration indexes would be more sophisticated as it should apply own corresponding business rules to build and store each particular Config Option.
 
 Here is a list of all Stock/Source configuration options.
 
@@ -170,7 +170,16 @@ interface StockItemConfigurationInterface
 
 Command APIs should be represented as a set of Interfaces corresponding each particular command modifying or retrieving data for given the particular Configuration value.
 
-### Command Interface for Configuration option Specified on the level of SourceItem
+### Command Interfaces for Configuration option Specified on the level of SourceItem
+
+Backorders are a good example of configuration option which supposed to be specified on the Source level (i.e. warehouse), and based on the Sources assigned to given Stock, the configuration value of StockItemConfiguration should be calculated.
+For example, there are next Sources:
+* `Source A` (backorders = 0)
+* `Source B` (backorders = 0)
+* `Source C` (backorders = 1, Allow Qty Below 0)
+All of these sources are assigned to `Stock A`
+Backorder Stock configuration should be calculated based on SourceItemConfiguration values. 
+In this case calculated value supposed to be `backorders = 1`.
 
 ```php
 //Command API for Backorder to set Backorder and retrieve backorder on the level of SourceItem
@@ -203,4 +212,4 @@ interface GetBackorderStatusInterface
 }
 ```
 
-//Command API for Backorder to set Backorder and retrieve backorder on the level of StockItem
+### Command Interfaces for Configuration option Specified on the level of StockItem
