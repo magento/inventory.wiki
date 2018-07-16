@@ -367,6 +367,19 @@ interface SetSafetyQuantityGlobalValueInterface
      */
     public function execute(int $stockId, float $safetyQty): void;
 }
+
+/**
+ * Get the safety stock global value for all Products assigned to Stock by Default
+ * @api
+ */
+interface GetSafetyQuantityGlobalValueInterface
+{
+    /**
+     * @param int $stockId
+     * @return float
+     */
+    public function execute(int $stockId): float;
+}
 ```
 
 ### Command Interfaces for Configuration option Specified on the level of StockItem Option 2 - Commands Facade
