@@ -214,6 +214,7 @@ interface GetBackorderStatusInterface
 }
 
 /**
+ * Backorder is specified on the level of Source and applied for all SourceItems assigned to this Source
  * @api
  */
 interface SetBackorderStatusForSourceInterface
@@ -227,6 +228,7 @@ interface SetBackorderStatusForSourceInterface
 }
 
 /**
+ * Set Backorder configuration globally
  * @api
  */
 interface SetBackorderStatusGlobalValueInterface
