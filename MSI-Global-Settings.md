@@ -39,9 +39,9 @@ The following table provides information on product options in the **Assigned So
 
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
-| Quantity | Y | N  | Global   | Stock | Available amount for the product. Access the amount through the Assign Sources grid. |
+| Quantity | Y | N  | Global   | Source | Available amount for the product. Access the amount through the Assign Sources grid. |
 | Notify for Quantity Below | Y | Y  | Global | Source | Sets the quantity that triggers a Quantity Below notification, warning of low stock. |
-| Stock Status | Y  | N  | Global | Stock | If the product is currently in stock, set Stock Status to “In Stock.” 
+| Stock Status | Y  | N  | Global | Source | If the product is currently in stock, set Stock Status to “In Stock.” 
 
 ## Configure global inventory defaults
 
