@@ -1,6 +1,7 @@
 ## Table of Contents
 * [CQRS in Source and Stock APIs](#cqrs-in-source-and-stock-apis-for-configuration)
 * [Inventory Options](#inventory-options)
+* [Programming Interface. Query API](#programming-interface.-query-api)
 
 ## CQRS in Source and Stock APIs for Configuration 
 
@@ -39,7 +40,7 @@ The following table provides information on all product options and configuratio
 | Enable Qty Increments | Y  | Y | Global | Stock | Sets if the product can be sold in quantity increments. If enabled, enter the quantity of products that must be purchased in an incremental step. |
 | Automatically Return Credit Memo Item to Stock | N | Y | Global | Stock | The system handles stock returns automatically. |
 
-## Programming Interface 
+## Programming Interface. Query API
 
 It's proposed to remove all the command methods which alter Stock Configuration data out of `StockItemConfigurationInterface` and make it immutable, representing the indexed and aggregated data.
 
