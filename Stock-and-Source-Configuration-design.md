@@ -2,6 +2,7 @@
 * [CQRS in Source and Stock APIs](#cqrs-in-source-and-stock-apis-for-configuration)
 * [Inventory Options](#inventory-options)
 * [Programming Interface Query API](#programming-interface-query-api)
+* [Programming Interface Command API](#programming-interface-command-api)
 
 ## CQRS in Source and Stock APIs for Configuration 
 
