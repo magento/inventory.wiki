@@ -41,7 +41,7 @@ The following table provides information on all product options and configuratio
 
 ## Programming Interface 
 
-It's proposed to remove all the command methods which alter Stock Configuration data out of `StockItemConfigurationInterface`
+It's proposed to remove all the command methods which alter Stock Configuration data out of `StockItemConfigurationInterface` and make it immutable, representing the indexed and aggregated data.
 
 ```php
 namespace Magento\InventoryConfigurationApi\Api\Data;
