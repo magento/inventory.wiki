@@ -82,6 +82,8 @@ The merchant prefers to have shipments prioritized from the larger Berlin wareho
 
 Stock may be deleted and modified as needed in Magento. Stocks may not be disabled, but any sales channels and sources can be reassigned as needed.
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When modifying or removing stocks, we strongly recommend processing orders and shipments that may depend on specific sources. 
+
 ### Delete stock
 
 **Important:** Deleting a stock can affect salable quantities and unprocessed orders for a sales channel. If you continue using a sales channel, please add the sales channel to another existing or new stock.
