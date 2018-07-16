@@ -170,6 +170,8 @@ interface StockItemConfigurationInterface
 
 Command APIs should be represented as a set of Interfaces corresponding each particular command modifying or retrieving data for given the particular Configuration value.
 
+### Command Interface for Configuration option Specified on the level of SourceItem
+
 ```php
 //Command API for Backorder to set Backorder and retrieve backorder on the level of SourceItem
 
@@ -200,3 +202,5 @@ interface GetBackorderStatusInterface
     public function execute(string $sku, string $sourceCode): int;
 }
 ```
+
+//Command API for Backorder to set Backorder and retrieve backorder on the level of StockItem
