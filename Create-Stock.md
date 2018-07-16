@@ -120,4 +120,4 @@ If you unassign a sales channel without adding it to another custom stock, it wi
 
 3. To add or remove sales channels, only select the Sales Channels you want associated with this stock. 
 
-4. To add a source, tap **Assign Source** and select one or more sources. To remove a source, tap the trashcan icon.
+4. To add a source, tap **Assign Source** and select one or more sources. To remove a source, tap ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-delete-icon.png).
