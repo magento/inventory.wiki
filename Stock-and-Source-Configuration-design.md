@@ -185,6 +185,7 @@ In this case calculated value supposed to be `backorders = 1`.
 //Command API for Backorder to set Backorder and retrieve backorder on the level of SourceItem
 
 /**
+ * Specify Backorder configuration option on the SourceItem level
  * @api
  */
 interface SetBackorderStatusInterface
@@ -199,6 +200,7 @@ interface SetBackorderStatusInterface
 }
 
 /**
+ * Retrieve Backorder configuration option on the SourceItem level
  * @api
  */
 interface GetBackorderStatusInterface
@@ -209,6 +211,31 @@ interface GetBackorderStatusInterface
      * @return int
      */
     public function execute(string $sku, string $sourceCode): int;
+}
+
+/**
+ * @api
+ */
+interface SetBackorderStatusForSourceInterface
+{
+    /**
+     * @param string $sourceCode Backorder is specified on the level of Source and applied for all SourceItems assigned to this Source
+     * @param int $backorderStatus
+     * @return void
+     */
+    public function execute(string $sourceCode, int $backorderStatus): void;
+}
+
+/**
+ * @api
+ */
+interface SetBackorderStatusGlobalValueInterface
+{
+    /**
+     * @param int $backorderStatus Backorder configuration applied globally
+     * @return void
+     */
+    public function execute(int $backorderStatus): void;
 }
 ```
 
