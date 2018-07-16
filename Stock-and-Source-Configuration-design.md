@@ -247,6 +247,7 @@ Command to specify Safety stock threshold which affects salability quantity.
 
 ```php
 /**
+ * Set the safety stock value on the level of Product in Stock (StockItem)
  * @api
  */
 interface SetSafetyQuantityInterface
@@ -261,6 +262,7 @@ interface SetSafetyQuantityInterface
 }
 
 /**
+ * Set the safety stock value globally for all Products assigned to Stock
  * @api
  */
 interface SetSafetyQuantityGlobalValueInterface
@@ -273,5 +275,3 @@ interface SetSafetyQuantityGlobalValueInterface
     public function execute(int $stockId, float $safetyQty): void;
 }
 ```
-
-Please, pay attention that in this case there is no Service to retrieve data, as data retrieval could be done via Query API.
