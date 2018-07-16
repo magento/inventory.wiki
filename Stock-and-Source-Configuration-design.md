@@ -38,3 +38,139 @@ The following table provides information on all product options and configuratio
 | Notify for Quantity Below | Y | Y | Global | Source | Sets the quantity that triggers a Quantity Below notification, warning of low stock. This setting is overriden by settings in the Assigned Sources grid. |
 | Enable Qty Increments | Y  | Y | Global | Stock | Sets if the product can be sold in quantity increments. If enabled, enter the quantity of products that must be purchased in an incremental step. |
 | Automatically Return Credit Memo Item to Stock | N | Y | Global | Stock | The system handles stock returns automatically. |
+
+## Programming Interface 
+
+It's proposed to remove all the command methods which alter Stock Configuration data out of `StockItemConfigurationInterface`
+
+```php
+namespace Magento\InventoryConfigurationApi\Api\Data;
+
+/**
+ * @api
+ */
+interface StockItemConfigurationInterface
+{
+    const BACKORDERS_NO = 0;
+    const BACKORDERS_YES_NONOTIFY = 1;
+    const BACKORDERS_YES_NOTIFY = 2;
+
+    const IS_QTY_DECIMAL = 'is_qty_decimal';
+    const SHOW_DEFAULT_NOTIFICATION_MESSAGE = 'show_default_notification_message';
+
+    /*
+     * Safety stock threshold
+     */
+    const MIN_QTY = 'min_qty';
+
+    /*
+     * Threshold intended to show the "Only X left"
+     */
+    const STOCK_THRESHOLD_QTY = 'stock_threshold_qty';
+
+    /*
+     * Used to prevent to buy less than a certain qty of a product, not to confuse with the safety stock threshold
+     */
+    const MIN_SALE_QTY = 'min_sale_qty';
+
+    const MAX_SALE_QTY = 'max_sale_qty';
+    const BACKORDERS = 'backorders';
+    const NOTIFY_STOCK_QTY = 'notify_stock_qty';
+    const QTY_INCREMENTS = 'qty_increments';
+    const ENABLE_QTY_INCREMENTS = 'enable_qty_increments';
+    const MANAGE_STOCK = 'manage_stock';
+    const LOW_STOCK_DATE = 'low_stock_date';
+    const IS_DECIMAL_DIVIDED = 'is_decimal_divided';
+    const STOCK_STATUS_CHANGED_AUTO = 'stock_status_changed_auto';
+
+    /**
+     * @return bool
+     */
+    public function isQtyDecimal(): bool;
+
+    /**
+     * @return bool
+     */
+    public function isShowDefaultNotificationMessage(): bool;
+
+    /**
+     * @return float
+     */
+    public function getMinQty(): float;
+
+    /**
+     * @return float
+     */
+    public function getMinSaleQty(): float;
+
+    /**
+     * @return bool
+     */
+    public function isUseConfigMaxSaleQty(): bool;
+
+    /**
+     * @return float
+     */
+    public function getMaxSaleQty(): float;
+
+    /**
+     * @param float $maxSaleQty
+     * @return void
+     */
+    public function setMaxSaleQty(float $maxSaleQty): void;
+
+    /**
+     * @return bool
+     */
+    public function isUseConfigBackorders(): bool;
+
+    /**
+     * Retrieve backorders status
+     *
+     * @return int
+     */
+    public function getBackorders(): int;
+
+    /**
+     * @return float
+     */
+    public function getNotifyStockQty(): float;
+
+    /**
+     * Retrieve Quantity Increments data wrapper
+     *
+     * @return float
+     */
+    public function getQtyIncrements(): float;
+
+    /**
+     * @return bool
+     */
+    public function isEnableQtyIncrements(): bool;
+
+    /**
+     * @return bool
+     */
+    public function isManageStock(): bool;
+
+    /**
+     * @return string
+     */
+    public function getLowStockDate(): string;
+
+    /**
+     * @return bool
+     */
+    public function isDecimalDivided(): bool;
+
+    /**
+     * @return int
+     */
+    public function getStockStatusChangedAuto(): bool;
+
+    /**
+     * @return float
+     */
+    public function getStockThresholdQty(): float;
+}
+```
