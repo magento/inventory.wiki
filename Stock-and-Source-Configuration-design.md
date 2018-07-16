@@ -42,7 +42,7 @@ The following table provides information on all product options and configuratio
 
 ## Programming Interface Query API
 
-It's proposed to remove all the command methods which alter Stock Configuration data out of `StockItemConfigurationInterface` and make it immutable, representing the indexed and aggregated data.
+It's proposed to remove all the command methods which alter Stock Configuration data out of `StockItemConfigurationInterface` and make it pure immutable, representing the indexed and aggregated data.
 
 ```php
 namespace Magento\InventoryConfigurationApi\Api\Data;
@@ -164,3 +164,7 @@ interface StockItemConfigurationInterface
     public function getStockThresholdQty(): float;
 }
 ```
+
+## Programming Interface Command API
+
+Command APIs should be represented as a set of Interfaces representing each particular command modifying or retrieving data for given the particular Configuration value.
