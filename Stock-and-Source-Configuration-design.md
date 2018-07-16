@@ -104,20 +104,9 @@ interface StockItemConfigurationInterface
     public function getMinSaleQty(): float;
 
     /**
-     * @return bool
-     */
-    public function isUseConfigMaxSaleQty(): bool;
-
-    /**
      * @return float
      */
     public function getMaxSaleQty(): float;
-
-    /**
-     * @param float $maxSaleQty
-     * @return void
-     */
-    public function setMaxSaleQty(float $maxSaleQty): void;
 
     /**
      * @return bool
