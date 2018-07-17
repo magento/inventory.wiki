@@ -5,6 +5,7 @@
 
 You can use the use the Mass Action tool to make quick updates across multiple products. This is helpful for transferring inventory between sources and removing a source without editing each product individually.
 
+* [Assign product sources](#assign-product-sources) - Add source to multiple products.
 * [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 
@@ -56,3 +57,7 @@ We strongly recommend completing all orders and shipments for those products pri
 4. Select the sources you want to add to the product. 
 
 5. Tap **Unassign Sources**. The sources are added to the products. 
+
+## Assign product sources 
+
+IN PROGRESS!
