@@ -210,3 +210,38 @@ And DI.xml configuration
 * For any new option usage - VirtualType has to be introduced, there is a possibility that different extension developers would introduce own virtual types for the same option parameters, which can bring some mess
 
 ## Introduce New dedicated Contract for JSON encoding-decoding operation - Option 3
+
+For this option implementation, we don't introduce any changes neither to `\Magento\Framework\Serialize\SerializerInterface` nor for `\Magento\Framework\Serialize\Serializer\Json` classes.
+
+But introduce a new interface for JSON encoding/decoding, something like this:
+
+```php
+interface JsonEncoderInterface
+{
+    /**
+     * Serialize data into string
+     *
+     * @param string|int|float|bool|array|null $data
+     * @param int
+     * @param int
+     * @return string
+     * @throws \InvalidArgumentException
+     */
+    public function encode($data, int $option, int $depth);
+
+    /**
+     * Unserialize the given string
+     *
+     * @param string $string
+     * @param int
+     * @param int
+     * @return string|int|float|bool|array|null
+     * @throws \InvalidArgumentException
+     */
+    public function decode($string, int $option, int $depth);
+    
+    //it's possible there are some other methods inside
+}
+```
+
+And provide an implementation which would use low-level PHP json_encode/json_decode under the hood. 
