@@ -45,4 +45,16 @@ interface SerializerInterface
 
 ## Problem Description
 
-Since we introduced JSON serialization, represented by `\Magento\Framework\Serialize\Serializer\Json` class, the class became an independent contract by its own for all the business logic which needs to make json_encode/json_decode, but not a "real" serialization of objects. For example, business logic which handles AJAX requests coming from UI dependent directly on `\Magento\Framework\Serialize\Serializer\Json`, but not on `SerializerInterface`. And that's correct from business standpoint, there is no sense to use general interface if there is no business requirement to handle anything but JSON, for example, if Magento establish an integration with 3rd party system which protocol supports only JSON, it makes sense to use contract of `\Magento\Framework\Serialize\Serializer\Json`, but not `SerializerInterface` in this case.
+Since we introduced JSON serialization, represented by `\Magento\Framework\Serialize\Serializer\Json` class, the class became an independent contract by its own for all the business logic which needs to make json_encode/json_decode, but not a "real" serialization of objects. For example, a business logic which handles AJAX requests coming from UI dependent directly on `\Magento\Framework\Serialize\Serializer\Json`, but not on `SerializerInterface`. And that's correct from business standpoint, there is no sense to use general interface if there is no business requirement to handle anything but JSON, for example, if Magento establish an integration with 3rd party system which protocol supports only JSON, it makes sense to use contract of `\Magento\Framework\Serialize\Serializer\Json`, but not `SerializerInterface` in this case.
+
+Because of this `JSON` implementation has been marked in the codebase with `@api` annotation, which states that JSON class represents own contract. 
+
+```php
+/**
+ * Serialize data to JSON, unserialize JSON encoded data
+ *
+ * @api
+ * @since 100.2.0
+ */
+class Json implements SerializerInterface
+```
