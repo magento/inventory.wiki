@@ -72,7 +72,7 @@ After adding new sources, you can add inventory quantities per product or for mu
 
 3. Tap the **Actions** drop-down menu, and choose **Assign Inventory Source**. Tap **OK** to verify the Mass Action tool.
 
-4. From a list of sources, select checkboxes for all sources you want to add to the products. 
+4. Select a source from a drop-down list to add to sources.
 
 5. Tap **Assign Sources**. The sources are added to the products.
 
