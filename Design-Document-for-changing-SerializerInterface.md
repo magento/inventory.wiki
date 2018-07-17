@@ -134,3 +134,66 @@ class Json implements SerializerInterface
 * Optional parameter in the interface is an additional "smell" that there is some violation of OOP
 
 ## Add Constructor and Use Virtual Types for JSON - Option 2 
+
+Another option is to add a `constructor` to JSON class which accepts `$option` parameter and provide an ability to configure Magento `VirtualTypes` passing different values for `$option` argument and pre-creating objects corresponding for each particular JSON encode/decode parameter when needed.
+
+In the code these changes will look like: 
+```php
+/**
+ * Serialize data to JSON, unserialize JSON encoded data
+ *
+ * @api
+ * @since 100.2.0
+ */
+class Json implements SerializerInterface
+{
+    /**
+     * @var int
+     */
+    private $option;
+    
+    /**
+     * @param int $option
+     */   
+    public function __construct(int $option)
+    {
+        $this->option = $option;
+    }
+    
+    
+    /**
+     * {@inheritDoc}
+     * @since 100.2.0
+     */
+    public function serialize($data)
+    {
+        $result = json_encode($data, $this->option);
+        if (false === $result) {
+            throw new \InvalidArgumentException('Unable to serialize value.');
+        }
+        return $result;
+    }
+
+    /**
+     * {@inheritDoc}
+     * @since 100.2.0
+     */
+    public function unserialize($string)
+    {
+        $result = json_decode($string, true, 512, $this->option);
+        if (json_last_error() !== JSON_ERROR_NONE) {
+            throw new \InvalidArgumentException('Unable to unserialize value.');
+        }
+        return $result;
+    }
+}
+```
+
+And DI.xml configuration 
+```xml
+    <virtualType name="\Magento\Framework\Serialize\Serializer\Json\PrettyPrint" type="\Magento\Framework\Serialize\Serializer\Json">
+        <arguments>
+            <argument name="option" xsi:type="int"> JSON_PRETTY_PRINT </argument>
+        </arguments>
+    </virtualType>
+```
