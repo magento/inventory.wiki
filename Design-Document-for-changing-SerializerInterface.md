@@ -206,4 +206,4 @@ And DI.xml configuration
 ### Cons
 
 * Not proper OOP implementation, as in fact here we are trying to make two different contracts (Serialization and JSON decode/encode) to follow identical semantics. Moreover, we are trying to neglect the fact that we have an independent JSON contract at all
-* As all the extension done via VirtualTypes implementation, it's not possible in business logic, to depend on PrettyPrint JSON encoding, dependency in code should be always on JSON class, and all corresponding configuration should be done via DI.xml
+* For any new option usage - VirtualType has to be introduced, there is a possibility that different extension developers would introduce own virtual types for the same option parameters, which can bring some mess
