@@ -60,3 +60,20 @@ class Json implements SerializerInterface
 ```
 
 But being used more and more not for Serialization purposes but as a layer of abstraction on top of low-level functions `json_encode/json_decode` it appears that the contract of JSON Serialization is too narrow to cover all the business cases where `json_encode/json_decode` could be applied.
+
+Contract of [json_encode](http://php.net/manual/en/function.json-encode.php):
+```php
+string json_encode ( mixed $value [, int $options = 0 [, int $depth = 512 ]] )
+```
+
+Contract of [json_decode](http://php.net/manual/en/function.json-decode.php):
+```php
+mixed json_decode ( string $json [, bool $assoc = FALSE [, int $depth = 512 [, int $options = 0 ]]] )
+```
+
+So that community started to find a way how the `option` parameter could be passed to Json Serialization.
+The high level problem statement is that there are two contracts in fact:
+1. Serialization Contract 
+2. JSON encoding/decoding contract which is broader than just pure serlization 
+
+But currently in Magento codebase these two contracts are identical.
