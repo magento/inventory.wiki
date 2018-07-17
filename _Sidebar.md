@@ -47,6 +47,7 @@
     * [Extension Point of Product Import/Export](https://github.com/magento-engcom/msi/wiki/Extension-Point-of-Product-Import-Export)
     * [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/Source-Selection-Algorithm)
     * [SourceItem Entity Extension](https://github.com/magento-engcom/msi/wiki/SourceItem-Entity-Extension)
+    * [Design Document for changing SerializerInterface](https://github.com/magento-engcom/msi/wiki/Design-Document-for-changing-SerializerInterface)
 7. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
