@@ -58,3 +58,5 @@ Because of this `JSON` implementation has been marked in the codebase with `@api
  */
 class Json implements SerializerInterface
 ```
+
+But being used more and more not for Serialization purposes but as a layer of abstraction on top of low-level functions `json_encode/json_decode` it appears that the contract of JSON Serialization is too narrow to cover all the business cases where `json_encode/json_decode` could be applied.
