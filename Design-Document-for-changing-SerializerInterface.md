@@ -4,7 +4,7 @@
 * [Problem Description](#problem-description)
 * [Extending JSON class contract - Option 1](#extending-json-class-contract---option-1)
 * [Add Constructor and Use Virtual Types for JSON - Option 2](#add-constructor-and-use-virtual-types-for-json---option-2)
-* [Introduce New dedicated Contract for JSON encoding/decoding operation - Option 3](#introduce-new-dedicated-contract-for-json-encoding/decoding-operation---option-3)
+* [Introduce New dedicated Contract for JSON encoding/decoding operation - Option 3](#introduce-new-dedicated-contract-for-json-encoding-decoding-operation---option-3)
 
 ## Current Contract for Serialization in Magento2
 
@@ -209,4 +209,4 @@ And DI.xml configuration
 * Not proper OOP implementation, as in fact here we are trying to make two different contracts (Serialization and JSON decode/encode) to follow identical semantics. Moreover, we are trying to neglect the fact that we have an independent JSON contract at all
 * For any new option usage - VirtualType has to be introduced, there is a possibility that different extension developers would introduce own virtual types for the same option parameters, which can bring some mess
 
-## Introduce New dedicated Contract for JSON encoding/decoding operation - Option 3
+## Introduce New dedicated Contract for JSON encoding-decoding operation - Option 3
