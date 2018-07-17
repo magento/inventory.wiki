@@ -2,6 +2,7 @@
 
 * [Current Contract for Serialization in Magento2](#current-contract-for-serialization-in-magento2)
 * [Problem Description](#problem-description)
+* [Extending JSON class contract - Option 1](extending-json-class-contract---option-1)
 
 ## Current Contract for Serialization in Magento2
 
@@ -71,9 +72,11 @@ Contract of [json_decode](http://php.net/manual/en/function.json-decode.php):
 mixed json_decode ( string $json [, bool $assoc = FALSE [, int $depth = 512 [, int $options = 0 ]]] )
 ```
 
-So that community started to find a way how the `option` parameter could be passed to Json Serialization.
-The high level problem statement is that there are two contracts in fact:
+So that community started to find a way how the `option` parameter could be passed to JSON Serialization.
+The high-level problem statement is that there are two contracts in fact:
 1. Serialization Contract 
-2. JSON encoding/decoding contract which is broader than just pure serlization 
+2. JSON encoding/decoding contract which is broader than just pure serialization 
 
-But currently in Magento codebase these two contracts are identical.
+But currently, in Magento codebase these two contracts are identical.
+
+## Extending JSON class contract - Option 1
