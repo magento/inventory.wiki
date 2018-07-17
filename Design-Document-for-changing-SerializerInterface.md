@@ -131,7 +131,8 @@ class Json implements SerializerInterface
 
 ### Cons
 
-* Not proper OOP implementation, as we have two different contracts combined into one object. Contracts are overlapping (merged on the level of physical methods) so that it would not be possible to extend one contract not affecting another.
+* Not proper OOP implementation, as we have two different contracts combined into one object. Contracts are overlapping (merged on the level of physical methods) so that it would not be possible to extend one contract not affecting another. 
+* Violation of Liskov Substitution principle
 * Optional parameter in the interface is an additional "smell" that there is some violation of OOP
 
 ## Add Constructor and Use Virtual Types for JSON - Option 2 
@@ -245,3 +246,13 @@ interface JsonEncoderInterface
 ```
 
 And provide an implementation which would use low-level PHP json_encode/json_decode under the hood. 
+But introducing of this interface will mean, that we need to refactor all the existing business logic which is currently dependent on `JSON` class, and substitute it with this new service `JsonEncoderInterface`, because 
+having two contracts means that it's incorrect anymore to depend directly on JSON object (particular implementation) for JSON encoding purposes, that's a violation of polymorphism.
+
+### Pros
+
+* The most correct from from OOP point of view as we have two independent interfaces for two different business operations
+
+### Cons
+
+* Backward Incompatible as introduces a lot of refactoring substituting existing direct usages of JSON object with newly introduced contract `JsonEncoderInterface`
