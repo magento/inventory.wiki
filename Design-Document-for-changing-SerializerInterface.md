@@ -4,6 +4,7 @@
 * [Problem Description](#problem-description)
 * [Extending JSON class contract - Option 1](#extending-json-class-contract---option-1)
 * [Add Constructor and Use Virtual Types for JSON - Option 2](#add-constructor-and-use-virtual-types-for-json---option-2)
+* [Introduce New dedicated Contract for JSON encoding/decoding operation - Option 3](#introduce-new-dedicated-contract-for-json-encoding/decoding-operation---option-3)
 
 ## Current Contract for Serialization in Magento2
 
@@ -130,7 +131,7 @@ class Json implements SerializerInterface
 
 ### Cons
 
-* Not proper OOP implementation, as we have two different contracts combined into one object. Contracts are overlapping so that it would not be possible to extend one contract not affecting other.
+* Not proper OOP implementation, as we have two different contracts combined into one object. Contracts are overlapping (merged on the level of physical methods) so that it would not be possible to extend one contract not affecting another.
 * Optional parameter in the interface is an additional "smell" that there is some violation of OOP
 
 ## Add Constructor and Use Virtual Types for JSON - Option 2 
@@ -207,3 +208,5 @@ And DI.xml configuration
 
 * Not proper OOP implementation, as in fact here we are trying to make two different contracts (Serialization and JSON decode/encode) to follow identical semantics. Moreover, we are trying to neglect the fact that we have an independent JSON contract at all
 * For any new option usage - VirtualType has to be introduced, there is a possibility that different extension developers would introduce own virtual types for the same option parameters, which can bring some mess
+
+## Introduce New dedicated Contract for JSON encoding/decoding operation - Option 3
