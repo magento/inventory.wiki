@@ -2,7 +2,7 @@
 
 * [Current Contract for Serialization in Magento2](#current-contract-for-serialization-in-magento2)
 * [Problem Description](#problem-description)
-* [Extending JSON class contract - Option 1](extending-json-class-contract---option-1)
+* [Extending JSON class contract - Option 1](#extending-json-class-contract---option-1)
 
 ## Current Contract for Serialization in Magento2
 
