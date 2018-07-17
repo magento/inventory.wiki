@@ -1,13 +1,14 @@
 ## Table of Contents
 
 * [Current Contract for Serialization in Magento2](#current-contract-for-serialization-in-magento2)
+* [Problem Description](#problem-description)
 
 ## Current Contract for Serialization in Magento2
 
 Since Magento 2.2 to make Magento code more secure and prevent [PHP Object Injection, (OWASP)](https://www.owasp.org/index.php/PHP_Object_Injection) vulnerability it was decided to introduce additional abstraction layer into Magento Serialization mechanism, which would give an ability to substitute default implementation of PHP Serialization (unsafe because [exploitable](https://blog.checkpoint.com/wp-content/uploads/2016/08/Exploiting-PHP-7-unserialize-Report-160829.pdf)) in favour of JSON serialization. 
 You can read more about these changes on [Magento DevDocs](https://devdocs.magento.com/guides/v2.2/extension-dev-guide/framework/serializer.html). 
 
-The abstraction layer is represented by `SerializerInterface`:
+The abstraction layer is represented by `SerializerInterface` with to implementations represented by `Serialize` (PHP Serialization) and `Json` (serialization based on `json_encode`/`json_decode`. Default implementation):
 
 ```php
 namespace Magento\Framework\Serialize;
@@ -41,3 +42,7 @@ interface SerializerInterface
     public function unserialize($string);
 }
 ```
+
+## Problem Description
+
+Since we introduced JSON serialization, represented by `\Magento\Framework\Serialize\Serializer\Json` class, the class became an independent contract by its own for all the business logic which needs to make json_encode/json_decode, but not a "real" serialization of objects. For example, business logic which handles AJAX requests coming from UI dependent directly on `\Magento\Framework\Serialize\Serializer\Json`, but not on `SerializerInterface`. And that's correct from business standpoint, there is no sense to use general interface if there is no business requirement to handle anything but JSON, for example, if Magento establish an integration with 3rd party system which protocol supports only JSON, it makes sense to use contract of `\Magento\Framework\Serialize\Serializer\Json`, but not `SerializerInterface` in this case.
