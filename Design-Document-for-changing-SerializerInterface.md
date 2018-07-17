@@ -3,6 +3,7 @@
 * [Current Contract for Serialization in Magento2](#current-contract-for-serialization-in-magento2)
 * [Problem Description](#problem-description)
 * [Extending JSON class contract - Option 1](#extending-json-class-contract---option-1)
+* [Add Constructor and Use Virtual Types for JSON - Option 2](#add-constructor-and-use-virtual-types-for-json---option-2)
 
 ## Current Contract for Serialization in Magento2
 
@@ -129,5 +130,7 @@ class Json implements SerializerInterface
 
 ### Cons
 
-* Not proper OOP implementation, as we have two different contracts combined into one object. Contracts are overlapping, so that it would not be possible to extend one contract not affecting other.
-* Optional parameter in the interface is an additional "smell" that there is some violation of OOP 
+* Not proper OOP implementation, as we have two different contracts combined into one object. Contracts are overlapping so that it would not be possible to extend one contract not affecting other.
+* Optional parameter in the interface is an additional "smell" that there is some violation of OOP
+
+## Add Constructor and Use Virtual Types for JSON - Option 2 
