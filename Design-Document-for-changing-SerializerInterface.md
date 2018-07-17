@@ -80,3 +80,54 @@ The high-level problem statement is that there are two contracts in fact:
 But currently, in Magento codebase these two contracts are identical.
 
 ## Extending JSON class contract - Option 1
+
+This option implies the extension of JSON object interface to provide an ability to pass additional parameters for json_encode/decode but keeping the support of the Serialization contract along with that. 
+
+It could be implemented like this:
+
+```php
+/**
+ * Serialize data to JSON, unserialize JSON encoded data
+ *
+ * @api
+ * @since 100.2.0
+ */
+class Json implements SerializerInterface
+{
+    /**
+     * {@inheritDoc}
+     * @since 100.2.0
+     */
+    public function serialize($data, int $option = 0)   //Optional parameter added 
+    {
+        $result = json_encode($data, $option);
+        if (false === $result) {
+            throw new \InvalidArgumentException('Unable to serialize value.');
+        }
+        return $result;
+    }
+
+    /**
+     * {@inheritDoc}
+     * @since 100.2.0
+     */
+    public function unserialize($string, int $option = 0) //Optional parameter added 
+    {
+        $result = json_decode($string, true, 512, $option);
+        if (json_last_error() !== JSON_ERROR_NONE) {
+            throw new \InvalidArgumentException('Unable to unserialize value.');
+        }
+        return $result;
+    }
+}
+```
+
+### Pros
+
+* Easy to implement
+* Backward Compatible for most of Magento 2 installations (only those who already inherit from JSON object and extend its methods would be affected)
+
+### Cons
+
+* Not proper OOP implementation, as we have two different contracts combined into one object. Contracts are overlapping, so that it would not be possible to extend one contract not affecting other.
+* Optional parameter in the interface is an additional "smell" that there is some violation of OOP 
