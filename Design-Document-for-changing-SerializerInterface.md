@@ -126,7 +126,7 @@ class Json implements SerializerInterface
 ### Pros
 
 * Easy to implement
-* Backward Compatible for most of Magento 2 installations (only those who already inherit from JSON object and extend its methods would be affected)
+* Backward Compatible for most of Magento 2 installations (only those who already inherit from JSON class and extend its methods would be affected)
 
 ### Cons
 
@@ -197,3 +197,13 @@ And DI.xml configuration
         </arguments>
     </virtualType>
 ```
+
+### Pros
+
+* Easy to implement
+* Backward Compatible for most of Magento 2 installations (only those who already inherit from JSON class and introduce own constructor would be affected)
+
+### Cons
+
+* Not proper OOP implementation, as in fact here we are trying to make two different contracts (Serialization and JSON decode/encode) to follow identical semantics. Moreover, we are trying to neglect the fact that we have an independent JSON contract at all
+* As all the extension done via VirtualTypes implementation, it's not possible in business logic, to depend on PrettyPrint JSON encoding, dependency in code should be always on JSON class, and all corresponding configuration should be done via DI.xml
