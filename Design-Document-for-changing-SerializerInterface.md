@@ -252,6 +252,7 @@ having two contracts means that it's incorrect anymore to depend directly on JSO
 ### Pros
 
 * The most correct from from OOP point of view as we have two independent interfaces for two different business operations
+* Get us closer to the Desired State of Serializer / Encoding Design
 
 ### Cons
 
