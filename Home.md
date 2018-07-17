@@ -17,6 +17,9 @@ Find tasks and epics in progress at our ZenHub Board
 We have weekly Community Stand-up: **each Friday at 16:00 UTC.**
 To join, please follow Zoom link - https://magento.zoom.us/j/355586473
 
+There are also Community Groomings to discuss user stories/evaluate tickets/sync up with PO: **each Tuesday at 16:00 UTC.**
+To join, please follow Zoom link - https://magento.zoom.us/j/355586473
+
 ## Roadmap
 
 Please check [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadmap) to understand the scope of MSI project
