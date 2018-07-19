@@ -25,9 +25,9 @@ The following table provides information on all product options and configuratio
 
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
-| Manage Stock   | Y | Y  | Global | Stock  | Sets if inventory control is used for this product or all products in Magento. Displays more options if set to Yes. |
+| Manage Stock   | Y | Y  | Global | Stock  | Sets if inventory control is used for this product or all products in Magento. Enable this option to manage inventory and stock with MSI. Displays more options if set to Yes. |
 | Only X left Threshold | Y | Y  | Global  | Stock | Sets a quantity amount to notify when a specific amount is left available for purchase. This amount is tracked at the stock level and removed from the Salable Quantity. |
-| Out-of-Stock Threshold | Y | Y | Global  | Stock | Quantity to trigger an "out of stock" notification. Backorders disabled: we recommend entering a positive value such as 5 or 25. Backorders enabled: we recommend entering a negative value such as -20 or -50. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. |
+| Out-of-Stock Threshold | Y | Y | Global  | Stock | Quantity to trigger an "out of stock" notification. Backorders disabled: We recommend entering a positive value such as 5 or 25. Backorders enabled: 1.0.0 Beta ignores this value. In development, we recommend entering a negative value such as -20 or -50. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. |
 | Minimum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the minimum quantity of the product that can be purchased in a single order.
 | Maximum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the maximum quantity of the product that can be purchased in a single order. |
 | Qty Uses Decimals | Y | N | Global | Source | Allows decimal amounts, instead of whole numbers, for the quantity of a product. This is helpful for products sold by weight, volume, or length. Specified on the level of Source, calculated on the Stock level based on assigned Sources |
