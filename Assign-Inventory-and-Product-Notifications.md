@@ -98,7 +98,9 @@ Multi Source merchants see a **Quantity per Source** column with inventory amoun
 
 ## Transferring product inventory between sources
 
-To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin. The Mass Action Tool will include product stock transfer features in a later release. <!-- https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1404 -->
+This information is for 1.0.0 Beta. To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin. 
+
+In development, the [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) will include product stock transfer features. 
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
 
@@ -112,24 +114,3 @@ To transfer stock between sources, complete any physical movement of those goods
     * For the source receiving the new stock, add the amount to the **Qty** field.
 
 6. To save, in the upper-right corner, tap **Save** or **Save and Close**.
-
-<!-- Here are the sources in a Magento instance with only three sources, and only one source is set to enabled.  This would set the system to single source mode:
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-sources-enabled2.png)
-:--:
-*Only One Enabled Source*
-
-Here are the same three sources set to enabled:
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-sources-enabled.png)
-:--:
-*Enabled Sources*
-
-This would set the system to multisource mode.
-
-You set a source as active or inactive by tapping its Enable button to Yes or No in its edit page.
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-edit-source-enable.png)
-:--:
-*Enable Source Button*
--->
