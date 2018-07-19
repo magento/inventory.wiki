@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This content is new and in-progress for MSI and includes content for in development and 1.0.0 Beta features.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This content is new and in-progress for MSI and includes content for "in development" and 1.0.0 Beta features. Information may change depending on development.
 
 ***
 
@@ -51,7 +51,8 @@ To enable backorders globally for all inventory in your store:
 5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
 
     * If you have backorders _disabled_, enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. 
-    * If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.
+    * 1.0.0 Beta: If you have backorders _enabled_, this value is ignored and quantity is considered infinite. You can set this to zero or a positive number.
+    * In Development: If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.
 
 6. Tap **Save Config**.
 
@@ -83,6 +84,7 @@ To enable backorders per product:
 5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
 
     * If you have backorders _disabled_, enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. 
-    * If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
+    * 1.0.0 Beta: If you have backorders _enabled_, this value is ignored and quantity is considered infinite. You can set this to zero or a positive number.
+    * In Development: If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
 
 5. Tap **Done** then tap **Save**.
