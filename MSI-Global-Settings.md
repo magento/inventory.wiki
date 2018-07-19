@@ -83,7 +83,8 @@ You can configure global settings for all inventory through the **Stores** > **C
 7. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
 
     * If you have backorders _disabled_, enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. 
-    * If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details.
+    * 1.0.0 Beta: If you have backorders _enabled_, this value is ignored and quantity is considered infinite. You can set this to zero or a positive number.
+    * In Development: If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
 
 8. Tap **Save Config**.
 
