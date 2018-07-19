@@ -14,7 +14,7 @@ For information on basic Magento Import-Export functionality, see the [Magento U
 
 ## CSV file contents
 
-The export-import file include the following information according to source:
+The export-import file includes the following information according to source:
 
 * `source_code`- The code for sources in Magento. You will see a row for each source and SKU.
 * `sku` - The SKU for the product in Magento. The SKU must match a product in your store to properly update MSI data.
