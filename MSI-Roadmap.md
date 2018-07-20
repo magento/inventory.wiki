@@ -66,7 +66,7 @@ See updated Roadmap on the [ZenHub MSI Board](https://app.zenhub.com/workspace/o
 |  | 10 | Add MSI content to Merchant documentation  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/543) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/543) |
 |  | 10 | MFTF Test Coverage  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
 
-## Milestone 2: StockItem Configuration, Source Selection Algorithm Improvement, Complex product types support
+## Milestone 2: StockItem Configuration, Complex product types support, Mass Inventory re-assignment
 ![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
@@ -76,43 +76,35 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
 |  | **L** | Source Item Configuration API |  | | |
 |  | **L** | Stock Item Configuration API |  | | |
-|  | **L** | Add Support of Multi-Sourcing for Bundle product | | | |
-|  | **L** | Add Support of Multi-Sourcing for Grouped product |  | | |
-|  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | | |
+|  | **L** | Add Support of Multi-Sourcing for Bundle product | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/458)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/458) |
+|  | **L** | Add Support of Multi-Sourcing for Grouped product |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/459)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/459) |
 |  | **M** | Mass Inventory action (re-assign Source Items from/to different sources) |  | | [epic link](https://github.com/magento-engcom/msi/issues/863) |
+|  | **S** | Support Negative Threshold for Backorder functionality |  | | |
+
+
+## Product Backlog (further milestones): 
+![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
+
+_Story Size Estimation: S=1, M=3, L=10, XL=20_
+
+| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
+| :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
+|  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | | |
 |  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) |  | | |
 |  | **M** | Reservation on the level of Source |  | | |
 |  | **M** | Stock Reservation by time (Shopping Cart reservation by time) |  | | |
 |  | **L** | Store pickup support for Multi-Source Inventory |  | | |
 |  | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) |  | | |
 |  | **M** | Performance improvements, cover MSI with PAT scenarious |  | | |
-|  | **S** | Support Negative Threshold for Backorder functionality |  | | |
 |  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | | |
 |  | **S** | MSI + Product GraphQL API integration |  | | |
 |  | **L** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
 |  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support)  | | |  |
 
-## Milestone 3: 
-![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
-
-_Story Size Estimation: S=1, M=3, L=10, XL=20_
-
 
 * Eliminate EE functionality of ScalableInventory [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/400)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/400) **(S)** _(moved from MLS1)_
-* Make Source Selection Algorithm to be compatible with: Bundle product  [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/458)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/458) **(L)** _(moved from MLS1)_
-* Make Source Selection Algorithm to be compatible with: Grouped product [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/459)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/459) **(L)** _(moved from MLS1)_
 * Configuration of the Shipping Options per source  **(M)** _(moved from MLS1)_
-* Indexation of StockItem Configuration (Aggregation)  **(M)** _(moved from MLS1)_
-* Admin UI for Source/Stock Item configuration  **(M)** _(moved from MLS1)_
 * [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(M)** **(Postponed)**
-* Shipping Rates calculation. Basic admin UI and Extension points (SPIs). **(M)**
 * ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
-* Make Source Selection Algorithm to be compatible with Backorders functionality **(M)**
-* Multi Shipping Addresses support (?) **(M)**
-* Provide Integration tests covering current CatalogInventory behavior **(L)**
-* Apply CQRS approach using Query Interface (StockItem) for read scenarios (front-end usage)  **(XL)**
-* Apply CQRS approach using Command (SourceItem) for write scenarios (checkout, synchronization, import)  **(XL)**
-* Apply CQRS approach for SourceItem configuration  **(XL)**
-* Separate sales related business logic from Catalog Inventory module **(M)**
 * Improve modularity of Inventory. Make it agnostic to Sales, Checkout, Quote.  **(M)**
 * Integrate Source Selection Algorithm to Checkout process  **(M)**
