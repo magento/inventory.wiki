@@ -22,16 +22,16 @@ We recommend configuring specific thresholds and settings to best support backor
 
 **In current development**: When enabling backorders globally or per product, enter a negative amount (not positive or zero) for the **Out-of-Stock Threshold**. This value sets the maximum amount of products that can be backordered before the product is truly considered out of stock. 
 
-MSI adds this amount to the salable inventory. The value set at the product level overrides any value at the global level. For example, you may set the following amounts for a product:
+MSI adds this amount to the salable quantity. The value set at the product level overrides any value at the global level. 
+
+The following is an example:
 
 * Quantity: 25
 * Notify for Quantity Below: 5 
 * X left threshhold: 5
 * Out of Stock Threshold: -50
 
-The Salable Quantity for this product is 70 (25 - 5 + 50). When customers purchase over 20 products, new orders enter as backorders. When the amount reaches 0, they have fully purchased all products and backorders, placing the product "out of stock." 
-
-As your salable quantity reduces to 5, the product page will display a message of 5 stock left. When the salable quantity reaches 0, the product displays as out of stock in the store.
+The Salable Quantity for this product is 70 (25 - 5 + 50). When customers purchase over 20 products, new orders enter as backorders. As your salable quantity reduces to 5, the product page will display a message of 5 stock left. When the salable quantity reaches 0, the product displays as out of stock in the store.
 
 ### Products in stock
 
