@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This content is new and in-progress for MSI and includes content for "in development" and 1.0.0 Beta features. Information may change depending on development.
 
+Updating per Demo July 20th.
+
 ***
 
 Backorders allow your store to continue selling products after the quantity reaches zero, or is effectively out of stock. When a customer order is a backorder, the funds are authorized and captured immediately, the processing status of the order does not change, and the shipping remains on-hold until stock is available. 
@@ -24,9 +26,12 @@ MSI adds this amount to the salable inventory. The value set at the product leve
 
 * Quantity: 25
 * Notify for Quantity Below: 5 
+* X left threshhold: 5
 * Out of Stock Threshold: -50
 
 The Salable Quantity for this product is 70 (25 - 5 + 50). When customers purchase over 20 products, new orders enter as backorders. When the amount reaches 0, they have fully purchased all products and backorders, placing the product "out of stock." 
+
+As your salable quantity reduces to 5, the product page will display a message of 5 stock left. When the salable quantity reaches 0, the product displays as out of stock in the store.
 
 ### Products in stock
 
