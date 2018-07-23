@@ -83,7 +83,7 @@ You can configure global settings for all inventory through the **Stores** > **C
 7. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
 
     * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. 
-    *  Backorders _enabled_: Enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. A value of 0 acts as infinite stock.
+    * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
 
 8. Tap **Save Config**.
 
