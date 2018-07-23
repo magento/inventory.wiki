@@ -16,20 +16,16 @@ We recommend configuring specific thresholds and settings to best support backor
 
 ### Out-of-Stock thresholds
 
-Backorders uses with the Out-of-Stock Threshold to set a limit for total backorders or allow infinite backorders per product or globally. If you disable backorders, enter a positive value to indicate when a product nears being out of stock.
-
-When you enable backorders globally or for a product, the threshold you can enter a negative value or 0. If you use a value of 0 or positive value for Out-of-Stock Threshold, backorders are considered infinite without a limit. 
-
-Use a negative value for this threshold to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value at the global level. 
+Use a negative value for this threshold to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value set at the global level.
 
 The following is an example:
 
 * Quantity: 25
-* Notify for Quantity Below: 10 
+* Notify for Quantity Below: 10
 * Only X left Threshold: 5
 * Out of Stock Threshold: -50
 
-The Salable Quantity for this product is 75 (25 - (-50)). When customers purchase over 25 products, new orders enter as backorders. As the product's salable quantity reduces to 5 (70 items have been sold), the product page will display a message "Only 5 left" on front-end. When the salable quantity reaches 0, the product displays as Out of Stock in the storefront. Notify for Quantity Below configuration option is applicable on the Source level and helps a merchant to be notified by email that a stock level for a given product decreased below 10 items on a given Source.
+The Salable Quantity for this product is 75 (25 - (-50)). When customers purchase over 25 products, new orders enter as backorders. As the product's salable quantity reduces to 5 (70 items have been sold), the product page will display a message "Only 5 left" on front-end. When the salable quantity reaches 0, the product displays as Out of Stock in the storefront. The **Notify for Quantity Below** configuration option is applicable on the Source level and helps a merchant to be notified by email that a stock level for a given product decreased below 10 items on a given source.
 
 ### Products in stock
 
