@@ -27,12 +27,12 @@ The following table provides information on all product options and configuratio
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock   | Y | Y  | Global | Stock  | Sets if inventory control is used for this product or all products in Magento. Enable this option to manage inventory and stock with MSI. Displays more options if set to Yes. |
 | Only X left Threshold | Y | Y  | Global  | Stock | Sets a quantity amount to notify when a specific amount is left available for purchase. This amount is tracked at the stock level and removed from the Salable Quantity. |
-| Out-of-Stock Threshold | Y | Y | Global  | Stock | Quantity to trigger an "out of stock" notification. This value also affects backorders. Backorders disabled: We recommend entering a positive value over 0, such as 5 or 25. Backorders enabled: Enter a negative threshold for the maximum amount of allowed backorders, such as -5 or -25. A value of 0 acts as infinite stock. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. |
-| Minimum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the minimum quantity of the product that can be purchased in a single order.
+| Out-of-Stock Threshold | Y | Y | Global  | Stock | Your Safety Stock, Quantity to trigger an "out of stock" notification and to mitigate the risk of stockouts. This value affects backorders. Backorders disabled: We recommend entering a positive value over 0, such as 5 or 25. Backorders enabled: Enter a negative threshold for the maximum amount of allowed backorders, such as -5 or -25. A value of 0 acts as infinite stock. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. |
+| Minimum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the minimum quantity of the product that can be purchased in a single order. |
 | Maximum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the maximum quantity of the product that can be purchased in a single order. |
 | Qty Uses Decimals | Y | N | Global | Source | Allows decimal amounts, instead of whole numbers, for the quantity of a product. This is helpful for products sold by weight, volume, or length. Specified on the level of Source, calculated on the Stock level based on assigned Sources |
 | Allow Multiple Boxes for Shipping | Y | N | Global | Stock | Sets if parts of a product can be shipped separately. |
-| Backorders    | Y  | Y | Global  | Source | Indicates if Backorders are allowed. The available options include: No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer. Specified on the level of Source, calculated on the Stock level based on assigned Sources. We recommend setting a value for the Out-of-Stock Threshold. |
+| Backorders  | Y  | Y | Global  | Source | Indicates if Backorders are allowed. The available options include: No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer. Specified on the level of Source, calculated on the Stock level based on assigned Sources. We recommend setting a value for the Out-of-Stock Threshold. |
 | Notify for Quantity Below | Y | Y | Global | Source | Sets the quantity that triggers a Quantity Below notification, warning of low stock. This amount is deducted from the Salable Quantity. |
 | Enable Qty Increments | Y  | Y | Global | Stock | Sets if the product can be sold in quantity increments. If enabled, enter the quantity of products that must be purchased in an incremental step. |
 | Automatically Return Credit Memo Item to Stock | N | Y | Global | Stock | The system handles stock returns automatically. |
@@ -64,11 +64,11 @@ You can configure global settings for all inventory through the **Stores** > **C
 
 3. Tap **Catalog**. Then choose **Catalog** and **Inventory**.
 
-4. Under **Stock Options**, locate the **Only X left** threshold. Click off the **Use Default** checkbox. Enter a positive amount to notify when only X amount are left in inventory. For example, enter 5 to send a notification when the quantity reaches 10 or below.
+4. Under **Stock Options**, locate the **Only X left** threshold. Uncheck the **Use Default** checkbox. Enter a positive amount to notify when only X amount are left in inventory. For example, enter 5 to send a notification when the quantity reaches 10 or below.
 
-5. Under **Product Stock Options**, locate **Notify for Quantity Below**. Click off the **Use Default** checkbox. Enter a product amount for sending a notification of low stock for products. To override this amount per product, use the **Assigned Sources** grid per product.
+5. Under **Product Stock Options**, locate **Notify for Quantity Below**. Uncheck the **Use Default** checkbox. Enter a product amount for sending a notification of low stock for products. To override this amount per product, use the **Assigned Sources** grid per product.
 
-6. Under **Product Stock Options**, locate **Backorders**. Click off the **Use Default** checkbox. Select an option from the drop-down menu:
+6. Under **Product Stock Options**, locate **Backorders**. Uncheck the **Use Default** checkbox. Select an option from the drop-down menu:
 
     * No Backorders: Disables backorders for the entire store
     * Allow Qty Below 0: Allows for orders when the product quantity falls below zero
@@ -76,7 +76,7 @@ You can configure global settings for all inventory through the **Stores** > **C
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Modify the **Out of Stock Threshold** for disabled and enabled backorders. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. 
 
-7. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
+7. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Uncheck the **Use Default** checkbox to enter a specific amount:
 
     * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. 
     * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
