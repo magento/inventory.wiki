@@ -58,7 +58,7 @@ To transfer inventory:
 
 3. Tap the **Actions** drop-down menu, and choose **Transfer Inventory**. Tap **OK** to verify the Mass Action tool.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-transfer-select.gif)
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-transfer-selection.gif)
     :--:
     *Select products to transfer inventory*
 
