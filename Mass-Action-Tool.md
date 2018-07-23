@@ -34,7 +34,7 @@ After adding new sources, you can add inventory quantities per product or for mu
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-bulk.png)
     :--:
-    *Select products and assign sources*
+    *Add sources to selected products*
 
 The sources are added to the products with an inventory quantity of 0. You can add inventory amounts as available per source.
 
