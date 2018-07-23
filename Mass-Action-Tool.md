@@ -88,8 +88,16 @@ We strongly recommend completing all orders and shipments for those products pri
 
 3. Tap the **Actions** drop-down menu, and choose **Unassign Inventory Source**. Tap **OK** to verify the Mass Action tool.
 
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-unassign-select.gif)
+    :--:
+    *Select products and assign sources*
+
 4. Select the source you want to remove from the products. 
 
 5. Tap **Unassign Sources**. An alert displays that unassigning will remove all specific source and quantity data from the product.
 
-6. To complete, click **Unassign** (option may have another name in UI).
+6. To complete, click **Unassign Sources**.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-unassign-bulk.png)
+    :--:
+    *Remove sources from selected products*
