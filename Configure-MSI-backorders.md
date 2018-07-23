@@ -2,9 +2,9 @@
 
 ***
 
-Backorders allow your store to continue selling products after the quantity reaches zero, or is effectively out of stock. When a customer order is a backorder, the funds are authorized and captured immediately, the processing status of the order does not change, and the shipping remains on-hold until stock is available. 
+Backorders allow your store to continue selling products after the quantity reaches zero, or is effectively out of stock. When a customer order is a backorder, the funds are authorized and captured immediately, the processing status of the order does not change, and the shipping remains on-hold until stock is available.
 
-Depending on your store and sales, you may want to enable backorders globally for all products or only on specific products. 
+Depending on your store and sales, you may want to enable backorders globally for all products or only on specific products.
 
 * [Backorders settings and thresholds](#backorders-settings-and-thresholds)
 * [Configure backorders globally](#configure-backorders-globally)
@@ -25,7 +25,23 @@ The following is an example:
 * Only X left Threshold: 5
 * Out of Stock Threshold: -50
 
-The Salable Quantity for this product is 75 (25 - (-50)). When customers purchase over 25 products, new orders enter as backorders. As the product's salable quantity reduces to 5 (70 items have been sold), the product page will display a message "Only 5 left" on front-end. When the salable quantity reaches 0, the product displays as Out of Stock in the storefront. The **Notify for Quantity Below** configuration option is applicable on the Source level and helps a merchant to be notified by email that a stock level for a given product decreased below 10 items on a given source.
+The Salable Quantity for this product is 75 (25 - (-50)).
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-before.png)
+:--:
+*Example Salable Quantity before backorders enabled*
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-before.png)
+:--:
+*Example Salable Quantity after backorders enabled*
+
+When customers purchase over 25 products, new orders enter as backorders. As the product's salable quantity reduces to 5 (70 items have been sold), the product page will display a message "Only 5 left" on front-end. When the salable quantity reaches 0, the product displays as Out of Stock in the storefront.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-storefront-xleft.png)
+:--:
+*Remaining X products*
+
+The **Notify for Quantity Below** configuration option is applicable on the Source level and helps a merchant to be notified by email that a stock level for a given product decreased below 10 items on a given source. When backorders are enabled, the Notify for Quantity Below is not deducted from the Salable Quantity.
 
 ### Products in stock
 
@@ -43,16 +59,16 @@ To enable backorders globally for all inventory in your store:
 
 4. Under **Product Stock Options**, locate **Backorders**. Uncheck the **Use Default** checkbox and select an option from the drop-down menu:
 
-    * No Backorders - Disables backorders for the entire store
     * Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
     * Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
 
-5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
-
-    * Enter a negative number below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
-    * Enter 0 to allow infinite stock.
+5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Uncheck the **Use Default** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
 
 6. Tap **Save Config**.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-global.png)
+:--:
+*Backorders Global Setting Enabled*
 
 ## Configure backorders per product
 
@@ -67,21 +83,17 @@ To enable backorders per product:
 
 2. Select a product to edit. Scroll down the page to the **Sources** area.
 
-3. Tap **Advanced Inventory**. A page of product specific configurations displays. Any setting listed as *global* displays the current global setting for the store. 
+3. Tap **Advanced Inventory**. A page of product specific configurations displays. Any setting listed as *global* displays the current global setting for the store.
 
 4. Uncheck the **Use Default** checkbox and select an option from the drop-down menu:
 
-    * No Backorders - Disables backorders for the entire store
     * Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
     * Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-setting.png)
-    :--:
-    *Backorders Setting Enabled*
+5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
 
-5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
+5. Tap **Done**, then tap **Save**.
 
-    * Enter a negative number below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
-    * Enter 0 to allow infinite stock.
-
-5. Tap **Done** then tap **Save**.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-product.png)
+:--:
+*Backorders on Product Setting Enabled*
