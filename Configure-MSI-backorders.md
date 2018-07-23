@@ -31,7 +31,7 @@ The Salable Quantity for this product is 75 (25 - (-50)).
 :--:
 *Example Salable Quantity before backorders enabled*
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-before.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-after.png)
 :--:
 *Example Salable Quantity after backorders enabled*
 
