@@ -58,15 +58,21 @@ To transfer inventory:
 
 3. Tap the **Actions** drop-down menu, and choose **Transfer Inventory**. Tap **OK** to verify the Mass Action tool.
 
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-transfer-select.gif)
+    :--:
+    *Select products to transfer inventory*
+
 4. Select the origin source to transfer products to a new destination. Tap **Continue**. 
 
-5. Select the destination source to transfer products to a new destination. Tap **Transfer**. All product quantities are deducted from the origin source and added to the destination source. The Quantity and Salable Quantity automatically update.
+5. Select the destination source to transfer products to a new destination. 
 
-6. Recommended, use the [Unassign Source](#unassign-product-sources) feature to remove those unused sources from those products.
-<!--     This option is used to transfer some or all of the inventory from the selected products to a specified source. After 'Transfer Inventory' is selected, the user must be prompted for the name of the Source they want to transfer inventory quantity to using a drop-down list of available sources.
-    A second option is also presented to the user: 'From Default Source Only'. This option should be a checkbox.
-    If the 'From Default Source Only' option is NOT selected, all inventory quantity (aggregate across all sources for each product) for each selected product should be assigned to the specified source. It should remain assigned to any existing sources, but the quantity should be zero to reflect the inventory transfer took place.
-    If the 'From Default Source Only' option is selected, all inventory quantity on the Default Source only for each selected product should be assigned to the specified source. It should remain assigned to any existing sources. The quantity on the Default Source should be zero to reflect the inventory transfer took place. -->
+6. To remove the source from the products, select the optional checkbox **Unassign from origin source after transfer**.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-transfer-bulk.png)
+    :--:
+    *Select sources to transfer inventory*
+
+7. Tap **Inventory Transfer**. All product quantities are deducted from the origin source and added to the destination source. The Quantity and Salable Quantity automatically update.
 
 ## Unassign product sources 
 
