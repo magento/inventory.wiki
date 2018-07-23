@@ -7,10 +7,36 @@ Updating per July 20 demo.
 
 You can use the use the Mass Action tool to make quick updates across multiple products. This is helpful for transferring inventory between sources and removing a source without editing each product individually.
 
-* [Assign product sources](#assign-product-sources) - Add source to multiple products.
+* [Assign product sources](#assign-product-sources) - Add sources to multiple products.
 * [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 <!-- Also, if you need to transfer a large quantity of products, mass action is the only way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs), but many admin users are not familiar with APIs [see the REST API Reference]). -->
+
+## Assign product sources 
+
+You may need to add multiple sources to your products to indicate the locations will support inventory. For example, if you are adding new products to your warehouses and stores or adding an entirely new location, you may want to add those sources to multiple products in your catalog. 
+
+After adding new sources, you can add inventory quantities per product or for multiple products using the import feature. See [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) for details.
+
+1. On the Admin sidebar, tap **Catalog**. Then choose **Products**.
+
+2. Select the products you want to modify sources. Browse or search to find the products and select those checkboxes.
+
+3. Tap the **Actions** drop-down menu, and choose **Assign Inventory Source**. Tap **OK** to verify the Mass Action tool.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-select.gif)
+    :--:
+    *Select products and assign sources*
+
+4. Select a source from a drop-down list to add to sources.
+
+5. Tap **Assign Sources**. The sources are added to the products.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-bulk.png)
+    :--:
+    *Select products and assign sources*
+
+The sources are added to the products with an inventory quantity of 0. You can add inventory amounts as available per source.
 
 ## Transfer inventory to source
 
@@ -61,21 +87,3 @@ We strongly recommend completing all orders and shipments for those products pri
 5. Tap **Unassign Sources**. An alert displays that unassigning will remove all specific source and quantity data from the product.
 
 6. To complete, click **Unassign** (option may have another name in UI).
-
-## Assign product sources 
-
-You may need to add multiple sources to your products to indicate the locations will support inventory. For example, if you are adding new products to your warehouses and stores or adding an entirely new location, you may want to add those sources to multiple products in your catalog. 
-
-After adding new sources, you can add inventory quantities per product or for multiple products using the import feature. See [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) for details.
-
-1. On the Admin sidebar, tap **Catalog**. Then choose **Products**.
-
-2. Select the products you want to modify sources. Browse or search to find the products and select those checkboxes.
-
-3. Tap the **Actions** drop-down menu, and choose **Assign Inventory Source**. Tap **OK** to verify the Mass Action tool.
-
-4. Select a source from a drop-down list to add to sources.
-
-5. Tap **Assign Sources**. The sources are added to the products.
-
-The sources are added to the products with an inventory quantity of 0. You can add inventory amounts as available per source.
