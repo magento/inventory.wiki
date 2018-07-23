@@ -45,7 +45,7 @@ This option allows you to select one or more products, the origin source to tran
 * If a product does not have that source, it is skipped.
 * All product inventory for the source is moved.
 
-After transfer, use the [Unassign Source](#unassign-product-sources) feature if you want to remove those sources from the products.
+You have an option to also unassign the source when transferring inventory quantities.
 
 To transfer inventory:
 
