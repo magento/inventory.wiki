@@ -1,7 +1,5 @@
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This content is new and in-progress for MSI and includes content for "in development" and 1.0.0 Beta features. Information may change depending on development.
 
-Updating per Demo July 20th.
-
 ***
 
 Backorders allow your store to continue selling products after the quantity reaches zero, or is effectively out of stock. When a customer order is a backorder, the funds are authorized and captured immediately, the processing status of the order does not change, and the shipping remains on-hold until stock is available. 
@@ -16,13 +14,13 @@ Depending on your store and sales, you may want to enable backorders globally fo
 
 We recommend configuring specific thresholds and settings to best support backorders.
 
-### Out of Stock thresholds
+### Out-of-Stock thresholds
 
-**In Beta 1.0.0**: When you enable backorders globally or for a product, the **Out-of-Stock Threshold** amount is ignored. The inventory quantity is considered unlimited or infinite. If you disable backorders, we recommend entering a positive amount.
+Backorders uses with the Out-of-Stock Threshold to set a limit for total backorders or allow infinite backorders per product or globally. If you disable backorders, enter a positive value to indicate when a product nears being out of stock.
 
-**In current development**: When enabling backorders globally or per product, enter a negative amount (not positive or zero) for the **Out-of-Stock Threshold**. This value sets the maximum amount of products that can be backordered before the product is truly considered out of stock. 
+When you enable backorders globally or for a product, the threshold you can enter a negative value or 0. We recommend entering a negative amount. If you use a value of 0, backorders are considered infinite without a limit. 
 
-MSI adds this amount to the salable quantity. The value set at the product level overrides any value at the global level. 
+Use a negative value for this threshold to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value at the global level. 
 
 The following is an example:
 
@@ -55,9 +53,8 @@ To enable backorders globally for all inventory in your store:
 
 5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
 
-    * If you have backorders _disabled_, enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. 
-    * 1.0.0 Beta: If you have backorders _enabled_, this value is ignored and quantity is considered infinite. You can set this to zero or a positive number.
-    * In Development: If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.
+    * Enter a negative number below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
+    * Enter 0 to allow infinite stock.
 
 6. Tap **Save Config**.
 
@@ -88,8 +85,7 @@ To enable backorders per product:
 
 5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount:
 
-    * If you have backorders _disabled_, enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales. 
-    * 1.0.0 Beta: If you have backorders _enabled_, this value is ignored and quantity is considered infinite. You can set this to zero or a positive number.
-    * In Development: If you have backorders _enabled_, enter a negative number under 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
+    * Enter a negative number below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity. 
+    * Enter 0 to allow infinite stock.
 
 5. Tap **Done** then tap **Save**.
