@@ -60,17 +60,13 @@ You can configure global settings for all inventory through the **Stores** > **C
 2. Select the **Store View** to edit:
 
     * To change all settings across all websites and stores, from the **Store View**, select **Default Config**.
-    * To change a specific website, select the website from the list.
-
-        ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You can only modify the **Only X left** per website or store view.
+    * To change a specific website, select the website from the list. You can only modify the **Only X left** per website or store view.
 
 3. Tap **Catalog**. Then choose **Catalog** and **Inventory**.
 
 4. Under **Stock Options**, locate the **Only X left** threshold. Click off the **Use Default** checkbox. Enter a positive amount to notify when only X amount are left in inventory. For example, enter 5 to send a notification when the quantity reaches 10 or below.
 
-5. Under **Product Stock Options**, locate **Notify for Quantity Below**. Click off the **Use Default** checkbox. Enter a product amount for sending a notification of low stock for products.
-
-   ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This can be overridden through each product in the Assigned Sources section.
+5. Under **Product Stock Options**, locate **Notify for Quantity Below**. Click off the **Use Default** checkbox. Enter a product amount for sending a notification of low stock for products. To override this amount per product, use the **Assigned Sources** grid per product.
 
 6. Under **Product Stock Options**, locate **Backorders**. Click off the **Use Default** checkbox. Select an option from the drop-down menu:
 
