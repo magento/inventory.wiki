@@ -15,13 +15,13 @@ For information on supported product types, see [Magento product types](#magento
 
 MSI supports inventory and order management for all product types in Magento. The options and requirements may differ per product type. Consider the following when planning sources, stocks, and inventory configurations.  
 
-| Product Type | Multi-Source | Source and Stock | Order Fulfillment and SSA |
+| Product Type | Multi-Source | Source and Stock | Source Selection Algorithm |
 | :------------- | :----------  | :------------- | :------------- | 
-| Simple  | Yes | Default Source, Default Stock, and custom | Supports automatic SSA at checkout and shipping, rerun SSA and source overrides when shipping |
-| Configurable | Yes |  Default Source, Default Stock, and custom | Supports automatic SSA at checkout and shipping, rerun SSA and source overrides when shipping |
-| Virtual/Downloadable   | Yes |  Default Source, Default Stock, and custom | Supports automatic SSA at checkout and shipping, rerun SSA and source overrides when shipping |
-| Bundle   | No | Default Source, Default Stock only | Supports automatic SSA at checkout and shipping |
-| Grouped   | No | Default Source, Default Stock only | Supports automatic SSA at checkout and shipping |
+| Simple  | Yes | Default Source, Default Stock, and custom | Supports SSA recommendations and overrides at shipping |
+| Configurable | Yes |  Default Source, Default Stock, and custom | Supports SSA recommendations and overrides at shipping |
+| Virtual/Downloadable   | Yes |  Default Source, Default Stock, and custom | Supports SSA recommendations and overrides at shipping |
+| Bundle   | No | Default Source, Default Stock only | Supports SSA recommendations at shipping |
+| Grouped   | No | Default Source, Default Stock only | Supports SSA recommendations at shipping |
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) In MSI Beta 1.0.0, Bundle and Grouped products do not support multi-sourcing, supporting only assignment to the Default Source and Stock. Multi-sourcing will be supported in a later release.
 
