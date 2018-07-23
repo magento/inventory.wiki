@@ -19,10 +19,10 @@ You have many options for maintaining stock and not overselling products in MSI.
 **Inventory thresholds are important.** MSI leverages global and per product thresholds to keep from overselling: 
 
 * Only X left Threshold: Alerts when you only have a specific quantity of physical items in-stock
-* Out-of-Stock Threshold: Alerts when you are nearly out of stock
-* Notify for Quantity Below: Alerts when your physical items go below a specific quantity
+* Out-of-Stock Threshold: Alerts when you are nearly out of stock, affects backorders
+* Notify for Quantity Below: Alerts when your physical items go below a specific quantity, affects Salable Quantity
 
-MSI keeps you stocked by deducting these thresholds from your aggregated product quantity (or salable quantity) for all sources on a stock. Customers can only purchase the Salable Quantity. To go below these thresholds, you must enable and configure [backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+MSI keeps you stocked through alerts, backorders, and updates to your aggregated product quantity (or salable quantity) for all sources on a stock. Customers can only purchase the Salable Quantity. To go below these thresholds, you must enable and configure [backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
 
 Learn more about [product thresholds and settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) globally and per product.
 
