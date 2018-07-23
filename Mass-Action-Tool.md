@@ -28,9 +28,9 @@ After adding new sources, you can add inventory quantities per product or for mu
     :--:
     *Select products and assign sources*
 
-4. Select a source from a drop-down list to add to sources.
+4. Select checkboxes for all sources you want to add to the products. 
 
-5. Tap **Assign Sources**. The sources are added to the products.
+5. Tap **Assign Sources**.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-bulk.png)
     :--:
