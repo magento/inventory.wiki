@@ -30,7 +30,7 @@ Please check [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadma
 
 ## Additional Information
 
-* [MSI Presentation](https://www.slideshare.net/maghamed/multi-source-inventory-msi-in-magento-2) on MagentoLive UK, 2017
-* [MSI Presentation](https://www.slideshare.net/maghamed/multisource-inventory-imagine-las-vegas-2018) on Magento Imagine, 2018
+* [MSI Intro Presentation](https://www.slideshare.net/maghamed/multi-source-inventory-msi-in-magento-2) on MagentoLive UK, 2017
+* [MSI Retrospective Presentation, first beta release](https://www.slideshare.net/maghamed/multisource-inventory-imagine-las-vegas-2018) on Magento Imagine, 2018
 
 Official Twitter hashtag [#MagentoMSI](https://twitter.com/hashtag/MagentoMSI?src=hash)
