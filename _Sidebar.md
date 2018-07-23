@@ -58,7 +58,7 @@
     * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
     * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/Tips-and-Tricks)
 9. Weekly MSI Demos
-    * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/watch?v=RWVKe6iOXjQ&list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
+    * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/playlist?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
 10. Tutorials
     * [Web Api Tutorial](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D)
     * [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI)
