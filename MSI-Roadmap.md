@@ -8,7 +8,7 @@ There are 3 Milestones where we started investigation/design/coding:
 
 ## Table of Contents
 * [Milestone 1, Minimal Viable Product](#mls1)
-* [Milestone 2, In Work](#mls2)
+* [Milestone 2, In Work till 31st of August](#mls2)
 * [Milestone 3, Rest of Product Backlog](#mls3)
 
 
