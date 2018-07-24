@@ -32,7 +32,7 @@ The following table provides information on all product options and configuratio
 | Name           | Product Option  | Config Option   | Scope           | Applied To | Description  |
 | :------------- | :-------------: | :-------------: | :-------------: | ---------| ---------| 
 | Manage Stock   | Y | Y  | Global | Stock  | Sets if inventory control is used for this product or all products in Magento. Displays more options if set to Yes. |
-| Only X left Threshold | Y | Y  | Global  | Stock | Sets a quantity amount to notify when a specific amount is left available for purchase. This amount is tracked at the stock level. |
+| Only X left Threshold | N | Y  | Global  | Stock | Sets a quantity amount to notify when a specific amount is left available for purchase. This amount is tracked at the stock level. |
 | Out-of-Stock Threshold | Y | Y | Global  | Stock | Quantity to trigger an "out of stock" notification. |
 | Minimum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the minimum quantity of the product that can be purchased in a single order.
 | Maximum Qty Allowed in Shopping Cart | Y | Y | Global | Stock | Sets the maximum quantity of the product that can be purchased in a single order. |
