@@ -89,6 +89,7 @@ See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 |  | **L** | Add Support of Multi-Sourcing for Grouped product |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1488)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1488) |
 |  | **L** | Mass Inventory action (re-assign Source Items from/to different sources) |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/863)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/863) |
 |  | **S** | Support Negative Threshold for Backorder functionality |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1370)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1370) |
+|  | **L** | Prepare MSI for 2.3 Magento Release |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1493)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1493) |
 
 
 ###### MLS3
