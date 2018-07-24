@@ -75,7 +75,7 @@ See **MLS1** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 
 ###### MLS2
 ## Milestone 2: StockItem Configuration, Complex product types support, Mass Inventory re-assignment. 13th of July, 2018 - 31st of August, 2018. Current
-![12% Complete](http://progressed.io/bar/12?title=MLS2%20Progress)
+![13% Complete](http://progressed.io/bar/13?title=MLS2%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
