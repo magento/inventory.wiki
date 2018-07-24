@@ -7,11 +7,11 @@ As MSI considered as a community initiative project - all the work implemented a
 There are 3 Milestones where we started investigation/design/coding:
 
 ## Milestone 1: MSI MVP (Minimal Viable Product)
-![96% Complete](http://progressed.io/bar/100?title=MVP%100Progress)
+![100% Complete](http://progressed.io/bar/100?title=MVP%100Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
-See MLS1 Burndown report on the [ZenHub](https://app.zenhub.com/workspace/o/magento-engcom/msi/reports?report=burndown&milestoneId=2527850)
+See MLS1 Burndown report on [ZenHub](https://app.zenhub.com/workspace/o/magento-engcom/msi/reports?report=burndown&milestoneId=2527850)
 
 | Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
