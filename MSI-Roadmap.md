@@ -7,7 +7,7 @@ As MSI considered as a community initiative project - all the work implemented a
 There are 3 Milestones where we started investigation/design/coding:
 
 ## Milestone 1: MSI MVP (Minimal Viable Product) 1st of June, 2017 - 19th of June, 2018. Complete
-![100% Complete](http://progressed.io/bar/100?title=MVP%100Progress)
+![100% Complete](http://progressed.io/bar/100?title=MVP%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
@@ -67,7 +67,7 @@ See **MLS1** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 |  | 10 | MFTF Test Coverage  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
 
 ## Milestone 2: StockItem Configuration, Complex product types support, Mass Inventory re-assignment. 13th of July, 2018 - 31st of August, 2018. Current
-![0% Complete](http://progressed.io/bar/0?title=M2%20Progress)
+![0% Complete](http://progressed.io/bar/0?title=MLS2%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
@@ -84,7 +84,7 @@ See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 
 
 ## Product Backlog (Further Milestones): 
-![0% Complete](http://progressed.io/bar/0?title=M3%20Progress)
+![0% Complete](http://progressed.io/bar/0?title=MLS3%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
