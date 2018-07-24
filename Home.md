@@ -12,9 +12,9 @@ To Join The project send an email to engcom@magento.com and we will add you to *
 
 Find tasks and epics in progress at our ZenHub Board
 
-**ZenHub Board** https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?repos=91593797
+**ZenHub Board** https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?milestones=MSI%20Part%20II%232018-08-31&repos=91593797
 
-We have weekly Community Stand-up: **each Friday at 16:00 UTC.**
+We have weekly Community Stand-Ups: **each Friday at 16:00 UTC.**
 To join, please follow Zoom link - https://magento.zoom.us/j/355586473
 
 There are also Community Groomings to discuss user stories/evaluate tickets/sync up with PO: **each Tuesday at 16:00 UTC.**
