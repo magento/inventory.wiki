@@ -11,7 +11,7 @@ There are 3 Milestones where we started investigation/design/coding:
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
-See MLS1 Burndown report on [ZenHub](https://app.zenhub.com/workspace/o/magento-engcom/msi/reports?report=burndown&milestoneId=2527850)
+See **MLS1** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/magento-engcom/msi/reports?report=burndown&milestoneId=2527850) **(FINISHED)**
 
 | Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
@@ -71,6 +71,7 @@ See MLS1 Burndown report on [ZenHub](https://app.zenhub.com/workspace/o/magento-
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
+See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/magento-engcom/msi/reports?report=burndown&milestoneId=2527851)
 
 | Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
