@@ -65,9 +65,9 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
     :--:
     *Source Selection Shipment in an Order*
 
-4. Tap the Source Selection Algorithm button. At this time, the down-arrow offers Source Priority. 
+4. Tap **Source Selection Algorithm** to rerun and review recommendations. At this time, the down-arrow offers **Source Priority**, recommending shipment according to the source priority list per stock. 
 
-    *Note:* Later releases will include additional algorithm options in the drop-arrow list.
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Later releases will include additional algorithm options in the drop-arrow list.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-ssa-ship-rerun.png)
     :--:
@@ -75,11 +75,11 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 
 5. The **Items Ordered** table updates with recommended amounts to deduct.
 
-6. Tap **Proceed to Shipment** to continue.
+6. For the **Select a Source to Ship from**, select a Source from the drop-down menu matching the recommendation. 
 
-    **Note:** If you do not have enough salable products per source and stock, you may need to select a source from the **Select a Source to Ship from** drop-down menu. Try to proceed and send a partial shipment.
+7. Tap **Proceed to Shipment**. Review and complete shipment. 
 
-6. Complete shipment. If not enough products are available through sources, MSI alerts with messages. You may need to send partial shipments and update amounts in the **New Shipment** page.
+If not enough products are available from one source, you will need to repeat this process to ship additional products using the SSA recommendations.
 
 ## Override SSA recommendations and ship
 
@@ -97,7 +97,7 @@ When selected, the **Source Selection** page displays options for selecting a so
     :--:
     *Source Selection Shipment in an Order*
 
-4. In the **Select a Source to Ship from**, select a Source from the drop-down menu. The **Qty to Deduct** field is enabled to enter the amount to remove. 
+4. For the **Select a Source to Ship from**, select a Source from the drop-down menu. The **Qty to Deduct** field is enabled to enter the amount to ship. 
 
     For this example, the Texas Warehouse is selected with 20 entered. To keep an on-hand quantity, this could be changed to 10 and another warehouse selected to fulfill the order.
 
@@ -107,9 +107,9 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 5. Tap **Proceed to Shipment** to initiate shipping. This overrides the SSA recommendations. The inventory reservations convert to quantity deductions against the selected sources.
 
-6. Complete shipment. If not enough products are available through sources, MSI alerts with messages. You may need to send partial shipments and update amounts through the **New Shipment** page.
+6. Review and complete shipment. 
 
-<!--After choosing the source and assigning a quantity of stock, you can tap the Source Selection Algorithm button to have the algorithm deduct the product from the stock. -->
+If not enough products are available from one source, you will need to repeat this process to ship additional products.
 
 ## Refund orders and update inventory
 
