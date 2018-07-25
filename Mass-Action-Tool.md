@@ -10,7 +10,8 @@ You can use the use the Mass Action tool to make quick updates across multiple p
 * [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **IMPORTANT**: Currently in the MSI Minimal Viable Product (MVP) release, there are limitations for Default Source and Default Stock to remember when using mass actions. The following information provides merchant and technical details.
+## Important: Default Source and Default Stock
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently in the MSI Minimal Viable Product (MVP) release, there are limitations for Default Source and Default Stock to remember when using mass actions. The following information provides merchant and technical details.
 
 * The MSI MVP release [does not have Bundle and Grouped products support](https://twitter.com/iminyaylo/status/969669868596408320). MSI supports these product types only when assigned to Default Source/Default Stock (which are pre-created by the system at the time of MSI installation). In future MSI releases, we will expand support for composite products.
 * You **cannot** unassign Default Source from Default Stock. 
