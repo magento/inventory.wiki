@@ -7,13 +7,18 @@ You can use the use the Mass Action tool to make quick updates across multiple p
 * [Assign product sources](#assign-product-sources) - Add sources to multiple products.
 * [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
-<!-- Also, if you need to transfer a large quantity of products, mass action is the only way to complete this action in the admin panel. (It is possible to transfer a large quantity of inventory using Application Programming Interfaces (APIs), but many admin users are not familiar with APIs [see the REST API Reference]). -->
 
 ## Assign product sources 
 
-You may need to add multiple sources to your products to indicate the locations will support inventory. For example, if you are adding new products to your warehouses and stores or adding an entirely new location, you may want to add those sources to multiple products in your catalog. 
+Use the Assign Sources tool to add one or more sources to your products. The tool helps when creating and assigning custom sources to your Default Stock or custom stocks and preparing new locations and inventory. 
 
-After adding new sources, you can add inventory quantities per product or for multiple products using the import feature. See [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) for details.
+Currently, there is a limitation for Default Source and Default Stock to remember when mass assigning sources:
+
+* Bundle and Grouped products must be assigned to Default Source and Default Stock. You can mass assign Default Source to these products. In future releases, we will expand source and stock support for these products.
+* You can assign custom sources (not including Default Source) to your Default Stock or custom stocks. 
+* You can assign the Default Source to a custom stock (not the Default Stock). 
+
+After adding new custom sources, you can add inventory quantities per product or for multiple products using the import feature. See [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) for details.
 
 1. On the Admin sidebar, tap **Catalog**. Then choose **Products**.
 
