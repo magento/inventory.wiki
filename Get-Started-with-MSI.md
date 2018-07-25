@@ -1,3 +1,9 @@
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This content is new and in-progress for MSI and includes content for "in development" and 1.0.0 Beta features. Information may change depending on development.
+
+
+***
+
+
 With MSI installed and enabled, all of your inventory and order management through MSI. 
 
 Typically, merchants fall into two categories: Single Source and Multi Source. The number of sources determines your first getting started steps with MSI. All merchants start with a Default Stock and Default Source with options to edit the details or add more stock and sources. 
@@ -7,6 +13,7 @@ The following information details the initial changes with MSI installed and how
 * [Inventory and Migrations with MSI](#inventory-and-migrations-with-msi)
 * [Single Source Merchant](#single-source-merchant)
 * [Multi Source Merchant](#multi-source-merchant)
+* [Understanding Default Source and Default Stock](#understanding-default-source-and-default-stock)
 
 ## Inventory and Migrations with MSI
 
@@ -17,6 +24,8 @@ When first installing or upgrading and enabling MSI, the following initial chang
 * The Default Stock is associated with your main website and Default Source.
 
 All MSI features are available out-of-the-box including Source Selection Algorithm and Concurrent Checkout to match order quantities to sources and order fulfillment. Depending on your websites, stores, and merchant type, you can create additional stock and sources, assigning inventory amounts, and more.
+
+You are considered a Single Source merchant/mode until you start adding custom sources and stocks to your installation. Single Source merchants can expand and start [Multi-Sourcing](#becoming-a-multi-source-merchant) with a few additional steps.
 
 MSI supports Magento [import/export](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) features for modifying SKU associated sources, inventory quantities, and stock status (in/out of stock). 
 
@@ -33,16 +42,16 @@ To get started, we recommend:
 1. [Configure global settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) for your store's inventory as needed.
 2. [Update the Default Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) with information for your single inventory location.
 3. [Add Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) as needed for your websites and other sales channels with the Default Source.
-4. Complete any further [configurations per product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) for quantity thresholds, [backorders](Configure MSI backorders), and so on.
+4. Complete any further [configurations per product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) for quantity thresholds, [backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders), and so on.
 
-**Note:** If you add new locations to ship products such as a warehouse, store, distribution center, and so on,  you add sources and stocks anytime in Magento. MSI scales with your expanding business out-of-the-box. 
+**Note:** If you add new locations to ship products such as a warehouse, store, distribution center, and so on,  you can add sources and stocks anytime in Magento to begin Multi-Sourcing. MSI scales with your expanding business out-of-the-box. 
 
 ### Becoming a Multi Source merchant
 
 As your business grows, a Single Source merchant may add new stores, warehouses, drop shippers, and more. To become a Multi Source merchant:
 
-1. [Add Custom Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) for each new shipment location.
-2. [Add and update Custom Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) as needed for your new sources. You can assign sources to your custom stocks.
+1. [Add Custom Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) for each new shipment location. You will only use the Default Source for Bundle and Grouped products.
+2. [Add and update Custom Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) as needed for your new sources. You can assign sources to your custom stocks. You will only use the Default Stock for Bundle and Grouped products.
 3. [Update source assignments and quantities](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) for your products. You can also use the [Mass Actions Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) and Magento [Import-Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) to quickly add sources and product data.
 
 ## Multi Source merchant
