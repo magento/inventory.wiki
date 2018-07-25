@@ -2,18 +2,35 @@
 
 ***
 
+Currently, there are limitations for Default Source and Default Stock to remember when using mass actions:
+
+* MSI Minimal Viable Product (MVP) release [does not have Bundle and Grouped](https://twitter.com/iminyaylo/status/969669868596408320) products support, support of these product types preserved only for Default Source/Default Stock which are pre-created by the system at the time on MSI installation, that's why Bundle and Grouped products could be assigned only to Default Source and Default Stock. In future releases of MSI, we will expand support for composite products.
+* Merchant **CAN NOT** assign Default Source to Custom Stock. The root cause for this now is that building an index for Custom Stock, the system would not be able to handle Grouped and Bundle products which could be potentially assigned to Default Source
+* Merchant **CAN NOT** assign Custom Sources to Default Stock. The root cause for this now is how the index for Default Stock is implemented. In MVP release of MSI the system re-uses Stock Status legacy index (`cataloginventory_stock_status` MySQL table) built by CatalogInventory module. MSI just wraps it with MySQL View to make index contract look the same as for other Multi Stock indexes created for custom stocks
+```sql
+         Create View: CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY DEFINER VIEW `inventory_stock_1` AS select distinct `legacy_stock_status`.`product_id` AS `product_id`,
+         `legacy_stock_status`.`website_id` AS `website_id`,
+         `legacy_stock_status`.`stock_id` AS `stock_id`,
+         `legacy_stock_status`.`qty` AS `quantity`,
+         `legacy_stock_status`.`stock_status` AS `is_salable`,
+         `product`.`sku` AS `sku` 
+         from 
+         (
+         	`cataloginventory_stock_status` `legacy_stock_status` 
+         	join 
+         	`catalog_product_entity` `product` 
+         	on
+         	((`legacy_stock_status`.`product_id` = `product`.`entity_id`))
+     	 )
+```
+
+Based on the above a merchant can't start using Multi-Sourcing functionality simply by adding one more Custom Source and assigning it to Default Stock. To do that a merchant has to create new Custom Stock and a bunch of Custom Sources assigned to it, then fill these custom sources with inventory data (products with their stock per source). The simplest way of doing this is to use Mass Action Tool migrating existing data assigned to Default Source to custom ones.
+
 You can use the use the Mass Action tool to make quick updates across multiple products. This is helpful for transferring inventory between sources and removing a source without editing each product individually.
 
 * [Assign product sources](#assign-product-sources) - Add sources to multiple products.
 * [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
-
-Currently, there is a limitation for Default Source and Default Stock to remember when using mass actions:
-
-* Bundle and Grouped products must be assigned to Default Source and Default Stock. In future releases, we will expand source and stock support for these products.
-* You can assign custom sources to custom stocks. 
-* You cannot assign custom sources or stocks to the Default Source and Default Stock. 
-* New products always begin with a Default Source assignment. 
 
 ## Assign product sources 
 
