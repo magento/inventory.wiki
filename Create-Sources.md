@@ -7,14 +7,17 @@ Sources represent locations storing and shipping available product stock. Any lo
 All stores begin with a Default Source that must remain enabled: 
 
 * It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
-* It is used by Single Source merchants for their single point of stored and shipments.
-* Bundle and Grouped products currently do not support multi-sourcing, requiring the default source and stock.
+* It is used by Single Source merchants for their single point of inventory location and shipments.
+* Bundle and Grouped products currently do not support multi-sourcing and must be assigned to Default Source and Default Stock.
+* You cannot edit the code, the unique ID for the source. You can update the address, GPS location, and point of contact information.
 
 For an overview of features, see [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes).
 
 ## Sources and merchant types
 
 If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered. 
+
+When a Single Source merchant wants to expand with new locations, add custom sources for each new location. For details, see [Becoming a Multi Source merchant](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI#beconming-a-multi-source-merchant).
 
 If you are a Multi Source merchant, meaning you ship products from multiple locations, create new sources for each location. You can edit the Default Source or leave it alone.
 
@@ -36,11 +39,11 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * (Required) Enter a unique **Name** to identify the inventory source.
 
-    * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is used when allocating stock and exporting-importing data. 
+    * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is a unique ID used when assigning to stock and exporting-importing data. 
 
        ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot change the code after initially saving the source. 
 
-    * Select **Enable** if this source will fulfill orders as soon as products are assigned. The source must have  assigned stock for one or more websites.
+    * Select **Enable** if this source will fulfill orders as soon as products are assigned. The source must have assigned stock for one or more websites. The Default Source cannot be disabled.
 
     * Enter a brief **Description** of this inventory source for reference. This can be helpful if you have multiple warehouses or stores in a city or country.
 
@@ -102,7 +105,7 @@ When disabled:
 * Stocks do not access inventory quantities from the source for aggregated inventory totals
 * Order shipments cannot be assigned to disabled locations. 
 
-(https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
+(https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot disable the Default Source. You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
 <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) We recommend completing orders active for your sources during this time. -->
 
 This option is helpful for the following situations:
