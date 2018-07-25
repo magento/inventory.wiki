@@ -17,7 +17,7 @@ You can use the use the Mass Action tool to make quick updates across multiple p
 * You **cannot** unassign Default Source from Default Stock. 
 * You **cannot** disable the Default Source.
 * You **cannot** assign Default Source to a Custom Stock. Currently when building an index for a custom Stock, the system would not be able to handle Grouped and Bundle products that could be potentially assigned to the Default Source.
-* You **cannot** assign Custom Sources to Default Stock. This is due to how the index for Default Stock is implemented. In the MSI MVP release, the system re-uses the Stock Status legacy index (`cataloginventory_stock_status` MySQL table) built by CatalogInventory module. MSI wraps it with MySQL View to make the4 index contract look the same as for other Multi Stock indexes created for custom stocks:
+* You **cannot** assign Custom Sources to Default Stock. This is due to how the index for Default Stock is implemented. In the MSI MVP release, the system re-uses the Stock Status legacy index (`cataloginventory_stock_status` MySQL table) built by CatalogInventory module. MSI wraps it with MySQL View to make the index contract look the same as for other Multi Stock indexes created for custom stocks:
 ```sql
          Create View: CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY DEFINER VIEW `inventory_stock_1` AS select distinct `legacy_stock_status`.`product_id` AS `product_id`,
          `legacy_stock_status`.`website_id` AS `website_id`,
