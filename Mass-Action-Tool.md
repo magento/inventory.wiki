@@ -2,6 +2,12 @@
 
 ***
 
+You can use the use the Mass Action tool to make quick updates across multiple products. This is helpful for transferring inventory between sources and removing a source without editing each product individually.
+
+* [Assign product sources](#assign-product-sources) - Add sources to multiple products.
+* [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
+* [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
+
 Currently, there are limitations for Default Source and Default Stock to remember when using mass actions:
 
 * MSI Minimal Viable Product (MVP) release [does not have Bundle and Grouped products support](https://twitter.com/iminyaylo/status/969669868596408320), support of these product types preserved only for Default Source/Default Stock which are pre-created by the system at the time on MSI installation, that's why Bundle and Grouped products could be assigned only to Default Source and Default Stock. In future releases of MSI, we will expand support for composite products.
@@ -25,12 +31,6 @@ Currently, there are limitations for Default Source and Default Stock to remembe
 ```
 
 Based on the above a merchant can't start using Multi-Sourcing functionality simply by adding one more Custom Source and assigning it to Default Stock. To do that a merchant has to create new Custom Stock and a bunch of Custom Sources assigned to it, then fill these custom sources with inventory data (products with their stock per source). The simplest way of doing this is to use Mass Action Tool migrating existing data assigned to Default Source to custom ones.
-
-You can use the use the Mass Action tool to make quick updates across multiple products. This is helpful for transferring inventory between sources and removing a source without editing each product individually.
-
-* [Assign product sources](#assign-product-sources) - Add sources to multiple products.
-* [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
-* [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 
 ## Assign product sources 
 
