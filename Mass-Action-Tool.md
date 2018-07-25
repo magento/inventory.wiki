@@ -29,6 +29,7 @@ Currently, there are limitations for Default Source and Default Stock to remembe
          	((`legacy_stock_status`.`product_id` = `product`.`entity_id`))
      	 )
 ```
+* It's not possible to unassign Default Source from Default Stock
 
 Based on the above a merchant can't start using Multi-Sourcing functionality simply by adding one more Custom Source and assigning it to Default Stock. To do that a merchant has to create new Custom Stock and a bunch of Custom Sources assigned to it, then fill these custom sources with inventory data (products with their stock per source). The simplest way of doing this is to use Mass Action Tool migrating existing data assigned to Default Source to custom ones.
 
