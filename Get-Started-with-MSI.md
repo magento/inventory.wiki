@@ -43,7 +43,7 @@ As your business grows, a Single Source merchant may add new stores, warehouses,
 
 1. [Add Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) for each new shipment location.
 2. [Add and update Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) as needed for your new sources. You can assign sources to your custom stocks.
-3. [Update source assignments and quantities] for your products. You have a few options including the [Mass Action tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) and [Import-Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data).
+3. [Update source assignments and quantities](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) for your products. You have a few options including the [Mass Action tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) and [Import-Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data).
 
 ## Multi Source merchant
 Multi source merchants have multiple locations managing on-hand inventory and fulfilling orders. You may have one or more websites as a sales channel selling inventory through one or more of your available sources.
