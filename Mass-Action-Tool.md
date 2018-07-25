@@ -16,7 +16,7 @@ Currently, there is a limitation for Default Source and Default Stock to remembe
 
 * Bundle and Grouped products must be assigned to Default Source and Default Stock. You can mass assign Default Source to these products. In future releases, we will expand source and stock support for these products.
 * You can assign custom sources (not including Default Source) to your Default Stock or custom stocks. 
-* You can assign the Default Source to a custom stock (not the Default Stock). 
+* You can assign the Default Source to a custom stock (not including Default Stock). 
 
 After adding new custom sources, you can add inventory quantities per product or for multiple products using the import feature. See [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) for details.
 
