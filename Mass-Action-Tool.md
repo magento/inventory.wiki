@@ -8,15 +8,16 @@ You can use the use the Mass Action tool to make quick updates across multiple p
 * [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 
+Currently, there is a limitation for Default Source and Default Stock to remember when using mass actions:
+
+* Bundle and Grouped products must be assigned to Default Source and Default Stock. In future releases, we will expand source and stock support for these products.
+* You can assign custom sources to custom stocks. 
+* You cannot assign custom sources or stocks to the Default Source and Default Stock. 
+* New products always begin with a Default Source assignment. 
+
 ## Assign product sources 
 
 Use the Assign Sources tool to add one or more sources to your products. The tool helps when creating and assigning custom sources to your Default Stock or custom stocks and preparing new locations and inventory. 
-
-Currently, there is a limitation for Default Source and Default Stock to remember when mass assigning sources:
-
-* Bundle and Grouped products must be assigned to Default Source and Default Stock. In future releases, we will expand source and stock support for these products.
-* You can assign custom sources (not including Default Source) to your Default Stock or custom stocks. 
-* You can assign the Default Source to a custom stock (not including Default Stock). 
 
 After adding new custom sources, you can add inventory quantities per product or for multiple products using the import feature. See [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) for details.
 
