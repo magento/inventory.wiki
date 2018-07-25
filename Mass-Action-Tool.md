@@ -4,7 +4,7 @@
 
 Currently, there are limitations for Default Source and Default Stock to remember when using mass actions:
 
-* MSI Minimal Viable Product (MVP) release [does not have Bundle and Grouped](https://twitter.com/iminyaylo/status/969669868596408320) products support, support of these product types preserved only for Default Source/Default Stock which are pre-created by the system at the time on MSI installation, that's why Bundle and Grouped products could be assigned only to Default Source and Default Stock. In future releases of MSI, we will expand support for composite products.
+* MSI Minimal Viable Product (MVP) release [does not have Bundle and Grouped products support](https://twitter.com/iminyaylo/status/969669868596408320), support of these product types preserved only for Default Source/Default Stock which are pre-created by the system at the time on MSI installation, that's why Bundle and Grouped products could be assigned only to Default Source and Default Stock. In future releases of MSI, we will expand support for composite products.
 * Merchant **CAN NOT** assign Default Source to Custom Stock. The root cause for this now is that building an index for Custom Stock, the system would not be able to handle Grouped and Bundle products which could be potentially assigned to Default Source
 * Merchant **CAN NOT** assign Custom Sources to Default Stock. The root cause for this now is how the index for Default Stock is implemented. In MVP release of MSI the system re-uses Stock Status legacy index (`cataloginventory_stock_status` MySQL table) built by CatalogInventory module. MSI just wraps it with MySQL View to make index contract look the same as for other Multi Stock indexes created for custom stocks
 ```sql
