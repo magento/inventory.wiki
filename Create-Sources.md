@@ -17,7 +17,7 @@ For an overview of features, see [MSI features and processes](https://github.com
 
 If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered. 
 
-When a Single Source merchant wants to expand with new locations, add custom sources for each new location. For details, see [Becoming a Multi Source merchant](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI#beconming-a-multi-source-merchant).
+When a Single Source merchant wants to expand with new locations, add custom sources for each new location. For details, see [Becoming a Multi Source merchant](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI#becoming-a-multi-source-merchant).
 
 If you are a Multi Source merchant, meaning you ship products from multiple locations, create new sources for each location. You can edit the Default Source or leave it alone.
 
