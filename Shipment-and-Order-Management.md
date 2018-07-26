@@ -79,7 +79,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 
 7. Tap **Proceed to Shipment**. Review and complete shipment. The Inventory section displays the source, products shipping, total ordered quantity, and quantity to ship.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example1.png)
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example2.png)
     :--:
     *MSI Shipping Inventory information*
 
@@ -87,7 +87,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 
 If not enough products are available from one source, you will need to repeat this process to ship additional products per source. As you enter additional shipments, the information includes the current total shipped.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example2.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example1.png)
 :--:
 *MSI Shipping Inventory information for multiple shipments*
 
@@ -119,7 +119,7 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 6. Review and complete shipment. The Inventory section displays the source, products shipping, total ordered quantity, and quantity to ship.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example1.png)
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example2.png)
     :--:
     *MSI Shipping Inventory information*
 
@@ -127,7 +127,7 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 If not enough products are available from one source, you will need to repeat this process to ship additional products per source. As you enter additional shipments, the information includes the current total shipped.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example2.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example1.png)
 :--:
 *MSI Shipping Inventory information for multiple shipments*
 
