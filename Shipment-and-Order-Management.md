@@ -107,9 +107,19 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 5. Tap **Proceed to Shipment** to initiate shipping. This overrides the SSA recommendations. The inventory reservations convert to quantity deductions against the selected sources.
 
-6. Review and complete shipment. 
+6. Review and complete shipment. The Inventory section displays the source, products shipping, total ordered quantity, and quantity to ship.
 
-If not enough products are available from one source, you will need to repeat this process to ship additional products.
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example1.png)
+    :--:
+    *MSI Shipping Inventory information*
+
+7. Tap **Submit Shipment** to complete.
+
+If not enough products are available from one source, you will need to repeat this process to ship additional products per source. As you enter additional shipments, the information includes the current total shipped.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example2.png)
+:--:
+*MSI Shipping Inventory information for multiple shipments*
 
 ## Refund orders and update inventory
 
