@@ -67,9 +67,9 @@ Depending on your business needs and status of location, Multi Source merchants 
 
 This option allows you to select one or more products, the origin source to transfer inventory, and the destination source to receive quantities:
 
-* Only inventory quantities for the selected source are moved.
+* Inventory quantities and Source Item Status (In Stock/Out of Stock) for the selected source are moved per product.
 * If a product does not have that source, it is skipped.
-* All product inventory for the source is moved.
+* All product inventory for the source is moved. You cannot transfer a partial quantity.
 
 You have an option to also unassign the source when transferring inventory quantities.
 
