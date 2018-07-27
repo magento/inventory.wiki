@@ -13,10 +13,8 @@ But placing `Service Contracts (API)`, `Implementation` and `UI` in the same mod
 Having a good modular architecture means to have loose coupling between components of the system, preserving an ability not to depend on the components which are not needed for particular deployment. To provide a switchability for modules of the system, we need to follow the **single responsibility principle** on the level of Magento modules. So that every module should have responsibility over a single part of the functionality and all its services should be narrowly aligned with that responsibility. 
 
 Applying [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle) to module responsibilities taking into account [multi-layered architecture](https://en.wikipedia.org/wiki/Multitier_architecture) structure of Magento we end-up having independent modules responsible for:
-* Service Contract APIs
-* Implementation of business logic for APIs
-* UI. _In case of Magento 2 it makes sense to segregate AdminUI and FrontendUI, as it's possible to have 2 different stacks of technology for admin ui and front-end ui_
-
-* AdminUI (using UI components)
-
-** FrontendUI (using PWA studio stack of technology)
+* `Service Contract APIs`
+* `Implementation` of business logic for APIs
+* `UI`. _In case of Magento 2 it makes sense to segregate AdminUI and FrontendUI, as it's possible to have 2 different stacks of technology for admin ui and front-end ui_
+    - `AdminUI` (using UI components)
+    - `FrontendUI` (using PWA studio stack of technology React/Redux)
