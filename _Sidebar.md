@@ -29,7 +29,7 @@
    * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
    * [Inventory Options List](https://github.com/magento-engcom/msi/wiki/Inventory-Options-List)
 6. Technical Designs:  
-    * [Module Structure in MSI](https://github.com/magento-engcom/msi/wiki/Module-Structure-in-MSI)
+    * [Module Structure in MSI](https://github.com/magento-engcom/msi/wiki/Module-Structure-in-Magento-MSI)
     * [Stock and Source Configuration design](https://github.com/magento-engcom/msi/wiki/Stock-and-Source-Configuration-design)
     * [Open Technical Questions](https://github.com/magento-engcom/msi/wiki/Technical-Design.-Open-Questions)
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
