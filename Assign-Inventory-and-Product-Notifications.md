@@ -36,8 +36,10 @@ Prior to allocating inventory to sources, you may want to consider your threshol
 The following configurations are available through the Magento Admin.
 
 * **Only X left Threshold** - Set the stock quantity to send a notification that the product stock is nearing out of stock. The system default is 0.
-* **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock.
-* **Notify for Quantity Below** - Sets the stock quantity to send a notification of low stock for a product. You can override this amount per product through Assigned Sources.
+* **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock. In MSI, if backorders is enabled, we recommend setting a negative value. This sets a maximum threshold for all orders. For details, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+* **Notify for Quantity Below** - Typically, this option and value sets the stock quantity to send a notification of low stock for a product. In MSI, it also deducts from the Salable Quantity to ensure you do not oversell a product based on on-hand inventory. You can override this amount per product through Assigned Sources.
+
+For additional details, see [Global and Products Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
 
 ## Assigning products to sources in the Admin
 
