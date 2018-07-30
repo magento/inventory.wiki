@@ -65,7 +65,7 @@ To get started, we recommend:
 2. [Add Customn Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) for your inventory locations: warehouses, stores, drop shipments, and distribution centers.
 3. [Add Custom Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) for your websites and other sales channels for one or more sources. Configure sources in priority from top-to-bottom.
 4. [Associate products](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) to your sources. You can also use the [Mass Actions Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) and Magento [Import-Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) to quickly add sources and product data.
-5. Complete any further configurations per product for quantity thresholds, [backorders](Configure MSI backorders), and so on to calculate accurate Salable Quantity.
+5. Complete any further configurations per product for quantity thresholds, [backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders), and so on to calculate accurate Salable Quantity.
 
 ## Understanding Default Source and Default Stock
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently in the **MSI Minimal Viable Product (MVP) release**, there are limitations for Default Source and Default Stock to remember when configuring and using MSI. 
