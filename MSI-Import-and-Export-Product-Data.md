@@ -41,11 +41,9 @@ Multi Source merchants can add multiple rows per SKU to add sources and update q
 * Enter a new row per SKU using the source code and entering an inventory quantity.
 * Update product information for one or more sources. You can add or reduce stock for a specific source, without affecting other sources.
 
-### Mass Actions Tool
+### Mass Action Tool
 
-If you need to unassign multiple sources from products or transfer inventory between sources, we recommend using the [Mass Actions Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool). You cannot use the import-export options for mass removing sources.
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This tool is IN DEVELOPMENT.
+If you need to unassign multiple sources from products or transfer inventory between sources, we recommend using the [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool). You cannot use the import-export options for mass removing sources.
 
 ## Export all source product data
 
