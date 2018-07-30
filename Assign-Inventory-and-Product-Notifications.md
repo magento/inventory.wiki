@@ -98,19 +98,4 @@ Multi Source merchants see a **Quantity per Source** column with inventory amoun
 
 ## Transferring product inventory between sources
 
-This information is for 1.0.0 Beta. To transfer stock between sources, complete any physical movement of those goods. When ready, you can modify the amounts through the Magento Admin. 
-
-In development, the [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) will include product stock transfer features. 
-
-1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
-
-2. Select a product to edit. Scroll down the product page to the **Sources** area.
-
-3. If you need to add another source, tap **Assign Source**. Locate and add the source(s). The list of assigned sources does not affect the priority used by SSA for order fulfillment.
-
-4. Update the product quantities per source:
-
-    * For the source you are removing the inventory from, deduct the amount from the **Qty** field.
-    * For the source receiving the new stock, add the amount to the **Qty** field.
-
-6. To save, in the upper-right corner, tap **Save** or **Save and Close**.
+We provide a product **Transfer Inventory** feature as part of Mass Actions. For details, see [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool).
