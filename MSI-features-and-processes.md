@@ -33,6 +33,7 @@ The example tracks the quantities, thresholds, and calculated salable quantities
 
 * The sources are assigned to the products through the catalog.
 * Quantities are tracked per source.
+* Salable quantities are aggregated and calculated for a stock. The amount aggregates all quantities per source assigned to a stock, subtracting the Out-of-Stock Threshold (or MinQty). 
 * All sources use the default Notify for Quantity Below amount of 5. The UK Distribution center overrides the notification amount through the source with a setting of 20.
 
 These sources can be assigned to stocks, all quantities available to the SSA for aggregating salable quantities per sales channel.
@@ -61,6 +62,10 @@ For example, Bicycle Shop UK Stock accesses inventory from all three sources. MS
 
 As a result, customers can purchase up to 55 of the product from UK stock. As products add to carts, reservations track through purchase and deduct inventory at shipment from specified source linked to the stock.
 
+## Salable Quantity
+
+MSI introduces a Salable Quantity displayed through the Product grid. The amount is an aggregated total of product inventory available for purchase for a stock. MSI calculates by subtracting the Out-of-Stock threshold from the Quantity per source, adding together all sources. The amount also subtracts any reservations active for the stock. Reservations represent product quantities on-hold that are currently ordered but not shipped. This amount calculates a virtual total of all product inventory per stock.  
+
 ## Source Selection Algorithm
 
 With multiple source locations, global customers, and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you from tracking inventory salable quantities across all sources to calculating and making recommendations for shipments. 
@@ -68,8 +73,8 @@ With multiple source locations, global customers, and carriers with various ship
 
 **Track Inventory:** Using stocks and sources, the SSA checks the sales channel of incoming product requests and determines available inventory:
 
-* Calculates the total virtual salable quantity for a sales channel through stocks
-* Deducts threshold quantities from salable quantity to protect against overselling and support concurrent checkout
+* Calculates the aggregated virtual salable quantity of all assigned sources per stock: aggregates Quantity - Out-of-Stock Threshold per source 
+* Subtracts the Out-of-Stock Threshold amount from salable quantity to protect against overselling and support concurrent checkout
 * Reserves inventory quantities at checkout, deducting from in-stock inventory at order processing and shipment
 * Supports backorders with enhanced options for negative thresholds
 
