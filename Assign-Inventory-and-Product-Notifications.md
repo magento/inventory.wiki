@@ -29,7 +29,7 @@ For information creating products, see the [Magento User Guide](https://docs.mag
 
 ## Configure inventory defaults
 
-All merchants can configure inventory settings at the product and global level, including quantities, threshold settings, and so on. For full details on inventory configurations, see [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings). For detailed information on backorders, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+All merchants can configure inventory settings at the product and global level, including quantities, threshold settings, and so on. For full details on inventory configurations, see [Global and Product Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings). For detailed information on backorders, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
 
 Prior to allocating inventory to sources, you may want to consider your threshold notification configurations. These amounts are deducted from the available quantity to provide the total salable quantity.
 
