@@ -64,7 +64,13 @@ As a result, customers can purchase up to 55 of the product from UK stock. As pr
 
 ## Salable Quantity
 
-MSI introduces a Salable Quantity displayed through the Product grid. The amount is an aggregated total of product inventory available for purchase for a stock. MSI calculates by subtracting the Out-of-Stock threshold from the Quantity per source, adding together all sources. The amount also subtracts any reservations active for the stock. Reservations represent product quantities on-hold that are currently ordered but not shipped. This amount calculates a virtual total of all product inventory per stock.  
+MSI introduces a Salable Quantity displayed through the Product grid. The value displays in a column next to Quantity per product. Only Multi Source merchants will see this value displayed. The amount is an aggregated total of product inventory available for purchase for a stock. MSI calculates by subtracting the Out-of-Stock threshold from the Quantity per source, adding together all sources assigned to each stock. 
+
+The amount also subtracts any reservations active for the stock. Reservations represent product quantities on-hold that are currently ordered but not shipped. This amount calculates a virtual total of all product inventory per stock.  
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
+:--:
+*Example Salable Quantity per Stock*
 
 ## Source Selection Algorithm
 
