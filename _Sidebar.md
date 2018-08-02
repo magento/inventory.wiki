@@ -30,6 +30,7 @@
    * [Inventory Options List](https://github.com/magento-engcom/msi/wiki/Inventory-Options-List)
 6. Technical Designs:  
     * [Module Structure in MSI](https://github.com/magento-engcom/msi/wiki/Module-Structure-in-Magento-MSI)
+    * [When should an interface go into the Model directory and when should it go in the Api directory?](https://github.com/magento-engcom/msi/wiki/When-should-an-interface-go-into-the-Model-directory-and-when-should-it-go-in-the-Api-directory%3F)
     * [Stock and Source Configuration design](https://github.com/magento-engcom/msi/wiki/Stock-and-Source-Configuration-design)
     * [Open Technical Questions](https://github.com/magento-engcom/msi/wiki/Technical-Design.-Open-Questions)
     * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
