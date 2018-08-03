@@ -39,3 +39,4 @@ we need to determine `backorders` configuration option for particular SourceItem
 
 Read more about the design of Inventory Configuration Services [here](https://github.com/magento-engcom/msi/wiki/Stock-and-Source-Configuration-design)
 
+We need to organize a storage of configuration options which would be effective for these kinds of fallbacks.
