@@ -34,5 +34,8 @@ StockItem configuration options which affect salability characteristics of a pro
 
 ![](https://i.imgur.com/xnKDZs2.png?1)
 
+Taking into account that determining a value of particular option the system should make a series of fallbacks (upper level by scope SourceItem -> Source -> Global) until it retrieves the specified value, for example, 
+we need to determine `backorders` configuration option for particular SourceItem by `SKU` and `Source Code`, if the value is set - the system returns this value, if the value is absent in the storage, the system should proceed with fallback to Source level and then to Global one.
+
 Read more about the design of Inventory Configuration Services [here](https://github.com/magento-engcom/msi/wiki/Stock-and-Source-Configuration-design)
 
