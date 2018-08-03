@@ -14,4 +14,25 @@ Along with Source Configuration, there is also Stock configuration, which affect
 * Stock Configuration
 * StockItem Configuration
 
+Global Inventory configurations accessible via (Stores -> Configuration -> Catalog -> Inventory) should contan just Global Stock configuration options:
+
+![](https://i.imgur.com/1UIkU9a.png?1)
+
+Source level configuration options (`Notify the Quantity Below` and `Backorders`) should be added as an additional section to the Source editing page:
+
+![](https://i.imgur.com/2R6ZZ3a.png?1)
+
+Stock level configuration options should be added as an additional section to the Stock editing page:
+
+![](https://i.imgur.com/vUSDS5w.png?1)
+
+SourceItem configuration options (`Notify the Quantity Below` and `Backorders`) should be added to the grid of SourceItems on Product Editing page 
+
+![](https://i.imgur.com/ZwaJSaB.png?1)
+
+StockItem configuration options which affect salability characteristics of a product are reachable via `Advanced Inventory` button on the Product Editing page
+
+![](https://i.imgur.com/xnKDZs2.png?1)
+
 Read more about the design of Inventory Configuration Services [here](https://github.com/magento-engcom/msi/wiki/Stock-and-Source-Configuration-design)
+
