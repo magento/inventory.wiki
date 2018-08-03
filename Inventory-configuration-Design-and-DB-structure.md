@@ -45,7 +45,7 @@ We need to organize a storage of configuration options which would be effective 
 
 ### InventoryConfiguration Table
 
-`sku` (nullable = true) | `source_code` (nullable = true)  | `stock_id` (nullable = true)  | `config_option` | `value` (string)
+`sku` (nullable = true) | `source_code` (nullable = true)  | `stock_id` (nullable = true)  | `config_option` (string) | `value` (string)
 
 Such structure helps to store both Source and Stock configuration on all levels into the same table.
 For example, to retrieve Source Item configuration options next SQL query should be executed:
@@ -59,6 +59,32 @@ To retrieve Source level configuration options we need to execute next query:
 select * from inventory_configuration where source_code = %source_code% and sku is NULL and stock_id is NULL
 ```
 
-We can even implement a fallback programmatically via pure SQL using LEFT JOIN by `config_option` between two  queries above and applying `IFNULL()` to make a fallback to Source level if option is not set on SourceItem level.
+We can even implement a fallback programmatically via pure SQL using LEFT JOIN by `config_option` between two queries above and applying `IFNULL()` to make a fallback to Source level if the option is not set on SourceItem level.
 
- 
+Here are you can see examples of how configurations on different scopes are stored:
+* Storing backorders on the source item scope
+
+`SKU-1 | Source-A | null | backorders | 1` 
+
+* Storing backorders on the source scope
+
+`null | Source-A | null | backorders | 1` 
+
+* Storing can_manage_stock  configuration option on the stock item scope
+
+`SKU-1 | null | Stock-1 | can_manage_stock | 0`
+
+* Storing can_manage_stock  configuration option on the stock scope
+
+`null | null | Stock-1 | can_manage_stock | 0`
+
+
+### Pros
+
+* Such storage structure is very flexible and easily extensible as we can easily add new configration option(-s) if needed and store them in the same table without altering table and even not re-writing existing SQL queries.
+
+### Cons
+
+*  We are loosing strong typing for storing config option values, as now the value of all config options would be represented as `string`. But this is not a big issue taking into account that for each particular option we would have dedicated service class managing it, so all the validations and type checks could be done there. Thus, the business logic which will work with Inventory Configuration would rely on strict typed values.
+
+* Currently we have [11 Inventory configuration options](https://github.com/magento-engcom/msi/wiki/Stock-and-Source-Configuration-design#inventory-options) defined in Magento 2, each one will occupy 1 record in DB table if specified. So, potentially if all the configuration options are specified on SourceItem and StockItem scopes (the lowest ones) for given product - the system will create 11 records in the database table. Having configuration options specified on the lowest scopes for many products will lead to overwhelming the whole table and thus performance degradation. 
