@@ -40,3 +40,25 @@ we need to determine `backorders` configuration option for particular SourceItem
 Read more about the design of Inventory Configuration Services [here](https://github.com/magento-engcom/msi/wiki/Stock-and-Source-Configuration-design)
 
 We need to organize a storage of configuration options which would be effective for these kinds of fallbacks.
+
+# Proposed DB structure
+
+### InventoryConfiguration Table
+
+`sku` (nullable = true) | `source_code` (nullable = true)  | `stock_id` (nullable = true)  | `config_option` | `value` (string)
+
+Such structure helps to store both Source and Stock configuration on all levels into the same table.
+For example, to retrieve Source Item configuration options next SQL query should be executed:
+
+```
+select * from inventory_configuration where sku = %sku% and source_code = %source_code% and stock_id is NULL
+```
+
+To retrieve Source level configuration options we need to execute next query:
+```
+select * from inventory_configuration where source_code = %source_code% and sku is NULL and stock_id is NULL
+```
+
+We can even implement a fallback programmatically via pure SQL using LEFT JOIN by `config_option` between two  queries above and applying `IFNULL()` to make a fallback to Source level if option is not set on SourceItem level.
+
+ 
