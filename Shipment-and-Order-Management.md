@@ -22,7 +22,6 @@ For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shi
 MSI manages inventory for these multiaddress orders exactly like single orders, allowing for SSA or overrides during shipment, partial shipments, canceling orders, and refunding with stock updates. See the following sections for details.
 
 <!-- ## SSA at Checkout
-
 SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
 
 After adding a quantity of products to cart and completing checkout, the SSA runs using the priorities set in stocks. The algorithm works through the priority of sources, verifying the availability of Salable Quantity, option of backorders per product and source if positive quantities not available, and further configurations. 
@@ -33,25 +32,17 @@ Customers never see or interact with the SSA as it runs completely in the backgr
 
 ## SSA at Shipment
 
-The Source Selection Algorithm is accessible during Shipment procedures for an order. You must have an order entered in your store to access the page. The order does not require an invoice to view available options or rerun the algorithm.
+The Source Selection Algorithm provides recommendations for your shipments. You can access the SSA when creating shipment invoices for an order. Through the SSA, you can run the algorithm at any time to determine the best options for matching ordered quantities and available sources.
 
 To complete and ship an order, it must have completed payment and be invoiced. At this time, you can rerun the SSA and ship, or override the SSA options and manually set the sources and quantities to fulfill shipment.
 
 * We recommend [rerunning the SSA](#rerun-ssa-and-ship) to review recommendations. 
 * If you want to change the selections, you can [override](#override-ssa-recommendations-and-ship) with manual source deductions. 
 * You should use the [override](#override-ssa-recommendations-and-ship) option when shipping a partial order, completing the rest of the shipment at a later date.
-<!-- To generate a test order for viewing the SSA options:
-
-1. On the Admin sidebar, tap **Sales**. Then, choose **Orders**.
-2. Tap **Create new Order**.
-3. Select an existing customer or create a new one.
-4. In the order, tap **Add Products**.
-5. Tap the checkbox for products and enter quantities. Add products and amounts that require multiple sources.
-6. Complete order information for a test order, and tap **Submit Order**. The order needs to submit. Invoices and payment are not required to review the SSA options in a test order. -->
 
 ## Rerun SSA and ship
 
-Before proceeding to shipment, you should rerun the SSA. You can run the algorithm and complete shipping for entire orders ready for shipment or partially shipped orders. If you manually change the deductions and rerun SSA, it clears your changes and presents the latest best matches according to the algorithm.
+Before proceeding to shipment, you should rerun the SSA. You can run the algorithm and complete shipping for entire orders or partially for sending smaller amounts over many shipments. If you manually change the deductions and rerun SSA, it clears your changes and presents the latest best matches according to the algorithm.
 
 When you rerun SSA, it checks the current quantities per source, weighing the best deductions in inventory quantities based on the selected algorithm. The initial SSA algorithm determines shipments based on source priority configured on the stock. Additional algorithms will be available in later releases, or through custom code and extensions. 
 
