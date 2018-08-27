@@ -39,7 +39,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * (Required) Enter a unique **Name** to identify the inventory source.
 
-    * (Required) Enter a unique **Code** in lowercase characters. If necessary, you can use a hyphen instead of a space. The code is a unique ID used when assigning to stock and exporting-importing data. 
+    * (Required) Enter a unique **Code**. The code supports upper and lower case letters, numbers, dashes, and underscores. The code is a unique ID used when assigning to stock and exporting-importing data. 
 
        ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot change the code after initially saving the source. 
 
@@ -138,6 +138,6 @@ As your business grows and changes, you may need to update the GPS location, the
 
 2. Locate a source and tap **Edit**.
 
-3. Make changes as needed.
+3. Make changes as needed. If you make changes to the code, make sure to update any files used for exports/imports.
 
 4. Select **Save and Close**.
