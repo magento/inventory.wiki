@@ -43,7 +43,7 @@ For a detailed view into MSI features and processes, see [**MSI features and pro
 
 * **Quantity per Source** replaces the Quantity column if you add multiple sources. This column displays the total number of products available per source regardless of thresholds. If you only have the Default Source configured, the Quantity column displays. 
 
-* **Source Selection Algorithm** analyzes and determines the best match for sources and shipping using order information for determining shipping costs, aggregated stock quantities, source location against destination, and additional configured settings. The algorithm then provides a list of source items with quantities to deduct per each source item.
+* **Source Selection Algorithm** analyzes and determines the best match for sources and shipping using the priority order of sources configured in a stock. During order shipment, the algorithm provides a recommended list of sources, available quantities, and amounts to deduct to ship.
 
 ## Additional features
 
