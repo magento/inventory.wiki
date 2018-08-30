@@ -1,6 +1,6 @@
 ## Deduction After Order Placement (Table 1)
 |__Product Type__|__Magento__|__Magento with MSI__|
-|---|---|---|
+|---|:---:|:---:|
 |Simple|+|+|
 |Configurable|+|+|
 |Grouped|+|+|
@@ -10,7 +10,7 @@
 
 ## Compensation for Order Cancelation (Table 2)
 |__Product Type__|__Magento__|__Magento with MSI__|
-|---|---|---|
+|---|:---:|:---:|
 |Simple|+|+|
 |Configurable|+|+|
 |Grouped|+|+|
