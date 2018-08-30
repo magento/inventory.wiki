@@ -16,9 +16,6 @@
    * [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
-<!---* [Stock Status Notification Email with MSI](https://github.com/magento-engcom/msi/wiki/Stock-Status-Notification-Email-with-MSI)--->
-<!---* [MSI with Import and Export Tools](https://github.com/magento-engcom/msi/wiki/MSI-with-Import-and-Export-Tools)--->
-
 4. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
@@ -51,6 +48,7 @@
     * [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/Source-Selection-Algorithm)
     * [SourceItem Entity Extension](https://github.com/magento-engcom/msi/wiki/SourceItem-Entity-Extension)
     * [Design Document for changing SerializerInterface](https://github.com/magento-engcom/msi/wiki/Design-Document-for-changing-SerializerInterface)
+    * [Stock Management for Order Cancelation](https://github.com/magento-engcom/msi/wiki/Stock-Management-for-Order-Cancelation)
 7. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
