@@ -1,10 +1,10 @@
-Sources represent locations storing and shipping available product stock. Any location with available stock and capable of order fulfillment can be added as a source. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. 
+Sources represent locations storing and shipping available product stock. Any location with available stock and capable of order fulfillment can be added as a source. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers.
 
 * **Location Information** - Each source includes the name, country, physical address of the location, and a point of contact. Future releases for MSI will include additional types and information for sources.
-* **Enabling Resources** - You can enable and disable sources as needed. Only enable a source if it accepts and fulfills orders and backorders. 
-* **Available Inventory** - Assign and update inventory quantities for each source through the product page. The inventory quantities are calculated, provided, and reserved through the source and stock mapping. 
+* **Enabling Resources** - You can enable and disable sources as needed. Only enable a source if it accepts and fulfills orders and backorders.
+* **Available Inventory** - Assign and update inventory quantities for each source through the product page. The inventory quantities are calculated, provided, and reserved through the source and stock mapping.
 
-All stores begin with a Default Source that must remain enabled: 
+All stores begin with a Default Source that must remain enabled:
 
 * It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
 * It is used by Single Source merchants for their single point of inventory location and shipments.
@@ -15,7 +15,7 @@ For an overview of features, see [MSI features and processes](https://github.com
 
 ## Sources and merchant types
 
-If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered. 
+If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered.
 
 When a Single Source merchant wants to expand with new locations, add custom sources for each new location. For details, see [Becoming a Multi Source merchant](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI#becoming-a-multi-source-merchant).
 
@@ -39,15 +39,15 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * (Required) Enter a unique **Name** to identify the inventory source.
 
-    * (Required) Enter a unique **Code**. The code supports upper and lower case letters, numbers, dashes, and underscores. The code is a unique ID used when assigning to stock and exporting-importing data. 
+    * (Required) Enter a unique **Code**. The code supports upper and lower case letters, numbers, dashes, and underscores. The code is a unique ID used when assigning to stock and exporting-importing data.
 
-       ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot change the code after initially saving the source. 
+       ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot change the code after initially saving the source.
 
     * Select **Enable** if this source will fulfill orders as soon as products are assigned. The source must have assigned stock for one or more websites. The Default Source cannot be disabled.
 
     * Enter a brief **Description** of this inventory source for reference. This can be helpful if you have multiple warehouses or stores in a city or country.
 
-    * Enter the **Latitude** and **Longitude** for the Global Positioning System (GPS) coordinates of the facility location. 
+    * Enter the **Latitude** and **Longitude** for the Global Positioning System (GPS) coordinates of the facility location.
 
         You can use [Google Maps](https://support.google.com/maps/answer/18539?co=GENIE.Platform%3DDesktop&hl=en) to find the GPS coordinates. In Google Maps, enter the address in the Search box. Right-click the marker on the map and choose **What’s here?** The GPS coordinates appear in the details box below the street address.
 
@@ -100,10 +100,10 @@ Sources may not be deleted to ensure all order data retains in Magento. Sources,
 
 Depending on the status of your locations, you may need to disable a source. A disabled source retains all assignments per stocks and products but is not accessed for inventory and orders:
 
-When disabled: 
-* MSI ignores and does not list the source for shipment or order processing 
+When disabled:
+* MSI ignores and does not list the source for shipment or order processing
 * Stocks do not access inventory quantities from the source for aggregated inventory totals
-* Order shipments cannot be assigned to disabled locations. 
+* Order shipments cannot be assigned to disabled locations.
 
 (https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot disable the Default Source. You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
 <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) We recommend completing orders active for your sources during this time. -->
@@ -111,10 +111,10 @@ When disabled:
 This option is helpful for the following situations:
 
 * **Adding a new store or warehouse**: As you open new storefronts or bring new warehouses and shipment locations online, add a source entry to set up product inventory using [import](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) and connect to potential [stocks](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#stock).
-* **Seasonal shipments**: Holidays can be an extremely busy time of the year. You may want to restrict shipping only from specific shipment locations such as warehouses to keep brick-and-mortar locations well stocked and focused on local shoppers. Or you may add new shipment locations for a limited time to handle higher rates of sales and incoming orders. 
-* **Closing a location**: When closing a location for movement to new facilities or permanently, disable to stop new shipments from the location. 
+* **Seasonal shipments**: Holidays can be an extremely busy time of the year. You may want to restrict shipping only from specific shipment locations such as warehouses to keep brick-and-mortar locations well stocked and focused on local shoppers. Or you may add new shipment locations for a limited time to handle higher rates of sales and incoming orders.
+* **Closing a location**: When closing a location for movement to new facilities or permanently, disable to stop new shipments from the location.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) The Default Source cannot be disabled. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) The Default Source cannot be disabled.
 
 To disable a source:
 
@@ -124,17 +124,19 @@ To disable a source:
 
 3. In the General section, toggle **Is Enabled** to **No**.
 
-    To reenable, edit and change Is Enabled to Yes.
+    To reenable, edit the source and change **Is Enabled** to **Yes**.
 
 4. Select **Save and Close**.
 
-### Modify source data
+### Modify source configurations
 
-All entered information for all sources can be modified except the code. This value cannot be changed through the Admin. It connects the source to inventory, stocks, orders, shipments, and much more. 
+All entered information for all sources can be modified except the code. This value cannot be changed. It connects the source to inventory, stocks, orders, shipments, and much more.
 
-As your business grows and changes, you may need to update the GPS location, the point of contact, and physical address. MSI uses this information for current and planned features, and help you monitor and manage your locations. 
+As your business grows and changes, you may need to update the GPS location, the point of contact, and physical address. MSI uses this information for current and planned features, and help you monitor and manage your locations.
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**. 
+If editing the Default Source, you can update all configurations except the name and code. Single Source merchants should update and add information for their shipping location.
+
+1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
 
 2. Locate a source and tap **Edit**.
 
