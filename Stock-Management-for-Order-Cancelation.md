@@ -32,7 +32,7 @@ Partial Shipment works this way: items that are already shipped([Table 3](#compe
 
 ## Compensation for Credit Memo Return to Stock is checked
 |__Product Type__|__Magento__|__Magento with MSI__|
-|---|---|---|
+|---:|:---:|:---:|
 |Simple|+|+|
 |Configurable|+|+|
 |Grouped|+|-|
