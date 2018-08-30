@@ -6,17 +6,17 @@
 |Grouped|+|+|
 |Virtual|+|+|
 |Bundle|+|+|
-|Downloadable|||
+|Downloadable|+|+|
 
 ## Compensation for Order Cancelation
 |__Product Type__|__Magento__|__Magento with MSI__|
 |---|---|---|
-|Simple|||
-|Configurable|||
-|Grouped|||
-|Virtual|||
-|Bundle|||
-|Downloadable|||
+|Simple|+|+|
+|Configurable|+|+|
+|Grouped|+|+|
+|Virtual|+|+|
+|Bundle|+|+|
+|Downloadable|+|+|
 
 ## Compensation for Order Cancelation after Shipment
 |__Product Type__|__Magento__|__Magento with MSI__|
