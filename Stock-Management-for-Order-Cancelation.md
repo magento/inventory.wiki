@@ -28,7 +28,7 @@
 |Bundle|-|-|
 |Downloadable|N/A|N/A|
 
-Partial Shipment works this way: items that are already shipped([Table 3](https://github.com/magento-engcom/msi/wiki/Stock-Management-for-Order-Cancelation#compensation-for-order-cancelation-after-shipment-table-3)) and items that are still in inventory ([Table 2](https://github.com/magento-engcom/msi/wiki/Stock-Management-for-Order-Cancelation#compensation-for-order-cancelation-after-shipment-table-2)) 
+Partial Shipment works this way: items that are already shipped([Table 3](#compensation-for-order-cancelation-after-shipment-table-3)) and items that are still in inventory ([Table 2](#compensation-for-order-cancelation-table-2)) 
 
 ## Compensation for Credit Memo Return to Stock is checked
 |__Product Type__|__Magento__|__Magento with MSI__|
