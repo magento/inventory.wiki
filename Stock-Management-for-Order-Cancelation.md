@@ -35,7 +35,7 @@ Partial Shipment works this way: items that are already shipped([Table 3](#compe
 |---:|:---:|:---:|
 |Simple|+|+|
 |Configurable|+|+|
-|Grouped|+|-|
+|Grouped|+|+|
 |Virtual|N/A|N/A|
 |Bundle|+|+|
 |Downloadable|N/A|N/A|
