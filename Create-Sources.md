@@ -23,7 +23,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
 ## Adding a new source
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
+1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Sources**.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-sources.png)
     :----:
@@ -118,7 +118,7 @@ This option is helpful for the following situations:
 
 To disable a source:
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
+1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Sources**.
 
 2. Locate a source and tap **Edit**.
 
@@ -136,7 +136,7 @@ As your business grows and changes, you may need to update the GPS location, the
 
 If editing the Default Source, you can update all configurations except the name and code. Single Source merchants should update and add information for their shipping location.
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Sources**.
+1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Sources**.
 
 2. Locate a source and tap **Edit**.
 

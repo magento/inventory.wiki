@@ -1,18 +1,20 @@
-**Guide Info:** This guide provides merchant information on Magento Multi Source Inventory (MSI). This information is in-progress for the MSI extension (Beta 1.0.0), supported on Magento v2.3-Alpha. As features and updates are completed, additional information will be added to this guide.
+**User Guide Info:** This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports MSI Beta 1.0.0 and MSI in development work on branch 2.3-develop. As features and updates are completed, additional information will be added to this guide.
+
+MSI will replace/enhance inventory management in Magento for single and multi source merchants. In the final Magento User Guide v2.3, these features will be documented under Managing Inventory and other related pages.
 
 ***
 
-The Magento Multi Source Inventory (MSI) extension enhances inventory management, enabling you to manage inventory across multiple locations and sales channels with concurrent checkout protection and shipment matching algorithms. MSI features and algorithms best support single and multisite configurations with multiple inventory sources fulfilling orders. If you have a single store and website with one source, you may not need to enable and use MSI immediately. As your business expands and changes, add more stock, sources, update inventory, and extend to new sales channels as you need. 
+The Magento Multi Source Inventory (MSI) extension enhances inventory management, enabling you to manage inventory across multiple locations and sales channels with concurrent checkout protection and shipment matching algorithms. MSI features and algorithms best support single and multisite configurations with multiple inventory sources fulfilling orders. If you have a single store and website with one source, you may not need to enable and use MSI immediately. As your business expands and changes, add more stock, sources, update inventory, and extend to new sales channels as you need.
 
 MSI helps all merchants regardless of size, and scales as your business grows. It supports all product types, simple to bundle products, including downloads and virtual products. Manage your inventory regardless of warehouse location, type of product or service, or sales channel. Automatically ship from multiple warehouses, brick-and-mortar stores, distribution centers, and drop shipping to complete orders with a focus on balanced inventory, shipping costs, and more.
 
 MSI gives you the ability to:
 
 * Create sources with specific locations (like warehouses and storefronts) and available shipping options
-* Create stock to aggregate a virtual inventory from all or some sources 
+* Create stock to aggregate a virtual inventory from all or some sources
 * Associate stock to sales channels (websites and extended options) with prioritized sources
 * Override and rerun source matching for order shipments
-* Ship partial and distributed shipments from multiple locations 
+* Ship partial and distributed shipments from multiple locations
 * Support orders for multiaddress shipping
 * Track, update, and transfer inventory quantities per source
 * Receive notifications for low available/salable inventory, out-of-stock, and backorders
@@ -35,13 +37,13 @@ For a detailed view into MSI features and processes, see [**MSI features and pro
 
 * **Stock** represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Each stock maps your sales channels with sources for available inventories and salable quantities.
 
-* **Reservations** track stock requests for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations *reserve* inventory orders through the checkout process, deducting from quantities at invoice and shipment. 
+* **Reservations** track stock requests for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations *reserve* inventory orders through the checkout process, deducting from quantities at invoice and shipment.
 
-* **Sales Channels** represents entities selling your inventory. MSI includes Magento store websites out-of-the-box and supports extensions for additional channels (for example, B2B customers groups and store views). Sales Channels can only be associated to one Stock. 
+* **Sales Channels** represents entities selling your inventory. MSI includes Magento store websites out-of-the-box and supports extensions for additional channels (for example, B2B customers groups and store views). Sales Channels can only be associated to one Stock.
 
 * **Salable Quantity** provides the calculated virtual inventory of products, taking into account configured thresholds. Stocks determine the final salable amount available across all assigned sources for associated sales channels. This differs from Quantity which is the total number of products at the source regardless of thresholds.
 
-* **Quantity per Source** replaces the Quantity column if you add multiple sources. This column displays the total number of products available per source regardless of thresholds. If you only have the Default Source configured, the Quantity column displays. 
+* **Quantity per Source** replaces the Quantity column if you add multiple sources. This column displays the total number of products available per source regardless of thresholds. If you only have the Default Source configured, the Quantity column displays.
 
 * **Source Selection Algorithm** analyzes and determines the best match for sources and shipping using the priority order of sources configured in a stock. During order shipment, the algorithm provides a recommended list of sources, available quantities, and amounts to deduct to ship.
 
@@ -49,28 +51,38 @@ For a detailed view into MSI features and processes, see [**MSI features and pro
 
 ### Bulk Editing Product Inventory
 
-For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. MSI supports assigning inventory amounts using the Mass Action Transfer utility and [Export - Import features](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) using `.csv` files. 
+For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. MSI supports assigning inventory amounts using the Mass Action Transfer utility and [Export - Import features](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) using `.csv` files.
 
 MSI has an advanced inventory Export - Import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
 
 Additional tools and options will be available in later releases.
 
+### User roles
+
+MSI adds user role resources (ACLs) for allowing or restricting Admin user actions for sources and stocks. Find these roles under Stores > Inventory. 
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-acl.png)
+:--:
+*MSI User Role Resources - ACLs*
+
 ### APIs
 
-MSI provides APIs for moving stock, creating reports, synchronizing with external Enterprise Resource Planning (ERP) systems, and so on. See documentation in this wiki for API information. We'll add tutorials and documentation as available.
+MSI provides APIs for moving stock, creating reports, synchronizing with external Enterprise Resource Planning (ERP) systems, and so on. See our MSI tutorials in this wiki and DevDocs:
+
+* [Order Processing with Multi Source Inventory](https://devdocs.magento.com/guides/v2.3/rest/tutorials/msi-order-processing/index.html)
 
 ## Install and Upgrade MSI
 
-MSI is supported in Magento Open Source v2.3-alpha and Magento Commerce v2.3-alpha. You can install a fresh Magento version or upgrade to v2.3-alpha and install the MSI extension. The MSI extension is installed by default in Magento v2.3-alpha. 
+MSI is supported in Magento Open Source v2.3-alpha and Magento Commerce v2.3-alpha. You can install a fresh Magento version or upgrade to v2.3-alpha and install the MSI extension. The MSI extension is installed by default in Magento v2.3-alpha.
 
 As an extension, MSI may have updates and releases apart from Magento Open Source and Magento Commerce.
 
-For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html). 
+For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html).
 
 ### Beta MSI Install
 
 #### Fresh MSI and Magento Install
-You can install MSI Beta1 on top of your Magento 2.3.0-alpha. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly. 
+You can install MSI Beta1 on top of your Magento 2.3.0-alpha. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly.
 
 We provide the [Magento Inventory Composer Installer](https://github.com/magento-engcom/inventory-composer-installer) to install the stand-alone [Magento Inventory Metapackage](https://github.com/magento-engcom/inventory-composer-metapackage).
 

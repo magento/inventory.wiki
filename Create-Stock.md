@@ -26,7 +26,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
 ## Creating New Stock
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Stocks**.
+1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Stocks**.
 
 2. In the upper-right corner, tap **Add New Stock**.
 
@@ -88,7 +88,7 @@ Stock may be deleted and modified as needed in Magento. Stocks may not be disabl
 
 **Important:** Deleting a stock can affect salable quantities and unprocessed orders for a sales channel. If you continue using a sales channel, please add the sales channel to another existing or new stock.
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Stocks**.
+1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Stocks**.
 
 2. Select one or more stocks you want to delete. Browse or search and select those checkboxes.
 
@@ -114,7 +114,7 @@ If you add a sales channel already associated with another stock, it is unassign
 
 If you unassign a sales channel without adding it to another custom stock, it will be assigned to the Default Stock.
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Manage Stocks**.
+1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Stocks**.
 
 2. Select **Edit** for a stock.
 
