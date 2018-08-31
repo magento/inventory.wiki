@@ -1,22 +1,22 @@
-When first accessing MSI, all products and quantities are assigned to the Default Source. Single and Multi Source merchants can update sources, inventory quantities, and thresholds per supported product. 
+When first accessing MSI, all products and quantities are assigned to the Default Source. Single and Multi Source merchants can update sources, inventory quantities, and thresholds per supported product.
 
-* Single Source merchants can update product quantities for the Default Source; this is the total amount of products available for sale. 
+* Single Source merchants can update product quantities for the Default Source; this is the total amount of products available for sale.
 * Multi Source merchants can assign multiple sources and quantities per product. We recommend having [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) added prior to setting inventory amounts.
 
 You have a few options when updating these totals:
 
-* **Per Product in Admin** - One-by-one, edit or create a product, [assign sources](#assigning-products-to-sources-in-the-admin), and [set quantities](#modifying-quantities-and-notifications-in-the-admin). 
-* [**Import and Export Tool**](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) - Export a CSV of MSI product data, updating information per source and SKU, and importing to update. 
-* **Mass Action Tool** - Available in a later release, you will be able to mass assign and unassign sources to products and transfer inventory through the Magento Admin. For now, you can manually [transfer product quantities between sources](#transferring-product-inventory-between-sources). <!-- * [Mass Action Tool](#mass-action-tool) -->
+* **Per Product in Admin** - One-by-one, edit or create a product, [assign sources](#assigning-products-to-sources-in-the-admin), and [set quantities](#modifying-quantities-and-notifications-in-the-admin).
+* [**Import and Export Tool**](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) - Export a CSV of MSI product data, updating information per source and SKU, and importing to update.
+* [**Mass Action Tools**](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) - Bulk assign and unassign sources to products and transfer inventory through the Magento Admin. For now, you can manually [transfer product quantities between sources](#transferring-product-inventory-between-sources) or via APIs (doc link coming soon). <!-- * [Mass Action Tool](#mass-action-tool) -->
 
 For information on supported product types, see [Magento product types](#magento-product-types).
 
 ## Magento product types
 
-MSI supports inventory and order management for all product types in Magento. The options and requirements may differ per product type. Consider the following when planning sources, stocks, and inventory configurations.  
+MSI supports inventory and order management for all product types in Magento. The options and requirements may differ per product type. Consider the following when planning sources, stocks, and inventory configurations.
 
 | Product Type | Multi-Source | Source and Stock | Source Selection Algorithm |
-| :------------- | :----------  | :------------- | :------------- | 
+| :------------- | :----------  | :------------- | :------------- |
 | Simple  | Yes | Default Source, Default Stock, and custom | Supports SSA recommendations and overrides at shipping |
 | Configurable | Yes |  Default Source, Default Stock, and custom | Supports SSA recommendations and overrides at shipping |
 | Virtual/Downloadable   | Yes |  Default Source, Default Stock, and custom | Supports SSA recommendations and overrides at shipping |
@@ -86,11 +86,11 @@ To modify quantity and notifications:
 
 5. To save, in the upper-right corner, tap **Save** or **Save and Close**.
 
-After updating amounts, each product displays the inventory quantity (total available for sale) and salable inventory (quantity minus threshold amounts). 
+After updating amounts, each product displays the inventory quantity (total available for sale) and salable inventory (quantity minus threshold amounts).
 
 Single Source merchants see normal columns and content per product.
 
-Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock. 
+Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
 :--:
@@ -98,4 +98,4 @@ Multi Source merchants see a **Quantity per Source** column with inventory amoun
 
 ## Transferring product inventory between sources
 
-We provide a product **Transfer Inventory** feature as part of Mass Actions. For details, see [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool).
+We provide a product **Transfer Inventory to Source** feature as part of Mass Action Tools. For details, see [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool).
