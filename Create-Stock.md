@@ -10,7 +10,7 @@ Stocks map your sources to sales channels, providing a direct link to salable qu
 
 All stores start with a Default Stock that must be enabled:
 
-* It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
+* It is added to all products when installing or upgrading to MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
 * You cannot add additional sources beyond the Default Source to this stock.
 * It is required and used by Single Source merchants, Bundle products, and Grouped products.
 
@@ -59,7 +59,26 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
     The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority.
 
-7. When done, tap **Save & Continue** or **Save & Close** to return to the **Manage Stock** page.
+7. Under **Configuration**, set optional configurations for the stock. These settings affect all assigned sources and corresponding products. The following are notable settings. For a description of configurations, see [Global and Product  Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
+
+    * To use Magento inventory management, ensure **Manage Stock** is set to Yes.
+
+    * For the Out-of-Stock Threshold, clear the **Use system value** checkbox and enter a product amount.
+
+        * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
+        * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
+
+    * For the **Notify for Quantity Below**, clear the **Use system value** checkbox and enter a product amount for sending a notification of low stock for products. This amount is subtracted from the Salable Quantity if Backorders is disabled.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-stock-configuration.png)
+    :--:
+    *Stock Configuration*
+
+7. Save your work:
+
+    *  To save your work and continue editing, tap **Save & Continue**.
+    *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
+    *  To save your work on the current source record and enter a new source, choose **Save & New**.
 
 ## Assigned Sources and Priorities
 After adding sources to the stock, arrange those sources from top-to-bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) provides an algorithm Priority using this order when determining shipment and inventory deductions.

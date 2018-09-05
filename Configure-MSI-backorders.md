@@ -16,7 +16,7 @@ We recommend configuring specific thresholds and settings to best support backor
 
 ### Out-of-Stock thresholds
 
-Use a negative value for this threshold to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value set at the global level.
+Use a negative value for this threshold to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value set at the other levels.
 
 The following is an example:
 
@@ -41,7 +41,7 @@ When customers purchase over 25 products, new orders enter as backorders. As the
 :--:
 *Remaining X products*
 
-The **Notify for Quantity Below** configuration option is applicable on the Source level and helps a merchant to be notified by email that a stock level for a given product decreased below 10 items on a given source. When backorders are enabled, the Notify for Quantity Below is not deducted from the Salable Quantity.
+The **Notify for Quantity Below** configuration option is configurable at the Global, Source, and Product level. It sends an email notification when a product's quantity reaches a low quantity. For this example, the notification sends when the product has a quantity of 10 or less. When backorders are enabled, the Notify for Quantity Below is not deducted from the Salable Quantity.
 
 ### Products in stock
 
@@ -57,18 +57,44 @@ To enable backorders globally for all inventory in your store:
 
 3. Tap **Catalog**. Then choose **Catalog** and **Inventory**.
 
-4. Under **Product Stock Options**, locate **Backorders**. Uncheck the **Use Default** checkbox and select an option from the drop-down menu:
+4. Under **Product Stock Options**, locate **Backorders**. Clear the **Use system value** checkbox and select an option from the drop-down menu:
 
+    * No Backorders - Disables backorders, restricting orders when the quantity reaches zero
     * Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
     * Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
 
-5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Uncheck the **Use Default** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
+5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
 
 6. Tap **Save Config**.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-global.png)
 :--:
 *Backorders Global Setting Enabled*
+
+## Configure backorders at source
+
+To configure backorders at the source level:
+
+1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Sources**.
+
+2. Locate a source and click **Edit**.
+
+3. Tap **Catalog**. Then choose **Catalog** and **Inventory**.
+
+4. Under **Product Stock Options**, locate **Backorders**. Clear the **Use system value** checkbox and select an option from the drop-down menu:
+
+    * No Backorders - Disables backorders, restricting orders when the quantity reaches zero
+    * Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
+    * Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
+
+5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
+
+6. Tap **Save Config**.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-global.png)
+:--:
+*Backorders Global Setting Enabled*
+
 
 ## Configure backorders per product
 
@@ -85,12 +111,13 @@ To enable backorders per product:
 
 3. Tap **Advanced Inventory**. A page of product specific configurations displays. Any setting listed as *global* displays the current global setting for the store.
 
-4. Uncheck the **Use Default** checkbox and select an option from the drop-down menu:
+4. Clear the **Use system value** checkbox and select an option from the drop-down menu:
 
-    * Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
+    * No Backorders - Disables backorders, restricting orders when the quantity reaches zero
+    * Allow Qty Below 0 - Allows orders when the product quantity falls below zero
     * Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
 
-5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Click off the **Use Default** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
+5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
 
 5. Tap **Done**, then tap **Save**.
 

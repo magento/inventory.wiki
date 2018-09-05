@@ -1,3 +1,8 @@
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This content is new and in-progress for MSI and includes content for "in development and 1.0.0 Beta features. Information may change depending on development.
+
+***
+
 Sources represent locations storing and shipping available product stock. Any location with available stock and capable of order fulfillment can be added as a source. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers.
 
 * **Location Information** - Each source includes the name, country, physical address of the location, and a point of contact. Future releases for MSI will include additional types and information for sources.
@@ -6,8 +11,9 @@ Sources represent locations storing and shipping available product stock. Any lo
 
 All stores begin with a Default Source that must remain enabled:
 
-* It is used when adding MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
+* It is used when installing or upgrading to MSI, automatically assigning products to the default source and stock for immediate access to inventory management.
 * It is used by Single Source merchants for their single point of inventory location and shipments.
+* New products are assigned to the Default Source until configured with additional sources.
 * Bundle and Grouped products currently do not support multi-sourcing and must be assigned to Default Source and Default Stock.
 * You cannot edit the code, the unique ID for the source. You can update the address, GPS location, and point of contact information.
 
@@ -85,7 +91,22 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
     :--:
     *Address Data*
 
-6. Save your work:
+6. Under Configurations, complete optional configurations for the source. These settings affect all products assigned to the source.
+
+    * Enable or disable Backorders for all products at the source level. To modify, clear the **Use Config Settings** checkbox and select an option from the drop-down menu:
+
+        *  No Backorders - Disables backorders, restricting orders when the quantity reaches zero
+        *  Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
+        *  Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
+
+    * Set a **Notify for Quantity Below** amount for all products at the source level. To modify, clear the **Use Config Settings** checkbox and enter an amount.
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-source-configuration.png)
+    :--:
+    *Source Configuration*
+
+7. Save your work:
+
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
