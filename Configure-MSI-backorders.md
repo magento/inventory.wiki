@@ -8,6 +8,7 @@ Depending on your store and sales, you may want to enable backorders globally fo
 
 * [Backorders settings and thresholds](#backorders-settings-and-thresholds)
 * [Configure backorders globally](#configure-backorders-globally)
+* [Configure backorders for a source](#configure-backorders-for-a-source)
 * [Configure backorders per product](#configure-backorders-per-product)
 
 ## Backorder settings and thresholds
