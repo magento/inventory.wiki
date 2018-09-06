@@ -15,19 +15,27 @@ The following information details the initial changes with MSI installed and how
 * [Multi Source Merchant](#multi-source-merchant)
 * [Understanding Default Source and Default Stock](#understanding-default-source-and-default-stock)
 
-## Inventory and Migrations with MSI
+## Changes to inventory management and MSI
 
-When first installing or upgrading and enabling MSI, the following initial changes complete:
+The MSI project includes features, enhancements, and APIs that replace existing Magento inventory management and add new features. As a result, in the final Magento Admin User Guide and DevDocs content will describe the project features as inventory management for single and multi source merchants. For this current guide, we still use the name MSI.
 
-* A Default Source and Default Stock are added. You should not disable these defaults.
-* All products and inventory quantities are associated to the Default Source.
-* The Default Stock is associated with your main website and Default Source.
+When first installing or upgrading to v2.3.0-alpha and MSI features, the following initial changes occur:
 
-All MSI features are available out-of-the-box including Source Selection Algorithm and Concurrent Checkout to match order quantities to sources and order fulfillment. Depending on your websites, stores, and merchant type, you can create additional stock and sources, assigning inventory amounts, and more.
+* **Manage Stock** is set to Yes in Stores > Settings > Configuration > Catalog > Inventory. This enables all inventory management and MSI features in Magento.
+* A Default Source and Default Stock are added to the system. Do not disable or remove the defaults.
+* All existing products are added to the Default Source. You can create custom sources and assign quantities per location.
+* Your website is associated to the Default Stock. You can create custom stocks to connect sales channels (websites) and sources (locations).
+* Additional configuration options add to your products and store and some existing configurations options have updated options and behaviors.
+* New APIs are added for supporting single and multi source inventory management, including product management, order processing, and shipment.
+* New features are added for order shipments to support partial and multi source shipments.
+* New options are added for [import/export](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) features for modifying SKU associated sources, inventory quantities, and stock status (in/out of stock).
+* New [Mass Action](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) options are added for modifying multiple products with one action.
 
-You are considered a Single Source merchant/mode until you start adding custom sources and stocks to your installation. Single Source merchants can expand and start [Multi-Sourcing](#becoming-a-multi-source-merchant) with a few additional steps.
+You are considered a [Single Source](#single-source-merchant) merchant/mode until you start adding custom sources and stocks to your installation. Single Source merchants can expand and start [Multi-Sourcing](#becoming-a-multi-source-merchant) with a few additional steps. After adding custom sources per location, you automatically become a [Multi Source](#multi-source-merchant) merchant/mode.
 
-Beyond Admin UI options, MSI supports Magento [import/export](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) features for modifying SKU associated sources, inventory quantities, and stock status (in/out of stock) and [Mass Actiol Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool). We also provide APIs for modifying quantities (doc link coming soon).
+All MSI features are available out-of-the-box including the Source Selection Algorithm and Concurrent Checkout to match order quantities to sources and order fulfillment. Depending on your websites, stores, and merchant type, you can create additional stock and sources, assigning inventory amounts, and more.
+
+For full details on features, see [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes).
 
 ## Single Source merchant
 
