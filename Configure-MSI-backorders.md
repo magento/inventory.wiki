@@ -63,7 +63,10 @@ To enable backorders globally for all inventory in your store:
     * Allow Qty Below 0 - Allows for orders when the product quantity falls below zero
     * Allow Qty Below 0 and Notify Customer - Allows for backorders and notifies the customer the order is a backorder
 
-5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter a specific amount below 0. For example, enter -50 to allow orders up to this amount. The value is added to the Salable Quantity.  If you enter 0 or a positive number, backorder inventory is considered infinite.
+5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter an amount.
+
+    * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
+    * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
 
 6. Tap **Save Config**.
 
@@ -87,7 +90,10 @@ To configure backorders at the source level:
 
 6. Tap **Save Config**.
 
-**Recommended:** Set a negative amount for the **Out-of-Stock Threshold** when backorders are enabled. If you have backorders disabled globally, we recommend a custom setting at the product or stock level.
+7. **Recommended:** Set a negative amount for the **Out-of-Stock Threshold** when backorders are enabled. If you have backorders disabled globally, we recommend a custom setting at the product or stock level. For the amount consider the following:
+
+    * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
+    * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-source-configuration.png)
 :--:
