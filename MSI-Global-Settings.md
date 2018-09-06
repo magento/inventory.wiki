@@ -29,7 +29,13 @@ When Magento checks for custom settings to apply:
 :--:
 *Setting inheritance order*
 
-For example, you may configure backorders differently across your store. If you disable backorders globally in Store configuration, enable them at the source level, then disable them at the product level that product cannot be backordered. If the product is set to system default, and is assigned to that source, it can be backordered.
+For example, you may configure backorders differently across your store. You may have backorders configured as follows:
+
+* Globally: Disable backorders for the store
+* Stock: Enable backorders for all assigned sources
+* Product: Disable backorders for a specific product
+
+When Magento checks if backorders are capable for that product, it will deny orders when the quantity reaches zero, despite the Stock enabling backorders for that source. 
 
 ## Inventory options
 
