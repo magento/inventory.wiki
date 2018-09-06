@@ -98,10 +98,7 @@ To configure backorders at the source level:
 
 ## Configure backorders per product
 
-You may want to enable backorders at the product level for the following:
-
-* Globally disable backorders with specific products enabled for backorders
-* Override global backorder thresholds for specific products
+Product level configurations override all other configurations. You may want to configure backorders at the product level to override the settings at the global store or source level. For example, your store may globally support backorders. With product settings, you can disable backorders or change the Out-of-Stock threshold without affecting other products and sources.
 
 To enable backorders per product:
 
