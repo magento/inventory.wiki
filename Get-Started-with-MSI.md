@@ -10,7 +10,7 @@ Typically, merchants fall into two categories: Single Source and Multi Source. T
 
 The following information details the initial changes with MSI installed and how to best get started:
 
-* [Inventory and Migrations with MSI](#inventory-and-migrations-with-msi)
+* [Changes to inventory management and MSI](#changes-to-inventory-management-and-msi)
 * [Single Source Merchant](#single-source-merchant)
 * [Multi Source Merchant](#multi-source-merchant)
 * [Understanding Default Source and Default Stock](#understanding-default-source-and-default-stock)
