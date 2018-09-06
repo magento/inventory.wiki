@@ -4,16 +4,32 @@
 
 MSI supports Magento inventory configuration settings at the product and global level, and provides additional settings that affect source availability and order shipment. As you modify these settings, you affect the calculated totals for salable quantities per source and sales channel.
 
-* [Inventory Options](#inventory-options)
+* [Order of configuration inheritance](#order-of-configuration-inheritance)
+* [Inventory options](#inventory-options)
 * [Assigned sources and quantities](#assigned-sources-and-quantities)
 * [Configure global inventory defaults](#configure-global-inventory-defaults)
 * [Configure per product settings](#configure-per-product-settings)
 
 A number of settings can also be configured when creating and managing [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) and [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock).
 
-## Order of configurations
+## Order of configuration inheritance
 
-Configurations override or apply at the following levels: Product > Source > Stock > Global Store. For example, you may configure backorders differently across your store. If you disable backorders globally in Store configuration, enable them at the source level, then disable them at the product level that product cannot be backordered. If the product is set to system default, and is assigned to that source, it can be backordered.
+Configurations override or apply in the following path of inheritance: Product > Source > Stock > Global Store. With MSI, we introduced a Config Setting option for default setting inheritance found in the Advanced Options (from the Product page), Source, and Stock pages. These settings override configurations saved through Stores > Configurations and system values.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Technical Notes:** Magento configurations typically consist of _system values configuration_ stored in `system.xml` (cannot be edited by the Magento Admin after installation) and _system configuration_ store in the database (entered and saved through the Magento Admin). This default configuration cannot be changed through the Magento Admin after installation.
+
+When Magento checks for custom settings to apply:
+
+1. Magento checks for custom settings at the Product level.
+2. If **Use Config Settings** is selected for the product settings, it checks for a value at the Source and Stock level.
+3. If **Use Config Settings** is selected for Source and Stock, it checks for a value at the store system configuration. This setting is accessible through the Stores > Configuration > Inventory page.
+4. If the **Use system value** is selected, the default system value is used (displayed as faded content).
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-settings.png)
+:--:
+*Setting inheritance order*
+
+For example, you may configure backorders differently across your store. If you disable backorders globally in Store configuration, enable them at the source level, then disable them at the product level that product cannot be backordered. If the product is set to system default, and is assigned to that source, it can be backordered.
 
 ## Inventory options
 
