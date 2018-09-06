@@ -113,7 +113,7 @@ To enable backorders per product:
 
 3. Tap **Advanced Inventory**. A page of product specific configurations displays. Any setting listed as *global* displays the current global setting for the store.
 
-4. Local **Backorders** and clear the **Use Config Setting** checkbox and select an option from the drop-down menu:
+4. Locate **Backorders** and clear the **Use Config Setting** checkbox and select an option from the drop-down menu:
 
     * No Backorders - Disables backorders, restricting orders when the quantity reaches zero
     * Allow Qty Below 0 - Allows orders when the product quantity falls below zero
