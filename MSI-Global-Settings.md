@@ -4,7 +4,7 @@
 
 MSI supports Magento inventory configuration settings at the product and global level, and provides additional settings that affect source availability and order shipment. As you modify these settings, you affect the calculated totals for salable quantities per source and sales channel.
 
-* [Order of configuration inheritance](#order-of-configuration-inheritance)
+* [Configuration Fall Back](#configuration-fall-back)
 * [Inventory options](#inventory-options)
 * [Assigned sources and quantities](#assigned-sources-and-quantities)
 * [Configure global inventory defaults](#configure-global-inventory-defaults)
@@ -12,7 +12,9 @@ MSI supports Magento inventory configuration settings at the product and global 
 
 A number of settings can also be configured when creating and managing [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) and [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock).
 
-## Order of configuration inheritance
+## Configuration Fall Back
+
+(Examples will be added)
 
 Configurations override or apply in the following path of inheritance: Product > Source > Stock > Global Store. With MSI, we introduced a Config Setting option for default setting inheritance found in the Advanced Options (from the Product page), Source, and Stock pages. These settings override configurations saved through Stores > Configurations and system values.
 
