@@ -1,4 +1,4 @@
-We are starting Milestone 2 regression cycle for MSI GA release. 
+We are starting Milestone 2 regression test cycle for MSI GA release. 
 
 Test scenarios are reachable via HipTest and can be accessed by the link - https://app.hiptest.com/projects/69435/test-runs/188475/overview 
 
