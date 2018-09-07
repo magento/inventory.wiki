@@ -26,7 +26,13 @@ When first installing or upgrading to v2.3.0-alpha and MSI features, the followi
 * All existing products are added to the Default Source. You can create custom sources and assign quantities per location.
 * Your website is associated to the Default Stock. You can create custom stocks to connect sales channels (websites) and sources (locations).
 * Additional configuration options add to your products and store and some existing configurations options have updated options and behaviors.
-* New APIs are added for supporting single and multi source inventory management, including product management, order processing, and shipment. See [Order Processing with Multi Source Inventory](https://devdocs.magento.com/guides/v2.3/rest/tutorials/msi-order-processing/index.html).
+* New APIs are added for supporting single and multi source inventory management, including product management, order processing, and shipment. 
+   * [Order Processing with Multi Source Inventory](https://devdocs.magento.com/guides/v2.3/rest/tutorials/msi-order-processing/index.html)
+   * [Managing sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html)
+   * [Managing stocks](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-stocks.html)
+   * [Link and unlink stocks and sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/link-stocks-sources.html)
+   * [Manage source items](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-items.html)
+   * [Perform bulk actions](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/bulk-inventory.html)
 * New features are added for order shipments to support partial and multi source shipments.
 * New options are added for [import/export](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) features for modifying SKU associated sources, inventory quantities, and stock status (in/out of stock).
 * New [Mass Action](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) options are added for modifying multiple products with one action.
