@@ -16,16 +16,23 @@
    * [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
-4. User Stories
+4. DevDocs Documentation
+   * [Order Processing with Multi Source Inventory](https://devdocs.magento.com/guides/v2.3/rest/tutorials/msi-order-processing/index.html)
+   * [Managing sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html)
+   * [Managing stocks](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-stocks.html)
+   * [Link and unlink stocks and sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/link-stocks-sources.html)
+   * [Manage source items](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-items.html)
+   * [Perform bulk actions](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/bulk-inventory.html)
+5. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento-engcom/msi/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
-5. User Scenarios:
+6. User Scenarios:
    * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
    * [Inventory Options List](https://github.com/magento-engcom/msi/wiki/Inventory-Options-List)
-6. Technical Designs:  
+7. Technical Designs:  
     * [Module Structure in MSI](https://github.com/magento-engcom/msi/wiki/Module-Structure-in-Magento-MSI)
     * [When should an interface go into the Model directory and when should it go in the Api directory?](https://github.com/magento-engcom/msi/wiki/When-should-an-interface-go-into-the-Model-directory-and-when-should-it-go-in-the-Api-directory%3F)
     * [Source and Stock Item configuration Design and DB structure](https://github.com/magento-engcom/msi/wiki/Inventory-configuration-Design-and-DB-structure)
@@ -49,18 +56,18 @@
     * [SourceItem Entity Extension](https://github.com/magento-engcom/msi/wiki/SourceItem-Entity-Extension)
     * [Design Document for changing SerializerInterface](https://github.com/magento-engcom/msi/wiki/Design-Document-for-changing-SerializerInterface)
     * [Stock Management for Order Cancelation](https://github.com/magento-engcom/msi/wiki/Stock-Management-for-Order-Cancelation)
-7. Admin UI
+8. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
-8. MFTF Extension Tests
+9. MFTF Extension Tests
     * [Getting Started with MFTF](https://github.com/magento-engcom/msi/wiki/Getting-Started-with-MFTF)
     * [Finding Test Cases to Automate](https://github.com/magento-engcom/msi/wiki/Finding-Test-Cases-to-Automate)
     * [Location of Your Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Your-Tests)
     * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
     * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/Tips-and-Tricks)
-9. Weekly MSI Demos
+10. Weekly MSI Demos
     * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/playlist?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
-10. Tutorials
+11. Tutorials
     * [Web Api Tutorial](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D)
     * [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI)
     * [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-with-REST-API-on-MSI)
