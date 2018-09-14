@@ -8,7 +8,7 @@ This page focuses on setting product quantities, settings, and notifications at 
 1. Create or edit products. See the Magento User Guide for specifics on product creation. This guide focuses on inventory management.
 2. [Assign sources](#assigning-products-to-sources-in-the-admin) to the product.
 3. [Set quantities](#modifying-quantities-and-notifications-in-the-admin) per source.
-4. Optional. Set configurations for the product. These settings override configurations at the source, stock, and global level.
+4. Optional. [Set configurations for the product.](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) These settings override configurations at the source, stock, and global level.
 
 For mass updates to select or all products, you have the following options:
 
@@ -40,7 +40,7 @@ For information creating products, see the [Magento User Guide](https://docs.mag
 
 ## Configure inventory defaults
 
-All merchants can configure inventory settings at multiple levels: product > source > stock > global store site. For complete details on these settings, see [Global and Product Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings). For detailed information on backorders, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+All merchants can configure inventory settings at multiple levels: product > source > stock > global store site. For complete details on these settings, see [Global and Product Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings). The page includes configurations and settings at every level. For detailed information on backorders, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
 
 Prior to allocating inventory to sources, you may want to consider your threshold notification configurations. These amounts are deducted from the available quantity to provide the total salable quantity.
 
@@ -50,7 +50,7 @@ The following configurations are available through the Magento Admin.
 * **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock. In MSI, if backorders is enabled, we recommend setting a negative value. This sets a maximum threshold for all orders. For details, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
 * **Notify for Quantity Below** - Typically, this option and value sets the stock quantity to send a notification of low stock for a product. In MSI, it also deducts from the Salable Quantity to ensure you do not oversell a product based on on-hand inventory. You can override this amount per product through Assigned Sources.
 
-## Step 1: Assigning products to sources in the Admin
+## Assigning products to sources in the Admin
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
 
@@ -76,11 +76,13 @@ The following configurations are available through the Magento Admin.
 
 5. Tap **Done** to save. See the next section to review and update the quantity of inventory at each source.
 
-## Step 2: Modifying quantities and notifications in the Admin
+## Modifying quantities and notifications in the Admin
+
+For mass options, see [**Mass Action Tools**](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), APIs in DevDocs [per item](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-items.html) or [bulk](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/bulk-inventory.html), or [**Import and Export Tool**](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data).
 
 To modify quantity and notifications per source for the product:
 
-1. If the product page is not open, on the Admin sidebar, tap **Catalog**. Then, choose **Products**. Select a product to edit. and scroll down the page to the **Sources** area. Each source has a row with settings you can configure. These settings will override configurations at the source, stock, and global levels. 
+1. If the product page is not open, on the Admin sidebar, tap **Catalog**. Then, choose **Products**. Select a product to edit. and scroll down the page to the **Sources** area. Each source has a row with settings you can configure. These settings will override configurations at the source, stock, and global levels.
 
 2. To change the available quantity of product per source, update the **Qty** field.
 
@@ -99,14 +101,9 @@ To modify quantity and notifications per source for the product:
 
 After updating amounts, each product displays the inventory quantity (total available for sale) and salable inventory (quantity minus threshold amounts).
 
-Single Source merchants see normal columns and content per product.
-
-Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock.
+* Single Source merchants see normal columns and content per product.
+* Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
 :--:
 *Quantity per Source*
-
-## Transferring product inventory between sources
-
-We provide a product **Transfer Inventory to Source** feature as part of Mass Action Tools. For details, see [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool).
