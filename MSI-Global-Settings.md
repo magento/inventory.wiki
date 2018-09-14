@@ -8,6 +8,8 @@ MSI supports Magento inventory configuration settings at the product and global 
 * [Inventory options](#inventory-options)
 * [Assigned sources and quantities](#assigned-sources-and-quantities)
 * [Configure global inventory defaults](#configure-global-inventory-defaults)
+* [Configure Stock settings](#configure-stock-settings)
+* [Configure Source settings](#configure-source-settings)
 * [Configure per product settings](#configure-per-product-settings)
 
 A number of settings can also be configured when creating and managing [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) and [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock).
@@ -54,8 +56,6 @@ The following table provides information on all product options and configuratio
 | Notify for Quantity Below | Y | Y | Global | Source | Sets the quantity that triggers a Quantity Below notification, warning of low stock. This amount is deducted from the Salable Quantity. |
 | Enable Qty Increments | Y  | Y | Global | Stock | Sets if the product can be sold in quantity increments. If enabled, enter the quantity of products that must be purchased in an incremental step. |
 | Automatically Return Credit Memo Item to Stock | N | Y | Global | Stock | The system handles stock returns automatically. |
-
-
 
 ## Configure global inventory defaults
 
