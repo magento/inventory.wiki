@@ -15,9 +15,11 @@ Depending on your store and sales, you may want to enable backorders globally fo
 
 We recommend configuring specific thresholds and settings to best support backorders.
 
-### Out-of-Stock thresholds
+### Out-of-Stock Threshold
 
-Use a negative value for this threshold to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value set at the other levels.
+For **Out-of-Stock Threshold**, use a negative value for this threshold if you enable backorders to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value set at the other levels.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** If backorders is enabled at some level of configurations, we recommend a negative value for **Out-of-Stock Threshold**. If the value is positive due to [configuration fall back and dependencies](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#configuration-fall-back), the value is ignored and treated as 0.
 
 The following is an example:
 
@@ -41,6 +43,8 @@ When customers purchase over 25 products, new orders enter as backorders. As the
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-storefront-xleft.png)
 :--:
 *Remaining X products*
+
+### Notify for Quantity Below
 
 The **Notify for Quantity Below** configuration option is configurable at the Global, Source, and Product level. It sends an email notification when a product's quantity reaches a low quantity. For this example, the notification sends when the product has a quantity of 10 or less. When backorders are enabled, the Notify for Quantity Below is not deducted from the Salable Quantity.
 

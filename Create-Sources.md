@@ -75,7 +75,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
     :--:
     *Contact Info*
 
-5. Enter the physical Address Data for the location:
+5. Enter the physical **Address Data** for the location:
 
     * (Required) Choose the **Country** where the inventory source is located.
 
@@ -91,7 +91,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
     :--:
     *Address Data*
 
-6. Under Configurations, complete optional configurations for the source. These settings affect all products assigned to the source.
+6. Under **Configurations**, complete optional configurations for the source. These settings affect all products assigned to the source.
 
     * Enable or disable Backorders for all products at the source level. To modify, clear the **Use Config Settings** checkbox and select an option from the drop-down menu:
 
