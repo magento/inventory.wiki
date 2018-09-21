@@ -1,4 +1,8 @@
-When first accessing MSI, all products and quantities are assigned to the Default Source. Single and Multi Source merchants can update sources, inventory quantities, and thresholds per supported product.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports all MSI development.
+
+***
+
+When first accessing Magento with MSI, all products and quantities are assigned to the Default Source. Single and Multi Source merchants can update sources, inventory quantities, and thresholds per supported product.
 
 * Single Source merchants can update product quantities for the Default Source; this is the total amount of products available for sale.
 * Multi Source merchants can assign multiple sources and quantities per product for each location (warehouses, stores, drop shippers, etc). We recommend having [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) added prior to setting product inventory amounts.
