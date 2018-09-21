@@ -1,4 +1,10 @@
-Multi Source Inventory introduces new features to Magento to better support multiple sources, sales channels, and sources to clearly track available and salable quantities. This information details the important concepts, features, and process for MSI. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports all MSI development.
+
+
+***
+
+
+Multi Source Inventory (MSI) introduces new features to Magento to better support multiple sources, sales channels, and sources to clearly track available and salable quantities. This information details the important concepts, features, and process for Inventory Management in 2.3. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
 :--:
@@ -7,7 +13,7 @@ Multi Source Inventory introduces new features to Magento to better support mult
 A high-level look at the process:
 
 1. A customer shops in a sales channel, like a website.
-2. Products add to the cart. MSI verifies the total available inventory for added products across all sources.
+2. Products add to the cart. Magento verifies the total available inventory for added products across all sources.
 3. Reservations generate and set aside inventory quantities as products are purchased. Actual inventories are not deducted yet.
 5. Single orders generate into Magento for single and multiaddress orders (many single orders per address).
 6. When invoicing and shipping the product, you verify the inventory and recommendations for shipment. Fulfill the order by shipping from one or more sources, using MSI recommendations or overriding to send partial amounts, and so on.
@@ -21,7 +27,7 @@ A source can have priority in the scope of stock in one warehouse, but not neces
 
 For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses, and services in key locations with limited availability. 
 
-You start with a Default Source you can update but not disable. This source is used by Single Source Merchants and for product migration. You always need a default source. <!-- default role will be available in Milestone2 -->
+You start with a Default Source you can update but not disable. This source is used by Single Source Merchants and for product migration. You always need a default source. 
 
 The following diagram helps define the Sources for a Bicycle Shop merchant, available to stocks and accessible by the SSA.
 
