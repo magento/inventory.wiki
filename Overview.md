@@ -93,7 +93,7 @@ For a fresh install, see the [Magento DevDocs Installation Guide](https://devdoc
 
 #### Fresh MSI and Magento Install
 
-You can install MSI Beta1 on top of your Magento 2.3.0-beta2 or 2.3.0-beta. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly.
+You can install MSI Beta on top of your Magento 2.3.0-beta2. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly.
 
 We provide the [Magento Inventory Composer Installer](https://github.com/magento-engcom/inventory-composer-installer) to install the stand-alone [Magento Inventory Metapackage](https://github.com/magento-engcom/inventory-composer-metapackage).
 
