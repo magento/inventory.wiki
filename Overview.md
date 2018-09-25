@@ -116,11 +116,20 @@ For full installation information for 2.3, see the [DevDocs installation guide](
 
 When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).
 
-**Note:** If you have issues or receive an error, please provide the issue or message in the Community Engineering [MSI Slack](https://magentocommeng.slack.com/messages/C5FU5E2HY). We will verify and provide updates. For example: `The requested package magento/inventory-composer-metapackage could not be found in any version`.
+### Upgrading from Magento 2.3-alpha/MSI Beta 1 to 2
 
-### Upgrading from Alpha/Beta 1 to 2
+The intent for final released MSI is to seamlessly install with v2.3. If you are upgrading from Magento 2 v2.3.0-alpha and MSI 1.0.0-beta, you may encounter additional modules during the upgrade. 
 
-The intent for final released MSI is to seamlessly install with v2.3. If you are upgrading from Magento 2 v2.3.0-alpha and MSI 1.0.0-beta, you may encounter additional modules and potential issues. We are tracking this situation in this [GitHub issue](https://github.com/magento-engcom/msi/issues/1689). More information will be provided. 
+When upgrading from Magento 2.3-alpha to 2.3.0-beta and MSI 1.0.0-beta to 1.0.0-beta2, you will need the following modules added to `config.php`:
+
+```
+        'Magento_InventorySourceDeductionApi' => 0,
+        'Magento_InventoryGroupedProductIndexer' => 0,
+        'Magento_InventoryGroupedProductAdminUi' => 0,
+        'Magento_InventoryBundleProductAdminUi' => 0 
+```
+
+You may need to actively enable these modules. We are tracking this situation in this [GitHub issue](https://github.com/magento-engcom/msi/issues/1689). More information will be provided. 
 
 ## Get Started with MSI
 
