@@ -89,11 +89,11 @@ For a fresh install, see the [Magento DevDocs Installation Guide](https://devdoc
 
 ### Beta MSI Install
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This information will be updated for Magento 2.3.0-beta shortly. Keep watching for updates!
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This information covers installs for 2.3.0 Beta.
 
 #### Fresh MSI and Magento Install
 
-You can install MSI Beta1 on top of your Magento 2.3.0-alpha or 2.3.0-beta. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly.
+You can install MSI Beta1 on top of your Magento 2.3.0-beta2 or 2.3.0-beta. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly.
 
 We provide the [Magento Inventory Composer Installer](https://github.com/magento-engcom/inventory-composer-installer) to install the stand-alone [Magento Inventory Metapackage](https://github.com/magento-engcom/inventory-composer-metapackage).
 
@@ -101,9 +101,9 @@ Add the following lines to your `composer.json`:
 
 ```
 "require": {
-    "magento/product-community-edition": "2.3.0-alpha",
-    "magento/inventory-composer-metapackage": "1.0.0-beta"
-  },
+        "magento/product-community-edition": "2.3.0-beta2",
+        "magento/inventory-composer-metapackage": "1.0.0-beta2"
+    },
 ```
 
 **Note for Magento Commerce 2.3.0-alpha/beta:** The `ScalableInventory` module is no longer included with Magento Commerce 2.3. MSI replaces this module. No additional changes are required for a fresh install.
@@ -112,7 +112,7 @@ For full installation information for 2.3, see the [DevDocs installation guide](
 
 #### Upgrading to MSI
 
-**Important for Magento Commerce 2.3.0-alpha:** Prior to upgrading to 2.3.0-alpha and MSI Beta 1.0.0, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
+**Important for Magento Commerce 2.3.0-beta:** Prior to upgrading to beta, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
 
 When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).
 
