@@ -81,7 +81,7 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-MSI is supported in Magento Open Source v2.3-alpha and Magento Commerce v2.3-alpha. You can install a fresh Magento version or upgrade to v2.3-alpha and install the MSI extension. The MSI extension is installed by default in Magento v2.3-alpha.
+MSI is supported in Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2. You can install a fresh Magento version or upgrade to v2.3.0-beta2 and install the MSI extension. The final release of GA v2.3 will include MSI as part of the install, without requiring additional steps.
 
 As an extension, MSI may have updates and releases apart from Magento Open Source and Magento Commerce.
 
