@@ -69,10 +69,10 @@
     * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/playlist?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
 11. Tutorials
     * [Web Api Tutorial](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D)
-    * [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI)
-    * [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-with-REST-API-on-MSI)
-    * [Create a downloadable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-with-REST-API-on-MSI)
-    * [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-with-REST-API-on-MSI)
+    * [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-%5BWeb-API-Tutorial%5D)
+    * [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D)
+    * [Create a downloadable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-%5BWeb-API-Tutorial%5D)
+    * [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-%5BWeb-API-Tutorial%5D)
     * [Order Processing with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Order-Processing-with-REST-API-on-MSI)
 
 
