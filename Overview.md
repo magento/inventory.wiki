@@ -4,9 +4,9 @@
 
 ***
 
-The Magento Multi Source Inventory (MSI) extension enhances inventory management, enabling you to manage inventory for a single or across multiple locations and sales channels with concurrent checkout protection and shipment matching algorithms. MSI features and algorithms best support single and multisite configurations with multiple inventory sources fulfilling orders. If you have a single store and website with one source, you may not need to enable and use MSI immediately. As your business expands and changes, add more stock, sources, update inventory, and extend to new sales channels as you need.
+The Magento Multi Source Inventory (MSI) extension enhances Inventory Management, enabling you to manage inventory for a single or across multiple locations and sales channels with concurrent checkout protection and shipment matching algorithms. These Inventory Management features and algorithms best support single and multisite configurations with multiple inventory sources fulfilling orders. Single source merchants gain benefits as well with product stock management, concurrent checkout, and ease of expanding to multi-source inventory management. As your business expands and changes, these features help you scale by adding more stock and sources, updating quantities, and extending to new sales channels.
 
-MSI features help all merchants regardless of size, and scales as your business grows. It supports all product types, simple to bundle products, including downloads and virtual products. Manage your inventory regardless of warehouse location, type of product or service, or sales channel. Automatically ship from multiple warehouses, brick-and-mortar stores, distribution centers, and drop shipping to complete orders with a focus on balanced inventory, shipping costs, and more.
+Inventory Management supports all product types, simple to bundle products, including downloads and virtual products. With extensive Multi Source Inventory features, manage your inventory regardless of warehouse location, type of product or service, or sales channel. Automatically ship from multiple warehouses, brick-and-mortar stores, distribution centers, and drop shipping to complete orders with a focus on balanced inventory, shipping costs, and more.
 
 Inventory Management in 2.3 gives you the ability to:
 
@@ -24,17 +24,17 @@ Inventory Management in 2.3 gives you the ability to:
 * Extend algorithms for customized source and order matching per sales channel
 * Integrate with 3rd party inventory systems, warehouses, and order management using MSI APIs
 
-At the heart of MSI are advanced algorithms and features to ensure smooth stock tracking and order fulfillment across your multiples sources and websites. With concurrent checkout, MSI tracks and reserves sales, preventing concurrent sales from overselling your available stock. The source selection algorithm manages the reservation of stock, prioritizes the fulfillment across your sources using warehouse stock prior to store inventory, and finally deducts inventory for a source when creating a shipment.
+At the heart of Inventory Management and MSI are advanced algorithms and features to ensure smooth stock tracking and order fulfillment across your multiples sources and websites. With concurrent checkout, Magento tracks and reserves sales, preventing concurrent sales from overselling your available stock. The Source Selection Algorithm manages the reservation of stock, prioritizes the fulfillment across your sources using warehouse stock prior to store inventory, and finally deducts inventory for a source when creating a shipment.
 
 This guide introduces these concepts, examines the algorithms, and details steps to get started with Inventory Management for Single Source and Multi Source merchants.
 
 ## Understanding MSI features
 
-For a detailed view into MSI/Inventory Management features and processes, see [**MSI features and processes**](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes). The following diagram and terms provide a quick introduction.
+For a detailed view into Inventory Management and MSI features and processes, see [**MSI features and processes**](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes). The following diagram and terms provide a quick introduction.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
 :--:
-*Multi Source Inventory management in Magento*
+*Multi Source Inventory Management in Magento*
 
 * **Sources** are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. MSI leverages the quantities and salable quantities per stock and manages inventory amounts automatically for managed products and orders. If you have 1 source, you are considered in Single Source mode. If you have multiple sources, you are considered in Multi Source mode.
 
@@ -54,11 +54,13 @@ For a detailed view into MSI/Inventory Management features and processes, see [*
 
 ### Bulk Editing Product Inventory
 
-For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. MSI supports assigning inventory amounts using the Mass Action Transfer utility and [Export - Import features](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) using `.csv` files.
+For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. Inventory Management supports assigning inventory amounts using the Mass Action Transfer utility, [Export - Import features](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) using `.csv` files, and APIs for mass management.
 
 MSI has an advanced inventory Export - Import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
 
 [Mass actions](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) also support bulk operations to assign sources, unassign sources, and mass transfer all inventory between sources. 
+
+For API information, see [APIs and DevDocs content](#apis-and-devdocs-content].
 
 ### User roles
 
@@ -66,7 +68,7 @@ MSI adds user role resources (ACLs) for allowing or restricting Admin user actio
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-acl.png)
 :--:
-*MSI User Role Resources - ACLs*
+*New Inventory Management User Role Resources - ACLs*
 
 ### APIs and DevDocs content
 
@@ -81,11 +83,13 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-MSI is supported in Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2. You can install a fresh Magento version or upgrade to v2.3.0-beta2 and install the MSI extension. The final release of GA v2.3 will include MSI as part of the install, without requiring additional steps.
+The MSI extension is supported in Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2. MSI will also be supported in Magento Commerce Cloud v2.3 GA. You can install a fresh Magento version or upgrade to v2.3.0-beta2 and install the MSI extension. 
 
 As an extension, MSI may have updates and releases apart from Magento Open Source and Magento Commerce.
 
 For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html).
+
+The MSI extension will be installed and enabled with the final Magento Open Source, Commerce, and Commerce Cloud 2.3 GA packages. Additional steps will not be required for installing and enabling the new Inventory Management features in that package. MSI will also work alongside B2B and Magento bundled extensions.
 
 ### Beta MSI Install
 
@@ -133,4 +137,4 @@ You may need to actively enable these modules. We are tracking this situation in
 
 ## Get Started with MSI
 
-With MSI installed, you can get started! See [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI) for initial changes, migration, and recommended steps for Single and Multi Source merchants.
+With MSI installed, you can get started with Inventory Management! See [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI) for initial changes, migration, and recommended steps for Single and Multi Source merchants.
