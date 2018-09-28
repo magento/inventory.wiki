@@ -35,7 +35,7 @@ For example, you may configure backorders differently across your store. You may
 
 * Globally: Disable backorders for the store
 * Stock: Enable backorders for all assigned sources
-* Product: Disable backorders for a specific product
+* Product: Disable backorders for a specific product on all sources except one
 
 When Magento checks if backorders are capable for that product, it will deny orders when the quantity reaches zero, despite the Stock enabling backorders for that source.
 
