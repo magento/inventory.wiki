@@ -4,11 +4,11 @@
 ***
 
 
-Multi Source Inventory (MSI) introduces new features to Magento to better support multiple sources, sales channels, and sources to clearly track available and salable quantities. This information details the important concepts, features, and process for Inventory Management in 2.3. 
+Multi Source Inventory (MSI) introduces new features to Magento Inventory Management to better support multiple sources, sales channels, and sources to clearly track available and salable quantities. These features scale and support Single Source and Multi Source merchants as their business changes.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
 :--:
-*Multi Source Inventory management in Magento*
+*Multi Source Inventory Management in Magento*
 
 A high-level look at the process:
 
@@ -21,7 +21,7 @@ A high-level look at the process:
 
 ## Sources
 
-[Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and MSI automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services. 
+[Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and Inventory Management automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services. 
 
 A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order.
 
@@ -58,7 +58,7 @@ The following diagram helps define how a Stock works in relation to Sources and 
 :--:
 *Relation of Sources and Sales Channels to Stocks*
 
-The example tracks the inventory of Sample Product 1 in MSI. The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
+The example tracks the inventory of Sample Product 1. The merchant has four Sales Channels including an eBay Marketplace and three websites (Germany, Netherlands, and the UK). The stores have an **Only X Left** threshold of 5 configured. The merchant creates three Stocks with assigned Sales Channel websites: two websites (DE and NL) to one stock and individual stocks for the marketplace (eBAY) and other website (UK).
 
 For example, Bicycle Shop UK Stock accesses inventory from all three sources. MSI aggregates totals and handles inventory reservations through the stock:
 
@@ -70,7 +70,7 @@ As a result, customers can purchase up to 55 of the product from UK stock. As pr
 
 ## Salable Quantity
 
-MSI introduces a Salable Quantity displayed through the Product grid. The value displays in a column next to Quantity per product. Only Multi Source merchants will see this value displayed. The amount is an aggregated total of product inventory available for purchase for a stock. MSI calculates by subtracting the Out-of-Stock threshold from the Quantity per source, adding together all sources assigned to each stock. 
+MSI introduces a Salable Quantity displayed through the Product grid. The value displays in a column next to Quantity per product for Multi Source merchants. The amount is an aggregated total of product inventory available for purchase for a stock. MSI calculates this amount by subtracting the Out-of-Stock threshold from the Quantity per source, adding together all sources assigned to each stock. 
 
 The amount also subtracts any reservations active for the stock. Reservations represent product quantities on-hold that are currently ordered but not shipped. This amount calculates a virtual total of all product inventory per stock.  
 
