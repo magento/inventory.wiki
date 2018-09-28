@@ -80,7 +80,7 @@ The amount also subtracts any reservations active for the stock. Reservations re
 
 ## Source Selection Algorithm
 
-With multiple source locations, global customers, and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you from tracking inventory salable quantities across all sources to calculating and making recommendations for shipments. 
+With multiple source locations, global customers, and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you from tracking inventory salable quantities across all sources to calculating and making recommendations for partial and full shipments. 
 <!-- SSA primarily aggregates virtual quantities for all products for a sales channel through the stock and assigned sources and recommends product deductions per source when invoicing and shipping the order. Received orders per sales channel initiates the Source Selection Algorithm (SSA) to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources. -->
 
 **Track Inventory:** Using stocks and sources, the SSA checks the sales channel of incoming product requests and determines available inventory:
@@ -90,13 +90,13 @@ With multiple source locations, global customers, and carriers with various ship
 * Reserves inventory quantities at checkout, deducting from in-stock inventory at order processing and shipment
 * Supports backorders with enhanced options for negative thresholds
 
-**Manage Shipments:** The algorithm helps when you process and ship orders. You can run the algorithm to get recommendations on the best sources for shipping the product or override the selections to:
+**Manage Shipments:** The algorithm helps when you process and ship orders. You can run the algorithm to get recommendations for the best sources to ship partial or all products or override the selections to:
 
 * Ship partial shipments, sending only a few products from specific locations and completing the full order at a later date.
 * Ship the entire order from one source.
-* Break the shipments across multiple sources in different amounts to keep a balanced stock across all warehouses and stores.
+* Break the order into partial shipments across multiple sources in different amounts to keep a balanced stock across all warehouses and stores.
 
-SSA is able extensible for third party support and custom algorithms for recommending cost effective shipments.
+The SSA is able extensible for third party support and custom algorithms for recommending cost effective shipments.
 
 **Note:** SSA functions differently for Virtual and Downloadable products, which may not incur shipping costs. In these cases, the system runs the algorithm implicitly when it creates invoices, and always uses the suggested results. You cannot adjust these results for Virtual and Downloadable products.
 <!-- long term, more algorithms will be added, carriers, etc. overrides will allow for carrier changes -->
