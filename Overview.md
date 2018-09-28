@@ -85,6 +85,17 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Starting with Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2 package **TBD**, MSI is installed and enabled as a Core Bundled Extension. No additional installation is required for the new Inventory Management and MSI features.
 
+To install, add the following line to your `composer.json`:
+
+```
+"require": {
+        "magento/product-community-edition": "2.3.0-beta2",
+    },
+``` 
+
+***
+
+
 The MSI extension is supported in Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2. MSI will also be supported in Magento Commerce Cloud v2.3 GA. You can install a fresh Magento version or upgrade to v2.3.0-beta2 and install the MSI extension. 
 
 As an extension, MSI may have updates and releases apart from Magento Open Source and Magento Commerce.
