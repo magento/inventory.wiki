@@ -36,13 +36,12 @@ Customers never see or interact with the SSA as it runs completely in the backgr
 
 ## SSA at Shipment
 
-The Source Selection Algorithm provides recommendations for your shipments. You can access the SSA when creating shipment invoices for an order. Through the SSA, you can run the algorithm at any time to determine the best options for matching ordered quantities and available sources.
+The Source Selection Algorithm provides recommendations for partial and full shipments. You can access the SSA when creating shipment invoices for an order. Through the Ship page, run the Priority algorithm at any time to determine the best options for matching ordered quantities and available sources. The system supports shipping a complete order from one source and breaking the order into multiple partial shipments across multiple sources. You can access these options for immediate fulfillment and staggered shipments to send smaller amounts over a period of time.
 
-To complete and ship an order, it must have completed payment and be invoiced. At this time, you can rerun the SSA and ship, or override the SSA options and manually set the sources and quantities to fulfill shipment.
+To complete and ship an order, it must have completed payment and be invoiced. At this time, you can rerun the SSA for recommendations and ship from one or more sources, or override the SSA recommendations with manually set sources and quantities to fulfill shipment.
 
-* We recommend [rerunning the SSA](#rerun-ssa-and-ship) to review recommendations. 
+* We recommend [rerunning the SSA](#rerun-ssa-and-ship) to review recommendations for every shipment. 
 * If you want to change the selections, you can [override](#override-ssa-recommendations-and-ship) with manual source deductions. 
-* You should use the [override](#override-ssa-recommendations-and-ship) option when shipping a partial order, completing the rest of the shipment at a later date.
 
 ## Rerun SSA and ship
 
