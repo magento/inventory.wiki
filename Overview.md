@@ -60,7 +60,7 @@ MSI has an advanced inventory Export - Import mechanism to export and import dat
 
 [Mass actions](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) also support bulk operations to assign sources, unassign sources, and mass transfer all inventory between sources. 
 
-For API information, see [APIs and DevDocs content](#apis-and-devdocs-content].
+For API information, see [APIs and DevDocs content](#apis-and-devdocs-content).
 
 ### User roles
 
@@ -83,13 +83,15 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Starting with Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2 package **TBD**, MSI is installed and enabled as a Core Bundled Extension. No additional installation is required for the new Inventory Management and MSI features.
+
 The MSI extension is supported in Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2. MSI will also be supported in Magento Commerce Cloud v2.3 GA. You can install a fresh Magento version or upgrade to v2.3.0-beta2 and install the MSI extension. 
 
 As an extension, MSI may have updates and releases apart from Magento Open Source and Magento Commerce.
 
 For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html).
 
-The MSI extension will be installed and enabled with the final Magento Open Source, Commerce, and Commerce Cloud 2.3 GA packages. Additional steps will not be required for installing and enabling the new Inventory Management features in that package. MSI will also work alongside B2B and Magento bundled extensions.
+The MSI extension will be installed and enabled with the final Magento Open Source, Commerce, and Commerce Cloud 2.3 GA packages. Additional steps will not be required for installing and enabling the new Inventory Management features in that package. 
 
 ### Beta MSI Install
 
