@@ -83,7 +83,8 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Starting with Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2 package **TBD**, MSI is installed and enabled as a Core Bundled Extension. No additional installation is required for the new Inventory Management and MSI features.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When v2.3.0-beta9 is available for Magento Open Source and Magento Commerce, MSI will be embedded in the package as a Core Bundled Extension. More details will be released at that time.
+/<!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Starting with Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2 package **TBD**, MSI is installed and enabled as a Core Bundled Extension. No additional installation is required for the new Inventory Management and MSI features.
 
 To install, add the following line to your `composer.json`:
 
@@ -92,11 +93,9 @@ To install, add the following line to your `composer.json`:
         "magento/product-community-edition": "2.3.0-beta2",
     },
 ``` 
+-->
 
-***
-
-
-The MSI extension is supported in Magento Open Source v2.3.0-beta2 and Magento Commerce v2.3.0-beta2. MSI will also be supported in Magento Commerce Cloud v2.3 GA. You can install a fresh Magento version or upgrade to v2.3.0-beta2 and install the MSI extension. 
+The MSI extension is supported in the latest 2.3 beta packages for Magento Open Source and Magento Commerce. MSI will also be supported in Magento Commerce Cloud v2.3 GA. You can install a fresh Magento version or upgrade to the latest v2.3.0-beta package and install the MSI extension. 
 
 As an extension, MSI may have updates and releases apart from Magento Open Source and Magento Commerce.
 
@@ -106,20 +105,20 @@ The MSI extension will be installed and enabled with the final Magento Open Sour
 
 ### Beta MSI Install
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This information covers installs for 2.3.0 Beta.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This information covers installs for 2.3.0 Beta. The Beta release package numbers will update weekly.
 
 #### Fresh MSI and Magento Install
 
-You can install MSI Beta on top of your Magento 2.3.0-beta2. For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly.
+You can install MSI Beta on top of your Magento 2.3.0-beta8 (September 28, 2018). For a fresh installation, MSI modules will preserve default behavior and will be installed and enabled if unless configured explicitly.
 
 We provide the [Magento Inventory Composer Installer](https://github.com/magento-engcom/inventory-composer-installer) to install the stand-alone [Magento Inventory Metapackage](https://github.com/magento-engcom/inventory-composer-metapackage).
 
-Add the following lines to your `composer.json`:
+Add the following lines to your `composer.json`as of September 28, 2018:
 
 ```
 "require": {
-        "magento/product-community-edition": "2.3.0-beta2",
-        "magento/inventory-composer-metapackage": "1.0.0-beta2"
+        "magento/product-community-edition": "2.3.0-beta8",
+        "magento/inventory-composer-metapackage": "1.0.0-beta3"
     },
 ```
 
@@ -133,9 +132,9 @@ For full installation information for 2.3, see the [DevDocs installation guide](
 
 When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).
 
-### Upgrading from Magento 2.3-alpha/MSI Beta 1 to 2
+### Upgrading from Magento 2.3-alpha/MSI Beta 1 to latest
 
-The intent for final released MSI is to seamlessly install with v2.3. If you are upgrading from Magento 2 v2.3.0-alpha and MSI 1.0.0-beta, you may encounter additional modules during the upgrade. 
+The intent for final released MSI is to seamlessly install with v2.3. If you are upgrading from Magento 2 v2.3.0-alpha and MSI 1.0.0-beta1, you may encounter additional modules during the upgrade. 
 
 When upgrading from Magento 2.3-alpha to 2.3.0-beta and MSI 1.0.0-beta to 1.0.0-beta2, you will need the following modules added to `config.php`:
 
