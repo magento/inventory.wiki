@@ -89,7 +89,7 @@ For a fresh install, see the [Magento DevDocs Installation Guide](https://devdoc
 
 ### Beta MSI Install
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When v2.3.0-beta9 is available for Magento Open Source and Magento Commerce, MSI will be embedded in the package as a Core Bundled Extension. More details will be released at that time.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When v2.3.0-beta8 is available for Magento Open Source and Magento Commerce, MSI will be embedded in the package as a Core Bundled Extension. More details will be released at that time.
 
 This information covers installs for 2.3.0 Beta. The Beta release package numbers will update weekly.
 <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) All MSI and Inventory Management features are embedded as part of the v2.3.0-beta9 package for Magento Open Source and Magento Commerce. By default, MSI is installed and enabled when installing Magento packages. No additional installation is required.
