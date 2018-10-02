@@ -68,7 +68,7 @@ The following configurations are available through the Magento Admin.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
     :--:
-    *Sources Area of Edit Product Page*
+    *Assign Sources Grid of Edit Product Page*
 
 3. To add a source, tap **Assign Sources**. The **Assign Sources** page displays.
 
