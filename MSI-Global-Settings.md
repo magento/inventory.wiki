@@ -22,7 +22,7 @@ Configurations override or apply in the following path of inheritance: Product >
 
 When Magento checks for custom settings to apply, it follows this order:
 
-1. Magento checks for custom settings at the Product level.
+1. Magento checks for custom settings at the Product level Source Assignment grid. If set to default, it checks in the Advanced Inventory settings.
 2. If **Use Config Settings** is selected for the product settings, it checks for a value at the Source and Stock level.
 3. If **Use Config Settings** is selected for Source and Stock, it checks for a value at the store system configuration. This setting is accessible through the Stores > Configuration > Inventory page.
 4. If the **Use system value** is selected, the default system value is used (displayed as faded content).
