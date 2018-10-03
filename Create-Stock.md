@@ -59,7 +59,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
     The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority.
 
-7. Under **Configuration**, set optional configurations for the stock. These settings affect all assigned sources and corresponding products. The following are notable settings. For a description of configurations, see [Global and Product  Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
+<!-- 7. Under **Configuration**, set optional configurations for the stock. These settings affect all assigned sources and corresponding products. The following are notable settings. For a description of configurations, see [Global and Product  Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
 
     * To use Magento inventory management, ensure **Manage Stock** is set to Yes.
 
@@ -72,7 +72,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-stock-configuration.png)
     :--:
-    *Stock Configuration*
+    *Stock Configuration* -->
 
 7. Save your work:
 
