@@ -90,7 +90,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
     :--:
     *Address Data*
 
-6. Under **Configurations**, complete optional configurations for the source. These settings affect all products assigned to the source.
+<!-- 6. Under **Configurations**, complete optional configurations for the source. These settings affect all products assigned to the source.
 
     * Enable or disable Backorders for all products at the source level. To modify, clear the **Use Config Settings** checkbox and select an option from the drop-down menu:
 
@@ -102,9 +102,9 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-source-configuration.png)
     :--:
-    *Source Configuration*
+    *Source Configuration* -->
 
-7. Save your work:
+6. Save your work:
 
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
