@@ -64,7 +64,7 @@ The following configurations are available through the Magento Admin.
 
 2. Select a product to edit. Scroll down the page to the **Sources** area. This section allows you to modify the source, update inventory quantities, and more.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently, only Simple, Configurable, Virtual, and Downloadable products support multiple sources.  Bundle and Grouped products can be created and managed with only the Default Source and Stock.
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently, only Simple, Configurable, Virtual, Downloadable, and Grouped products support multiple sources.  Bundle products can be created and managed with only the Default Source and Stock.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
     :--:
