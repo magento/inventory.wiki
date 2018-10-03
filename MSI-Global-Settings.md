@@ -10,36 +10,41 @@ MSI supports Magento inventory configuration settings at the product and global 
 * [Inventory options](#inventory-options)
 * [Assigned sources and quantities](#assigned-sources-and-quantities)
 * [Configure global inventory defaults](#configure-global-inventory-defaults)
-* [Configure Stock settings](#configure-stock-settings)
-* [Configure Source settings](#configure-source-settings)
+<!-- * [Configure Stock settings](#configure-stock-settings)
+* [Configure Source settings](#configure-source-settings) -->
 * [Configure per product settings](#configure-per-product-settings)
 
 A number of settings can also be configured when creating and managing [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) and [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock).
 
 ## Configuration Fall Back
 
-Configurations override or apply in the following path of inheritance: Product > Source > Stock > Global Store. With MSI, we introduced a Config Setting option for default setting inheritance found in the Advanced Options (from the Product page), Source, and Stock pages. These settings override configurations saved through Stores > Configurations and system values.
+Configurations override or apply in the following path of inheritance: <!-- Product > Source > Stock > Global Store --> Product Source grid > Product Advanced Options > Global store configuration. <!-- With MSI, we introduced a Config Setting option for default setting inheritance found in the Advanced Options (from the Product page), Source, and Stock pages. These settings override configurations saved through Stores > Configurations and system values. -->
 
 When Magento checks for custom settings to apply, it follows this order:
 
-1. Magento checks for custom settings at the Product level Source Assignment grid. If set to default, it checks in the Advanced Inventory settings.
-2. If **Use Config Settings** is selected for the product settings, it checks for a value at the Source and Stock level.
-3. If **Use Config Settings** is selected for Source and Stock, it checks for a value at the store system configuration. This setting is accessible through the Stores > Configuration > Inventory page.
-4. If the **Use system value** is selected, the default system value is used (displayed as faded content).
+1. Magento checks for custom settings at the Product level in the Source Assignment grid for the **Notify Quantity Use default** option. 
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-settings.png)
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
+    :--:
+    *Assign Sources Grid of Edit Product Page*
+2. If checked to use default, it checks in the Product **Advanced Inventory** settings.
+3. If **Use Config Settings** is selected for the product settings, it checks for a value in the **Stores** > **Configuration** > **Inventory** page. <!-- Source and Stock level. -->
+<!-- 3. If **Use Config Settings** is selected for Source and Stock, it checks for a value at the store system configuration. This setting is accessible through the Stores > Configuration > Inventory page.
+4. If the **Use system value** is selected, the default system value is used (displayed as faded content). -->
+
+<!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-settings.png)
 :--:
-*Setting inheritance order*
+*Setting inheritance order* -->
 
 For example, you may configure backorders differently across your store. You may have backorders configured as follows:
 
-* Globally: Disable backorders for the store
-* Stock: Enable backorders for all assigned sources
-* Product: Disable backorders for a specific product on all sources except one
+* Globally: Enable backorders for the store
+<!-- * Stock: Enable backorders for all assigned sources -->
+* Product: Disable backorders for a specific product 
 
-When Magento checks if backorders are capable for that product, it will deny orders when the quantity reaches zero, despite the Stock enabling backorders for that source.
+<!-- When Magento checks if backorders are capable for that product, it will deny orders when the quantity reaches zero, despite the Stock enabling backorders for that source.  -->
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Technical Notes:** Magento configurations typically consist of _system values configuration_ stored in `system.xml` (cannot be edited by the Magento Admin after installation) and _system configuration_ store in the database (entered and saved through the Magento Admin). This default configuration cannot be changed through the Magento Admin after installation.
+<!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Technical Notes:** Magento configurations typically consist of _system values configuration_ stored in `system.xml` (cannot be edited by the Magento Admin after installation) and _system configuration_ store in the database (entered and saved through the Magento Admin). This default configuration cannot be changed through the Magento Admin after installation. -->
 
 ## Inventory options
 
@@ -68,7 +73,7 @@ Depending on your implementation, you may want to enable or disable Magento mana
 We also support managing stock at different levels for complex management implementations:
 
 * Product - Overrides all settings across the store for management
-* Stock - Overrides global setting, enables/disables inventory management for assigned sources and websites
+<-- * Stock - Overrides global setting, enables/disables inventory management for assigned sources and websites -->
 * Globally - Enables/disables inventory management globally for all products in the catalog unless overriden
 
 ## Configure global inventory defaults
@@ -105,7 +110,7 @@ You can configure global settings for all inventory through the **Stores** > **C
 
 For details on these settings, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
 
-## Configure Stock settings
+<!-- ## Configure Stock settings
 
 For existing or new [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock), you can modify a subset of configuration settings.
 
@@ -132,7 +137,7 @@ For existing or new [Stocks](https://github.com/magento-engcom/msi/wiki/Create-S
 
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
-    *  To save your work on the current source record and enter a new source, choose **Save & New**.
+    *  To save your work on the current source record and enter a new source, choose **Save & New**. 
 
 
 ## Configure Source settings
@@ -162,7 +167,7 @@ For existing or new [Sources](https://github.com/magento-engcom/msi/wiki/Create-
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
-
+-->
 
 ## Configure per product settings
 
@@ -207,7 +212,7 @@ Configurations entered for the product per source overrides all other settings f
 | Quantity | Y | N  | Global   | Source | Available on-hand inventory amount for the product per source. |
 | Notify for Quantity Below | Y | Y  | Global | Source | Sets the quantity that triggers a Quantity Below notification, warning of low stock. This overrides the global threshold. This amount is deducted from the Salable Quantity. |
 | Stock Status | Y  | N  | Global | Source | If the product is currently in stock, set Stock Status to “In Stock.”
-| Backorders  | Y  | Y | Global  | Source | Indicates if Backorders are allowed. The available options include: No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer. Specified on the level of Source, calculated on the Stock level based on assigned Sources. We recommend setting a value for the Out-of-Stock Threshold. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. |
+<!-- | Backorders  | Y  | Y | Global  | Source | Indicates if Backorders are allowed. The available options include: No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer. Specified on the level of Source, calculated on the Stock level based on assigned Sources. We recommend setting a value for the Out-of-Stock Threshold. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. | -->
 
 5. Tap **Save**.
 
