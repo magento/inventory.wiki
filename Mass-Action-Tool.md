@@ -45,7 +45,7 @@ After adding new custom sources, you can add inventory quantities per product or
 
 2. Select the products you want to modify sources. Browse or search to find the products and select those checkboxes.
 
-3. Tap the **Actions** drop-down menu, and choose **Assign Inventory Source**. Tap **OK** to verify.
+3. Tap the **Actions** drop-down menu, and choose **Assign Sources**. Tap **OK** to verify.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-select.gif)
     :--:
@@ -81,7 +81,7 @@ To transfer inventory:
 
 2. Select products you want to transfer inventory. Browse or search to find the products and select those checkboxes.
 
-3. Tap the **Actions** drop-down menu, and choose **Transfer Inventory**. Tap **OK** to verify.
+3. Tap the **Actions** drop-down menu, and choose **Transfer Inventory to Source**. Tap **OK** to verify.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-transfer-selection.gif)
     :--:
