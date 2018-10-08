@@ -66,7 +66,10 @@ The following configurations are available through the Magento Admin.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently, only Simple, Configurable, Virtual, Downloadable, and Grouped products support multiple sources.  Bundle products can be created and managed with only the Default Source and Stock.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
+    <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
+    :--:
+    *Assign Sources Grid of Edit Product Page*-->
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-product-sources-before.png)
     :--:
     *Assign Sources Grid of Edit Product Page*
 
@@ -90,7 +93,11 @@ To modify quantity and notifications per source for the product:
 
 2. To change the available quantity of product per source, update the **Qty** field.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-advanced-inv.png)
+    <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-advanced-inv.png)
+    :--:
+    *Quantity per Source* -->
+
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-product-quantities.png)
     :--:
     *Quantity per Source*
 
@@ -108,6 +115,8 @@ After updating amounts, each product displays the inventory quantity (total avai
 * Single Source merchants see normal columns and content per product.
 * Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock.
 
+The following example assigns US and UK sources and quantities, aggregating for the US and UK Stocks. For example, the US Stock amount aggregates New York Store and Warehouse, Austin Warehouse, and the US and UK Drop Shippers. 
+
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
 :--:
-*Quantity per Source*
+*Quantity per Source and Salable Quantity*
