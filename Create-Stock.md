@@ -28,15 +28,22 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
 1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Stocks**.
 
+   ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-stock.png)
+   :--:
+   *Stock Page* 
+
 2. In the upper-right corner, tap **Add New Stock**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-stock.png)
-:--:
-*New Stock Page*
+   <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-stock.png)
+   :--:
+   *New Stock Page* -->
+   ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stores-inventory-stock-new.png)
+   :--:
+   *New Stock Page* 
 
-2. (Required) Enter a unique **Name** for the stock.
+3. (Required) Enter a unique **Name** for the stock.
 
-3. In **Sales Channels**, assign the stock to one or more listed sales channels. Out-of-the-box, it lists all Magento websites. You can select multiple websites.
+4. In **Sales Channels**, assign the stock to one or more listed sales channels. Out-of-the-box, it lists all Magento websites. You can select multiple websites.
 
     * If you select a website or sales channel assigned to another stock, it will be unassigned from that stock to this one.
     * Any Sales Channels not assigned to a custom stock are assigned to the Default Stock.
@@ -45,9 +52,9 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
     :--:
     *Assign Sales Channel*
 
-4. In **Sources**, click **Assign Sources** to add a source to this stock.
+5. In **Sources**, click **Assign Sources** to add a source to this stock.
 
-5. On the **Assign Sources** page, click the checkboxes for the sources you want to apply to the new stock. Click **Done** to add.
+6. On the **Assign Sources** page, click the checkboxes for the sources you want to apply to the new stock. Click **Done** to add.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when aggregating virtual quantities and determining shipments.
 
@@ -55,7 +62,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
     :--:
     *Assign Sources*
 
-6. Set the prioritization of the sources in the **Assigned Sources** grid.
+7. Set the prioritization of the sources in the **Assigned Sources** grid.
 
     The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority.
 
@@ -74,7 +81,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
     :--:
     *Stock Configuration* -->
 
-7. Save your work:
+8. Save your work:
 
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.

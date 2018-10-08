@@ -36,7 +36,10 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
 2. In the upper-right corner, tap **Add New Source**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source.png)
+    <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source.png)
+    :--:
+    *New Source* -->
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stores-inventory-sources-new.png)
     :--:
     *New Source*
 
