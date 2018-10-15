@@ -14,7 +14,7 @@ You cannot add or update stocks using import-export features.
 * [Export specific source product data](#export-specific-source-product-data)
 * [Import product updates](#import-product-updates)
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When importing products to your Magento instance, they are automatically assigned to the Default Source. To update sources and quantities, use these [import steps](#import-product-updates), [Mass Action Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When importing products to your Magento instance, they are automatically assigned to the Default Source. If you import products with a custom source assigned, the Default Source will still be added with a quantity of 0. To update sources and quantities, use these [import steps](#import-product-updates), [Mass Action Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
 
 For information on basic Magento Import-Export functionality, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/system/data-transfer.html).
 
