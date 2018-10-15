@@ -43,3 +43,7 @@ If you need to manage a source, removing it from SSA calculations and MSI order 
 The code is vital for connecting the source to orders. This is a unique ID for the source and is disabled from editing.
 
 Learn more about [managing sources](https://github.com/magento-engcom/msi/wiki/Create-Sources#manage-sources).
+
+### Q: What happens to product source assignments when I import new products?
+
+When importing products to your Magento instance, they are automatically assigned to the Default Source. To update sources and quantities, use the [Import/Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data), [Mass Action Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
