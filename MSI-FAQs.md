@@ -46,4 +46,6 @@ Learn more about [managing sources](https://github.com/magento-engcom/msi/wiki/C
 
 ### Q: What happens to product source assignments when I import new products?
 
-When importing products to your Magento instance, they are automatically assigned to the Default Source. To update sources and quantities, use the [Import/Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data), [Mass Action Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
+When importing products to your Magento instance, they are automatically assigned to the Default Source. If you import products with a custom source assigned, the Default Source will still be added with a quantity of 0. 
+
+To update sources and quantities, use the [Import/Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data), [Mass Action Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
