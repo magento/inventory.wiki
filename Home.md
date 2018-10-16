@@ -6,7 +6,7 @@ Multi-Source Inventory (MSI) project is designed to enable stock management in m
 
 This project is driven by Magento 2 Community developers and all results of this project will be added to Magento 2 Community Edition
 
-To Join The project send an email to engcom@magento.com and we will add you to **#MSI Slack Channel**
+To Join The project send use the link http://tinyurl.com/engcom-slack to register and join our **#MSI Slack Channel**
 
 ## Scrum Process
 
