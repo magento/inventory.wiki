@@ -63,8 +63,6 @@ To export product data for all sources:
     :--:
     *Export Stock Sources*
 
-3. To filter the exported products for a specific source, scroll to the **Entity Attributes**. For **source_code**, enter the code for the source in the filter field.
-
 4. Tap **Continue**. The file generates and downloads to open and edit.
 
 ## Export specific source product data
