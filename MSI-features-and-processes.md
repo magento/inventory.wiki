@@ -21,32 +21,32 @@ A high-level look at the process:
 
 ## Sources
 
-[Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and Inventory Management automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services. 
+[Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and Inventory Management automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services.
 
 A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order.
 
-For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses, and services in key locations with limited availability. 
+For example, you may have a limited number of products available from your brick-and-mortar locations with an extensive inventory in your warehouses, and services in key locations with limited availability.
 
-You start with a Default Source you can update but not disable. This source is used by Single Source Merchants and for product migration. You always need a default source. 
+You start with a Default Source you can update but not disable. This source is used by Single Source Merchants and for product migration. You always need a default source.
 
 The following diagram helps define the Sources for a Bicycle Shop merchant, available to stocks and accessible by the SSA.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/sources.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-sources.png)
 :--:
 *Sources with Products in MSI*
 
-The example tracks the quantities, thresholds, and calculated salable quantities for a sample product across multiple locations. These include two stores, a warehouse, and a distribution center. 
+The example tracks the quantities, thresholds, and calculated salable quantities for a sample product across multiple locations. These include two stores, a warehouse, and a distribution center.
 
 * The sources are assigned to the products through the catalog.
 * Quantities are tracked per source.
-* Salable quantities are aggregated and calculated for a stock. The amount aggregates all quantities per source assigned to a stock, subtracting the Out-of-Stock Threshold (or MinQty). 
+* Salable quantities are aggregated and calculated for a stock. The amount aggregates all quantities per source assigned to a stock, subtracting the Out-of-Stock Threshold (or MinQty).
 * All sources use the default Notify for Quantity Below amount of 5. The UK Distribution center overrides the notification amount through the source with a setting of 20.
 
 These sources can be assigned to stocks, all quantities available to the SSA for aggregating salable quantities per sales channel.
 
 ## Stock
 
-[Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website. 
+[Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website.
 
 You start with a Default Stock you can update but not disable. This stock is used by Single Source Merchants and for product migration. You always need a default stock. <!-- default role will be available in Milestone2 -->
 
@@ -54,7 +54,7 @@ Sales Channels represent entities selling your inventory. MSI includes Magento s
 
 The following diagram helps define how a Stock works in relation to Sources and Sales Channels for a Bicycle Shop merchant.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stock-diagram.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-salable-qty.png)
 :--:
 *Relation of Sources and Sales Channels to Stocks*
 
@@ -64,15 +64,15 @@ For example, Bicycle Shop UK Stock accesses inventory from all three sources. MS
 
 * For the UK Stock, the salable amount per source is 40, 15, and 5 for a total of 60 after deducting the  **Notify for Quantity Below** per product source.
 * The **Only X Left** for all stores is 5.
-* To determine the final salable quantity for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55. 
+* To determine the final salable quantity for Sample Product 1 through the UK webstore, the total has the threshold of 5 deducted for a final amount of 55.
 
 As a result, customers can purchase up to 55 of the product from UK stock. As products add to carts, reservations track through purchase and deduct inventory at shipment from specified source linked to the stock.
 
 ## Salable Quantity
 
-MSI introduces a Salable Quantity displayed through the Product grid. The value displays in a column next to Quantity per product for Multi Source merchants. The amount is an aggregated total of product inventory available for purchase for a stock. MSI calculates this amount by subtracting the Out-of-Stock threshold from the Quantity per source, adding together all sources assigned to each stock. 
+MSI introduces a Salable Quantity displayed through the Product grid. The value displays in a column next to Quantity per product for Multi Source merchants. The amount is an aggregated total of product inventory available for purchase for a stock. MSI calculates this amount by subtracting the Out-of-Stock threshold from the Quantity per source, adding together all sources assigned to each stock.
 
-The amount also subtracts any reservations active for the stock. Reservations represent product quantities on-hold that are currently ordered but not shipped. This amount calculates a virtual total of all product inventory per stock.  
+The amount also subtracts any reservations active for the stock. Reservations represent product quantities on-hold that are currently ordered but not shipped. This amount calculates a virtual total of all product inventory per stock.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
 :--:
@@ -80,12 +80,12 @@ The amount also subtracts any reservations active for the stock. Reservations re
 
 ## Source Selection Algorithm
 
-With multiple source locations, global customers, and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you from tracking inventory salable quantities across all sources to calculating and making recommendations for partial and full shipments. 
+With multiple source locations, global customers, and carriers with various shipping options and fees, knowing your actual available inventory and finding the best shipment option can be difficult. MSI uses the Source Selection Algorithm (SSA) to do the work for you from tracking inventory salable quantities across all sources to calculating and making recommendations for partial and full shipments.
 <!-- SSA primarily aggregates virtual quantities for all products for a sales channel through the stock and assigned sources and recommends product deductions per source when invoicing and shipping the order. Received orders per sales channel initiates the Source Selection Algorithm (SSA) to update inventory amounts per source, determine the best matching source, and reserve inventory. When you fulfill orders with multiple SKUs, the SSA may set multiple sources to fulfill. As a result, merchants may fulfill orders entirely from one source or in partial shipments between multiple sources. -->
 
 **Track Inventory:** Using stocks and sources, the SSA checks the sales channel of incoming product requests and determines available inventory:
 
-* Calculates the aggregated virtual salable quantity of all assigned sources per stock: aggregates Quantity - Out-of-Stock Threshold per source 
+* Calculates the aggregated virtual salable quantity of all assigned sources per stock: aggregates Quantity - Out-of-Stock Threshold per source
 * Subtracts the Out-of-Stock Threshold amount from salable quantity to protect against overselling and support concurrent checkout
 * Reserves inventory quantities at checkout, deducting from in-stock inventory at order processing and shipment
 * Supports backorders with enhanced options for negative thresholds
@@ -110,21 +110,21 @@ This algorithm considers the configured priority set at the stock level when ful
 * Works through the list of sources in order from top to bottom
 * If the source has a virtual aggregated available stock, it recommends deductions and shipments from that source first.
 * Continues down the list until the order shipment is filled.
-* Skips disabled sources if found in the list 
+* Skips disabled sources if found in the list
 
 ### Custom Algorithms
 
 MSI supports custom development and extensions to add alternative algorithms to prioritize sources. For example, you can have one priority algorithm based upon geography and another based upon expense of stock or a customer attribute. When the cost of stock changes, your implementation can easily change algorithms to ensure the lowest cost.
 
-### Concurrent Checkout 
+### Concurrent Checkout
 
 The Concurrent Checkout feature tracks and reserves sales, preventing sales from overselling stock, but only when each source is assigned to one stock. As products are added to cart and checkout completes, MSI enters a reservation against the aggregated product quantity. This protects the inventory through to shipment, ensuring customers correctly receive their ordered products. Reservations clear when the order is invoiced (deducting quantities) or an order is cancelled before invoice and shipment.
 
-This feature, reservations, and the entire process is transparent to customers. They see information on stock quantities as normal through the product page and notifications through checkout. 
+This feature, reservations, and the entire process is transparent to customers. They see information on stock quantities as normal through the product page and notifications through checkout.
 
 If you assign each source to only one stock, then you will never run into the situation where you could potentially oversell inventory when multiple users are checking out at the same time. In rare cases, you potentially have issues with overselling when you assign one or more sources to more than one stock. The situation may occur when customers compete for the last remaining stock of a product.
 
-## Reservations 
+## Reservations
 
 Instead of immediately deducting or adding product inventory quantities, reservations hold inventory updates until order shipment or product refunds. Reservations work entirely in the backend to automatically update inventory totals. Understanding these holds is helpful for MSI processes.
 
@@ -132,15 +132,15 @@ Instead of immediately deducting or adding product inventory quantities, reserva
 
 Reservations place holds on inventory quantities for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory at the stock level. The reservations remain in place, counting against the salable quantity without deducting from the actual inventory quantity.
 
-The reservations are at the stock level, counting against quantities until the order is invoiced and shipped. When shipping the order, you can use the SSA recommendation or override to manually override the deductions per source. The reservations automatically deduct from the product quantity for the selected source(s). 
+The reservations are at the stock level, counting against quantities until the order is invoiced and shipped. When shipping the order, you can use the SSA recommendation or override to manually override the deductions per source. The reservations automatically deduct from the product quantity for the selected source(s).
 
 The following diagram helps define the process of reservations during an order and through to shipment.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-reservations.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-salable-qty.png)
 :--:
 *Reservations for an Order*
 
-In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves that quantity temporarily for the order, deducting it from the salable quantity. 
+In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves that quantity temporarily for the order, deducting it from the salable quantity.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/salable-qty.png)
 :--:
@@ -150,11 +150,11 @@ As the order is invoiced, you determine the sources and inventory quantities to 
 
 ### Partial shipments
 
-If you send partial shipments, each shipment deducts that amount from your product quantity. Any remaining reservations remain in place until they are also shipped at a later time. This keeps your salable amount current. 
+If you send partial shipments, each shipment deducts that amount from your product quantity. Any remaining reservations remain in place until they are also shipped at a later time. This keeps your salable amount current.
 
 ### Canceled orders
 
-If a customer cancels their order prior to shipment, a new reservation is entered to return the inventory amount to the source. The reservations effectively cancel each other out, not deducting the quantity from any sources.  Other customers can actively purchase those product quantities through the associated stocks and sales channels. 
+If a customer cancels their order prior to shipment, a new reservation is entered to return the inventory amount to the source. The reservations effectively cancel each other out, not deducting the quantity from any sources.  Other customers can actively purchase those product quantities through the associated stocks and sales channels.
 
 ### Refunded orders
 
