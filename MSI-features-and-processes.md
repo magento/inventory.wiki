@@ -136,13 +136,13 @@ The reservations are at the stock level, counting against quantities until the o
 
 The following diagram helps define the process of reservations during an order and through to shipment.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-salable-qty.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-process.png)
 :--:
 *Reservations for an Order*
 
 In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves that quantity temporarily for the order, deducting it from the salable quantity.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/salable-qty.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-salable-qty.png)
 :--:
 *Reservations and Salable Quantity*
 
