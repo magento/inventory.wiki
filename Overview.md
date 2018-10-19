@@ -85,6 +85,12 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 The MSI extension installs as a Core Bundled Extension (CBE) in 2.3 Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package. 
 
+MSI installs via this line as a CBE:
+
+```
+magento/inventory-composer-metapackage = ^1.0.0
+```
+
 For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html).
 
 ### Beta MSI Install
