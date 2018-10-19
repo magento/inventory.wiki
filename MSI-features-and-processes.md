@@ -54,7 +54,7 @@ Sales Channels represent entities selling your inventory. MSI includes Magento s
 
 The following diagram helps define how a Stock works in relation to Sources and Sales Channels for a Bicycle Shop merchant.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-salable-qty.png)
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-stock.png)
 :--:
 *Relation of Sources and Sales Channels to Stocks*
 
