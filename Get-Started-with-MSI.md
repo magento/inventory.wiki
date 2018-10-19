@@ -36,6 +36,7 @@ When first installing or upgrading to v2.3.0-alpha and MSI features, the followi
 * New features are added for order shipments to support partial and multi source shipments.
 * New options are added for [import/export](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) features for modifying SKU associated sources, inventory quantities, and stock status (in/out of stock).
 * New [Mass Action](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) options are added for modifying multiple products with one action.
+* New APIs that completely replace and deprecate APIS for `CatalogInventory` module in Open Source and `ScalableInventory` in Commerce.
 
 You are considered a [Single Source](#single-source-merchant) merchant/mode until you start adding custom sources and stocks to your installation. Single Source merchants can expand and start [Multi-Sourcing](#becoming-a-multi-source-merchant) with a few additional steps. After adding custom sources per location, you automatically become a [Multi Source](#multi-source-merchant) merchant/mode.
 
