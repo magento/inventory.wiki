@@ -14,7 +14,7 @@ MSI supports Magento inventory configuration settings at the product and global 
 * [Configure Source settings](#configure-source-settings) -->
 * [Configure per product settings](#configure-per-product-settings)
 
-A number of settings can also be configured when creating and managing [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) and [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock).
+<!-- A number of settings can also be configured when creating and managing [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) and [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock). -->
 
 ## Configuration Fall Back
 
