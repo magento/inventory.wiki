@@ -128,7 +128,7 @@ When disabled:
 * Stocks do not access inventory quantities from the source for aggregated inventory totals
 * Order shipments cannot be assigned to disabled locations.
 
-(https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot disable the Default Source. You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot disable the Default Source. You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
 <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) We recommend completing orders active for your sources during this time. -->
 
 This option is helpful for the following situations:
