@@ -22,7 +22,7 @@ Configurations override or apply in the following path of inheritance: <!-- Prod
 
 When Magento checks for custom settings to apply, it follows this order:
 
-1. Magento checks for custom settings at the Product level in the Source Assignment grid for the **Notify Quantity Use default** option. 
+1. Magento checks for custom settings at the Product level in the Source Assignment grid for the **Notify Quantity Use default** option.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
     :--:
@@ -40,7 +40,7 @@ For example, you may configure backorders differently across your store. You may
 
 * Globally: Enable backorders for the store
 <!-- * Stock: Enable backorders for all assigned sources -->
-* Product: Disable backorders for a specific product 
+* Product: Disable backorders for a specific product
 
 <!-- When Magento checks if backorders are capable for that product, it will deny orders when the quantity reaches zero, despite the Stock enabling backorders for that source.  -->
 
@@ -68,7 +68,7 @@ The following table provides information on all product options and configuratio
 
 By default, the global setting **Manage Stock** enables when installing or upgrading to Magento 2.3 (with MSI). When enabled, you have access to all Inventory Management features for Single Source and Multi Source management. See the following section on configuring global defaults for details.
 
-Depending on your implementation, you may want to enable or disable Magento management at different levels. For example, if you have an ERP system handling all inventory stock, simply disable this option. 
+Depending on your implementation, you may want to enable or disable Magento management at different levels. For example, if you have an ERP system handling all inventory stock, simply disable this option.
 
 We also support managing stock at different levels for complex management implementations:
 
@@ -97,9 +97,9 @@ You can configure global settings for all inventory through the **Stores** > **C
 5. Under **Product Stock Options**, configure settings. We recommend considering the following:
 
     * Modify the **Notify for Quantity Below**. Clear the **Use system value** checkbox. Enter a product amount for sending a notification of low stock for products. To override this amount per product, use the **Assigned Sources** grid per source or Advanced Inventory product options.
-        * Positive amount: With Backorders disabled, enter a positive amount. 
-        * Zero amount: With Backorders enabled, entering zero allows for infinite backorders. 
-        * Negative amount: With Backorders enabled, we recommend entering a negative amount. The amount is added to the Salable Quantity. For example, enter -50 to allow orders up to this amount. 
+        * Positive amount: With Backorders disabled, enter a positive amount.
+        * Zero amount: With Backorders enabled, entering zero allows for infinite backorders.
+        * Negative amount: With Backorders enabled, we recommend entering a negative amount. The amount is added to the Salable Quantity. For example, enter -50 to allow orders up to this amount.
     * Enable or disable **Backorders**. Select an option from the drop-down menu:
         * No Backorders: Disables backorders for the entire store
         * Allow Qty Below 0: Allows for orders when the product quantity falls below zero
@@ -112,16 +112,20 @@ You can configure global settings for all inventory through the **Stores** > **C
         * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
     * For Inventory Management, **Automatically Return Credit Memo Item to Stock** is set to "No." When submitting a credit memo, you enter and select to return stock to sources.
 
-6. Under **Admin bulk operations** section, configure settings. These options affect Mass Actions. 
+6. Under **Admin bulk operations** section, configure settings. These options affect Mass Actions.
 
-    * Set **Run asynchronously** to run bulk operations asynchronously. These operations include mass product actions including bulk assign sources, unassign sources, and transfer inventory to source. 
+    * Set **Run asynchronously** to run bulk operations asynchronously. These operations include mass product actions including bulk assign sources, unassign sources, and transfer inventory to source.
 
       To enable, you must configure an asynchronous queue manager in a command-line:
 
          ```bin/magento queue:consumer:start async.operations.all```
-    * If enabled, set the **Asynchronous batch size**. 
+    * If enabled, set the **Asynchronous batch size**.
 
 7. Tap **Save Config**.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-global-settings.png)
+:--:
+*Store Inventory Configuration*
 
 For details on these settings, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
 
@@ -152,7 +156,7 @@ For existing or new [Stocks](https://github.com/magento-engcom/msi/wiki/Create-S
 
     *  To save your work and continue editing, tap **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
-    *  To save your work on the current source record and enter a new source, choose **Save & New**. 
+    *  To save your work on the current source record and enter a new source, choose **Save & New**.
 
 
 ## Configure Source settings
