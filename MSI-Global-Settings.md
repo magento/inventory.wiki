@@ -89,24 +89,39 @@ You can configure global settings for all inventory through the **Stores** > **C
 
 3. Tap **Catalog**. Then choose **Catalog** and **Inventory**.
 
-4. Under **Stock Options**, locate the **Only X left** threshold. Clear the **Use system value** checkbox. Enter a positive amount to notify when only X amount are left in inventory. For example, enter 5 to send a notification when the quantity reaches 10 or below.
+4. Under **Stock Options**, configure settings. We recommend considering the following:
 
-5. Under **Product Stock Options**, locate **Notify for Quantity Below**. Clear the **Use system value** checkbox. Enter a product amount for sending a notification of low stock for products. To override this amount per product, use the **Assigned Sources** grid per product.
+    * Update the **Only X left** threshold. Clear the **Use system value** checkbox. Enter a positive amount to notify when only X amount are left in inventory. For example, enter 5 to send a notification when the quantity reaches 10 or below.
+    * To display an “In Stock” or “Out of Stock” message on the product page, set **Display Products Availability In Stock on Storefront** to “Yes.”
 
-6. Under **Product Stock Options**, locate **Backorders**. Clear the **Use system value** checkbox. Select an option from the drop-down menu:
+5. Under **Product Stock Options**, configure settings. We recommend considering the following:
 
-    * No Backorders: Disables backorders for the entire store
-    * Allow Qty Below 0: Allows for orders when the product quantity falls below zero
-    * Allow Qty Below 0 and Notify Customer: Allows for backorders and notifies the customer the order is a backorder
+    * Modify the **Notify for Quantity Below**. Clear the **Use system value** checkbox. Enter a product amount for sending a notification of low stock for products. To override this amount per product, use the **Assigned Sources** grid per source or Advanced Inventory product options.
+        * Positive amount: With Backorders disabled, enter a positive amount. 
+        * Zero amount: With Backorders enabled, entering zero allows for infinite backorders. 
+        * Negative amount: With Backorders enabled, we recommend entering a negative amount. The amount is added to the Salable Quantity. For example, enter -50 to allow orders up to this amount. 
+    * Enable or disable **Backorders**. Select an option from the drop-down menu:
+        * No Backorders: Disables backorders for the entire store
+        * Allow Qty Below 0: Allows for orders when the product quantity falls below zero
+        * Allow Qty Below 0 and Notify Customer: Allows for backorders and notifies the customer the order is a backorder
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Modify the **Out of Stock Threshold** for disabled and enabled backorders. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details.
 
-7. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter a specific amount:
+    * Configure the **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter a specific amount:
+        * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
+        * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
+    * For Inventory Management, **Automatically Return Credit Memo Item to Stock** is set to "No." When submitting a credit memo, you enter and select to return stock to sources.
 
-    * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
-    * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
+6. Under **Admin bulk operations** section, configure settings. These options affect Mass Actions. 
 
-8. Tap **Save Config**.
+    * Set **Run asynchronously** to run bulk operations asynchronously. These operations include mass product actions including bulk assign sources, unassign sources, and transfer inventory to source. 
+
+      To enable, you must configure an asynchronous queue manager in a command-line:
+
+         ```bin/magento queue:consumer:start async.operations.all```
+    * If enabled, set the **Asynchronous batch size**. 
+
+7. Tap **Save Config**.
 
 For details on these settings, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
 
