@@ -18,17 +18,16 @@ MSI supports Magento inventory configuration settings at the product and global 
 
 ## Configuration Fall Back
 
-Configurations override or apply in the following path of inheritance: <!-- Product > Source > Stock > Global Store --> Product Source grid > Product Advanced Options > Global store configuration. <!-- With MSI, we introduced a Config Setting option for default setting inheritance found in the Advanced Options (from the Product page), Source, and Stock pages. These settings override configurations saved through Stores > Configurations and system values. -->
+Configurations override or apply in the following path of inheritance: <!-- Product > Source > Stock > Global Store --> Product **Sources **section overrides Product **Advanced Options** overrides global **Inventory **store configuration. <!-- With MSI, we introduced a Config Setting option for default setting inheritance found in the Advanced Options (from the Product page), Source, and Stock pages. These settings override configurations saved through Stores > Configurations and system values. -->
 
 When Magento checks for custom settings to apply, it follows this order:
 
-1. Magento checks for custom settings at the Product level in the Source Assignment grid for the **Notify Quantity Use default** option.
-
+1. Magento checks for custom settings at the Product level in the **Sources** section. A few settings are available.
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
     :--:
-    *Assign Sources Grid of Edit Product Page*
-2. If checked to use default, it checks in the Product **Advanced Inventory** settings.
-3. If **Use Config Settings** is selected for the product settings, it checks for a value in the **Stores** > **Configuration** > **Inventory** page. <!-- Source and Stock level. -->
+    *Sources section of Edit Product Page*
+2. Magento then checks the Product **Advanced Inventory** settings.
+3. If **Use Config Settings** is selected for settings, Magento checks for a value in the **Stores** > **Configuration** > **Inventory** page. <!-- Source and Stock level. -->
 <!-- 3. If **Use Config Settings** is selected for Source and Stock, it checks for a value at the store system configuration. This setting is accessible through the Stores > Configuration > Inventory page.
 4. If the **Use system value** is selected, the default system value is used (displayed as faded content). -->
 
