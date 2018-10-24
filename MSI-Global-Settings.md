@@ -23,6 +23,7 @@ Configurations override or apply in the following path of inheritance: <!-- Prod
 When Magento checks for custom settings to apply, it follows this order:
 
 1. Magento checks for custom settings at the Product level in the **Sources** section. A few settings are available.
+
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
     :--:
     *Sources section of Edit Product Page*
