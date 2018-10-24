@@ -105,7 +105,7 @@ You can configure global settings for all inventory through the **Stores** > **C
         * Allow Qty Below 0: Allows for orders when the product quantity falls below zero
         * Allow Qty Below 0 and Notify Customer: Allows for backorders and notifies the customer the order is a backorder
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Modify the **Out of Stock Threshold** for disabled and enabled backorders. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details.
+             Modify the **Out of Stock Threshold** for disabled and enabled backorders. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details.
 
     * Configure the **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter a specific amount:
         * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
