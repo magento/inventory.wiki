@@ -127,8 +127,6 @@ If not enough products are available from one source, you will need to repeat th
 
 ## Refund orders and update inventory
 
-**Note:** This information is being revised/in-progress!
-
 You can refund orders (via a credit memo), either in full or in part. For more information on refund credit memos, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/sales/credit-memo-create.html). 
 
 After the order is refunded, enter another credit memo to return the product quantity to the originating source:
