@@ -52,7 +52,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 **Note:** Ensure the order has completed payment and is invoiced prior to shipping.
 
 1. On the Admin sidebar, tap **Sales**. Then, choose **Orders**.
-2. Tap the **View** link for an active order (or your test order).
+2. Tap the **View** link for an active order.
 3. Tap **Ship** on the upper menu bar. The ordered products, quantities, sources, and SSA options display.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-ssa-ship.png)
