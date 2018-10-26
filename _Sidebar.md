@@ -17,12 +17,17 @@
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
 4. DevDocs Documentation
+   * [Inventory Management](https://devdocs.magento.com/guides/v2.3/inventory/index.html)
    * [Order Processing with Multi Source Inventory](https://devdocs.magento.com/guides/v2.3/rest/tutorials/msi-order-processing/index.html)
    * [Managing sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html)
    * [Managing stocks](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-stocks.html)
    * [Link and unlink stocks and sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/link-stocks-sources.html)
    * [Manage source items](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-items.html)
    * [Perform bulk actions](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/bulk-inventory.html)
+   * [Manage Low-Quantity Notifications](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-low-quantity.html)
+   * [Check salable quantities](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/check-salable-quantity.html)
+   * [Manage source selection algorithms](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-selection.html)
+
 5. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
