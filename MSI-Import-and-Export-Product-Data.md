@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports all MSI development.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -41,9 +41,9 @@ When first installing and using MSI, all products are assigned to the Default So
 
 Single Source merchants will not change the source, but can update the quantities across all products quickly. Each row provides a quantity for the SKU. As you add new products to your catalog, they automatically are added to your Default Source and Stock.
 
-Multi Source merchants can add multiple rows per SKU to add sources and update quantities. You need the source's code when adding a new source and adding quantities of stock. 
+Multi Source merchants can add multiple rows per SKU to add sources and update quantities. You need the source's code when adding a new source and adding quantities of stock.
 
-* When adding new products, update source and quantities after creating the products in your catalog. 
+* When adding new products, update source and quantities after creating the products in your catalog.
 * Enter a new row per SKU using the source code and entering an inventory quantity.
 * Update product information for one or more sources. You can add or reduce stock for a specific source, without affecting other sources.
 
@@ -73,7 +73,7 @@ You can export product data for a specific source to update inventory amounts an
 
 2. From the **Entity Type** drop-down menu, select **Stock Sources**. The export only extracts data for products with a SKU.
 
-3. Scroll to the **Entity Attributes**. 
+3. Scroll to the **Entity Attributes**.
 
 4. For **source_code**, enter the code for the source in the filter field. You can find this code through the Source page. Do not select the Exclude checkbox as this option restricts all source data from exporting.
 
@@ -101,4 +101,4 @@ This option fully imports all data from the CSV file. You can further [modify so
     :--:
     *Import Page*
 
-5. Tap **Check Data** and complete the import. 
+5. Tap **Check Data** and complete the import.

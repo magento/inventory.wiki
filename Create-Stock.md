@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports all MSI development.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -30,7 +30,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-stock.png)
    :--:
-   *Stock Page* 
+   *Stock Page*
 
 2. In the upper-right corner, tap **Add New Stock**.
 
@@ -39,7 +39,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
    *New Stock Page* -->
    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stores-inventory-stock-new.png)
    :--:
-   *New Stock Page* 
+   *New Stock Page*
 
 3. (Required) Enter a unique **Name** for the stock.
 

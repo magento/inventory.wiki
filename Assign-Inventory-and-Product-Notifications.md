@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports all MSI development.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -115,7 +115,7 @@ After updating amounts, each product displays the inventory quantity (total avai
 * Single Source merchants see normal columns and content per product.
 * Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock.
 
-The following example assigns US and UK sources and quantities, aggregating for the US and UK Stocks. For example, the US Stock amount aggregates New York Store and Warehouse, Austin Warehouse, and the US and UK Drop Shippers. 
+The following example assigns US and UK sources and quantities, aggregating for the US and UK Stocks. For example, the US Stock amount aggregates New York Store and Warehouse, Austin Warehouse, and the US and UK Drop Shippers.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
 :--:

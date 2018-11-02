@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports all MSI development.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -11,13 +11,13 @@ MSI supports order management through Magento to update inventory for invoices, 
 * [Refund orders and update inventory](#refund-orders)
 * [Cancel unshipped orders](#cancel-unshipped-orders)
 
-For additional information on order management including processing orders, invoices, and shipments, see the [Magento User Guide](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html). 
+For additional information on order management including processing orders, invoices, and shipments, see the [Magento User Guide](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html).
 
 ## MSI supported orders
 
 MSI supports single orders and multiaddress orders without additional configurations, out-of-the-box. As customers or your staff enter orders, MSI tracks inventory using reservations against the salable quantity, deducting from inventory quantity when invoicing and shipping the products.
 
-For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shipping-multiaddress.html), a series of single orders are generated in Magento grouped according to the multiple destination addresses. During checkout, customers select each set of products associated per address during checkout generates as single orders according to the destination address. Each order includes the products associated per address. 
+For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shipping-multiaddress.html), a series of single orders are generated in Magento grouped according to the multiple destination addresses. During checkout, customers select each set of products associated per address during checkout generates as single orders according to the destination address. Each order includes the products associated per address.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-multiship.png)
 :--:
@@ -28,7 +28,7 @@ MSI manages inventory for these multiaddress orders exactly like single orders, 
 <!-- ## SSA at Checkout
 SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
 
-After adding a quantity of products to cart and completing checkout, the SSA runs using the priorities set in stocks. The algorithm works through the priority of sources, verifying the availability of Salable Quantity, option of backorders per product and source if positive quantities not available, and further configurations. 
+After adding a quantity of products to cart and completing checkout, the SSA runs using the priorities set in stocks. The algorithm works through the priority of sources, verifying the availability of Salable Quantity, option of backorders per product and source if positive quantities not available, and further configurations.
 
 Customers never see or interact with the SSA as it runs completely in the background, automatically updating quantity amounts and setting shipment options. The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use. The following image details the source priority for a stock assigned to a UK website sales channel.
 
@@ -40,14 +40,14 @@ The Source Selection Algorithm provides recommendations for partial and full shi
 
 To complete and ship an order, it must have completed payment and be invoiced. At this time, you can rerun the SSA for recommendations and ship from one or more sources, or override the SSA recommendations with manually set sources and quantities to fulfill shipment.
 
-* We recommend [rerunning the SSA](#rerun-ssa-and-ship) to review recommendations for every shipment. 
-* If you want to change the selections, you can [override](#override-ssa-recommendations-and-ship) with manual source deductions. 
+* We recommend [rerunning the SSA](#rerun-ssa-and-ship) to review recommendations for every shipment.
+* If you want to change the selections, you can [override](#override-ssa-recommendations-and-ship) with manual source deductions.
 
 ## Rerun SSA and ship
 
 Before proceeding to shipment, you should rerun the SSA. You can run the algorithm and complete shipping for entire orders or partially for sending smaller amounts over many shipments. If you manually change the deductions and rerun SSA, it clears your changes and presents the latest best matches according to the algorithm.
 
-When you rerun SSA, it checks the current quantities per source, weighing the best deductions in inventory quantities based on the selected algorithm. The initial SSA algorithm determines shipments based on source priority configured on the stock. Additional algorithms will be available in later releases, or through custom code and extensions. 
+When you rerun SSA, it checks the current quantities per source, weighing the best deductions in inventory quantities based on the selected algorithm. The initial SSA algorithm determines shipments based on source priority configured on the stock. Additional algorithms will be available in later releases, or through custom code and extensions.
 
 **Note:** Ensure the order has completed payment and is invoiced prior to shipping.
 
@@ -59,7 +59,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
     :--:
     *Source Selection Shipment in an Order*
 
-4. Tap **Source Selection Algorithm** to rerun and review recommendations. At this time, the down-arrow offers **Source Priority**, recommending shipment according to the source priority list per stock. 
+4. Tap **Source Selection Algorithm** to rerun and review recommendations. At this time, the down-arrow offers **Source Priority**, recommending shipment according to the source priority list per stock.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Later releases will include additional algorithm options in the drop-arrow list.
 
@@ -69,7 +69,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 
 5. The **Items Ordered** table updates with recommended amounts to deduct.
 
-6. For the **Select a Source to Ship from**, select a Source from the drop-down menu matching the recommendation. 
+6. For the **Select a Source to Ship from**, select a Source from the drop-down menu matching the recommendation.
 
 7. Tap **Proceed to Shipment**. Review and complete shipment. The Inventory section displays the source, products shipping, total ordered quantity, and quantity to ship.
 
@@ -89,7 +89,7 @@ If not enough products are available from one source, you will need to repeat th
 
 You can manually override and set each source and quantity of products in an order directly through the **Ship** option. This option is helpful when you want to control every product deduction or when fulfilling partial shipments.
 
-When selected, the **Source Selection** page displays options for selecting a source to ship from, the ordered quantity of product(s), and the currently available sources and salable quantities. Customers are not charged additional amounts when you override and modify quantities per source. 
+When selected, the **Source Selection** page displays options for selecting a source to ship from, the ordered quantity of product(s), and the currently available sources and salable quantities. Customers are not charged additional amounts when you override and modify quantities per source.
 
 **Note:** Ensure the order has completed payment and is invoiced prior to shipping.
 
@@ -101,7 +101,7 @@ When selected, the **Source Selection** page displays options for selecting a so
     :--:
     *Source Selection Shipment in an Order*
 
-4. For the **Select a Source to Ship from**, select a Source from the drop-down menu. The **Qty to Deduct** field is enabled to enter the amount to ship. 
+4. For the **Select a Source to Ship from**, select a Source from the drop-down menu. The **Qty to Deduct** field is enabled to enter the amount to ship.
 
     For this example, the Texas Warehouse is selected with 20 entered. To keep an on-hand quantity, this could be changed to 10 and another warehouse selected to fulfill the order.
 
@@ -127,7 +127,7 @@ If not enough products are available from one source, you will need to repeat th
 
 ## Refund orders and update inventory
 
-You can refund orders (via a credit memo), either in full or in part. For more information on refund credit memos, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/sales/credit-memo-create.html). 
+You can refund orders (via a credit memo), either in full or in part. For more information on refund credit memos, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/sales/credit-memo-create.html).
 
 After the order is refunded, enter another credit memo to return the product quantity to the originating source:
 
@@ -139,7 +139,7 @@ After the order is refunded, enter another credit memo to return the product qua
 
 4. Complete any additions and changes needed for handling refunds in your business.
 
-4. Tap the **Return to Stock** checkbox. The product quantity will return to the specific source. For example, if the product came from a warehouse in New York, the quantity adds back to that source. 
+4. Tap the **Return to Stock** checkbox. The product quantity will return to the specific source. For example, if the product came from a warehouse in New York, the quantity adds back to that source.
 
 5. Complete the credit memo. You can verify the update in stock through the product page.
 

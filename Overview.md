@@ -1,6 +1,15 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) This guide provides merchant information on Magento Multi Source Inventory (MSI) features and project. This information is in-progress and supports all MSI development.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/icon-doc.png) 2.3 MSI User Guide - LIVE - See the following links for the MSI Inventory Management content in the Magneto Admin User Guides:
 
-**Feature Names**: MSI will replace and enhance Inventory Management in Magento for single and multi source merchants. In the final Magento User Guide v2.3, these features will be documented under Managing Inventory and other related pages. 
+* [Magento Open Source](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-management.html)
+* [Magento Commerce](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-management.html)
+* [Magento Commerce B2B](https://docs.magento.com/m2/b2b/user_guide/catalog/inventory-management.html)
+* [Tech Resources](https://magento.com/technical-resources) for all Guides
+
+[Special thanks](https://docs.magento.com/m2/ce/user_guide/magento/magento-extensions.html) to all MSI project Contributors and Maintainers!
+
+***
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -11,7 +20,7 @@ Inventory Management supports all product types, simple to bundle products, incl
 Inventory Management in 2.3 gives you the ability to:
 
 * Support single sourcing and multi-sourcing of products
-    
+
      **Note:** Multi-sourcing supported for [all products](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#magento-product-types) except bundle.
 * Create sources with specific locations (like warehouses and storefronts) and available shipping options
 * Create stock to aggregate a virtual inventory from all or some sources
@@ -27,7 +36,7 @@ Inventory Management in 2.3 gives you the ability to:
 
      **Note:** For B2B to work, those products must currently be associated to the Default Stock. Updates are in progress for a later release to resolve this issue and support custom stocks.
 
-At the heart of Inventory Management and MSI are advanced algorithms and features to ensure smooth stock tracking and order fulfillment across your multiples sources and websites. With concurrent checkout, Magento tracks and reserves sales, preventing concurrent sales from overselling your available stock. The Source Selection Algorithm manages the reservation of stock, prioritizes the fulfillment across your sources using warehouse stock prior to store inventory, and finally deducts inventory for a source when creating a shipment. The SSA also generates recommendations for partial and full shipments sourced from one or more locations, removing the guesswork based on algorithms and source prioritization. 
+At the heart of Inventory Management and MSI are advanced algorithms and features to ensure smooth stock tracking and order fulfillment across your multiples sources and websites. With concurrent checkout, Magento tracks and reserves sales, preventing concurrent sales from overselling your available stock. The Source Selection Algorithm manages the reservation of stock, prioritizes the fulfillment across your sources using warehouse stock prior to store inventory, and finally deducts inventory for a source when creating a shipment. The SSA also generates recommendations for partial and full shipments sourced from one or more locations, removing the guesswork based on algorithms and source prioritization.
 
 This guide introduces these concepts, examines the algorithms, and details steps to get started with Inventory Management for Single Source and Multi Source merchants.
 
@@ -61,13 +70,13 @@ For large catalogs, assigning inventory per source through the Magento Admin may
 
 MSI has an advanced inventory Export - Import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
 
-[Mass actions](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) also support bulk operations to assign sources, unassign sources, and mass transfer all inventory between sources. 
+[Mass actions](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) also support bulk operations to assign sources, unassign sources, and mass transfer all inventory between sources.
 
 For API information, see [APIs and DevDocs content](#apis-and-devdocs-content).
 
 ### User roles
 
-MSI adds user role resources (ACLs) for allowing or restricting Admin user actions for sources and stocks. Find these roles under **Stores** > **Inventory** when editing custom roles per user account. 
+MSI adds user role resources (ACLs) for allowing or restricting Admin user actions for sources and stocks. Find these roles under **Stores** > **Inventory** when editing custom roles per user account.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-acl.png)
 :--:
@@ -86,7 +95,7 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-The MSI extension installs as a Core Bundled Extension (CBE) in 2.3 Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package. 
+The MSI extension installs as a Core Bundled Extension (CBE) in 2.3 Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
 
 MSI installs via this line as a CBE:
 
@@ -106,7 +115,7 @@ To install, add the following line to your `composer.json`:
 "require": {
         "magento/product-community-edition": "2.3.0-beta12",
     },
-``` 
+```
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) As packages release, you may need to update this version.
 
@@ -118,7 +127,7 @@ When upgrading an existing Magento installation, MSI modules will be disabled by
 
 <!-- ### Upgrading from Magento 2.3-alpha/MSI Beta 1 to latest
 
-The intent for final released MSI is to seamlessly install with v2.3. If you are upgrading from Magento 2 v2.3.0-alpha and MSI 1.0.0-beta1, you may encounter additional modules during the upgrade. 
+The intent for final released MSI is to seamlessly install with v2.3. If you are upgrading from Magento 2 v2.3.0-alpha and MSI 1.0.0-beta1, you may encounter additional modules during the upgrade.
 
 When upgrading from Magento 2.3-alpha to 2.3.0-beta and MSI 1.0.0-beta to 1.0.0-beta2, you will need the following modules added to `config.php`:
 
@@ -126,7 +135,7 @@ When upgrading from Magento 2.3-alpha to 2.3.0-beta and MSI 1.0.0-beta to 1.0.0-
         'Magento_InventorySourceDeductionApi' => 0,
         'Magento_InventoryGroupedProductIndexer' => 0,
         'Magento_InventoryGroupedProductAdminUi' => 0,
-        'Magento_InventoryBundleProductAdminUi' => 0 
+        'Magento_InventoryBundleProductAdminUi' => 0
 ```
 
 You may need to actively enable these modules. We are tracking this situation in this [GitHub issue](https://github.com/magento-engcom/msi/issues/1689). More information will be provided. -->
