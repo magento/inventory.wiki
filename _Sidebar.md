@@ -3,6 +3,7 @@
 1. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
 2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
 3. MSI User Guide
+   * [2.3 LIVE User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-management.html)
    * [Overview](https://github.com/magento-engcom/msi/wiki/Overview)
    * [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI)
    * [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes)
