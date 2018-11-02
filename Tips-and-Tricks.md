@@ -51,5 +51,5 @@
 
 6. **_Decrease local test runs times by disabling AllureAdapter_**
 	* Performance of running MFTF tests locally can be significantly improved by removing the MagentoAllureAdapter Module from Codeception and replacing with a standard Allure Adapter
-	*However, this will disable the ability to have Allure reporting from your local runs. The standard adapter will not be usable with MFTF data.
+	* However, this will disable the ability to have Allure reporting from your local runs. The standard adapter will not be usable with MFTF data.
 	* To do so, replace the line `Magento\FunctionalTestingFramework\Allure\Adapter\MagentoAllureAdapter` from the `extensions : enabled ` block of the  `codeception.yml` file to `Yandex\Allure\Adapter\AllureAdapter`
