@@ -5,6 +5,7 @@
 MSI supports order management through Magento to update inventory for invoices, shipments, refunds, and cancellations. The following information details how to use the [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#source-selection-algorithm)(SSA) for shipment recommendations and processes for managing and shipping your orders.
 
 * [MSI supported orders](#msi-supported-orders)
+* [Order Status and Reservations](#order-status-and-reservations)
 * [SSA at Shipment](#ssa-at-shipment)
 * [Rerun SSA and ship](#rerun-ssa-and-ship)
 * [Override SSA recommendations and ship](#override-ssa-recommendations-and-ship)
