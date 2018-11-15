@@ -28,7 +28,49 @@ MSI manages inventory for these multiaddress orders exactly like single orders, 
 
 ## Order and Credit Memo Status and Reservations
 
-Inventory Management supports partial invoicing, payments, shipping, and cancellations per order. 
+Inventory Management supports partial and full invoicing, payments, shipping, and cancellations per order. As you manage an order through processing, invoicing, shipment, and potentially refunds, Magento automatically enters or changes reservations to update the salable quantity for a stock (or sales channel) and the on-hand inventory quantity per source. You do not have to actively access or enter reservations. Completing actions to fulfill or refund an order does it for you.
+
+These reservations always add to your salable quantity, with  positive or negative amounts to increase or decrease quantities. These reservations are compensations, updating your on-hand inventory and salable quantities for up-to-date amounts for your store.
+
+* **Shipments**: After invoicing orders, send partial or full shipments until you fulfill the entire order. Each shipment converts reservation, deducting the amount from the product quantity per source. Reservation compensations enter to update the salable quantity for your stock. If you send partial shipments, each shipment deducts that amount from your product quantity and reservations. Any unshipped product reservations remain in place until they are also shipped at a later time. This keeps your salable amount current, gives you control over product inventory, and supports multiple source shipments and backorders.
+* **Canceled Orders**: If a customer cancels their order prior to shipment (partial or in full), a new reservation is entered to return the inventory amount to the salable quantity. The reservations effectively cancel each other out, not deducting the quantity from any sources. Other customers can actively purchase those product quantities through the associated stocks and sales channels.
+* **Refunded Orders**: If a customer requests a refund, issue the credit memo for the partial or full product amounts. When you receive the returned products, enter a credit memo to provide the funds and update product amounts. When selecting the return to stock option, Magento adds quantities back to the products and sources that shipped the orders and reservation compensations to update salable quantities for the associated stock. 
+
+The following table details order and credit memo status with reservation changes entered by Magento to manage your inventory.
+
+| Order Status | Description | Reservation for Salable Quantity |
+| :------------- | :------------- | :------------- |
+| Open | New and just submitted, no processing | Reservation saved when order is submitted for the stock |
+| Canceled | Canceled in partial or full prior to payment | Reservation compensation entered to return partial or full quantity back to the stock salable quantity |
+| On Hold | Payment and shipping not processed or invoiced | Reservation stays in place |
+| Suspected Fraud | Not processed due to fraud |  If approved or in review, reservation stays in place. If declined, reservation stays in place until merchant makes a decision. If canceled, reservation compensation entered to return  full quantity back to the stock salable quantity.|
+| Pending | Waiting for payment | Reservation stays in place |
+| Processing | Payment processing, not received | Reservation stays in place |
+| Pending Payment | Payment not received | Reservation stays in place |
+| Payment Review | Payment being reviewed for processing and completion | Reservation stays in place |
+| Complete | Paid and shipped in full | Reservation amount deducts from product quantity for the selected source when invoiced partial or in full. Reservation compensation entered to update the total salable quantity. |
+| Closed | Refunded or archived | If archived, no change in quantities. If refunded in partial or full, reservation compensation entered and converted to add back product quantities per source and salable quantity per stock. |
+
+| Credit Memo Status | Description | Reservation for Salable Quantity |
+| :------------- | :------------- | :------------- |
+| Open | The refund is due, not completed | No change in reservations |
+| Refunded | Completed, funds returned | If refunded in partial or full, reservation compensation entered and converted to add back product quantities per source and salable quantity per stock |
+
+### Example Complex Order
+
+Jenny Sanders ordered a number of bikes and clothing for her family for vacations and fun. She sees some great sales on your Biking Adventures store with stock and sources spanning the United States, Canada, and Europe. Time to put in an order!
+
+She buys 2 great park bikes for her daughters, a BMX bike for her son, a lovely mountain bike for herself, and a modern German cross-country bike for her husband. The store had a sale on cute shirts, so she bought some for the whole family to match. See the list of vacation purchases below, the matching SKUs, and the reservations entered against the stock salable quantities.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-order1.png)
+:--:
+*Example order from Biking Adventures*
+
+She shows her family the great finds, but makes some changes. Her girls didn't like the shirts, so she canceled 2 of the 33-BikeFun SKUs. This adds back to the salable quantity stock for Canada. Everything else ships and arrives in time for vacation! This removes inventory from the salable quantity and warehouses that shipped the products. But her husband didn't quite fit in the shirt, so she sent it back for a refund. This adds 1 54-BikeLife shirt back to the Canada stock and warehouse, and removes 1  for the shirt she kept.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-order2.png)
+:--:
+*Example Reservation and Inventory updates*
 
 <!-- ## SSA at Checkout
 SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
