@@ -101,7 +101,7 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 The MSI extension installs as a Core Bundled Extension (CBE) in 2.3.x Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
 
-When you install or upgrade to x2.3.x, MSI is also installed. When v2.3.0 releases for GA, MSI also releases for GA.
+When you install or upgrade to v2.3.x, MSI is also installed. When v2.3.0 releases for GA, MSI also releases for GA.
 
 MSI installs via this line as a CBE:
 
