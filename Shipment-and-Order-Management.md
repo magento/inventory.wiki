@@ -1,11 +1,11 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 ***
 
 MSI supports order management through Magento to update inventory for invoices, shipments, refunds, and cancellations. The following information details how to use the [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#source-selection-algorithm)(SSA) for shipment recommendations and processes for managing and shipping your orders.
 
 * [MSI supported orders](#msi-supported-orders)
-* [Order Status and Reservations](#order-status-and-reservations)
+* [Order and Credit Memo Status and Reservations](#order-status-and-reservations)
 * [SSA at Shipment](#ssa-at-shipment)
 * [Rerun SSA and ship](#rerun-ssa-and-ship)
 * [Override SSA recommendations and ship](#override-ssa-recommendations-and-ship)
@@ -25,6 +25,10 @@ For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shi
 *Multi Address Shipping - MultiShipping*
 
 MSI manages inventory for these multiaddress orders exactly like single orders, allowing for SSA or overrides during shipment, partial shipments, canceling orders, and refunding with stock updates. See the following sections for details.
+
+## Order and Credit Memo Status and Reservations
+
+Inventory Management supports partial invoicing, payments, shipping, and cancellations per order. 
 
 <!-- ## SSA at Checkout
 SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.

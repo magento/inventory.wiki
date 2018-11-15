@@ -9,17 +9,17 @@
    * [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes)
    * [Global and Product Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
-   * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) 
+   * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock)
    * [Assign Inventory and Product Notifications](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications)
    * [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders)
    * [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data)
-   * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) 
+   * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool)
    * [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
 4. DevDocs Documentation
    * [Inventory Management](https://devdocs.magento.com/guides/v2.3/inventory/index.html)
-   * [Order Processing with Multi Source Inventory](https://devdocs.magento.com/guides/v2.3/rest/tutorials/msi-order-processing/index.html)
+   * [Order Processing with Inventory Management](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/index.html)
    * [Managing sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html)
    * [Managing stocks](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-stocks.html)
    * [Link and unlink stocks and sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/link-stocks-sources.html)
@@ -36,9 +36,9 @@
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento-engcom/msi/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
 6. User Scenarios:
-   * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios) 
+   * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios)
    * [Inventory Options List](https://github.com/magento-engcom/msi/wiki/Inventory-Options-List)
-7. Technical Designs:  
+7. Technical Designs:
     * [Module Structure in MSI](https://github.com/magento-engcom/msi/wiki/Module-Structure-in-Magento-MSI)
     * [When should an interface go into the Model directory and when should it go in the Api directory?](https://github.com/magento-engcom/msi/wiki/When-should-an-interface-go-into-the-Model-directory-and-when-should-it-go-in-the-Api-directory%3F)
     * [Source and Stock Item configuration Design and DB structure](https://github.com/magento-engcom/msi/wiki/Inventory-configuration-Design-and-DB-structure)
@@ -80,7 +80,3 @@
     * [Create a downloadable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-%5BWeb-API-Tutorial%5D)
     * [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-%5BWeb-API-Tutorial%5D)
     * [Order Processing with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Order-Processing-with-REST-API-on-MSI)
-
-
-
-
