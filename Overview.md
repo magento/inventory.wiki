@@ -95,25 +95,30 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-The MSI extension installs as a Core Bundled Extension (CBE) in 2.3 Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
+*Release Date*: Magento + MSI 2.3.0 - Currently scheduled for November 2018. Watch the [Magento DevBlog](https://community.magento.com/t5/Magento-DevBlog/bg-p/devblog) for continuing updates.
+*Install Method*: Core Bundled Extension of Magento Open Source and Commerce
+
+The MSI extension installs as a Core Bundled Extension (CBE) in 2.3.x Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
+
+When you install or upgrade to x2.3.x, MSI is also installed. When v2.3.0 releases for GA, MSI also releases for GA.
 
 MSI installs via this line as a CBE:
 
 ```
-magento/inventory-composer-metapackage = ^1.0.0
+magento/inventory-composer-metapackage = ^1.0.2
 ```
 
 For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html).
 
 ### Beta MSI Install
 
-All MSI and Inventory Management features are included when installing or upgrading to Magento Open Source and Commerce Beta as of 2.3.0-Beta12 (Oct 5, 2018). By default, MSI is installed and enabled when installing or upgrading to the Magento beta package. No additional installation is required.
+All MSI and Inventory Management features are included when installing or upgrading to Magento Open Source and Commerce Beta as of 2.3.0-Beta32 (final beta). By default, MSI is installed and enabled when installing or upgrading to the Magento beta package. No additional installation is required.
 
 To install, add the following line to your `composer.json`:
 
 ```
 "require": {
-        "magento/product-community-edition": "2.3.0-beta12",
+        "magento/product-community-edition": "2.3.0-beta32",
     },
 ```
 
@@ -121,9 +126,15 @@ To install, add the following line to your `composer.json`:
 
 ### Upgrading to MSI
 
-**Important for Magento Commerce 2.3.0-beta:** Prior to upgrading to beta, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
+#### Upgrading to Magento Commerce 2.3.0-beta
+Prior to upgrading to beta, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
 
 When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).
+
+#### Upgrading to Magento 2.3.0 GA
+Upgrading to Magento 2.3.0 automatically installs and upgrades with MSI. Follow DevDocs Upgrade Guides for more information. All required and deprecated modules also automatically update accordingly. You do not need to make additional changes or updates. 
+
+With MSI installed, you should have Manage Stock enabled and all MSI features available. To verify and review configurations, see [Configuring Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-configure-inventory-management.html) or [MSI Global Settings(wiki)](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#managing-inventory-in-magento).
 
 <!-- ### Upgrading from Magento 2.3-alpha/MSI Beta 1 to latest
 
