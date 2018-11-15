@@ -66,13 +66,13 @@ She buys 2 great park bikes for her daughters, a BMX bike for her son, a nice mo
 :--:
 *Example order from Biking Adventures*
 
-She shows her family the great finds, but makes some changes. Before payment completes, she cancels 2 of the 33-BikeFun SKUs (her daughters did not like them). This is a partial cancelation due to payment pending, no credit memo needed. To update, Magento adds back to the salable quantity stock for Canada. The order is paid and all products ship, arriving in time for vacation! Magento updates the salable quantity and source quantities for the shipping warehouses for the shipped products. 
+She shows her family the great finds, but makes some changes. Before payment completes, she cancels 2 of the 33-BikeFun SKUs (her daughters did not like them). This is a partial cancellation due to payment pending, no credit memo needed. To update, Magento adds back to the salable quantity stock for Canada. The order is paid and all products ship, arriving in time for vacation! Magento updates the salable quantity and source quantities for the shipping warehouses for the shipped products. 
 
 But her husband didn't quite fit in the shirt. Jenny requests a refund and sends back his shirt. When creating the credit memo, this adds 1 54-BikeLife shirt back to the Canada stock and shipping warehouse.
  
-* Shipped products: With products purchased and shipped, Magento updates inventory. Reservation compensations convert to on-hand inventory Quantity deductions from the shipped source. The Salable Inventory updates for the stock.
-* Canceled products: By canceling stock, Magento removes the reservation for that product. Reservation compensation entered to the stock Salable Quantity to add back quantities for the partial cancellation of 2 shirts. This does not affect the inventory Quantity at the source level. 
-* Credit Memo/Refunded product: By returning stock, we need to add back to our quantities. When issuing the Credit Memo, we select to return to stock. Magento adds back inventory Quantity to the shipped source for the product. Reservation compensations enter tto the stock Salable Quantity to increase available stock. 
+* **Shipped products**: With products purchased and shipped, Magento updates inventory. Reservation compensations convert to on-hand inventory Quantity deductions from the shipped source. The Salable Inventory updates for the stock.
+* **Canceled products**: By canceling stock, Magento removes the reservation for that product. Reservation compensation entered to the stock Salable Quantity to add back quantities for the partial cancellation of 2 shirts. This does not affect the inventory Quantity at the source level. 
+* **Credit Memo/Refunded product**: By returning stock, we need to add back to our quantities. When issuing the Credit Memo, we select to return to stock. Magento adds back inventory Quantity to the shipped source for the product. Reservation compensations enter to the stock Salable Quantity to increase available stock. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-order2.png)
 :--:
