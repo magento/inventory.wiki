@@ -95,8 +95,9 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-*Release Date*: Magento + MSI 2.3.0 - Currently scheduled for November 2018. Watch the [Magento DevBlog](https://community.magento.com/t5/Magento-DevBlog/bg-p/devblog) for continuing updates.
-*Install Method*: Core Bundled Extension of Magento Open Source and Commerce
+**Release Date**: Magento + MSI 2.3.0 - Currently scheduled for November 2018. Watch the [Magento DevBlog](https://community.magento.com/t5/Magento-DevBlog/bg-p/devblog) for continuing updates.
+
+**Install Method**: Core Bundled Extension of Magento Open Source and Commerce
 
 The MSI extension installs as a Core Bundled Extension (CBE) in 2.3.x Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
 
@@ -132,7 +133,7 @@ Prior to upgrading to beta, you must disable the `ScalableInventory` module in `
 When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).
 
 #### Upgrading to Magento 2.3.0 GA
-Upgrading to Magento 2.3.0 automatically installs and upgrades with MSI. Follow DevDocs Upgrade Guides for more information. All required and deprecated modules also automatically update accordingly. You do not need to make additional changes or updates. 
+Upgrading to Magento 2.3.0 automatically installs and upgrades with MSI. Follow DevDocs [Software Upgrade Guide](https://devdocs.magento.com/guides/v2.3/comp-mgr/bk-compman-upgrade-guide.html) for more information. All required and deprecated modules also automatically update accordingly. You do not need to make additional changes or updates. 
 
 With MSI installed, you should have Manage Stock enabled and all MSI features available. To verify and review configurations, see [Configuring Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-configure-inventory-management.html) or [MSI Global Settings(wiki)](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#managing-inventory-in-magento).
 
