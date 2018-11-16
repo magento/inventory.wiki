@@ -9,7 +9,8 @@ There are 3 Milestones where we started investigation/design/coding:
 ## Table of Contents
 * [Milestone 1, Minimal Viable Product](#mls1)
 * [Milestone 2, In Work till 31st of August](#mls2)
-* [Milestone 3, Rest of Product Backlog](#mls3)
+* [Milestone 3, Inventory Configuration](#mls3)
+* [Milestone 4, Rest of Product Backlog](#mls4)
 
 
 ###### MLS1
@@ -70,12 +71,12 @@ See **MLS1** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 | ✅ | 1 | Adapt All cache invalidation taking into account new extension points (new Inventory APIs)  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/461)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/461) |
 | ✅ | 3 | Make Source Selection Algorithm to be compatible with: Configurable product  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/457)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/404)|
 | ✅ | 3 | Update/Change source assignment in the existing orders   | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/460) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/460) |
-|  | 10 | Add MSI content to Merchant documentation  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/543) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/543) |
-|  | 10 | MFTF Test Coverage  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
+| ✅| 10 | Add MSI content to Merchant documentation  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/543) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/543) |
+| ✅| 10 | Basic MFTF Test Coverage  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
 
 ###### MLS2
-## Milestone 2: StockItem Configuration, Complex product types support, Mass Inventory re-assignment. 13th of July, 2018 - 31st of August, 2018. Current
-![13% Complete](http://progressed.io/bar/13?title=MLS2%20Progress)
+## Milestone 2: Group product type support, Mass Inventory re-assignment. 13th of July, 2018 - 16th of November, 2018. 
+![100% Complete](http://progressed.io/bar/100?title=MVP%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
@@ -83,18 +84,25 @@ See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 
 | Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
-| **Moved to MLS3** | **L** | Source Item Configuration API | https://github.com/magento-engcom/msi/pull/1553 | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1491)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1491) |
-| **Moved to MLS3** | **XL** | Stock Item Configuration API | https://github.com/magento-engcom/msi/pull/1553 | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1486)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1486) |
-| **Moved to MLS3** | **XL** | Add Support of Multi-Sourcing for Bundle product | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1487)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1487) |
 | ✅ | **L** | Add Support of Multi-Sourcing for Grouped product |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1488)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1488) |
 | ✅ | **L** | Mass Inventory action (re-assign Source Items from/to different sources) |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/863)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/863) |
 | ✅| **S** | Support Negative Threshold for Backorder functionality |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1370)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1370) |
-|  | **L** | Prepare MSI for 2.3 Magento Release |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1493)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1493) |
+| ✅| **L** | Prepare MSI for 2.3 Magento Release |  | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1493)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1493) |
 
 
 ###### MLS3
-## Product Backlog (Further Milestones)
+## Milestone 3: New Inventory Configuration, Full B2B support, Elasticsearch support
 ![0% Complete](http://progressed.io/bar/0?title=MLS3%20Progress)
+
+| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
+| :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
+| **Moved to MLS3** | **L** | Source Item Configuration API | https://github.com/magento-engcom/msi/pull/1553 | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1491)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1491) |
+| **Moved to MLS3** | **XL** | Stock Item Configuration API | https://github.com/magento-engcom/msi/pull/1553 | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1486)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1486) |
+| **Moved to MLS3** | **XL** | Add Support of Multi-Sourcing for Bundle product | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1487)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1487) |
+
+###### MLS4
+## Product Backlog (Further Milestones)
+![0% Complete](http://progressed.io/bar/0?title=MLS4%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
