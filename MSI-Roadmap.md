@@ -99,7 +99,7 @@ See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 |  | **L** | Source Item Configuration API | [1553](https://github.com/magento-engcom/msi/pull/1553) | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1491)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1491) |
 |  | **XL** | Stock Item Configuration API | [1553](https://github.com/magento-engcom/msi/pull/1553) | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1486)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1486) |
 |  | **M** | Full support of Multi-Sourcing in B2B edition  | | |  |
-|  | **M** | Full support of Multi-Sourcing for Elasticsearch adapter  | | |  |
+|  | **M** | Full support of Multi-Sourcing for Elasticsearch adapter  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1890)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1890) |
 |  | **XL** | Add Support of Multi-Sourcing for Bundle product | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1487)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1487) |
 |  | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) | [1866](https://github.com/magento-engcom/msi/pull/1866) | | |
 |  | **XL** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
