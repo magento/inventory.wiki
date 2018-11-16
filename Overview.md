@@ -9,7 +9,11 @@
 
 ***
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) In-Development User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+
+***
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Learn more about [installing and upgrading MSI](#install-and-upgrade-MSI) for 2.3.0!
 
 ***
 
