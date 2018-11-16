@@ -103,6 +103,7 @@ See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 |  | **XL** | Add Support of Multi-Sourcing for Bundle product | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/1487)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1487) |
 |  | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) | [1866](https://github.com/magento-engcom/msi/pull/1866) | | |
 |  | **XL** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
+|  | **L** | Store pickup support for Multi-Source Inventory |  | | |
 
 ###### MLS4
 ## Product Backlog (Further Milestones)
@@ -116,7 +117,6 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) |  | | |
 |  | **M** | Reservation on the level of Source |  | | |
 |  | **M** | Stock Reservation by time (Shopping Cart reservation by time) |  | | |
-|  | **L** | Store pickup support for Multi-Source Inventory |  | | |
 |  | **M** | Performance improvements, cover MSI with PAT scenarious |  | | |
 |  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | | |
 |  | **S** | MSI + Product GraphQL API integration |  | | |
