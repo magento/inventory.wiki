@@ -75,7 +75,7 @@ See **MLS1** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 | ✅| 10 | Basic MFTF Test Coverage  | | | [Epic](https://app.zenhub.com/workspace/o/magento-engcom/msi/issues/450) ![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/450) |
 
 ###### MLS2
-## Milestone 2: Group product type support, Mass Inventory re-assignment. 13th of July, 2018 - 16th of November, 2018. 
+## Milestone 2: Preparation for 2.3.0 Magento release, Group product type support, Mass Inventory re-assignment. Stabilization. 13th of July, 2018 - 16th of November, 2018. 
 ![100% Complete](http://progressed.io/bar/100?title=MVP%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
