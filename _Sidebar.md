@@ -62,7 +62,7 @@
     * [SourceItem Entity Extension](https://github.com/magento-engcom/msi/wiki/SourceItem-Entity-Extension)
     * [Design Document for changing SerializerInterface](https://github.com/magento-engcom/msi/wiki/Design-Document-for-changing-SerializerInterface)
     * [Stock Management for Order Cancelation](https://github.com/magento-engcom/msi/wiki/Stock-Management-for-Order-Cancelation)
-    * [Known Issues in Order Lifecycle](https://github.com/magento-engcom/msi/wiki/List-of-tickets-in-Jira)
+    * [Known Issues in Order Lifecycle](https://github.com/magento-engcom/msi/wiki/Known-Issues)
 8. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
