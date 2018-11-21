@@ -1,4 +1,4 @@
-# List of tickets in Jira related to Order Lifecycle
+# Known issues related to Order Lifecycle
 
 | Status | Release | Issue Description | JIRA Link | Affected MSI component | PRs | 
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
