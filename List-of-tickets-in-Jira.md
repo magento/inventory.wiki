@@ -1,3 +1,5 @@
+# List of tickets in Jira related to Order Lifecycle
+
 | Status | Release | Issue Description | JIRA Link | Affected MSI component | PRs | 
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
 | ✅Fixed | 2.3.0 | Order with simple product after partial cancellation and credit memo has status 'Processing' | [MAGETWO-96262](https://jira.corp.magento.com/browse/MAGETWO-96262) | | |
