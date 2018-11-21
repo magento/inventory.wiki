@@ -2,7 +2,8 @@
 
 1. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
 2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
-3. MSI User Guide
+3. [Known Issues in Order Lifecycle](https://github.com/magento-engcom/msi/wiki/Known-Issues)
+4. MSI User Guide
    * [2.3 LIVE User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-management.html)
    * [Overview](https://github.com/magento-engcom/msi/wiki/Overview)
    * [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI)
@@ -17,7 +18,7 @@
    * [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
-4. DevDocs Documentation
+5. DevDocs Documentation
    * [Inventory Management](https://devdocs.magento.com/guides/v2.3/inventory/index.html)
    * [Order Processing with Inventory Management](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/index.html)
    * [Managing sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html)
@@ -29,16 +30,16 @@
    * [Check salable quantities](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/check-salable-quantity.html)
    * [Manage source selection algorithms](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-selection.html)
 
-5. User Stories
+6. User Stories
     * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento-engcom/msi/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento-engcom/msi/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
-6. User Scenarios:
+7. User Scenarios:
    * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios)
    * [Inventory Options List](https://github.com/magento-engcom/msi/wiki/Inventory-Options-List)
-7. Technical Designs:
+8. Technical Designs:
     * [Module Structure in MSI](https://github.com/magento-engcom/msi/wiki/Module-Structure-in-Magento-MSI)
     * [When should an interface go into the Model directory and when should it go in the Api directory?](https://github.com/magento-engcom/msi/wiki/When-should-an-interface-go-into-the-Model-directory-and-when-should-it-go-in-the-Api-directory%3F)
     * [Source and Stock Item configuration Design and DB structure](https://github.com/magento-engcom/msi/wiki/Inventory-configuration-Design-and-DB-structure)
@@ -62,19 +63,18 @@
     * [SourceItem Entity Extension](https://github.com/magento-engcom/msi/wiki/SourceItem-Entity-Extension)
     * [Design Document for changing SerializerInterface](https://github.com/magento-engcom/msi/wiki/Design-Document-for-changing-SerializerInterface)
     * [Stock Management for Order Cancelation](https://github.com/magento-engcom/msi/wiki/Stock-Management-for-Order-Cancelation)
-    * [Known Issues in Order Lifecycle](https://github.com/magento-engcom/msi/wiki/Known-Issues)
-8. Admin UI
+9. Admin UI
     * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
-9. MFTF Extension Tests
+10. MFTF Extension Tests
     * [Getting Started with MFTF](https://github.com/magento-engcom/msi/wiki/Getting-Started-with-MFTF)
     * [Finding Test Cases to Automate](https://github.com/magento-engcom/msi/wiki/Finding-Test-Cases-to-Automate)
     * [Location of Your Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Your-Tests)
     * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
     * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/Tips-and-Tricks)
-10. Weekly MSI Demos
+11. Weekly MSI Demos
     * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/playlist?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
-11. Tutorials
+12. Tutorials
     * [Web Api Tutorial](https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D)
     * [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-%5BWeb-API-Tutorial%5D)
     * [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D)
