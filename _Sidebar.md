@@ -50,7 +50,7 @@
     * [Source WebAPI](https://github.com/magento-engcom/magento2/wiki/Source-WebAPI)
     * [Sources to Sales Channels mapping](https://github.com/magento-engcom/magento2/wiki/Sources-to-Sales-Channels-Mapping)
     * [Service Contracts MSI](https://github.com/magento-engcom/magento2/wiki/Service-Contracts)
-    * [Reservations](https://github.com/magento-engcom/magento2/wiki/Reservations)
+    * [Salable Quantity Calculation and Mechanism of Reservations](https://github.com/magento-engcom/msi/wiki/Salable-Quantity-Calculation-and-Mechanism-of-Reservations)
     * [StockItem indexation](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)
     * [Web API and How To cover them with Functional Testing](https://github.com/magento-engcom/magento2/wiki/How-to-create-Web-API-and-How-To-cover-them-with-Functional-Testing)
     * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
