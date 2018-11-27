@@ -125,7 +125,24 @@ As it was mentioned above, just initial reservation (when the order is placed) h
 
 ## More sophisticated Computation of Salable Quantity
 
-TBD
+There are some tricky cases of computation for complex order lifecycles, especially if the partial invoice involved, because Magento currently does not provide a possibility to track particular item in the scope of ordered quantity. That's why **system should make an assumption what merchant wants to accomplish** making some operation with an order. Sometimes this is especially tricky taking into account that magento allows to ship non invoiced products. 
+
+Here is the main assumption MSI does. Let's consider next example:
+
+1. Order Placed for SKU-1 in Qty = 10 (Reservation for SKU-1 in Qty -10 created)
+2. Partial Invoice created for Qty = 7 
+3. Partial Shipment created for Qty = 3 (Source Selection Algorithm suggests which source should be deducted and merchant creates shipment compensating Qty +3 with reservation and deducting SourceItem Qty on phisical source)
+4. Credit Memo created for Qty = 5
+
+???
+
+At this point the system should make an assumption and decide whether already Shipped products should be refunded and send back to merchant or system will preferably refund Invoiced, but not shipped products. 
+As Magento currently does not provide this possibility, the inventory system should do it by itself. Thus, **MSI tries to refund Invoiced, but not shipped items first** and if there are not enough such items, MSI would refund already shipped items then.
+Based on the above the system will handle `Credit Memo created for Qty = 5` next way:
+- Current amount of invoiced but not shipped items is 7 - 3 = 4, so system will compensate them first, creating compensational reservation in Qty = +4 
+- Then the system should refund and return to stock one of 3 items which were already shipped, but in this case no need to create Compensational Reservation, as this Qty has been already compensated when Merchant shipped this item. So, in this case just SourceItem quantity is increased on +1 directly.
+
+After step 4. the system will have next reservations created (-10 +3 +4) and the SourceItem quantity deducted by 2, and there are still 3 products awaiting to be handled in the scope of this Order.
 
 ## Reservation API
 
