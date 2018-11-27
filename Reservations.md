@@ -2,6 +2,7 @@
 * [Reservation Mechanism and its APIs](#reservation-mechanism-and-its-apis)
 * [Description of Order Placement operation Step by Step](#description-of-order-placement-operation-step-by-step)
 * [Description of Order Processing](#description-of-order-processing)
+* [More sophisticated Computation of Salable Quantity](#more-sophisticated-computation-of-salable-quantity)
 * [Reservation API](#reservation-api)
 * [Story Tasks on GitHub](#story-tasks-on-github)
 
@@ -121,6 +122,10 @@ As it was mentioned above, just initial reservation (when the order is placed) h
 ![Step 7. Compensational reservation on shipment](https://i.imgur.com/VRgDa0r.png)
 ![Step 8. State of the reservations](https://i.imgur.com/mK9tdRy.png)
 ![Step 9. Clean the reservations](https://i.imgur.com/yNwwMHt.png)
+
+## More sophisticated Computation of Salable Quantity
+
+TBD
 
 ## Reservation API
 
