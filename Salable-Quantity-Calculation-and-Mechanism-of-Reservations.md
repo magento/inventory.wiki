@@ -1,12 +1,12 @@
 ## Table of Contents
-* [Reservation Mechanism and its APIs](#reservation-mechanism-and-its-apis)
+* [General Infrastructure and Reservation Entity](#general-infrastructure-and-reservation-entity)
 * [Description of Order Placement operation Step by Step](#description-of-order-placement-operation-step-by-step)
 * [Description of Order Processing](#description-of-order-processing)
 * [More sophisticated Computation of Salable Quantity](#more-sophisticated-computation-of-salable-quantity)
 * [Reservation API](#reservation-api)
 * [Tasks on GitHub](#tasks-on-github)
 
-##   Reservation Mechanism and its APIs
+##   General Infrastructure and Reservation Entity
 
 ![Reservations in new Inventory](https://i.imgur.com/lEMIhbx.png)
 
