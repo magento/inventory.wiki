@@ -59,6 +59,10 @@ Thus, we make a decision that we can proceed to checkout.
 We do not bind a Reservation to Order placed (by order id, or order item ids), because Order is not the only business event which could emit reservations. For example, one of the features out of MSI product backlog is to introduce Shopping Cart reservations where *fixed time* reservation (say, reservation for 15 minutes) would be created as soon as customer will add a product into his shopping cart to guarantee that particular product is reserved for the customer for particular amount of time, thus he/she can continue shopping and no need immediately proceed to checkout to make sure that he can get desirable product.
 But along with that MSI provides an ability to log Business event which produced given reservation. This data could be found in Reservation **Metadata**, and looks like:
 ```
+mysql> select * from inventory_reservation;
++----------------+----------+------------------------+-----------+----------------------------------------------------------------------------+
+| reservation_id | stock_id | sku                    | quantity  | metadata                                                                   |
++----------------+----------+------------------------+-----------+----------------------------------------------------------------------------+
 |             21 |        2 | configurable -red      |  -13.0000 | {"event_type":"order_placed","object_type":"order","object_id":"8"}        |
 |             22 |        2 | configurable -red      |   13.0000 | {"event_type":"creditmemo_created","object_type":"order","object_id":"8"}  |
 |             23 |        2 | testSimpleProduct2     |  -10.0000 | {"event_type":"order_placed","object_type":"order","object_id":"9"}        |
