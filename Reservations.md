@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Reservation Mechanism and its APIs](#reservation-mechanism-and-its-apis)
 * [Description of Order Placement operation Step by Step](#description-of-order-placement-operation-step-by-step)
+* [Description of Order Processing](#description-of-order-processing)
 * [Reservation API](#reservation-api)
 * [Story Tasks on GitHub](#story-tasks-on-github)
 
@@ -78,24 +79,24 @@ mysql> select * from inventory_reservation;
 |             36 |        1 | testSimpleProduct      |   10.0000 | {"event_type":"order_canceled","object_type":"order","object_id":"13"}     |
 ```
 
-We see Reservation as append-only operation. Like a log of events (in Event Sourcing terms).
+We consider Reservation as append-only operation. Like a log of events (in Event Sourcing terms).
 Our stock calculation for product(SKU) is next: get StockItem Quantity (which represents aggregated amount among all the physical sources for the current Scope/SalesChannel) for particular SKU **plus** all created reservations for this SKU made in the same Scope/SalesChannel.
-So, let’s imagine that Customer A bought 30 items of some product - we create a reservation for this sale.
+So, let’s imagine that Customer A bought 30 items of some product - system creates a reservation for this sale.
 
 `ReservationID - 1 , StockId - 1, SKU - SKU-1, Qty - (-30)`
 
-if the order is canceled we could just create another Reservation
+if the order is canceled the system just creates another Reservation
 
 `ReservationID - 2 , StockId - 1, SKU - SKU-1, Qty - (+30)`
 
-So, **we don't remove or modify already created reservations**, just append another one, which makes quantity correction.
+So, **new Inventory infrastructure doesn't remove or modify already created reservations**, just append another one, which makes quantity correction (we call these kinds of reservations - **compensational** ones).
 
-So, the second reservation would negate the 1st one
+So, the second reservation will compensate the 1st one
 Like (-30) + 30 = 0
 
-Because from the calculation point of view it would be easier to have both negative (<0) and positive (>0) Qty values in Reservations. Like when we placed an order -> we created Reservation with Qty **-30**,
+As from the calculation perspective it would be easier to have both negative (<0) and positive (>0) Qty values in Reservations. Like when we placed an order -> we created Reservation with Qty **-30**,
 when we processed the Order and deducted SourceItems -> we created a reservation with Qty **+30**
-That will provide an efficient way of how can we get Sum of Grouped Reservations.
+That will provide an efficient way of how we can get Sum of Grouped Reservations.
 For example, executing this query:
 ```sql
 select 
@@ -106,6 +107,20 @@ where
   stockId = {%id%} and sku  = {%sku%}
 ```
 pretty simple query, and we've given total reservation qty.
+
+## Description of Order Processing
+
+As it was mentioned above, just initial reservation (when the order is placed) has negative quantity value, all further reservations created while processing given order suppose to compensate the initial one, and finally when the order will come to the finite state (complete|canceled) - the sum of all created reservations while working with it should be ZERO.
+
+![Step 1. Initial State](https://i.imgur.com/637vR5W.png)
+![Step 2. Order Placed](https://i.imgur.com/dVqxeKf.png)
+![Step 3. Reservation after the order placement](https://i.imgur.com/ibjcQRO.png)
+![Step 4. 3 items are refunded](https://i.imgur.com/bTtBf6T.png)
+![Step 5. Compensational reservation after refund](https://i.imgur.com/5pbx9ZR.png)
+![Step 6. Ship rest quantity](https://i.imgur.com/ANcsoEG.png)
+![Step 7. Compensational reservation on shipment](https://i.imgur.com/VRgDa0r.png)
+![Step 8. State of the reservations](https://i.imgur.com/mK9tdRy.png)
+![Step 9. Clean the reservations](https://i.imgur.com/yNwwMHt.png)
 
 ## Reservation API
 
