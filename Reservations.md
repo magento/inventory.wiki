@@ -1,0 +1,1 @@
+Follow new link to this article - [Salable Quantity Calculation and Mechanism of Reservations](https://github.com/magento-engcom/msi/wiki/Salable-Quantity-Calculation-and-Mechanism-of-Reservations)
