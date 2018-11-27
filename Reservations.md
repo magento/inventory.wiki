@@ -4,7 +4,7 @@
 * [Description of Order Processing](#description-of-order-processing)
 * [More sophisticated Computation of Salable Quantity](#more-sophisticated-computation-of-salable-quantity)
 * [Reservation API](#reservation-api)
-* [Story Tasks on GitHub](#story-tasks-on-github)
+* [Tasks on GitHub](#tasks-on-github)
 
 ##   Reservation Mechanism and its APIs
 
@@ -149,19 +149,19 @@ After step 4. the system will have next reservations created (-10 +3 +4) and the
 ### Data Interface
 
 ```php
-<?php
 /**
  * Copyright © Magento, Inc. All rights reserved.
  * See COPYING.txt for license details.
  */
-namespace Magento\InventoryApi\Api\Data;
+declare(strict_types=1);
 
-use Magento\Framework\Api\ExtensibleDataInterface;
-use Magento\InventoryApi\Api\Data\ReservationExtensionInterface;
+namespace Magento\InventoryReservationsApi\Model;
 
 /**
  * The entity responsible for reservations, created to keep inventory amount (product quantity) up-to-date.
- * It is created to have a state between order creation and inventory deduction (deduction of specific SourceItems)
+ * It is created to have a state between order creation and inventory deduction (deduction of specific SourceItems).
+ *
+ * Reservations are designed to be immutable entities.
  *
  * @api
  */
@@ -177,40 +177,47 @@ interface ReservationInterface
     const METADATA = 'metadata';
 
     /**
-     * Get Reservation id
+     * Get Reservation Id
      *
      * @return int|null
      */
-    public function getReservationId();
+    public function getReservationId(): ?int;
 
     /**
-     * Get stock id
+     * Get Stock Id
      *
-     * @param int $stockId
-     * @return void
+     * @return int
      */
-    public function getStockId($stockId);
+    public function getStockId(): int;
 
     /**
      * Get Product SKU
      *
      * @return string
      */
-    public function getSku();
+    public function getSku(): string;
 
     /**
      * Get Product Qty
      *
+     * This value can be positive (>0) or negative (<0) depending on the Reservation semantic.
+     *
+     * For example, when an Order is placed, a Reservation with negative quantity is appended.
+     * When that Order is processed and the SourceItems related to ordered products are updated, a Reservation with
+     * positive quantity is appended to neglect the first one.
+     *
      * @return float
      */
-    public function getQuantity();
+    public function getQuantity(): float;
 
     /**
      * Get Reservation Metadata
      *
+     * Metadata is used to store serialized data that encapsulates the semantic of a Reservation.
+     *
      * @return string|null
      */
-    public function getMetadata();
+    public function getMetadata(): ?string;
 }
 
 ```
@@ -224,93 +231,158 @@ And we need to introduce `ReservationBuilderInterface` which will allow the poss
 After that, we could build Reservation entity.
 
 ```php
-$reservationBuilder->setStockId(1);
-$reservationBuilder->setSku('sku');
-$reservationBuilder->setQty(10);
-$newReservation = $reservationBuilder->build();
-//now we could save Reservation entity 
-$reservationAppend->execute([$newReservation]);
+                $reservations[] = $this->reservationBuilder
+                    ->setSku($item->getSku())
+                    ->setQuantity((float)$item->getQuantity())
+                    ->setStockId($stockId)
+                    ->setMetadata($this->serializer->serialize($this->salesEventToArrayConverter->execute($salesEvent)))
+                    ->build(); 
+                $reservationAppend->execute($reservations);
 ```
 Doing so, we could **ensure immutability on the level of Reservation interface**.
 
 ### Reservation Services
 
-Append Reservation Service - used at a time when Order placed or canceled.
-At this time, we create a bunch of Reservations, each one responsible for particular SKU
-And add these reservations for processing.
-This service _must ensure_ that client doesn't use ReservationAppend service _to update already created reservations_. Because Reservations are append-only entities.
-For example, if we will use Database generated IDs, we could check the ReservationId which is passed in the scope of ReservationInterface is nullified. Or if UUIDs are used, we could check that there are no reservations with the same UUID placed already.
+Append Reservation Service - is an **internal service (Service Provider Interface, SPI)** used at a time when a business event which leads to reservation creation happened (for example, Order Placement/Cancelled/Shipped/Refunded).
+At this time, we create a bunch of Reservations, each one responsible for particular SKU and add these reservations for being processing.
+Responsibility of the service is to guarantee that client doesn't use ReservationAppend service _to update already created reservations_. Because Reservations are append-only entities.
+For example, if we will use Database generated IDs, we could check the ReservationId which is passed in the scope of ReservationInterface is nullified. 
 ```php
-/**
- * Command which appends reservations when order placed or canceled
- *
- * @api
- */
-interface ReservationAppend
+interface AppendReservationsInterface
 {
     /**
-     * Append reservations when Order Placed (or Cancelled)
+     * Append reservations
      *
-     * @param Reservation[] $reservations
+     * @param ReservationInterface[] $reservations
      * @return void
      * @throws \Magento\Framework\Exception\InputException
      * @throws \Magento\Framework\Exception\CouldNotSaveException
      */
-    public function execute(array $reservations);
+    public function execute(array $reservations): void;
 }
+```
 
+AppendReservationsInterface service **should NOT be used directly in the business logic** which emits sales business event. A more high-level service should be used instead:
+```php
+namespace Magento\InventorySalesApi\Api;
+
+/**
+ * This service is responsible for creating reservations upon a sale event.
+ *
+ * @api
+ */
+interface PlaceReservationsForSalesEventInterface
+{
+    /**
+     * @param \Magento\InventorySalesApi\Api\Data\ItemToSellInterface[] $items
+     * @param \Magento\InventorySalesApi\Api\Data\SalesChannelInterface $salesChannel
+     * @param \Magento\InventorySalesApi\Api\Data\SalesEventInterface $salesEvent
+     * @return void
+     *
+     * @throws \Magento\Framework\Exception\LocalizedException
+     * @throws \Magento\Framework\Exception\InputException
+     * @throws \Magento\Framework\Exception\CouldNotSaveException
+     */
+    public function execute(
+        array $items,
+        \Magento\InventorySalesApi\Api\Data\SalesChannelInterface $salesChannel,
+        \Magento\InventorySalesApi\Api\Data\SalesEventInterface $salesEvent
+    ): void;
+}
 ```
 
 ### Services used during Checkout
 
-To get Product Quantity available to be sold for specified Stock we need to introduce another service which will use StockItem Qty and deduct all existing reservations for this SKU in provided scope (StockId) from it.
+The main difference in comparison to previos CatalogInventory implementation is that `Quantity` is not a static data and should be always retrieved as a result of dedicated Service call. That's why we don't have anymore "StockItem" data interface which is part of Product entity. There are a bunch of dynamic services introduced instead of it.
+
+To get Salable Product Quantity for specified Stock there is `GetProductSalableQtyInterface` service.
 
 ```php
+declare(strict_types=1);
+
+namespace Magento\InventorySalesApi\Api;
 
 /**
- * Service which returns Quantity of products available to be sold by Product SKU and Stock Id
+ * Service which returns Quantity of products available to be sold by Product SKU and Stock Id.
+ * This service calculates the salable qty taking into account existing reservations for
+ * given sku and stock id and subtracting min qty (a.k.a. "Out-of-Stock Threshold")
  *
  * @api
  */
-interface GetProductQuantityInStock
+interface GetProductSalableQtyInterface
 {
     /**
-     * Get Product Quantity for given SKU in a given Stock
+     * Get Product Quantity for given SKU and Stock
      *
      * @param string $sku
      * @param int $stockId
      * @return float
+     * @throws \Magento\Framework\Exception\InputException
+     * @throws \Magento\Framework\Exception\LocalizedException
      */
-    public function execute($sku, $stockId);
-}
+    public function execute(string $sku, int $stockId): float;
+
 ```
-Similar service needs to be added for Checking whether Product is In Stock.
+Another service added to check whether product is in Stock - `IsProductSalableInterface`
 ```php
+declare(strict_types=1);
+
+namespace Magento\InventorySalesApi\Api;
+
 /**
- * Service which detects whether Product is In Stock for a given Stock
+ * Service which detects whether Product is salable for a given Stock (stock data + reservations)
  *
  * @api
  */
-interface IsProductInStock
+interface IsProductSalableInterface
 {
     /**
-     * Is given SKU inStock for a given Stock Id
+     * Get is product in salable for given SKU in a given Stock
      *
      * @param string $sku
      * @param int $stockId
      * @return bool
      */
-    public function execute($sku, $stockId);
+    public function execute(string $sku, int $stockId): bool;
 }
+```
+
+And the last but not least service to check whether we have enough salable quantity to fulfill Order or Place product into the Shopping Cart - `IsProductSalableForRequestedQtyInterface`
+
+```php
+declare(strict_types=1);
+
+namespace Magento\InventorySalesApi\Api;
+
+/**
+ * Service which detects whether a certain Qty of Product is salable for a given Stock (stock data + reservations)
+ *
+ * @api
+ */
+interface IsProductSalableForRequestedQtyInterface
+{
+    /**
+     * Get is product salable for given SKU in a given Stock for a certain Qty
+     *
+     * @param string $sku
+     * @param int $stockId
+     * @param float $requestedQty
+     * @return \Magento\InventorySalesApi\Api\Data\ProductSalableResultInterface
+     * @throws \Magento\Framework\Exception\LocalizedException
+     */
+    public function execute(
+        string $sku,
+        int $stockId,
+        float $requestedQty
+    ): \Magento\InventorySalesApi\Api\Data\ProductSalableResultInterface;
+}
+
 ```
 
 ### Removal of processed Reservations
 
-At the time of StockItem re-indexation it's too late to clear Reservations. Because StockItem index accepts SourceItem records which were updated as the result of Source Selection Algorithm. And it's impossible to detect in which scope (sales channel/stock id) the order has been placed. Thus, it's impossible to decide which Reservations should be removed, because Reservation created in the scope of stock_id (which is absent at this moment, Source could be assigned to More than 1 Stock).
 
-That's why we need to create NEW reservation at the Order processing time when we processed the Order and got a result from Source Selection Algorithm (Sources we will use to fulfill the order placed, and the precise quantity of SKUs we need to deduct from the SourceItems). 
-
-As reservations are append-only operations it's proposed not to modify the status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above -30 +30 = 0).
+As reservations are append-only operations it was decided not to modify the status of created Reservation, but add another reservation which neglects already existing Reservation (like in the example above -30 +30 = 0).
 From the inventory point of view we don't bind Reservation to Order or other business operation, that's why we **don't introduce Reservation Statuses** (and apply [State Machine](https://en.wikipedia.org/wiki/State_pattern) design pattern for changing the reservation from one state to another one).
 All we need to do is to create another reservation. That's all.
 ```
@@ -323,25 +395,26 @@ or
 Completed above order => Created Reservation for SKU-1 with Qty = (+30)
 ```
 
-Idea is to clear reservation table (if needed) to prevent overloading, finding Complete pairs of reservations. When we have a pair of reservations, **the sum of which is equal to O (Zero)**, like -30 and +30. These two reservations don't affect the final quantity, thus could be deleted.
+Idea is to clear reservation table (if needed) to prevent overloading, finding Complete chains of reservations. When we have a chain of reservations, **the sum of which is equal to O (Zero)**, like -30 and +30. These reservations don't affect the final quantity, thus could be deleted.
 
 Launching a script periodically we could find such pairs and remove them from the table not affecting the calculation.
 ```sql
 select 
-   reservation_id, qty
+   GROUP_CONCAT(reservation_id)
 from 
    Reservations as r
-where
-   stockId = {%id%} and sku  = {%sku%}
+group by
+   stock_id, sku
+having
+    SUM(qty) = 0
 ```
-After executing this query we will get a list of all created Reservations for the product in a given scope.
-Looping through these reservations we could find pairs which in sum gives 0 (Zero) and remove them.
+After executing this query we will get all the reservations to be deleted.
  
-It doesn't matter how fast is above processing (how much time takes to proceed one) because it's launched for service purposes only to remove unneeded reservations.
+It doesn't matter how fast (read how slow) is above query because it's executed for service purposes only to remove unneeded reservations.
 
 
-## Story Tasks on GitHub
+## Tasks on GitHub
 
-GitHub Story Label for current Story is ["Reservation"](https://github.com/magento-engcom/msi/labels/Reservation)
-and 
-Thus, you can find all the tickets related to the story following Story Label
+GitHub Issues related to quantity Calculation labeled with ["Wrong QTY Calculation"](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A%22Wrong+QTY+Calculation%22) label.
+ 
+Thus, you can find all the tickets related to this topic following the Label above.
