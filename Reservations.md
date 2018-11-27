@@ -21,9 +21,11 @@ There is Product with SKU-1 which is stored on each of these sources in next qua
 * SourceItem C — 10 
 
 There is the only sales channel (Default Website).
-For this sales channel, we create a virtual aggregated stock - Stock A and assign all existing physical sources to it. Thus, StockItem A for SKU-1 has the Quantity  20+25+10 = 55
+For this sales channel, we create a virtual aggregated stock - Stock A and assign all existing physical sources to it. Thus, StockItem A for SKU-1 has Quantity  20+25+10 = 55
 
-When a customer comes to the website, the system detects Stock which should be used (in our case Website -> Stock A), in the scope of this Stock we choose StockItems for product quantity retrieval. In our case for SKU-1
+When a customer comes to the website, the system detects Stock which should be used (in our case Website -> Stock A), in the scope of this Stock the system calculates Salable Quantities for each product by this formula:
+### **StockItem Qty (qty from Stock Item index) + All Reservations created for given SKU on the given StockId**
+In our case for SKU-1 and StockId - 1 
 
 ### Order placement 
 
