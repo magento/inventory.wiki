@@ -63,7 +63,7 @@ Authorization: Bearer <admin_token>
 curl -X POST "$endpoint/V1/inventory/source-selection-algorithm-result" \
 -H 'Content-Type: application/json' \
 -H "Authorization: Bearer $admin_token" \
--d '{"inventoryRequest":{"stock_id":0,"items":[{"sku":"Simple Product MSM 1","qty":12}]},"algorithmCode":"priority"}'
+-d '{"inventoryRequest":{"stockId":0,"items":[{"sku":"Simple Product MSM 1","qty":12}]},"algorithmCode":"priority"}'
 ```
 
 [Create a shipment with Simple Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Simple-Product-%5BWeb-API-Tutorial%5D)  
