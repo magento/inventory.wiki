@@ -45,7 +45,7 @@ Authorization: Bearer <admin_token>
 ```json
 {
 	"inventoryRequest": {
-		"stock_id": 0,
+		"stockId": 0,
 		"items": [{
 			"sku": "Simple Product MSM 1",
 			"qty": 12
