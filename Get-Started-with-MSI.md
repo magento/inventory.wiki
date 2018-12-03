@@ -24,7 +24,7 @@ When first installing or upgrading to v2.3.0-alpha and MSI features, the followi
 * **Manage Stock** is set to Yes in Stores > Settings > Configuration > Catalog > Inventory. This enables all inventory management and MSI features in Magento.
 * A Default Source and Default Stock are added to the system. Do not disable or remove the defaults.
 * All existing products are added to the Default Source. You can create custom sources and assign quantities per location.
-* Your website is associated to the Default Stock. You can create custom stocks to connect sales channels (websites) and sources (locations).
+* Your website is associated to the Default Stock. You can create custom stocks to connect sales channels (websites) and sources (locations). If you have a multisite configuration, you will need to also assign those websites as Sales Channels to the Default Stock or a custom stock.
 * Additional configuration options add to your products and store and some existing configurations options have updated options and behaviors.
 * New APIs are added for supporting single and multi source inventory management, including product management, order processing, and shipment.
    * [Order Processing with Inventory Management](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/index.html)
