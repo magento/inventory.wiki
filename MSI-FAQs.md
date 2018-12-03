@@ -2,7 +2,7 @@ This section provides quick answers with links to additional content for MSI que
 	
 **Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations.
 
-### Q: I just installed/upgraded to MSI and having issues with multisite and existing stock. What did I do wrong? 
+### Q: I just installed/upgraded to MSI and having issues with my multisite implementation seeing all stock. What did I do wrong? 
 
 Example from Rob Conings in SLACK: I have the issue that even though my virtualhost passes MAGE_RUN_CODE and MAGE_RUN_TYPE it does not work on the default url. Only if you go to an url with a store specified it goes to the secondary website. If not it is redirect to the primary website.
 
