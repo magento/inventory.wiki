@@ -6,7 +6,9 @@ This section provides quick answers with links to additional content for MSI que
 
 Example from Rob Conings in SLACK: I have the issue that even though my virtualhost passes MAGE_RUN_CODE and MAGE_RUN_TYPE it does not work on the default url. Only if you go to an url with a store specified it goes to the secondary website. If not it is redirect to the primary website.
 
-When you first install/upgrade, all of your products have the Default Source added, associating all quantities to that source. But you may need to add all of your websites in a multisite implementation to the Default Stock. Until you do, additional websites beyond the default/main may not properly see stock. 
+When you first install/upgrade, all of your products have the Default Source added, associating all quantities to that source. But you may need to add all of your websites in a multisite implementation to the Default Stock. Until you do, additional websites beyond the default/main may not properly see stock.
+
+MSI provides the aggregated salable quantities (or availability) and on-hand inventory quantities through the stock. It maps your websites as sales channels with sources (or locations). 
 
 To add your websites as Sales Channels to the Stock, see the Stock section of the [wiki](https://github.com/magento-engcom/msi/wiki/Create-Stock)/[user guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-stock.html)!
 	
