@@ -38,3 +38,8 @@ It refers to HipTest scenario: https://app.hiptest.com/projects/69435/test-plan/
 We see that link is broken because folder ID has changed - https://app.hiptest.com/projects/69435/test-plan/folders/735224/scenarios/1446632 
 So that we can update the link on GitHub now.
 
+To verify that HipTest scenario exists on GitHub - the search on GitHub could be applied:
+![](https://i.imgur.com/HI9cNJv.png)
+
+
+
