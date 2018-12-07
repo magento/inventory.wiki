@@ -156,7 +156,17 @@ When installed or upgraded, MSI adds the following modules enabled by default:
         'Magento_InventoryShippingAdminUi' => 1,
 ```
 
-The previous modules `CatalogInventory` for Open Source and `ScalableInventory` for Commerce were deprecated. These are not installed or disabled on upgrade. To manage Inventory Management/MSI settings, see the [Admin User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-inventory-management.html) or [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) in this wiki.
+The previous modules `CatalogInventory` for Open Source and `ScalableInventory` for Commerce were deprecated (and will be removed in 2.4). 
+
+To manage Inventory Management/MSI settings, see the [Admin User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-inventory-management.html) or [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) in this wiki. If you disable Manage Stock, this affects calculations not the modules.
+
+### Disabling MSI
+
+If you need to fully remove or disable the MSI extension, you will need to disable the listed modules above (change 1 to 0 in `composer.json`). You should only need to disable the extensions in the following situations: 
+
+* To speed up upgrade of merchants currently on Magento 2.0/2.1/2.2 and migrating to 2.3.0.
+* To support inventory customization. For example, if you have a custom implementation of Multi-Sourcing or Magento Order Management merchants. 
+* To use Magento Order Management (MOM or OMS). The current MOM connector does not support MSI interfaces. For MOM merchants to upgrade to Magento 2.3.0, they need to disable MSI modules. 
 
 <!-- ### Beta MSI Install
 
