@@ -13,7 +13,7 @@
 
 ***
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Learn more about [installing and upgrading MSI](#install-and-upgrade-MSI) for 2.3.0!
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Learn more about [installing and upgrading MSI](#install-and-upgrade-MSI) for 2.3.0! This includes information on disabling MSI for specific merchants and situations.
 
 ***
 
