@@ -28,3 +28,8 @@ If Customer has ordered 8 items of SKU-1 and chosen "Source A" for Store Pickup:
 - the system will create Reservation for -8 for SKU-1 on "Custom Stock" (not Source A)
 - merchant has to move 3 items of SKU-1 from Source B -> Source A to fulfill the order
 - when required 3 items are moved to Source A (so, the order is fulfillable) merchant initiate delivery of "Ready for pickup" e-mail, which notifies Customer that he can come to the store to grab all ordered items.
+
+## How does Store Pickup work from a Merchant point of view 
+
+A merchant should have the ability to specify that Source is able to be used for Store Pickup. To do so we have to introduce corresponding Extension Attribute for **Source** entity and provide an ability to specify one via both Admin UI on the Source editing page and Web APIs. Based on the attribute value (whether it set) we will add corresponding Source to the Store Pickup Drop-Down list.
+
