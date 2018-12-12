@@ -31,5 +31,8 @@ If Customer has ordered 8 items of SKU-1 and chosen "Source A" for Store Pickup:
 
 ## How does Store Pickup work from a Merchant point of view 
 
-A merchant should have the ability to specify that Source is able to be used for Store Pickup. To do so we have to introduce corresponding Extension Attribute for **Source** entity and provide an ability to specify one via both Admin UI on the Source editing page and Web APIs. Based on the attribute value (whether it set) we will add corresponding Source to the Store Pickup Drop-Down list.
+A merchant should have the ability to specify that Source is able to be used for Store Pickup. To do so we have to introduce corresponding Extension Attribute for **Source** entity and provide an ability to specify one via both Admin UI on the Source editing page and Web APIs. Based on the attribute value (whether it set) we will add the corresponding Source to the Store Pickup Drop-Down list.
+
+For orders placed with Store Pickup shipping method, we have to skip the Source Selection Algorithm step, as this information known in advance. 
+But merchant has to be informed that there is not enough Qty to fulfill the order and internal shipping should be done to fulfill one, in the case when selected source does not allocate all requested product Qty. 
 
