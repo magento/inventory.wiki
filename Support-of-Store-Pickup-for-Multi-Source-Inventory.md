@@ -6,6 +6,9 @@ At the time when the order is being placed on the **"Shipping"** step we introdu
 
 ![](https://i.imgur.com/LsxFDfr.png)
 
-**We apply an assumption that each order should be fulfilled just from the only pickup location.**
+**We apply an assumption that each order should be fulfilled just from the only pickup location (which is considered as shipping address).**
 
-Note: if some need to specify different pickup locations per cart item(-s), internally that could lead to functionality similar to Multi-Shipping when several orders created, for each corresponding pickup location  
+****Note**: if some need to specify different pickup locations per cart item(-s), internally that could lead to functionality similar to Multi-Shipping (or integration with Multi-Shipping) when several orders created, for each corresponding pickup location.
+
+In MVP functionality it's proposed to avoid integration with Multi-Shipping and provide an ability to choose single Store Pickup location from Drop-Down box:
+![](https://i.imgur.com/7MT67gH.png)
