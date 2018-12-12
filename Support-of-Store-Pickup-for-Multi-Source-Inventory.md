@@ -23,7 +23,7 @@ Say, our "Salable Quantity" on "Custom Stock" is 10 for SKU-1. "Custom Stock" co
 - Source B, which contains 4 items of SKU-1
 - Source C, which contains 1 items of SKU-1
 
-Alltogether it gives us 5 + 4 + 1 = 10
+Altogether it gives us 5 + 4 + 1 = 10
 If Customer has ordered 8 items of SKU-1 and chosen "Source A" for Store Pickup:
 - the system will create Reservation for -8 for SKU-1 on "Custom Stock" (not Source A)
 - merchant has to move 3 items of SKU-1 from Source B -> Source A to fulfill the order
