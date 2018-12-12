@@ -104,6 +104,7 @@ See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 |  | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) | [1866](https://github.com/magento-engcom/msi/pull/1866) | | |
 |  | **XL** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
 |  | **XL** | Store pickup support for Multi-Source Inventory |  | | |
+|  | **L** | Performance Improvements | [1937](https://github.com/magento-engcom/msi/pull/1937) |  | |
 
 ###### MLS4
 ## Product Backlog (Further Milestones)
