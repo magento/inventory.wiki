@@ -1,3 +1,8 @@
+## Table of Contents
+* [How does Store Pickup work from a Customer point of view](#how-does-Store-Pickup-work-from-a-Customer-point-of-view)
+* [How does Store Pickup work from a Merchant point of view](#How-does-Store-Pickup-work-from-a-Merchant-point-of-view)
+* [Grooming meeting notes](#Grooming-meeting-notes)
+
 ## How does Store Pickup work from a Customer point of view 
 
 Customer places an order and waits to receive a "Ready for pickup" e-mail. (This is a separate e-mail from the order confirmation.) Bring his ID, credit card, and order number to the store and pick up the ordered items. 
@@ -38,7 +43,7 @@ But merchant has to be informed that there is not enough Qty to fulfill the orde
 
 ## Grooming meeting notes
 
-- It was decided that described mechanism is good enough for Store Pickup MVP implementation
+- It was decided that the described mechanism is good enough for Store Pickup MVP implementation
 - Also we will add "Ready for Pickup" button to Order Admin page for orders created with Store Pickup method, click on this button will initiate email notification to customer if there are enough Qty on selected source to fulfill the order, if not merchant would be provided to use Source Selection algorithm to make **Internal Transition** (from Source B -> Source A in example above). Shipping address in this case is Selected Source (Source A).
 - This internal shipment **should NOT** lead to compensational reservations to be created. 
 - Thinking in UX, it would be nice to customer choose if he will pickup product before fill the shipping address otherwise the customer will fill all shipping information that will be hide and replaced by store address.
