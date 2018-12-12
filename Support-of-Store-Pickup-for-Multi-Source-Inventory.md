@@ -1,8 +1,8 @@
-## How does Store Pickup work from Customer point of view 
+## How does Store Pickup work from a Customer point of view 
 
-Customer place the order and wait to receive a "Ready for pickup" e-mail. (This is a separate e-mail from the order confirmation.) Bring his ID, credit card, and order number to the store and pick up the ordered items. 
+Customer places an order and waits to receive a "Ready for pickup" e-mail. (This is a separate e-mail from the order confirmation.) Bring his ID, credit card, and order number to the store and pick up the ordered items. 
 
-At the time when the order is being placed on the **"Shipping"** step we introduce an ability to choose "Store Pickup" out of allowed shipping methods. 
+At the time when the order is being placed on the **"Shipping"** step, we introduce an ability to choose "Store Pickup" out of allowed shipping methods. 
 
 ![](https://i.imgur.com/LsxFDfr.png)
 
@@ -15,16 +15,16 @@ In MVP functionality it's proposed to avoid integration with Multi-Shipping and 
 
 When Customer chooses pickup location Magento as before creates reservations for global stock (not to specific Source).
 
-****Note**: Maybe makes sense to add extension attribute to Order object and specify Source which should be used to fulfill the order OR we can detect the Source checking whether Shipping address match the addresses of our Sources.
+****Note**: Maybe makes sense to add extension attribute to Order object and specify Source which should be used to fulfill the order OR we can detect the Source checking whether Shipping address matches the addresses of our Sources.
 
-****Note**: If there are not enought Qty on specified Source to fulfill the Order, an internal transportation from other soruces should be made to selected one. 
+****Note**: If there are not enough Qty on specified Source to fulfill the Order, an internal transportation from other sources should be made to the selected one. 
 Say, our "Salable Quantity" on "Custom Stock" is 10 for SKU-1. "Custom Stock" consists of three sources:
 - Source A, which contains 5 items of SKU-1
 - Source B, which contains 4 items of SKU-1
-- Source C, which contains 1 items of SKU-1
+- Source C, which contains 1 item of SKU-1
 
 Altogether it gives us 5 + 4 + 1 = 10
 If Customer has ordered 8 items of SKU-1 and chosen "Source A" for Store Pickup:
 - the system will create Reservation for -8 for SKU-1 on "Custom Stock" (not Source A)
 - merchant has to move 3 items of SKU-1 from Source B -> Source A to fulfill the order
-- when needed 3 items are moved to Source A (so, the order is fulfillable) merchant initiate delivery of "Ready for pickup" e-mail, which notifies Customer that he can come to the store to grab all ordered items.
+- when required 3 items are moved to Source A (so, the order is fulfillable) merchant initiate delivery of "Ready for pickup" e-mail, which notifies Customer that he can come to the store to grab all ordered items.
