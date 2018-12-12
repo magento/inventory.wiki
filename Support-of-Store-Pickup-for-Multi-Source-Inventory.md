@@ -10,5 +10,21 @@ At the time when the order is being placed on the **"Shipping"** step we introdu
 
 ****Note**: if some need to specify different pickup locations per cart item(-s), internally that could lead to functionality similar to Multi-Shipping (or integration with Multi-Shipping) when several orders created, for each corresponding pickup location.
 
-In MVP functionality it's proposed to avoid integration with Multi-Shipping and provide an ability to choose single Store Pickup location from Drop-Down box:
+In MVP functionality it's proposed to avoid integration with Multi-Shipping and provide an ability to choose a single Store Pickup location from Drop-Down box:
 ![](https://i.imgur.com/7MT67gH.png)
+
+When Customer chooses pickup location Magento as before creates reservations for global stock (not to specific Source).
+
+****Note**: Maybe makes sense to add extension attribute to Order object and specify Source which should be used to fulfill the order OR we can detect the Source checking whether Shipping address match the addresses of our Sources.
+
+****Note**: If there are not enought Qty on specified Source to fulfill the Order, an internal transportation from other soruces should be made to selected one. 
+Say, our "Salable Quantity" on "Custom Stock" is 10 for SKU-1. "Custom Stock" consists of three sources:
+- Source A, which contains 5 items of SKU-1
+- Source B, which contains 4 items of SKU-1
+- Source C, which contains 1 items of SKU-1
+
+Alltogether it gives us 5 + 4 + 1 = 10
+If Customer has ordered 8 items of SKU-1 and chosen "Source A" for Store Pickup:
+- the system will create Reservation for -8 for SKU-1 on "Custom Stock" (not Source A)
+- merchant has to move 3 items of SKU-1 from Source B -> Source A to fulfill the order
+- when needed 3 items are moved to Source A (so, the order is fulfillable) merchant initiate delivery of "Ready for pickup" e-mail
