@@ -27,4 +27,4 @@ Alltogether it gives us 5 + 4 + 1 = 10
 If Customer has ordered 8 items of SKU-1 and chosen "Source A" for Store Pickup:
 - the system will create Reservation for -8 for SKU-1 on "Custom Stock" (not Source A)
 - merchant has to move 3 items of SKU-1 from Source B -> Source A to fulfill the order
-- when needed 3 items are moved to Source A (so, the order is fulfillable) merchant initiate delivery of "Ready for pickup" e-mail
+- when needed 3 items are moved to Source A (so, the order is fulfillable) merchant initiate delivery of "Ready for pickup" e-mail, which notifies Customer that he can come to the store to grab all ordered items.
