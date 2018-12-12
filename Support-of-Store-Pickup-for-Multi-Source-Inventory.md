@@ -36,3 +36,10 @@ A merchant should have the ability to specify which Sources support Store Pickup
 For orders placed with Store Pickup shipping method, we have to skip the Source Selection Algorithm step, as this information known in advance. 
 But merchant has to be informed that there is not enough Qty to fulfill the order and internal shipping should be done to fulfill one, in the case when the selected source does not allocate all requested product Qty. 
 
+## Grooming meeting notes
+
+- It was decided that described mechanism is good enough for Store Pickup MVP implementation
+- Also we will add "Ready for Pickup" button to Order Admin page for orders created with Store Pickup method, click on this button will initiate email notification to customer if there are enough Qty on selected source to fulfill the order, if not merchant would be provided to use Source Selection algorithm to make **Internal Transition** (from Source B -> Source A in example above). Shipping address in this case is Selected Source (Source A).
+- This internal shipment **should NOT** lead to compensational reservations to be created. 
+
+
