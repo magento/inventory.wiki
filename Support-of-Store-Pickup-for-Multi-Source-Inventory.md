@@ -3,6 +3,7 @@
 * [How does Store Pickup work from a Merchant point of view](#How-does-Store-Pickup-work-from-a-Merchant-point-of-view)
 * [Grooming meeting notes](#Grooming-meeting-notes)
 * [Race condition between orders](#Race-condition-between-orders)
+* [Video of Store Pickup Grooming](#Video-of-Store-Pickup-Grooming)
 
 ## How does Store Pickup work from a Customer point of view 
 
@@ -75,3 +76,7 @@ To prevent this situation it's proposed to apply a rule that Store Pickup orders
 - `Source A: 5 - 4 = 1` (subtract all store pickup items for this Source)
 - Source B: 4
 - Source C: 1
+
+## Video of Store Pickup Grooming
+
+[Magento MSI Open Grooming. December 12, 2018 Store Pickup support for MSI](https://www.youtube.com/watch?v=S23tExfo4Mk)
