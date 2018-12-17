@@ -49,6 +49,7 @@ But merchant has to be informed that there is not enough Qty to fulfill the orde
 - This internal shipment **should NOT** lead to compensational reservations to be created. 
 - Thinking in UX, it would be nice to customer choose if he will pickup product before fill the shipping address otherwise the customer will fill all shipping information that will be hide and replaced by store address.
 - If the customer chooses store pickup, the billing address should be always different from the shipping address.
+- It would be more accurate with Store Pickup support to call the step ["Delivery Method" instead of "Shipping"](https://twitter.com/DouglasPlumley/status/1073901164905857025).  Also would be a more applicable name for digital assets as well.
 - About the dropdown to choose the store, the suggestion is to be like:
 ![](https://i.imgur.com/wcqGFii.png)
 search field and each option should display the store address with pickup time window
