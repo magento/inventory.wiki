@@ -2,6 +2,7 @@
 * [How does Store Pickup work from a Customer point of view](#how-does-Store-Pickup-work-from-a-Customer-point-of-view)
 * [How does Store Pickup work from a Merchant point of view](#How-does-Store-Pickup-work-from-a-Merchant-point-of-view)
 * [Grooming meeting notes](#Grooming-meeting-notes)
+* [Race condition between orders](#Race-condition-between-orders)
 
 ## How does Store Pickup work from a Customer point of view 
 
