@@ -70,7 +70,7 @@ Now there are 2 Customers coming to the site to place orders:
 
 With current behaviour of Source Selection Algorithm it could happen that if Customer's 1 order would be processed first, the SSA may suggest to make Source deduction from "Source A" which will lead to insufficient Quantity of SKU-1 (`5 - 2 < 4`) to fulfill the order placed by Customer 2.
 
-To prevent this situation it's proposed to apply a rule that Store Pickup orders have higher priority than others, and SSA should work not with Source Availability Quantity, but with `Source Availability Quantity minus all store pickup ordered quantities`. In the case above it means that SSA for Customer 1 order should take Order placed by Customer 2 into account, and the inbound data for SSA would be:
+To prevent this situation it's proposed to apply a rule that Store Pickup orders have higher priority than others, and SSA should work not with Source Availability Quantity, but with `Source Availability Quantity minus all store pickup ordered quantities`. In the case above it means that SSA for Customer 1 order should take Order placed by Customer 2 into account even so Order 2 was placed later, and the inbound data for SSA would be:
 - `Source A: 5 - 4 = 1` (subtract all store pickup items for this Source)
 - Source B: 4
 - Source C: 1
