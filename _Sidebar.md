@@ -20,6 +20,7 @@
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
 5. DevDocs Documentation
    * [Inventory Management](https://devdocs.magento.com/guides/v2.3/inventory/index.html)
+   * [Reservations](https://devdocs.magento.com/guides/v2.3/inventory/reservations.html)
    * [Order Processing with Inventory Management](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/index.html)
    * [Managing sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html)
    * [Managing stocks](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-stocks.html)
