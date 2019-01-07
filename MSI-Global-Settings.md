@@ -112,14 +112,17 @@ You can configure global settings for all inventory through the **Stores** > **C
         * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
     * For Inventory Management, **Automatically Return Credit Memo Item to Stock** is set to "No." When submitting a credit memo, you enter and select to return stock to sources.
 
-6. Under **Admin bulk operations** section, configure settings. These options affect Mass Actions.
+6. Under **Admin bulk operations** section, configure settings. 
 
-    * Set **Run asynchronously** to run bulk operations asynchronously. These operations include mass product actions including bulk assign sources, unassign sources, and transfer inventory to source.
+    * **Runs asynchronously** is enabled by default. This option collects and runs bulk operations including Mass Actions (assign sources, unassign sources, transfer inventory) when they reach the **Asynchronous batch size**. This setting is enabled by default. 
 
-      To enable, you must configure an asynchronous queue manager in a command-line:
+        To enable, you must configure an asynchronous queue manager in a command-line:
 
          ```bin/magento queue:consumer:start async.operations.all```
-    * If enabled, set the **Asynchronous batch size**.
+
+        For more information, see Magento DevDocs [Start message queue consumers](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-queue.html).
+
+    * Set the **Asynchronous batch size** for the amount of processes to run in a batch when running bulk operations asynchronously. This value is 100 by default.
 
 7. Tap **Save Config**.
 
