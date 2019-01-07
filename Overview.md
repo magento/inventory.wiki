@@ -13,7 +13,7 @@
 
 ***
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Learn more about [installing and upgrading MSI](#install-and-upgrade-MSI) for 2.3.0! This includes information on disabling MSI for specific merchants and situations.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Learn more about installing and upgrading MSI. See [MSI Release Notes and Installation](https://github.com/magento-engcom/msi/wiki/MSI-Release-Notes-and-Installation) for installation, upgrade, disable, and release notes information.
 
 ***
 
@@ -99,98 +99,7 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-**Release Status:** GA with Magento v2.3.0 on November 28,2018
-
-**Install Method**: Composer MetaPackage - MSI is installed as a Core Bundled Extension of Magento Open Source and Commerce. 
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** To correctly receive the dependency and install, you must install via [Composer with a Meta Package](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html). 
-
-The MSI extension installs as a Core Bundled Extension (CBE) in 2.3.x Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
-
-MSI installs via this line as a CBE:
-
-```
-magento/inventory-composer-metapackage = ^1.0.2
-```
-
-For a fresh install, see the [Magento DevDocs Installation Guide](https://devdocs.magento.com/guides/v2.3/install-gde/bk-install-guide.html).
-
-When installed or upgraded, MSI adds the following modules enabled by default:
-
-```
-        'Magento_Inventory' => 1,
-        'Magento_InventoryAdminUi' => 1,
-        'Magento_InventoryApi' => 1,
-        'Magento_InventoryBundleProduct' => 1,
-        'Magento_InventoryBundleProductAdminUi' => 1,
-        'Magento_InventoryCatalog' => 1,
-        'Magento_InventorySales' => 1,
-        'Magento_InventoryCatalogAdminUi' => 1,
-        'Magento_InventoryCatalogApi' => 1,
-        'Magento_InventoryCatalogSearch' => 1,
-        'Magento_InventoryConfigurableProduct' => 1,
-        'Magento_InventoryConfigurableProductAdminUi' => 1,
-        'Magento_InventoryConfigurableProductIndexer' => 1,
-        'Magento_InventoryConfiguration' => 1,
-        'Magento_InventoryConfigurationApi' => 1,
-        'Magento_InventoryGroupedProduct' => 1,
-        'Magento_InventoryGroupedProductAdminUi' => 1,
-        'Magento_InventoryGroupedProductIndexer' => 1,
-        'Magento_InventoryImportExport' => 1,
-        'Magento_InventoryIndexer' => 1,
-        'Magento_InventoryLowQuantityNotification' => 1,
-        'Magento_InventoryLowQuantityNotificationAdminUi' => 1,
-        'Magento_InventoryLowQuantityNotificationApi' => 1,
-        'Magento_InventoryMultiDimensionalIndexerApi' => 1,
-        'Magento_InventoryProductAlert' => 1,
-        'Magento_InventoryReservations' => 1,
-        'Magento_InventoryReservationsApi' => 1,
-        'Magento_InventoryCache' => 1,
-        'Magento_InventorySalesAdminUi' => 1,
-        'Magento_InventorySalesApi' => 1,
-        'Magento_InventorySalesFrontendUi' => 1,
-        'Magento_InventoryShipping' => 1,
-        'Magento_InventorySourceDeductionApi' => 1,
-        'Magento_InventorySourceSelection' => 1,
-        'Magento_InventorySourceSelectionApi' => 1,
-        'Magento_InventoryShippingAdminUi' => 1,
-```
-
-The previous modules `CatalogInventory` for Open Source and `ScalableInventory` for Commerce were deprecated (and will be removed in 2.4). 
-
-To manage Inventory Management/MSI settings, see the [Admin User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-inventory-management.html) or [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) in this wiki. If you disable Manage Stock, this affects calculations not the modules.
-
-### Disabling MSI
-
-If you need to fully remove or disable the MSI extension, you will need to disable the listed modules above (change 1 to 0 in `composer.json`). You should only need to disable the extensions in the following situations: 
-
-* To speed up upgrade of merchants currently on Magento 2.0/2.1/2.2 and migrating to 2.3.0.
-* To support inventory customization. For example, if you have a custom implementation of Multi-Sourcing or Magento Order Management merchants. 
-* To use Magento Order Management (MOM or OMS). The current MOM connector does not support MSI interfaces. For MOM merchants to upgrade to Magento 2.3.0, they need to disable MSI modules. 
-
-<!-- ### Beta MSI Install
-
-All MSI and Inventory Management features are included when installing or upgrading to Magento Open Source and Commerce Beta as of 2.3.0-Beta32 (final beta). By default, MSI is installed and enabled when installing or upgrading to the Magento beta package. No additional installation is required.
-
-To install, add the following line to your `composer.json`:
-
-```
-"require": {
-        "magento/product-community-edition": "2.3.0-beta32",
-    },
-```
-
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) As packages release, you may need to update this version.-->
-
-### Upgrading to MSI
-
-<!-- #### Upgrading to Magento Commerce 2.3.0-beta
-Prior to upgrading to beta, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
-
-When upgrading an existing Magento installation, MSI modules will be disabled by default. To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).-->
-Upgrading to Magento 2.3.0 automatically installs and upgrades with MSI when installing via Composer Meta Package. Follow DevDocs [Software Upgrade Guide](https://devdocs.magento.com/guides/v2.3/comp-mgr/bk-compman-upgrade-guide.html) for more information. All required and deprecated modules also automatically update accordingly. You do not need to make additional changes or updates. 
-
-With MSI installed, you should have Manage Stock enabled and all MSI features available. To verify and review configurations, see [Configuring Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-configure-inventory-management.html) or [MSI Global Settings(wiki)](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#managing-inventory-in-magento).
+See [MSI Release Notes and Installation](https://github.com/magento-engcom/msi/wiki/MSI-Release-Notes-and-Installation) for installation, upgrade, disable, and release notes information.
 
 ## Get Started with MSI
 
