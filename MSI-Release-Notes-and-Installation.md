@@ -98,7 +98,7 @@ With MSI installed, you should have Manage Stock enabled and all MSI features av
 
 ## MSI Release Notes
 
-### MSI 1.0.2 / Magento 2.3.0
+### MSI 1.0.3 / Magento 2.3.0
 
 **Magento Release:** GA with Magento v2.3.0 Open Source and Commerce on November 28,2018
 **Module version:** `inventory-composer-metapackage = 1.0.2`
@@ -130,7 +130,7 @@ For known issues, see [2.3.0 Release Notes](https://devdocs.magento.com/guides/v
 **Important:** The following information is in-progress for a new MSI package release.
 
 **Magento Release:** 2.3.0 Open Source and Commerce
-**Module version:** `inventory-composer-metapackage = TBD` <!-- 1.0.3>
+**Module version:** `inventory-composer-metapackage = TBD` <!-- 1.0.4>
 
 * Add support for ElasticSearch for Single and Multi Sources modes. You can now configure and use ElasticSearch with custom Multi Source implementations. This fixes a known issue for 2.3.0. <!-- PR https://github.com/magento-engcom/msi/pull/1943 >
 * Enable **Runs asynchronously** by default. This is a global store setting. <!-- PR https://github.com/magento-engcom/msi/pull/1956 >
