@@ -114,7 +114,7 @@ You can configure global settings for all inventory through the **Stores** > **C
 
 6. Under **Admin bulk operations** section, configure settings. 
 
-    * **Runs asynchronously** is enabled by default. This option collects and runs bulk operations including Mass Actions (assign sources, unassign sources, transfer inventory) when they reach the **Asynchronous batch size**. This setting is enabled by default. 
+    * **Runs asynchronously** is disabled by default. This option collects and runs bulk operations including Mass Actions (assign sources, unassign sources, transfer inventory) when they reach the **Asynchronous batch size**. We recommend reviewing your performance with bulk actions before enabling.
 
         To enable, you must configure an asynchronous queue manager in a command-line:
 
@@ -130,7 +130,7 @@ You can configure global settings for all inventory through the **Stores** > **C
 :--:
 *Store Inventory Configuration*
 
-For details on these settings, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/configuration/catalog/inventory.html).
+For details on these settings, see the [Magento User Guide](https://docs.magento.com/m2/ce/user_guide/configuration/catalog/inventory.html).
 
 <!-- ## Configure Stock settings
 

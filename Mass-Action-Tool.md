@@ -7,7 +7,7 @@ To properly begin using Multi-Sourcing features, you need to create new Custom S
 You can use the use the Mass Action Tools to make quick updates across multiple products. This is helpful for transferring inventory between sources and removing a source without editing each product individually.
 
 * [Assign product sources](#assign-product-sources) - Add sources to multiple products.
-* [Transfer Inventory](#transfer-inventory) - Move all quantities of products from one source to another for Multi Source merchants.
+* [Transfer Inventory](#transfer-inventory-to-source) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 
 These bulk actions run asynchronously by default. For details, see [MSI Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#configure-global-inventory-defaults).

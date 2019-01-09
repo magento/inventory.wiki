@@ -129,9 +129,20 @@ For known issues, see [2.3.0 Release Notes](https://devdocs.magento.com/guides/v
 
 **Important:** The following information is in-progress for a new MSI package release.
 
+**Module Release Date:** TBD
 **Magento Release:** 2.3.0 Open Source and Commerce
-**Module version:** `inventory-composer-metapackage = TBD` <!-- 1.0.4>
+**Module Version:** `inventory-composer-metapackage = 1.1.0` <!-- added functionality>
 
-* Add support for ElasticSearch for Single and Multi Sources modes. You can now configure and use ElasticSearch with custom Multi Source implementations. This fixes a known issue for 2.3.0. <!-- PR https://github.com/magento-engcom/msi/pull/1943 >
-* Enable **Runs asynchronously** by default. This is a global store setting. <!-- PR https://github.com/magento-engcom/msi/pull/1956 >
-* Add a new Source Selection Algorithm for Distance-Based recommendations. <!-- PR https://github.com/magento-engcom/msi/pull/1866 >
+**Highlights**
+
+The Distance Priority Algorithm is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. <!-- PR https://github.com/magento-engcom/msi/pull/1866 >
+
+**Fixed Issues**
+
+* Added support for Elasticsearch for Single and Multi Sources modes. You can now configure and use Elasticsearch with custom stocks. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) for 2.3.0 Open Source and Commerce. See DevDocs [Set up Elasticsearch service](http://devdocs.magento.com/guides/v2.3/config-guide/elasticsearch/es-overview.html?_ga=2.23886714.1556891289.1546872564-1162509598.1533311662) to install and [Elasticsearch](https://docs.magento.com/m2/ce/user_guide/catalog/search-elasticsearch.html) to configure through the Admin. <!-- PR https://github.com/magento-engcom/msi/pull/1943 >
+
+* Resolved performance issues with Default Stock to drastically increase performance with numerous operations. Improvements increase performance for Single Source mode, Transfer Inventory to Source, storefront category pages, and Salable Quantity calculations. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) requiring custom stocks creation for Single Source merchants for 2.3.0 Open Source and Commerce.  <!-- All Performance Track issues resolved https://github.com/magento-engcom/msi/issues?q=is%3Aopen+is%3Aissue+label%3APerformance >
+
+**Contributions**
+
+We like to thank the following developers for their incredible support and efforts in this release: [Riccardo "TheRick" Tempesta](https://twitter.com/RicTempesta) from [MageSpecialist](https://partners.magento.com/portal/details/partner/id/129), [Alex Lyzun](https://twitter.com/nuzil) from [comwrap](https://partners.magento.com/portal/details/partner/id/730/), [Stepan Furman](https://github.com/Stepa4man), [Vitaliy Boiko](https://github.com/VitaliyBoyko) from [Atwix](https://partners.magento.com/portal/details/partner/id/28/), [Peep van Puijenbroek](https://github.com/Swahjak), and many others!
