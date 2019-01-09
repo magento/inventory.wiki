@@ -10,6 +10,7 @@
    * [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI)
    * [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes)
    * [Global and Product Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings)
+   * [Configure Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/Configure-MSI-SSA)
    * [Create Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources)
    * [Create Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock)
    * [Assign Inventory and Product Notifications](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications)

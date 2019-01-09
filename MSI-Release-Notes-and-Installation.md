@@ -130,16 +130,16 @@ For known issues, see [2.3.0 Release Notes](https://devdocs.magento.com/guides/v
 **Important:** The following information is in-progress for a new MSI package release.
 
 **Module Release Date:** TBD
-**Magento Release:** 2.3.0 Open Source and Commerce
+**Magento Release:** 2.3.0 Open Source, Commerce, Commerce Cloud
 **Module Version:** `inventory-composer-metapackage = 1.1.0` <!-- added functionality>
 
 **Highlights**
 
-The Distance Priority Algorithm is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. <!-- PR https://github.com/magento-engcom/msi/pull/1866 >
+The Distance Priority Algorithm is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. This algorithm compares the location of the shipping destination address with source locations to determine the closest source to fulfill shipments. The distance may be determined by physical distance or time spent traveling from one location to another, using imported database location data or Google directions (driving, walking, or bicycling). See [Configure MSI SSA](https://github.com/magento-engcom/msi/wiki/Configure-MSI-SSA). <!-- PR https://github.com/magento-engcom/msi/pull/1866 >
 
 **Fixed Issues**
 
-* Added support for Elasticsearch for Single and Multi Sources modes. You can now configure and use Elasticsearch with custom stocks. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) for 2.3.0 Open Source and Commerce. See DevDocs [Set up Elasticsearch service](http://devdocs.magento.com/guides/v2.3/config-guide/elasticsearch/es-overview.html?_ga=2.23886714.1556891289.1546872564-1162509598.1533311662) to install and [Elasticsearch](https://docs.magento.com/m2/ce/user_guide/catalog/search-elasticsearch.html) to configure through the Admin. <!-- PR https://github.com/magento-engcom/msi/pull/1943 >
+* Added support for Elasticsearch for Single and Multi Sources modes. You can now configure and use Elasticsearch with custom stocks. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) for 2.3.0 Open Source and Commerce. See DevDocs [Set up Elasticsearch service](http://devdocs.magento.com/guides/v2.3/config-guide/elasticsearch/es-overview.html) to install and [Elasticsearch](https://docs.magento.com/m2/ce/user_guide/catalog/search-elasticsearch.html) to configure through the Admin. <!-- PR https://github.com/magento-engcom/msi/pull/1943 >
 
 * Resolved performance issues with Default Stock to drastically increase performance with numerous operations. Improvements increase performance for Single Source mode, Transfer Inventory to Source, storefront category pages, and Salable Quantity calculations. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) requiring custom stocks creation for Single Source merchants for 2.3.0 Open Source and Commerce.  <!-- All Performance Track issues resolved https://github.com/magento-engcom/msi/issues?q=is%3Aopen+is%3Aissue+label%3APerformance >
 
