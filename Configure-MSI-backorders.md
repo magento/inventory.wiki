@@ -71,7 +71,7 @@ To enable backorders globally for all inventory in your store:
 5. Under **Product Stock Options**, locate **Out-of-Stock Threshold**. Clear the **Use system value** checkbox to enter an amount.
 
     * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
-    * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
+    * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory. A positive value is ignored and treated as 0.
 
 6. Tap **Save Config**.
 
