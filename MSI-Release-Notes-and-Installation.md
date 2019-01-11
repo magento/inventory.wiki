@@ -1,7 +1,13 @@
 See the following:
 
 * [Install and Upgrade MSI](#install-and-upgrade-msi)
+
+  * [Disabling MSI](disabling-msi)
+  * [Upgrading MSI](#upgrading-msi)
 * [MSI Release Notes](#msi-release-notes)
+  
+  * [MSI 1.0.3](#msi-1.0.3)
+  * [MSI Next Release](#msi-next-release)
 
 ## Install and Upgrade MSI
 
