@@ -15,8 +15,6 @@ See the following:
 
 **Install Method**: Composer MetaPackage - MSI is installed as a Core Bundled Extension of Magento Open Source and Commerce. 
 
-**DevDocs Information**: [Manage Inventory Management](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html)
-
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** To correctly receive the dependency and install, you must install via [Composer with a Meta Package](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html). 
 
 The MSI extension installs as a Core Bundled Extension (CBE) in 2.3.x Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
@@ -72,7 +70,7 @@ When installed or upgraded, MSI adds the following modules enabled by default:
 
 The previous modules `CatalogInventory` for Open Source and `ScalableInventory` for Commerce were deprecated (and will be removed in 2.4). 
 
-To manage Inventory Management/MSI settings, see the [Admin User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-inventory-management.html) or [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) in this wiki. If you disable Manage Stock, this affects calculations not the modules.
+To manage Inventory Management/MSI settings, see the [Admin User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-inventory-management.html) or [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) in this wiki. If you disable Manage Stock, this affects calculations not the modules. We provide additional information in the DevDocs Software Upgrade Guide: [Manage Inventory Management modules](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html).
 
 ### Disabling MSI
 
