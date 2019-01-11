@@ -11,9 +11,11 @@ See the following:
 
 ## Install and Upgrade MSI
 
-**Release Status:** GA with Magento v2.3.0 on November 28,2018
+**Release Status:** 1.0.3 GA with Magento v2.3.0 on November 28,2018
 
 **Install Method**: Composer MetaPackage - MSI is installed as a Core Bundled Extension of Magento Open Source and Commerce. 
+
+**DevDocs Information**: [Manage Inventory Management](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html)
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** To correctly receive the dependency and install, you must install via [Composer with a Meta Package](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html). 
 
@@ -106,7 +108,7 @@ For a list of deprecated modules, see DevDocs [CatalogInventory](https://devdocs
 
 With MSI installed, you should have Manage Stock enabled and all MSI features available. To verify and review configurations, see [Configuring Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-configure-inventory-management.html) or [MSI Global Settings(wiki)](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#managing-inventory-in-magento).
 
-To upgrade your current package of MSI, check your composer.json metapackage version. You can add `^` to always get the latest. Or you can change the version directly. Complete upgrades following [DevDocs](https://devdocs.magento.com/guides/v2.3/comp-mgr/cli/cli-upgrade.html). 
+To upgrade your current package of MSI, check your composer.json metapackage version. You can add `^` to always get the latest. Or you can change the version directly. 
 
 ```inventory-composer-metapackage = ^1.0.3```
 
