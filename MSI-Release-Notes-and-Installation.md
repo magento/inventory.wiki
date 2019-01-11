@@ -1,3 +1,7 @@
+See the following:
+
+* [Install and Upgrade MSI](#install-and-upgrade-msi)
+* [MSI Release Notes](#msi-release-notes)
 
 ## Install and Upgrade MSI
 
@@ -98,7 +102,7 @@ With MSI installed, you should have Manage Stock enabled and all MSI features av
 
 ## MSI Release Notes
 
-### MSI 1.0.3 / Magento 2.3.0
+### MSI 1.0.3
 
 **Magento Release:** GA with Magento v2.3.0 Open Source and Commerce on November 28,2018
 **Module version:** `inventory-composer-metapackage = 1.0.2`
