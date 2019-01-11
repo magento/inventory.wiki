@@ -94,7 +94,7 @@ To install, add the following line to your `composer.json`:
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) As packages release, you may need to update this version.-->
 
-### Upgrading to MSI
+### Upgrading MSI
 
 <!-- #### Upgrading to Magento Commerce 2.3.0-beta
 Prior to upgrading to beta, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
@@ -106,12 +106,16 @@ For a list of deprecated modules, see DevDocs [CatalogInventory](https://devdocs
 
 With MSI installed, you should have Manage Stock enabled and all MSI features available. To verify and review configurations, see [Configuring Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-configure-inventory-management.html) or [MSI Global Settings(wiki)](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#managing-inventory-in-magento).
 
+To upgrade your current package of MSI, check your composer.json metapackage version. You can add `^` to always get the latest. Or you can change the version directly. Complete upgrades following [DevDocs](https://devdocs.magento.com/guides/v2.3/comp-mgr/cli/cli-upgrade.html). 
+
+```inventory-composer-metapackage = ^1.0.3```
+
 ## MSI Release Notes
 
 ### MSI 1.0.3
 
 **Magento Release:** GA with Magento v2.3.0 Open Source and Commerce on November 28,2018
-**Module version:** `inventory-composer-metapackage = 1.0.2`
+**Module version:** `inventory-composer-metapackage = 1.0.3`
 
 * Add Default Source and Default Stock when installed and enabled to all products.
 * Add Single and Multi Source modes for merchants to create custom sources for warehouses, brick-and-mortar stores, dropshipping, and distribution centers. 
