@@ -1,10 +1,12 @@
 This section provides quick answers with links to additional content for MSI questions we receive. 
 	
-**Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations.
+**Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations. If you are interested in joining Slack, or a specific channel, send us a request at [engcom@adobe.com](engcom@adobe.com) or [self signup](https://tinyurl.com/engcom-slack).
 
 ### Q: Why can I enter negative quantity amounts when assigning quantities per source? 
 
-Not a bug, but a feature! We have a business case for negative quantities. Drop shippers can enter negative inventory quantities to alert how much of a product they need to order. This functionality is also supported in core Magento. 
+Not a bug, but a feature! We have a business case for negative quantities. Drop shipping can be set up for MSI, perhaps using a specific custom source for the drop shipper. The drop shipper source can enter negative inventory quantities to alert how much of a product they need to order from manufacturers. In this scenario, we recommend enabling Backorders for this product with an Out-of-Stock Threshold of 0 for infinite backorders, or set to a specific negative amount. 
+
+This functionality is also supported in core Magento. 
 
 ### Q: Does the status (in/out of stock) matter for a Configurable Product parent? 
 
