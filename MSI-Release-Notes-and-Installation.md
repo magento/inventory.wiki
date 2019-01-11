@@ -2,7 +2,7 @@ See the following:
 
 * [Install and Upgrade MSI](#install-and-upgrade-msi)
 
-  * [Disabling MSI](disabling-msi)
+  * [Disabling MSI](#disabling-msi)
   * [Upgrading MSI](#upgrading-msi)
 * [MSI Release Notes](#msi-release-notes)
   
