@@ -2,6 +2,16 @@ This section provides quick answers with links to additional content for MSI que
 	
 **Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations.
 
+### Q: Why can I enter negative quantity amounts when assigning quantities per source? 
+
+Not a bug, but a feature! We have a business case for negative quantities. Drop shippers can enter negative inventory quantities to alert how much of a product they need to order. This functionality is also supported in core Magento. 
+
+### Q: Does the status (in/out of stock) matter for a Configurable Product parent? 
+
+Yes, always make sure to check and update the parent Configurable Product status when changing and updating child products! This status affects the display of child products on your storefront. If the parent is Out of Stock, all In Stock child products cannot be added to shopping carts! If the products can be purchased, set the parent and child products to In Stock. 
+
+For example, if you wanted to hide the Configurable Product while creating and updating child products, you would set it to Out of Stock. This updates the Salable Quantity for this parent and all children, not accepting purchases until you are ready. The products may still display in your storefront if you enabled “Including Out of Stock” for your Stores > Configurations > Search option. When ready to sell, change to In Stock.
+
 ### Q: I just installed/upgraded to MSI and having issues with my multisite implementation seeing all stock. What did I do wrong? 
 
 Example from Rob Conings in SLACK: I have the issue that even though my virtualhost passes MAGE_RUN_CODE and MAGE_RUN_TYPE it does not work on the default url. Only if you go to an url with a store specified it goes to the secondary website. If not it is redirect to the primary website.
