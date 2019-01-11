@@ -115,6 +115,7 @@ To upgrade your current package of MSI, check your composer.json metapackage ver
 ### MSI 1.0.3
 
 **Magento Release:** GA with Magento v2.3.0 Open Source and Commerce on November 28,2018
+
 **Module version:** `inventory-composer-metapackage = 1.0.3`
 
 * Add Default Source and Default Stock when installed and enabled to all products.
@@ -139,13 +140,19 @@ To upgrade your current package of MSI, check your composer.json metapackage ver
 
 For known issues, see [2.3.0 Release Notes](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues).
 
+**Contributions:**
+
+We thank each and every one of our contributors, Partners, and SIs for your vision, dedication, work, testing, and support. 
+
 ### MSI Next Release 
 
 **Important:** The following information is in-progress for a new MSI package release.
 
 **Module Release Date:** TBD
+
 **Magento Release:** 2.3.0 Open Source, Commerce, Commerce Cloud
-**Module Version:** `inventory-composer-metapackage = 1.1.0` <!-- added functionality>
+
+**Module Version:** `inventory-composer-metapackage = 1.1.0` <!-- added functionality -->
 
 **Highlights**
 
@@ -156,6 +163,8 @@ The Distance Priority Algorithm is a new out-of-the-box Source Selection Algorit
 * Added support for Elasticsearch for Single and Multi Sources modes. You can now configure and use Elasticsearch with custom stocks. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) for 2.3.0 Open Source and Commerce. See DevDocs [Set up Elasticsearch service](http://devdocs.magento.com/guides/v2.3/config-guide/elasticsearch/es-overview.html) to install and [Elasticsearch](https://docs.magento.com/m2/ce/user_guide/catalog/search-elasticsearch.html) to configure through the Admin. <!-- PR https://github.com/magento-engcom/msi/pull/1943 -->
 
 * Resolved performance issues with Default Stock to drastically increase performance with numerous operations. Improvements increase performance for Single Source mode, Transfer Inventory to Source, storefront category pages, and Salable Quantity calculations. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) requiring custom stocks creation for Single Source merchants for 2.3.0 Open Source and Commerce.  <!-- All Performance Track issues resolved https://github.com/magento-engcom/msi/issues?q=is%3Aopen+is%3Aissue+label%3APerformance -->
+
+* Resolved issues with Out of Stock status and bulk Inventory Transfer to Stock for configurable and grouped products. Selecting the parent products and performing bulk actions does not affect the product status. If the parent product was In Stock, it remains In Stock. <!-- PR https://github.com/magento-engcom/msi/pull/1972 -->
 
 **Contributions**
 
