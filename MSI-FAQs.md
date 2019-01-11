@@ -6,7 +6,9 @@ This section provides quick answers with links to additional content for MSI que
 
 Not a bug, but a feature! We have a business case for negative quantities. Drop shipping can be set up for MSI, perhaps using a specific custom source for the drop shipper. The drop shipper source can enter negative inventory quantities to alert how much of a product they need to order from manufacturers. In this scenario, we recommend enabling Backorders for this product with an Out-of-Stock Threshold of 0 for infinite backorders, or set to a specific negative amount. 
 
-This functionality is also supported in core Magento. 
+This functionality is also supported in core Magento.
+
+What about decimals? We support it on the stock level using the [Qty Uses Decimals](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#inventory-options). 
 
 ### Q: Does the status (in/out of stock) matter for a Configurable Product parent? 
 
