@@ -4,13 +4,14 @@
 
 MSI supports order management through Magento to update inventory for invoices, shipments, refunds, and cancellations. The following information details how to use the [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#source-selection-algorithm)(SSA) for shipment recommendations and processes for managing and shipping your orders.
 
-* [MSI supported orders](#msi-supported-orders)
-* [Order and Credit Memo Status and Reservations](#order-and-credit-memo-status-and-reservations)
-* [SSA at Shipment](#ssa-at-shipment)
-* [Rerun SSA and ship](#rerun-ssa-and-ship)
-* [Override SSA recommendations and ship](#override-ssa-recommendations-and-ship)
-* [Refund orders and update inventory](#refund-orders)
-* [Cancel unshipped orders](#cancel-unshipped-orders)
+- [MSI supported orders](#msi-supported-orders)
+- [Order and Credit Memo Status and Reservations](#order-and-credit-memo-status-and-reservations)
+  - [Example Complex Order](#example-complex-order)
+- [SSA at Shipment](#ssa-at-shipment)
+- [Rerun SSA and ship](#rerun-ssa-and-ship)
+- [Override SSA recommendations and ship](#override-ssa-recommendations-and-ship)
+- [Refund orders and update inventory](#refund-orders-and-update-inventory)
+- [Cancel unshipped orders](#cancel-unshipped-orders)
 
 For additional information on order management including processing orders, invoices, and shipments, see the [Magento User Guide](http://docs.magento.com/m2/ce/user_guide/sales/order-management.html).
 
@@ -36,7 +37,7 @@ These reservations always add to your salable quantity, with  positive or negati
 * **Canceled Orders**: If a customer cancels their order prior to shipment (partial or in full), a new reservation is entered to return the inventory amount to the salable quantity. The reservations effectively cancel each other out, not deducting the quantity from any sources. Other customers can actively purchase those product quantities through the associated stocks and sales channels.
 * **Refunded Orders**: If a customer requests a refund, issue the credit memo for the partial or full product amounts. When you receive the returned products, enter a credit memo to provide the funds and update product amounts. When selecting the return to stock option, Magento adds quantities back to the products and sources that shipped the orders and reservation compensations to update salable quantities for the associated stock.
 
-Simple orders begin with a shopping cart, continue to payment, and end with a satified delivery. In these orders, Inventory Management easily processes reservations against the availability (or salable quantity) in the cart and checkout, and deducts fro the on-hand inventory at shipment.
+Simple orders begin with a shopping cart, continue to payment, and end with a satisfied delivery. In these orders, Inventory Management easily processes reservations against the availability (or salable quantity) in the cart and checkout, and deducts fro the on-hand inventory at shipment.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-simple-order.png)
 :--:
@@ -101,9 +102,11 @@ Customers never see or interact with the SSA as it runs completely in the backgr
 
 ## SSA at Shipment
 
-The Source Selection Algorithm provides recommendations for partial and full shipments. You can access the SSA when creating shipment invoices for an order. Through the Ship page, run the Priority algorithm at any time to determine the best options for matching ordered quantities and available sources. The system supports shipping a complete order from one source and breaking the order into multiple partial shipments across multiple sources. You can access these options for immediate fulfillment and staggered shipments to send smaller amounts over a period of time.
+The Source Selection Algorithm provides recommendations for partial and full shipments. You can access the SSA when creating shipment invoices for an order. Use these recommendations when shipping, or override with your own selections. You can run the algorithms every time you submit a shipment.
 
-To complete and ship an order, it must have completed payment and be invoiced. At this time, you can rerun the SSA for recommendations and ship from one or more sources, or override the SSA recommendations with manually set sources and quantities to fulfill shipment.
+Through the **Ship** page, run the Priority algorithm to determine the best options for matching ordered quantities and available sources. The system supports shipping a complete order from one source and breaking the order into multiple partial shipments across multiple sources. You can access these options for immediate fulfillment and staggered shipments to send smaller amounts over a period of time.
+
+To complete and ship an order, it must have completed payment and be invoiced. After payment, you can rerun the SSA for recommendations and ship from one or more sources, or override the SSA recommendations with manually set sources and quantities to fulfill shipment.
 
 * We recommend [rerunning the SSA](#rerun-ssa-and-ship) to review recommendations for every shipment.
 * If you want to change the selections, you can [override](#override-ssa-recommendations-and-ship) with manual source deductions.
@@ -124,13 +127,14 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
     :--:
     *Source Selection Shipment in an Order*
 
-4. Tap **Source Selection Algorithm** to rerun and review recommendations. At this time, the down-arrow offers **Source Priority**, recommending shipment according to the source priority list per stock.
+4. Tap **Source Selection Algorithm** to rerun and review recommendations:
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Later releases will include additional algorithm options in the drop-arrow list.
+    * Source Priority: Recommends shipments from sources according to the orders of sources assigned to the stock.
+    * Distance Priority: Recommends shipments from sources closest to the shipping address based on physical distance or shortest time to deliver.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-ssa-ship-rerun.png)
+    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-shipping-ssa.png)
     :--:
-    *Source Selection Rerun SSA*
+    *Source Selection Algorithm list*
 
 5. The **Items Ordered** table updates with recommended amounts to deduct.
 
