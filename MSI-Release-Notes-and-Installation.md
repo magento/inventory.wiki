@@ -78,7 +78,7 @@ If you need to fully remove or disable the MSI extension, you will need to disab
 
 * To speed up upgrade of merchants currently on Magento 2.0/2.1/2.2 and migrating to 2.3.X.
 * To support inventory customization. For example, if you have a custom implementation of Multi-Sourcing or Magento Order Management merchants. 
-* To use Magento Order Management (MOM or OMS). The current MOM connector does not support MSI interfaces. For MOM merchants to upgrade to Magento 2.3.X, they need to disable MSI modules. 
+* To use Magento Order Management (OMS). The current MOM connector does not support MSI interfaces. For MOM merchants to upgrade to Magento 2.3.X, they need to disable MSI modules. 
 
 <!-- ### Beta MSI Install
 
@@ -104,9 +104,9 @@ Upgrading to Magento 2.3.X automatically installs and upgrades with MSI when ins
 
 ```inventory-composer-metapackage = ^1.0.3```
 
-**Important:** When upgrading an existing Magento installation (from 2.1.X or 2.2.X to 2.3.X), MSI modules will be disabled by default. This is a precaution to prevent Backward Incompatible upgrade and to better support Magento Order Management (MCOM).
+**Important:** When upgrading an existing Magento installation (from 2.1.X or 2.2.X to 2.3.X), MSI modules will be disabled by default. This is a precaution to prevent Backward Incompatible upgrade and to better support Magento Order Management (OMS).
 
-Currently, MCOM does not support MSI (future support development planned). When upgrading, MSI modules will be disabled to allow MCOM and Magento 2.3.X to work seamlessly.
+Currently, OMS does not support MSI (future support development planned). When upgrading, MSI modules will be disabled to allow OMS and Magento 2.3.X to work seamlessly.
 
 See DevDocs [Software Upgrade Guide](https://devdocs.magento.com/guides/v2.3/comp-mgr/bk-compman-upgrade-guide.html) for more information. All required and deprecated modules also automatically updated accordingly. You do not need to make additional changes or updates. 
 
