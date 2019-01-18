@@ -162,7 +162,13 @@ We thank each and every one of our contributors, Partners, and SIs for your visi
 
 The Distance Priority Algorithm is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. This algorithm compares the location of the shipping destination address with source locations to determine the closest source to fulfill shipments. The distance may be determined by physical distance or time spent traveling from one location to another, using imported database location data or Google directions (driving, walking, or bicycling). See [Configure MSI SSA](https://github.com/magento-engcom/msi/wiki/Configure-MSI-SSA). <!-- PR https://github.com/magento-engcom/msi/pull/1866 -->
 
-Two new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm. More information coming soon.
+Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm. More information coming soon.
+
+```
+InventoryDistanceBasedSourceSelection
+InventoryDistanceBasedSourceSelectionAdminUi
+InventoryDistanceBasedSourceSelectionApi
+```
 
 **Fixed Issues**
 
@@ -171,6 +177,50 @@ Two new modules will be added as part of the upgrade. The modules support the ne
 * Resolved performance issues with Default Stock to drastically increase performance with numerous operations. Improvements increase performance for Single Source mode, Transfer Inventory to Source, storefront category pages, and Salable Quantity calculations. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) requiring custom stocks creation for Single Source merchants for 2.3.0 Open Source and Commerce.  <!-- All Performance Track issues resolved https://github.com/magento-engcom/msi/issues?q=is%3Aopen+is%3Aissue+label%3APerformance -->
 
 * Resolved issues with Out of Stock status and bulk Inventory Transfer to Stock for configurable and grouped products. Selecting the parent products and performing bulk actions does not affect the product status. If the parent product was In Stock, it remains In Stock. <!-- PR https://github.com/magento-engcom/msi/pull/1972 -->
+
+1.1.0 Module List
+
+```
+        'Magento_Inventory' => 1,
+        'Magento_InventoryAdminUi' => 1,
+        'Magento_InventoryApi' => 1,
+        'Magento_InventoryBundleProduct' => 1,
+        'Magento_InventoryBundleProductAdminUi' => 1,
+        'Magento_InventoryCatalog' => 1,
+        'Magento_InventorySales' => 1,
+        'Magento_InventoryCatalogAdminUi' => 1,
+        'Magento_InventoryCatalogApi' => 1,
+        'Magento_InventoryCatalogSearch' => 1,
+        'Magento_InventoryConfigurableProduct' => 1,
+        'Magento_InventoryConfigurableProductAdminUi' => 1,
+        'Magento_InventoryConfigurableProductIndexer' => 1,
+        'Magento_InventoryConfiguration' => 1,
+        'Magento_InventoryConfigurationApi' => 1,
+        'Magento_InventoryGroupedProduct' => 1,
+        'Magento_InventoryGroupedProductAdminUi' => 1,
+        'Magento_InventoryGroupedProductIndexer' => 1,
+        'Magento_InventoryImportExport' => 1,
+        'Magento_InventoryIndexer' => 1,
+        'Magento_InventoryLowQuantityNotification' => 1,
+        'Magento_InventoryLowQuantityNotificationAdminUi' => 1,
+        'Magento_InventoryLowQuantityNotificationApi' => 1,
+        'Magento_InventoryMultiDimensionalIndexerApi' => 1,
+        'Magento_InventoryProductAlert' => 1,
+        'Magento_InventoryReservations' => 1,
+        'Magento_InventoryReservationsApi' => 1,
+        'Magento_InventoryCache' => 1,
+        'Magento_InventorySalesAdminUi' => 1,
+        'Magento_InventorySalesApi' => 1,
+        'Magento_InventorySalesFrontendUi' => 1,
+        'Magento_InventoryShipping' => 1,
+        'Magento_InventorySourceDeductionApi' => 1,
+        'Magento_InventorySourceSelection' => 1,
+        'Magento_InventorySourceSelectionApi' => 1,
+        'Magento_InventoryShippingAdminUi' => 1,
+        'Magento_InventoryDistanceBasedSourceSelection' => 1,
+        'Magento_InventoryDistanceBasedSourceSelectionAdminUi' => 1,
+        'Magento_InventoryDistanceBasedSourceSelectionApi' => 1,
+```
 
 **Contributions**
 
