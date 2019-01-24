@@ -132,6 +132,8 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
     * Source Priority: Recommends shipments from sources according to the orders of sources assigned to the stock.
     * Distance Priority: Recommends shipments from sources closest to the shipping address based on physical distance or shortest time to deliver.
 
+       ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important Distance Priority:** If routes and data does not return for the selected **Computation mode** (driving, bicycling, or walking) for a shipment, the SSA defaults to using the Source Priority.
+
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-shipping-ssa.png)
     :--:
     *Source Selection Algorithm list*
