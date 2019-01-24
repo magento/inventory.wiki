@@ -93,7 +93,7 @@ You do not need a Google account to get started. The process includes Google acc
 
 1. When complete, tap **Save Config**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png)**Important:** If routes and data does not return for the selected Computation mode for a shipment, the SSA defaults to using the Source Priority.
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** If routes and data does not return for the selected **Computation mode** (driving, bicycling, or walking) for a shipment, the SSA defaults to using the Source Priority.
 
 ### Configure Offline Calculation
 
