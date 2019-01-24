@@ -21,6 +21,7 @@
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
 5. DevDocs Documentation
+   * [Manage Inventory Management Modules](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html) (install/upgrade info)
    * [Inventory Management](https://devdocs.magento.com/guides/v2.3/inventory/index.html)
    * [Reservations](https://devdocs.magento.com/guides/v2.3/inventory/reservations.html)
    * [Order Processing with Inventory Management](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/index.html)
