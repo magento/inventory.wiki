@@ -33,7 +33,7 @@ We recommend entering full street address and GPS coordinate information in your
 You have two options for calculating distance:
 
 * **Google MAP**: Uses [Google Maps Platform](https://cloud.google.com/maps-platform) services to calculate the distance and time between the shipping destination address and source locations. This option uses the source's Latitude and Longitude (GPS coordinates) and may use the street address depending on the computation mode. You must provide a Google API key with [Geocoding API](https://developers.google.com/maps/documentation/geocoding/intro) and [Distance Matrix API](https://developers.google.com/maps/documentation/distance-matrix/intro) enabled. This option requires a Google billing plan and may incur charges through Google.
-* **Offline Calculation**: Calculates the distance using downloaded and imported geocodes to determine the closest source to the shipping destination address. This option uses the geocodes of the shipping address and source, using uses the city, state, country, and zip codes. To use this option, you may require developer assistance to initially download and import geocodes using a command line
+* **Offline Calculation**: Calculates the distance using downloaded and imported geocodes to determine the closest source to the shipping destination address. This option uses the geocodes of the shipping address and source, using uses the city, state, country, and zip codes. To use this option, you may require developer assistance to initially download and import geocodes using a command line.
 
 ### Configure Google Maps
 
@@ -83,7 +83,7 @@ You do not need a Google account to get started. The process includes Google acc
      *Google MAP Configurations*
 
    1. Enter the **Google API Key**, copied from your Google Cloud Platform project.
-   1. For **Computation mode**, select a configuration:
+   1. For **Computation mode**, select a configuration. If distance cannot be determined based on the computation mode, the Source Priority is used.
    
        * Driving: Default setting, requests standard driving directions using the road network
        * Walking: Requests walking directions using pedestrian paths and sidewalks (where available)
