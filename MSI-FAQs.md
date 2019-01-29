@@ -4,7 +4,7 @@ This section provides quick answers with links to additional content for MSI que
 
 ### Q: Why does MSI use natural not surrogate identities?
 
-We use natural not surrogate identities purposefully to be microservice friendly. Using the natural ID keeps MSI from being dependent on internal ID at the data storage access layer. 
+We use natural not surrogate identities (or keys) purposefully to be microservice friendly. Using the natural ID keeps MSI from being dependent on internal ID at the data storage access layer. 
 
 ### Q: Why can I enter negative quantity amounts when assigning quantities per source? 
 
