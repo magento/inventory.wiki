@@ -106,7 +106,7 @@ Offline calculations use country codes to determine the distance between the shi
 **Step 1: Download and Import Geocodes**
 
 1. Open a command line.
-1. Enter the following command with a space separated list of country codes: 
+1. Enter the following command with a space separated list of country codes (using ISO-3166 alpha2 on [geonames.org](https://www.geonames.org/)): 
 
         php bin/magento inventory-geonames:import <country code>
 
@@ -114,7 +114,7 @@ Offline calculations use country codes to determine the distance between the shi
 
 For example, if you want to import geocodes for the United States, United Kingdom, Italy, and France, you would use the command:
 
-    php bin/magento inventory-geonames:import us uk fr it
+    php bin/magento inventory-geonames:import us gb fr it
 
 Run this command anytime you need to add more geocodes.
 
