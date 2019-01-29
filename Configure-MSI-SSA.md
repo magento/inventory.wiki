@@ -9,6 +9,8 @@ You have two out-of-the-box Source Selection Algorithms available for recommendi
 * Source Priority 
 * Distance Priority
 
+If you use the Distance Priority algorithm, we recommend also configuring the Source Priority. If distance cannot be determined using the configurations and addresses in the Distance Priority, the SSA falls back to Source Priority for shipment recommendations. 
+
 ## Source Priority Algorithm
 
 Custom stocks include an assigned list of sources to sell and ship available product inventory through your storefront. This algorithm uses the order of assigned sources in your stock to make recommendations. 
