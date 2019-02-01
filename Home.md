@@ -36,7 +36,7 @@ Please check [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadma
 * [Magento 2 Multi Source Inventory (MSI)](https://firebearstudio.com/blog/magento-2-multi-source-inventory-msi.html), Firebear Studios Aug 2017
 * [The world’s first version of Magento 2.3 + MSI works in production and even more: it is fast and stable](https://medium.com/strixcommerce/the-worlds-first-version-of-magento-2-3-msi-works-in-production-it-is-fast-and-stable-889606830015) by Bartek Szmanski, Nov 2018
 * [Introduction to Magento 2 Multi Source Inventory(MSI)](https://webkul.com/blog/introduction-to-magento2-multi-source-inventory/) by Webkul
-* [Multi Source Inventory in Magento 2.3](https://www.atwix.com/magento/multi-source-inventory-in-magento-2-3/) by Alex Lunkov from Atwix
+* [Multi Source Inventory in Magento 2.3](https://www.atwix.com/magento/multi-source-inventory-in-magento-2-3/) by Alex Lunkov from Atwix, Dec 2018
 * Amasty released the Magento 2 Advanced MSI extension: [Advanced MSI for Magento 2](https://amasty.com/advanced-msi-for-magento-2.html) | [New Magento Extensions](https://amasty.com/blog/new-magento-extensions/), Jan 2019
 * [Here comes the transformation for your brick-and-click (with Magento 2.3)](https://blog.magestore.com/transformation-for-brick-and-click-magento23/), extension, by Alex Nguyen from Magestore, Jan 2018
 * [Magento MSI: Now In Magento Core](https://magecom.net/magento-msi-now-in-magento-core/) by Magecom, Jan 2019
