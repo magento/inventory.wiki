@@ -43,6 +43,7 @@ Please check [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadma
 * [Everything About Magento 2 Multi Source Inventory](https://blog.landofcoder.com/magento-2-multi-source-inventory/) LandofCoder, Jan 2019
 * [How to import and export Magento 2 MSI and how it works](https://firebearstudio.com/blog/how-to-import-and-export-magento-2-msi-and-how-it-works.html), extension Firebear, by Alexey Malynov
 * [All the challenges behind MSI](https://www.youtube.com/watch?v=_g8PWNcfNug&list=PLfKMcVfy6Vko8LG2OJu5gCJTjP86OiGgD) video, Riccardo THE RICK Tempesta, Jan 2019
+* [How TOUS Boosted Sales with Multi-Source Inventory (MSI)](https://magento.com/case-studies/omnichannel-tous) case study by Magento, Jan 2019
 
 ## Sites Live on MSI
 
