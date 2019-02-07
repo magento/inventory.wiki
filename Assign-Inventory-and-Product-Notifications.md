@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 ***
 
@@ -58,10 +58,6 @@ The following configurations are available through the Magento Admin.
 
 1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-products.png)
-    :--:
-    *Products Page*
-
 2. Select a product to edit. Scroll down the page to the **Sources** area. This section allows you to modify the source, update inventory quantities, and more.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently, only Simple, Configurable, Virtual, Downloadable, and Grouped products support multiple sources.  Bundle products can be created and managed with only the Default Source and Stock.
@@ -115,8 +111,14 @@ After updating amounts, each product displays the inventory quantity (total avai
 * Single Source merchants see normal columns and content per product.
 * Multi Source merchants see a **Quantity per Source** column with inventory amounts per source and a  **Salable Quantity** column with aggregated totals per stock.
 
-The following example assigns US and UK sources and quantities, aggregating for the US and UK Stocks. For example, the US Stock amount aggregates New York Store and Warehouse, Austin Warehouse, and the US and UK Drop Shippers.
+The following example assigns UK sources and quantities, aggregating for the UK Stock.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
 :--:
 *Quantity per Source and Salable Quantity*
+
+For merchants with high amounts of sources, hover over each Quanity per Source for each product to see a complete, scrollable list of sources and quantitites. Each row displays five sources, with a hover-over to see the full list.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source-hover.png)
+:--:
+*Hover to see all assigned Sources*
