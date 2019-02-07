@@ -162,7 +162,7 @@ We thank each and every one of our contributors, Partners, and SIs for your visi
 
 The **Distance Priority Algorithm** is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. This algorithm compares the location of the shipping destination address with source locations to determine the closest source to fulfill shipments. The distance may be determined by physical distance or time spent traveling from one location to another, using imported database location data or Google directions (driving, walking, or bicycling). See [Configure MSI SSA](https://github.com/magento-engcom/msi/wiki/Configure-MSI-SSA). <!-- PR https://github.com/magento-engcom/msi/pull/1866 -->
 
-Multi Source merchants with a high number of sources can easily hover and view all sources per product through the Product Grid. Each product displays a minimum of five sources and matching quantities. When hovering over the sources, you can scroll through the entire list of sources and current quantities. 
+Multi Source merchants with a high number of sources can easily hover and view all sources per product through the Product Grid. Each product displays a minimum of five sources and matching quantities. When hovering over the sources, you can scroll through the entire list of sources and current quantities. For an example, see [Modifying Quantities and Notifications in the Admin](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#modifying-quantities-and-notifications-in-the-admin).
 
 Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm.
 
