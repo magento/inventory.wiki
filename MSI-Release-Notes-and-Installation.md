@@ -148,7 +148,7 @@ For known issues, see [2.3.0 Release Notes](https://devdocs.magento.com/guides/v
 
 We thank each and every one of our contributors, Partners, and SIs for your vision, dedication, work, testing, and support. 
 
-### MSI Next Release 
+### MSI 1.1.0
 
 **Important:** The following information is in-progress for a new MSI package release.
 
@@ -160,7 +160,9 @@ We thank each and every one of our contributors, Partners, and SIs for your visi
 
 **Highlights**
 
-The Distance Priority Algorithm is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. This algorithm compares the location of the shipping destination address with source locations to determine the closest source to fulfill shipments. The distance may be determined by physical distance or time spent traveling from one location to another, using imported database location data or Google directions (driving, walking, or bicycling). See [Configure MSI SSA](https://github.com/magento-engcom/msi/wiki/Configure-MSI-SSA). <!-- PR https://github.com/magento-engcom/msi/pull/1866 -->
+The **Distance Priority Algorithm** is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. This algorithm compares the location of the shipping destination address with source locations to determine the closest source to fulfill shipments. The distance may be determined by physical distance or time spent traveling from one location to another, using imported database location data or Google directions (driving, walking, or bicycling). See [Configure MSI SSA](https://github.com/magento-engcom/msi/wiki/Configure-MSI-SSA). <!-- PR https://github.com/magento-engcom/msi/pull/1866 -->
+
+Multi Source merchants with a high number of sources can easily hover and view all sources per product through the Product Grid. Each product displays a minimum of five sources and matching quantities. When hovering over the sources, you can scroll through the entire list of sources and current quantities. 
 
 Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm. More information coming soon.
 
