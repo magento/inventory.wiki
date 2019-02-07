@@ -7,7 +7,7 @@ See the following:
 * [MSI Release Notes](#msi-release-notes)
   
   * [MSI 1.0.3](#msi-103)
-  * [MSI Next Release](#msi-next-release)
+  * [MSI 1.1.0](#msi-110)
 
 ## Install and Upgrade MSI
 
