@@ -150,7 +150,7 @@ We thank each and every one of our contributors, Partners, and SIs for your visi
 
 ### MSI 1.1.0
 
-**Important:** The following information is in-progress for a new MSI package release.
+**Important:** The following information is in-progress for a new MSI package release. MSI 1.1.0 will become the supported package version for v2.3.0.
 
 **Module Release Date:** TBD
 
@@ -164,7 +164,7 @@ The **Distance Priority Algorithm** is a new out-of-the-box Source Selection Alg
 
 Multi Source merchants with a high number of sources can easily hover and view all sources per product through the Product Grid. Each product displays a minimum of five sources and matching quantities. When hovering over the sources, you can scroll through the entire list of sources and current quantities. 
 
-Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm. More information coming soon.
+Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm.
 
 ```
 InventoryDistanceBasedSourceSelection
