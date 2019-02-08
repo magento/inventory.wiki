@@ -164,14 +164,6 @@ The **Distance Priority Algorithm** is a new out-of-the-box Source Selection Alg
 
 Multi Source merchants with a high number of sources can easily hover and view all sources per product through the Product Grid. Each product displays a minimum of five sources and matching quantities. When hovering over the sources, you can scroll through the entire list of sources and current quantities. For an example, see [Modifying Quantities and Notifications in the Admin](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#modifying-quantities-and-notifications-in-the-admin).
 
-Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm.
-
-```
-InventoryDistanceBasedSourceSelection
-InventoryDistanceBasedSourceSelectionAdminUi
-InventoryDistanceBasedSourceSelectionApi
-```
-
 **Fixed Issues**
 
 * Added support for Elasticsearch for Single and Multi Sources modes. You can now configure and use Elasticsearch with custom stocks. This resolves a [known issue](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues) for 2.3.0 Open Source and Commerce. See DevDocs [Set up Elasticsearch service](http://devdocs.magento.com/guides/v2.3/config-guide/elasticsearch/es-overview.html) to install and [Elasticsearch](https://docs.magento.com/m2/ce/user_guide/catalog/search-elasticsearch.html) to configure through the Admin. <!-- PR https://github.com/magento-engcom/msi/pull/1943 -->
@@ -180,7 +172,17 @@ InventoryDistanceBasedSourceSelectionApi
 
 * Resolved issues with Out of Stock status and bulk Inventory Transfer to Stock for configurable and grouped products. Selecting the parent products and performing bulk actions does not affect the product status. If the parent product was In Stock, it remains In Stock. <!-- PR https://github.com/magento-engcom/msi/pull/1972 -->
 
-1.1.0 Module List
+**1.1.0 Module List**
+
+Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm.
+
+```
+InventoryDistanceBasedSourceSelection
+InventoryDistanceBasedSourceSelectionAdminUi
+InventoryDistanceBasedSourceSelectionApi
+```
+
+The following is the complete list of modules:
 
 ```
         'Magento_Inventory' => 1,
