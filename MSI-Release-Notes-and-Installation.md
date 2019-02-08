@@ -5,7 +5,7 @@ See the following:
   * [Disabling MSI](#disabling-msi)
   * [Upgrading MSI](#upgrading-msi)
 * [MSI Release Notes](#msi-release-notes)
-  
+
   * [MSI 1.0.3](#msi-103)
   * [MSI 1.1.0](#msi-110)
 
@@ -13,9 +13,9 @@ See the following:
 
 **Release Status:** 1.0.3 GA with Magento v2.3.0 on November 28,2018
 
-**Install Method**: Composer MetaPackage - MSI is installed as a Core Bundled Extension of Magento Open Source and Commerce. 
+**Install Method**: Composer MetaPackage - MSI is installed as a Core Bundled Extension of Magento Open Source and Commerce.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** To correctly receive the dependency and install, you must install via [Composer with a Meta Package](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html). 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** To correctly receive the dependency and install, you must install via [Composer with a Meta Package](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html).
 
 When performing a fresh install of v2.3.X, MSI modules are enabled by default. The MSI extension installs as a Core Bundled Extension (CBE) in 2.3.x Magento Open Source and Commerce. Additional steps will not be required for installing and enabling the new Inventory Management features in that package.
 
@@ -68,17 +68,17 @@ When installed or upgraded, MSI adds the following modules enabled by default:
         'Magento_InventoryShippingAdminUi' => 1,
 ```
 
-The previous modules `CatalogInventory` for Open Source and `ScalableInventory` for Commerce were deprecated (and will be removed in 2.4). 
+The previous modules `CatalogInventory` for Open Source and `ScalableInventory` for Commerce were deprecated (and will be removed in 2.4).
 
 To manage Inventory Management/MSI settings, see the [Admin User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-inventory-management.html) or [Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) in this wiki. If you disable Manage Stock, this affects calculations not the modules. We provide additional information in the DevDocs Software Upgrade Guide: [Manage Inventory Management modules](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html).
 
 ### Disabling MSI
 
-If you need to fully remove or disable the MSI extension, you will need to disable the listed modules above (change 1 to 0 in `composer.json`). You should only need to disable the extensions in the following situations: 
+If you need to fully remove or disable the MSI extension, you will need to disable the listed modules above (change 1 to 0 in `composer.json`). You should only need to disable the extensions in the following situations:
 
 * To speed up upgrade of merchants currently on Magento 2.0/2.1/2.2 and migrating to 2.3.X.
-* To support inventory customization. For example, if you have a custom implementation of Multi-Sourcing or Magento Order Management merchants. 
-* To use Magento Order Management (OMS). The current MOM connector does not support MSI interfaces. For MOM merchants to upgrade to Magento 2.3.X, they need to disable MSI modules. 
+* To support inventory customization. For example, if you have a custom implementation of Multi-Sourcing or Magento Order Management merchants.
+* To use Magento Order Management (OMS). The current MOM connector does not support MSI interfaces. For MOM merchants to upgrade to Magento 2.3.X, they need to disable MSI modules.
 
 <!-- ### Beta MSI Install
 
@@ -97,10 +97,10 @@ To install, add the following line to your `composer.json`:
 ### Upgrading MSI
 
 <!-- #### Upgrading to beta
-Prior to upgrading to beta, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module. 
+Prior to upgrading to beta, you must disable the `ScalableInventory` module in `composer.json`. MSI replaces this module.
 
 To enable the MSI modules, use the `magento module:enable` command. For more information please reference to [Magento Developers Documentation](https://devdocs.magento.com/guides/v2.2/install-gde/install/cli/install-cli-subcommands-enable.html).-->
-Upgrading to Magento 2.3.X automatically installs and upgrades with MSI when installing via Composer Meta Package. To upgrade your current package of MSI, check your `composer.json` metapackage version. You can add `^` to always get the latest. Or you can change the version directly. 
+Upgrading to Magento 2.3.X automatically installs and upgrades with MSI when installing via Composer Meta Package. To upgrade your current package of MSI, check your `composer.json` metapackage version. You can add `^` to always get the latest. Or you can change the version directly.
 
 ```inventory-composer-metapackage = ^1.0.3```
 
@@ -108,7 +108,7 @@ Upgrading to Magento 2.3.X automatically installs and upgrades with MSI when ins
 
 Currently, OMS does not support MSI (future support development planned). When upgrading, MSI modules will be disabled to allow OMS and Magento 2.3.X to work seamlessly.
 
-See DevDocs [Software Upgrade Guide](https://devdocs.magento.com/guides/v2.3/comp-mgr/bk-compman-upgrade-guide.html) for more information. All required and deprecated modules also automatically updated accordingly. You do not need to make additional changes or updates. 
+See DevDocs [Software Upgrade Guide](https://devdocs.magento.com/guides/v2.3/comp-mgr/bk-compman-upgrade-guide.html) for more information. All required and deprecated modules also automatically updated accordingly. You do not need to make additional changes or updates.
 
 **Deprecation notice:** For a list of deprecated core modules, see DevDocs [CatalogInventory](https://devdocs.magento.com/guides/v2.3/inventory/catalog-inventory-replacements.html) and [ScalableInventory](https://devdocs.magento.com/guides/v2.3/inventory/scalable-inventory-replacements.html) for Commerce. MSI replaces these modules. For a list of modules, see the install section above.
 
@@ -123,13 +123,13 @@ With MSI installed, you should have Manage Stock enabled and all MSI features av
 **Module version:** `inventory-composer-metapackage = 1.0.3`
 
 * Add Default Source and Default Stock when installed and enabled to all products.
-* Add Single and Multi Source modes for merchants to create custom sources for warehouses, brick-and-mortar stores, dropshipping, and distribution centers. 
+* Add Single and Multi Source modes for merchants to create custom sources for warehouses, brick-and-mortar stores, dropshipping, and distribution centers.
 * Support single sourcing and multi-sourcing of products
-    
+
     Note: Multi-sourcing supported for all products except bundle.
-* Create custom stock to aggregate a virtual inventory from assigned sources and sales channels (websites and extended options) 
-* Use Source Selection Algorithm for priority (out-of-the-bow) to review shipping recommendations 
-* Ship partial and distributed shipments from multiple sources 
+* Create custom stock to aggregate a virtual inventory from assigned sources and sales channels (websites and extended options)
+* Use Source Selection Algorithm for priority (out-of-the-bow) to review shipping recommendations
+* Ship partial and distributed shipments from multiple sources
 * Support orders for multiaddress shipping
 * Track, update, and transfer inventory quantities per source
 * Use bulk product action options for assigning sources, unassigning sources, and transferring stock from one source to another
@@ -140,13 +140,13 @@ With MSI installed, you should have Manage Stock enabled and all MSI features av
 * Integrate with 3rd party inventory systems, warehouses, and order management using MSI APIs
 * B2B support with MSI
 
-    Note: For B2B to work, those products must currently be associated to the Default Stock. Updates are in progress for a later release to resolve this issue and support custom stocks. 
+    Note: For B2B to work, those products must currently be associated to the Default Stock. Updates are in progress for a later release to resolve this issue and support custom stocks.
 
 For known issues, see [2.3.0 Release Notes](https://devdocs.magento.com/guides/v2.3/release-notes/ReleaseNotes2.3.0OpenSource.html#known-issues).
 
 **Contributions:**
 
-We thank each and every one of our contributors, Partners, and SIs for your vision, dedication, work, testing, and support. 
+We thank each and every one of our contributors, Partners, and SIs for your vision, dedication, work, testing, and support.
 
 ### MSI 1.1.0
 
@@ -163,6 +163,8 @@ We thank each and every one of our contributors, Partners, and SIs for your visi
 The **Distance Priority Algorithm** is a new out-of-the-box Source Selection Algorithm for distance-based shipping recommendations. This algorithm compares the location of the shipping destination address with source locations to determine the closest source to fulfill shipments. The distance may be determined by physical distance or time spent traveling from one location to another, using imported database location data or Google directions (driving, walking, or bicycling). See [Configure MSI SSA](https://github.com/magento-engcom/msi/wiki/Configure-MSI-SSA). <!-- PR https://github.com/magento-engcom/msi/pull/1866 -->
 
 Multi Source merchants with a high number of sources can easily hover and view all sources per product through the Product Grid. Each product displays a minimum of five sources and matching quantities. When hovering over the sources, you can scroll through the entire list of sources and current quantities. For an example, see [Modifying Quantities and Notifications in the Admin](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#modifying-quantities-and-notifications-in-the-admin).
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-product-qty.png)
 
 **Fixed Issues**
 
