@@ -152,7 +152,7 @@ We thank each and every one of our contributors, Partners, and SIs for your visi
 
 **Important:** The following information is in-progress for a new MSI package release. MSI 1.1.0 will become the supported package version for v2.3.0.
 
-**Module Release Date:** TBD
+**Module Release Date:** February 12, 2019
 
 **Magento Release:** 2.3.0 Open Source, Commerce, Commerce Cloud
 
@@ -226,6 +226,8 @@ The following is the complete list of modules:
         'Magento_InventoryDistanceBasedSourceSelection' => 1,
         'Magento_InventoryDistanceBasedSourceSelectionAdminUi' => 1,
         'Magento_InventoryDistanceBasedSourceSelectionApi' => 1,
+        'Magento_InventoryElasticSearch' => 1,
+        'Magento_InventorySetupFixtureGenerator' => 1,
 ```
 
 **Contributions**
