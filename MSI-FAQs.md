@@ -2,6 +2,12 @@ This section provides quick answers with links to additional content for MSI que
 	
 **Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations. If you are interested in joining Slack, or a specific channel, send us a request at [engcom@adobe.com](engcom@adobe.com) or [self signup](https://tinyurl.com/engcom-slack).
 
+### Q: I use online carriers (UPS, FedEx, etc) for shipping methods. What Zip code will it pull from for carriers? Does MSI support SSA at checkout?
+
+We recommend using offline shipping carriers for MSI. When using an online carrier with MSI, it will pull the address of the Default Source, not custom sources. Currently MSI is designed to not provide the system any Single/Multi stock information at the time of order. 
+
+Adding Source Selection Algorithm checks during checkout to support online carriers is possible with extended code. To review Inventory Management REST calls, [start here](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html). 
+
 ### Q: Why does MSI use natural not surrogate identities?
 
 We use natural not surrogate identities (or keys) purposefully to be microservice friendly. Using the natural ID keeps MSI from being dependent on internal ID at the data storage access layer. 
