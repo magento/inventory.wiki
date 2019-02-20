@@ -2,6 +2,10 @@ This section provides quick answers with links to additional content for MSI que
 	
 **Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations. If you are interested in joining Slack, or a specific channel, send us a request at [engcom@adobe.com](engcom@adobe.com) or [self signup](https://tinyurl.com/engcom-slack).
 
+### Q: I want to use a drop shipper with freight calculations for sources, but it's picking up the wrong zip code (from shipping details)?
+
+Currently, MSI does not support freight calculations for sources. We may include support for drop shipment freight calculations at a later time. ([MSI Issue](https://github.com/magento-engcom/msi/issues/2048))
+
 ### Q: I use online carriers (UPS, FedEx, etc) for shipping methods. What Zip code will it pull from for carriers? Does MSI support SSA at checkout?
 
 We recommend using offline shipping carriers for MSI. When using an online carrier with MSI, it will pull the address of the Default Source, not custom sources. Currently MSI is designed to not provide the system any Single/Multi stock information at the time of order. 
