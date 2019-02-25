@@ -10,6 +10,8 @@ Currently, MSI does not support freight calculations for sources. We may include
 
 We recommend using offline shipping carriers for MSI. When using an online carrier with MSI, it will pull the address of the Default Source, not custom sources. Currently MSI is designed to not provide the system any Single/Multi stock information at the time of order. 
 
+We did keep an extension point on the level of code if you want to extend and add functionality for supporting shipping carriers on the level of Source.
+
 Adding Source Selection Algorithm checks during checkout to support online carriers is possible with extended code. To review Inventory Management REST calls, [start here](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html). For information on SSAs, see [this page](https://devdocs.magento.com/guides/v2.3/inventory/source-selection-algorithms.html).
 
 ### Q: Why does MSI use natural not surrogate identities?
