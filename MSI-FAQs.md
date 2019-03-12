@@ -2,6 +2,15 @@ This section provides quick answers with links to additional content for MSI que
 	
 **Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations. If you are interested in joining Slack, or a specific channel, send us a request at [engcom@adobe.com](engcom@adobe.com) or [self signup](https://tinyurl.com/engcom-slack).
 
+### Q: Is there a reason that there is not possible to assign multiple sources to the Default Stock? Trying to use MSI to accumulate the stock QTY from all of our sources in one sellable total.
+
+As of MSI 1.1.0 and earlier, MSI reuses the legacy inventory index (created by CatalogInventory module) for the Default Stock. We do so, because MSI index is not capable to calculate Salable Qty for Bundle products yet. That's why the Single Stock mode is Default stock wit only Default Source assigned to it. If we will assign more sources now to Default Stock - the legacy index would not be able to build aggregation then.
+
+We have stories in the [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadmap) to solve this tech debt:
+
+* Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support)
+* Make Default Source/Stock configurable on custom sources and stocks (has dependencies on Bundle and Grouped product support)
+
 ### Q: I want to use a drop shipper with freight calculations for sources, but it's picking up the wrong zip code (from shipping details)?
 
 Currently, MSI does not support freight calculations for sources. We may include support for drop shipment freight calculations at a later time. ([MSI Issue](https://github.com/magento-engcom/msi/issues/2048))
