@@ -2,6 +2,20 @@ This section provides quick answers with links to additional content for MSI que
 	
 **Have a question?** Ask in the [MSI Slack channel](https://magentocommeng.slack.com/messages/C5FU5E2HY) or during demos and presentations. If you are interested in joining Slack, or a specific channel, send us a request at [engcom@adobe.com](engcom@adobe.com) or [self signup](https://tinyurl.com/engcom-slack).
 
+### Q: Should I import bundled products amounts or use mass transfer?
+
+For MSI 1.1.0 and earlier, we do not recommend using MSI import features or mass transfer options for bundled products. These products must be assigned to the Default Source and Default Stock, and not supported to custom source and stock. 
+
+We have stories in the [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadmap) to solve this issue and support bundled products for custom source and stock.
+
+### Q: What is the difference between `SourceItemIndexer` and `StockIndexer`?
+
+In MSI, the indexation logic is a bit tricky because we have several scenarios which should invalidate the Inventory index. These scenarios include:
+
+* Changes in `SourceItem` (product on source) quantity. Typically occurs when a shipment is created. `Magento\InventoryIndexer\Indexer\SourceItem\*` is responsible for that logic.
+* Changes in Source status, for example, when a merchant disables an existing source. We need to recalculate the whole stock with an assigned, disabled source. `Magento\InventoryIndexer\Indexer\Stock` is responsible for this logic.
+* Changes in Source to Stock linkage. Any time we introduce or drop a relationship between Source and Stock, we need to re-calculate the index for the whole Stock.
+
 ### Q: Is there a reason that there is not possible to assign multiple sources to the Default Stock? Trying to use MSI to accumulate the stock QTY from all of our sources in one sellable total.
 
 As of MSI 1.1.0 and earlier, MSI reuses the legacy inventory index (created by CatalogInventory module) for the Default Stock. We do so, because MSI index is not capable to calculate Salable Qty for Bundle products yet. That's why the Single Stock mode is Default stock wit only Default Source assigned to it. If we will assign more sources now to Default Stock - the legacy index would not be able to build aggregation then.
