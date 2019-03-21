@@ -1,3 +1,16 @@
+## DevDocs Documentation for MSI 
+
+These page tracks Draft release notes for in-progress development and documentation. For the full set of current release notes and module information, please see the following DevDocs:
+
+* [Inventory Management Release Notes](https://devdocs.magento.com/guides/v2.3/inventory/release-notes.html) 
+* [Manage Inventory Management Modules](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html) for install, upgrade, update, etc
+
+
+
+***
+
+## Drafted Release Information for MSI
+
 See the following:
 
 * [Install and Upgrade MSI](#install-and-upgrade-msi)
@@ -106,7 +119,7 @@ Upgrading to Magento 2.3.X automatically installs and upgrades with MSI when ins
 
 **Important:** When upgrading an existing Magento installation (from 2.1.X or 2.2.X to 2.3.X), MSI modules will be disabled by default. This is a precaution to prevent Backward Incompatible upgrade and to better support Magento Order Management (OMS).
 
-Currently, OMS does not support MSI (future support development planned). When upgrading, MSI modules will be disabled to allow OMS and Magento 2.3.X to work seamlessly.
+Currently OMS uses a different approach to support multiple inventory sources that MSI modules are not compatible with (future support development planned).  When upgrading, MSI modules will be disabled to allow OMS and Magento 2.3.X to work seamlessly. For a list of all modules, see [Manage Inventory Management Modules](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html).
 
 See DevDocs [Software Upgrade Guide](https://devdocs.magento.com/guides/v2.3/comp-mgr/bk-compman-upgrade-guide.html) for more information. All required and deprecated modules also automatically updated accordingly. You do not need to make additional changes or updates.
 
