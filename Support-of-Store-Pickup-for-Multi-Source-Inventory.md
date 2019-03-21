@@ -80,7 +80,8 @@ To prevent this situation it's proposed to apply a rule that Store Pickup orders
 
 ## Video of Store Pickup Grooming
 
-[Magento MSI Open Grooming. December 12, 2018 Store Pickup support for MSI](https://www.youtube.com/watch?v=S23tExfo4Mk)
+* [Magento MSI Open Grooming. December 12, 2018 Store Pickup support for MSI](https://www.youtube.com/watch?v=S23tExfo4Mk)
+* [Magento MSI Open Grooming. March 21, 2019 Store Pickup support for MSI](https://www.youtube.com/watch?v=6GXMQGEpVg0)
 
 ## UI Mockups
 
