@@ -5,6 +5,7 @@
 * [Race condition between orders](#Race-condition-between-orders)
 * [Video of Store Pickup Grooming](#Video-of-Store-Pickup-Grooming)
 * [UI mockups](#UI-Mockups)
+* [GitHub tickets](#github-tickets)
 
 ## How does Store Pickup work from a Customer point of view 
 
@@ -93,3 +94,7 @@ Shipping page:
 ![](https://i.imgur.com/z8TWlVD.png)
 
 ![](https://i.imgur.com/bG9rGsa.png)
+
+## GitHub Tickets
+
+Label to find all In-Store Pickup related tickets - [Store Pickup](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A%22Store+Pickup%22)
