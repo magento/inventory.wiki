@@ -15,5 +15,8 @@ All the services which reside under [Magento/InventoryApi/Api](https://github.co
 | [SourceItemRepositoryInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryApi/Api/SourceItemRepositoryInterface.php) | Service to Find SourceItems (products assigned to sources with Quantity per Source) by provided SearchCriteria | [StockItemRepositoryInterface::getList](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockItemRepositoryInterface.php#L41) |
 | [SourceItemsSaveInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryApi/Api/SourceItemsSaveInterface.php) | Service to save SourceItems (quantites and stock statuses of products on Sources) | [StockItemRepositoryInterface:: save](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockItemRepositoryInterface.php#L25) |
 | [SourceItemsDeleteInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryApi/Api/SourceItemsDeleteInterface.php) | Service to delete SourceItems (quantites and stock statuses of products on Sources) | [StockItemRepositoryInterface::delete or deleteById](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockItemRepositoryInterface.php#L49) |
+| [GetSourceItemsBySkuInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryApi/Api/GetSourceItemsBySkuInterface.php) | Service to retrieve all product to Sources assignments by provided SKU | - |
+| - | - | - |
+| - | - | - |
 | - | - | - |
 | - | - | - |
