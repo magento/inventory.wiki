@@ -1,6 +1,6 @@
 ## List of new Inventory APIs
 
-### Inventory Management 
+### Inventory Management API
 
 All the services which reside under [Magento/InventoryApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryApi/Api) namespace.
 
@@ -16,7 +16,43 @@ All the services which reside under [Magento/InventoryApi/Api](https://github.co
 | [SourceItemsSaveInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryApi/Api/SourceItemsSaveInterface.php) | Service to save SourceItems (quantites and stock statuses of products on Sources) | [StockItemRepositoryInterface:: save](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockItemRepositoryInterface.php#L25) |
 | [SourceItemsDeleteInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryApi/Api/SourceItemsDeleteInterface.php) | Service to delete SourceItems (quantites and stock statuses of products on Sources) | [StockItemRepositoryInterface::delete or deleteById](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockItemRepositoryInterface.php#L49) |
 | [GetSourceItemsBySkuInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryApi/Api/GetSourceItemsBySkuInterface.php) | Service to retrieve all product to Sources assignments by provided SKU | - |
-| - | - | - |
-| - | - | - |
-| - | - | - |
-| - | - | - |
+
+### Inventory Catalog API 
+
+All the services which reside under [Magento/InventoryCatalogApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryCatalogApi/Api) namespace.
+
+| Service | Description | Legacy analog |
+|---------|-----------|-----|
+| [DefaultSourceProviderInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryCatalogApi/Api/DefaultSourceProviderInterface.php) | Service to retrieve Default Source code | - |
+| [DefaultStockProviderInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryCatalogApi/Api/DefaultStockProviderInterface.php) | Service to retrieve Default Stock Id | - |
+| [BulkInventoryTransferInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryCatalogApi/Api/BulkInventoryTransferInterface.php) | Service to fully transfer the whole quantity of products from Origin to Destination source | - |
+| [BulkPartialInventoryTransferInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryCatalogApi/Api/BulkPartialInventoryTransferInterface.php) | Service to run bulk partial inventory transfer for specified items | - |
+
+### Inventory Sales API 
+
+All the services which reside under [Magento/InventorySalesApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventorySalesApi/Api) namespace.
+
+| Service | Description | Legacy analog |
+|---------|-----------|-----|
+| [StockResolverInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/StockResolverInterface.php) | Service to resolve linked Stock by provided sales channel type and code | - |
+| [GetStockBySalesChannelInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/GetStockBySalesChannelInterface.php) | Service to resolve linked Stock to provided sales channel object | - |
+| [IsProductSalableInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/IsProductSalableInterface.php) | Service to check whether product salable | - |
+| [IsProductSalableForRequestedQtyInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/IsProductSalableForRequestedQtyInterface.php) |  Service to check whether product salable for Requested Quantity (used for Shopping Cart and Checkout) | - |
+| [GetProductSalableQtyInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/GetProductSalableQtyInterface.php) | Get Product Salable Quantity (aggregated stock quantity including reservations) | - |
+| [PlaceReservationsForSalesEventInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/PlaceReservationsForSalesEventInterface.php) | Place Reservation in the scope some sales event (i.e. Order Placement, Shipment creation, Credit Memo creation, Order Cancelation and so on) | - |
+
+### Inventory Configuration API 
+
+All the services which reside under [Magento/InventoryConfigurationApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api) namespace.
+
+| Service | Description | Legacy analog |
+|---------|-----------|-----|
+| [GetStockItemConfigurationInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api/GetStockItemConfigurationInterface.php) | Service to retrieve Stock Item configuration by SKU and Stock Id | - |
+| [SaveStockItemConfigurationInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api/SaveStockItemConfigurationInterface.php) | Service to save Stock Item configuration | - |
+
+### Inventory Source Selection Algorithm API 
+
+All the services which reside under [Magento/InventorySourceSelectionApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api) namespace.
+
+| Service | Description | Legacy analog |
+|---------|-----------|-----|
