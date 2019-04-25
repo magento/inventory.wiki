@@ -66,5 +66,5 @@ All the services which reside under [Magento/InventoryExportStockApi/Api](https:
 
 | Service | Description | Legacy analog |
 |---------|-----------|-----|
-| [ExportStockIndexDataInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryExportStockApi/Api/ExportStockIndexDataInterface.php) | Service to return Salable Quantity for provided Sales Channel NOT including placed reservations (for completed Orders). Less precise, but very quick like a rabbit | - |
-| [ExportStockSalableQtyInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryExportStockApi/Api/ExportStockSalableQtyInterface.php) | Service to return Salable Quantity for provided Sales Channel Including placed reservations (for completed Orders). Precise, but very performance efficient like a turtle | - |
+| [ExportStockIndexDataInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryExportStockApi/Api/ExportStockIndexDataInterface.php) | Service to return Salable Quantities for provided Sales Channel NOT including placed reservations (for completed Orders). Less precise, but very quick like a rabbit | - |
+| [ExportStockSalableQtyInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryExportStockApi/Api/ExportStockSalableQtyInterface.php) | Service to return Salable Quantities for provided Sales Channel Including placed reservations (for completed Orders). Precise, but very performance efficient like a turtle | - |
