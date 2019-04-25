@@ -56,3 +56,6 @@ All the services which reside under [Magento/InventorySourceSelectionApi/Api](ht
 
 | Service | Description | Legacy analog |
 |---------|-----------|-----|
+| [GetDefaultSourceSelectionAlgorithmCodeInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/GetDefaultSourceSelectionAlgorithmCodeInterface.php) | Service to Get Default Source Selection Algorithm (SSA) code | - |
+| [GetSourceSelectionAlgorithmListInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/GetSourceSelectionAlgorithmListInterface.php) | Service to get the whole Source Selection Algorithm (SSA) list | - |
+| [SourceSelectionServiceInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/SourceSelectionServiceInterface.php) | Service to run specified Source Selection Algorithm (SSA) based on provided Inventory Request object  | - |
