@@ -59,3 +59,12 @@ All the services which reside under [Magento/InventorySourceSelectionApi/Api](ht
 | [GetDefaultSourceSelectionAlgorithmCodeInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/GetDefaultSourceSelectionAlgorithmCodeInterface.php) | Service to Get Default Source Selection Algorithm (SSA) code | - |
 | [GetSourceSelectionAlgorithmListInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/GetSourceSelectionAlgorithmListInterface.php) | Service to get the whole Source Selection Algorithm (SSA) list | - |
 | [SourceSelectionServiceInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/SourceSelectionServiceInterface.php) | Service to run specified Source Selection Algorithm (SSA) based on provided Inventory Request object  | - |
+
+### Inventory Source Selection Algorithm API 
+
+All the services which reside under [Magento/InventoryExportStockApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryExportStockApi/Api) namespace.
+
+| Service | Description | Legacy analog |
+|---------|-----------|-----|
+| [ExportStockIndexDataInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryExportStockApi/Api/ExportStockIndexDataInterface.php) | Service to return Salable Quantity for provided Sales Channel NOT including placed reservations (for completed Orders). Less precise, but very quick like a rabbit | - |
+| [ExportStockSalableQtyInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryExportStockApi/Api/ExportStockSalableQtyInterface.php) | Service to return Salable Quantity for provided Sales Channel Including placed reservations (for completed Orders). Precise, but very performance efficient like a turtle | - |
