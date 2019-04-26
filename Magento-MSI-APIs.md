@@ -34,12 +34,12 @@ All the services which reside under [Magento/InventorySalesApi/Api](https://gith
 
 | Service | Description | Legacy analog |
 |---------|-----------|-----|
-| [StockResolverInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/StockResolverInterface.php) | Service to resolve linked Stock by provided sales channel type and code | - |
-| [GetStockBySalesChannelInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/GetStockBySalesChannelInterface.php) | Service to resolve linked Stock to provided sales channel object | - |
-| [IsProductSalableInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/IsProductSalableInterface.php) | Service to check whether product salable | - |
+| [StockResolverInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/StockResolverInterface.php) | Service to resolve linked Stock by provided sales channel type and code | [StockRegistryInterface::getStock](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockRegistryInterface.php#L23) |
+| [GetStockBySalesChannelInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/GetStockBySalesChannelInterface.php) | Service to resolve linked Stock to provided sales channel object | [StockRegistryInterface::getStock](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockRegistryInterface.php#L23) |
+| [IsProductSalableInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/IsProductSalableInterface.php) | Service to check whether product salable | [StockRegistryInterface::getProductStockStatus](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockRegistryInterface.php#L62) |
 | [IsProductSalableForRequestedQtyInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/IsProductSalableForRequestedQtyInterface.php) |  Service to check whether product salable for Requested Quantity (used for Shopping Cart and Checkout) | - |
 | [GetProductSalableQtyInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/GetProductSalableQtyInterface.php) | Get Product Salable Quantity (aggregated stock quantity including reservations) | - |
-| [PlaceReservationsForSalesEventInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/PlaceReservationsForSalesEventInterface.php) | Place Reservation in the scope some sales event (i.e. Order Placement, Shipment creation, Credit Memo creation, Order Cancelation and so on) | - |
+| [PlaceReservationsForSalesEventInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySalesApi/Api/PlaceReservationsForSalesEventInterface.php) | Place Reservation in the scope some sales event (i.e. Order Placement, Shipment creation, Credit Memo creation, Order Cancelation and so on) | [RegisterProductSaleInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/RegisterProductSaleInterface.php) and [RevertProductSaleInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/RevertProductSaleInterface.php) |
 
 ### Inventory Configuration API 
 
@@ -47,7 +47,7 @@ All the services which reside under [Magento/InventoryConfigurationApi/Api](http
 
 | Service | Description | Legacy analog |
 |---------|-----------|-----|
-| [GetStockItemConfigurationInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api/GetStockItemConfigurationInterface.php) | Service to retrieve Stock Item configuration by SKU and Stock Id | - |
+| [GetStockItemConfigurationInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api/GetStockItemConfigurationInterface.php) | Service to retrieve Stock Item configuration by SKU and Stock Id | Catalog Inventory configuration stored in [StockItem](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/Data/StockItemInterface.php) entity|
 | [SaveStockItemConfigurationInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api/SaveStockItemConfigurationInterface.php) | Service to save Stock Item configuration | - |
 
 ### Inventory Source Selection Algorithm API 
