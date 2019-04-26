@@ -1,6 +1,7 @@
 ### MSI Documentation:
 
-1. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
+0. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
+1. [List of Inventory APIs and their legacy analogs](https://github.com/magento-engcom/msi/wiki/Magento-MSI-APIs)
 2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
 3. [Known Issues in Order Lifecycle](https://github.com/magento-engcom/msi/wiki/Known-Issues)
 4. MSI User Guide
