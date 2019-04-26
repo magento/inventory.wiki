@@ -1,6 +1,6 @@
 ## List of new Inventory APIs
 
-### Inventory Management API
+### List of Inventory APIs and their legacy matches if any
 
 All the services which reside under [Magento/InventoryApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryApi/Api) namespace.
 
