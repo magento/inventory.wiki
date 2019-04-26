@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 
 ***
@@ -73,21 +73,21 @@ Depending on your implementation, you may want to enable or disable Magento mana
 We also support managing stock at different levels for complex management implementations:
 
 * Product - Overrides all settings across the store for management
-<-- * Stock - Overrides global setting, enables/disables inventory management for assigned sources and websites -->
+<!-- * Stock - Overrides global setting, enables/disables inventory management for assigned sources and websites -->
 * Globally - Enables/disables inventory management globally for all products in the catalog unless overriden
 
 ## Configure global inventory defaults
 
 You can configure global settings for all inventory through the **Stores** > **Configuration** > **Catalog** > **Inventory** page. The configurations set the default behavior and amounts as the system values for the entire website/store.
 
-1. On the Admin sidebar, tap **Stores**. Then under Settings, choose **Configuration**.
+1. On the Admin sidebar, click **Stores**. Then under Settings, choose **Configuration**.
 
 2. Select the **Store View** to edit:
 
     * To change all settings across all websites and stores, from the **Store View**, select **Default Config**.
     * To change a specific website, select the website from the list. You can only modify the **Only X left** per website or store view.
 
-3. Tap **Catalog**. Then choose **Catalog** and **Inventory**.
+3. Click **Catalog**. Then choose **Catalog** and **Inventory**.
 
 4. Under **Stock Options**, configure settings. We recommend considering the following:
 
@@ -112,7 +112,15 @@ You can configure global settings for all inventory through the **Stores** > **C
         * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
     * For Inventory Management, **Automatically Return Credit Memo Item to Stock** is set to "No." When submitting a credit memo, you enter and select to return stock to sources.
 
-6. Under **Admin bulk operations** section, configure settings. 
+6. Expand the **Legacy stock alignment** section. For products assigned to the Default Stock, set **Run asynchronously** to "Yes" to increase performance of product saves. We recommend enabling this option for best performance.
+
+    To enable, you must configure an asynchronous queue manager in a command-line:
+
+     ```bin/magento queue:consumer:start async.operations.all```
+
+    For more information, see Magento DevDocs [Start message queue consumers](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-queue.html).
+
+7. Expand the **Admin bulk operations** section, and configure settings.
 
     * **Runs asynchronously** is disabled by default. This option collects and runs bulk operations including Mass Actions (assign sources, unassign sources, transfer inventory) when they reach the **Asynchronous batch size**. We recommend reviewing your performance with bulk actions before enabling.
 
@@ -124,7 +132,7 @@ You can configure global settings for all inventory through the **Stores** > **C
 
     * Set the **Asynchronous batch size** for the amount of processes to run in a batch when running bulk operations asynchronously. This value is 100 by default.
 
-7. Tap **Save Config**.
+8. Click **Save Config**.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-global-settings.png)
 :--:
@@ -136,7 +144,7 @@ For details on these settings, see the [Magento User Guide](https://docs.magento
 
 For existing or new [Stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock), you can modify a subset of configuration settings.
 
-1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Stocks**.
+1. On the Admin sidebar, click **Stores**. Then under Inventory, choose **Stocks**.
 
 2. Edit an existing Stock, or create a new Stock.
 
@@ -157,7 +165,7 @@ For existing or new [Stocks](https://github.com/magento-engcom/msi/wiki/Create-S
 
 4. Save your work:
 
-    *  To save your work and continue editing, tap **Save & Continue**.
+    *  To save your work and continue editing, click **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
 
@@ -166,7 +174,7 @@ For existing or new [Stocks](https://github.com/magento-engcom/msi/wiki/Create-S
 
 For existing or new [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources), you can modify a subset of configuration settings.
 
-1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Sources**.
+1. On the Admin sidebar, click **Stores**. Then under Inventory, choose **Sources**.
 
 2. Edit an existing Source, or create a new Source.
 
@@ -186,7 +194,7 @@ For existing or new [Sources](https://github.com/magento-engcom/msi/wiki/Create-
 
 4. Save your work:
 
-    *  To save your work and continue editing, tap **Save & Continue**.
+    *  To save your work and continue editing, click **Save & Continue**.
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
 -->
@@ -199,11 +207,11 @@ You can override specific configuration settings per product. When modifying con
 
 These settings affect the product across all sources, stocks, and globally in your store. If you have source level settings in the [Assigned Sources](#assigned-sources-grid) grid, those settings override these.
 
-1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
+1. On the Admin sidebar, click **Catalog**. Then, choose **Products**.
 
 2. Edit a product to configure specific product or global settings.
 
-3. Scroll down to the **Sources** area. Then tap **Advanced Inventory**. Any setting listed as *global* displays the current global setting for the store.
+3. Scroll down to the **Sources** area. Then click **Advanced Inventory**. Any setting listed as *global* displays the current global setting for the store.
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-adv-inventory.png)
     :--:
@@ -213,7 +221,7 @@ These settings affect the product across all sources, stocks, and globally in yo
 
     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) To assign **Notify Quantity Use default** per source (Multi Source merchants), use the **Assigned Sources** grid of product pages.
 
-5. Tap **Save**.
+5. Click **Save**.
 
 For detailed information on backorders, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
 
@@ -221,7 +229,7 @@ For detailed information on backorders, see [Configure MSI backorders](https://g
 
 Configurations entered for the product per source overrides all other settings for the product through that source. For example, if you enable backorders for one of five sources on the product, only that source will support backorders. These settings fall back to the [Advanced Inventory](#advanced-inventory-settings) settings for the product, then to source, stock, and global.
 
-1. On the Admin sidebar, tap **Catalog**. Then, choose **Products**.
+1. On the Admin sidebar, click **Catalog**. Then, choose **Products**.
 
 2. Edit a product to configure specific product or global settings.
 
@@ -236,7 +244,7 @@ Configurations entered for the product per source overrides all other settings f
 | Stock Status | Y  | N  | Global | Source | If the product is currently in stock, set Stock Status to “In Stock.”
 <!-- | Backorders  | Y  | Y | Global  | Source | Indicates if Backorders are allowed. The available options include: No Backorders, Allow Qty Below 0, or Allow Qty Below 0 and Notify Customer. Specified on the level of Source, calculated on the Stock level based on assigned Sources. We recommend setting a value for the Out-of-Stock Threshold. See [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders) for details. | -->
 
-5. Tap **Save**.
+5. Click **Save**.
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-advanced-inv.png)
 :--:
