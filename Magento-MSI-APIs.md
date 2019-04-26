@@ -50,7 +50,7 @@ All the services which reside under [Magento/InventoryConfigurationApi/Api](http
 | [GetStockItemConfigurationInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api/GetStockItemConfigurationInterface.php) | Service to retrieve Stock Item configuration by SKU and Stock Id | Catalog Inventory configuration stored in [StockItem](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/Data/StockItemInterface.php) entity|
 | [SaveStockItemConfigurationInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventoryConfigurationApi/Api/SaveStockItemConfigurationInterface.php) | Service to save Stock Item configuration | Stock Configuration saved via [StockItemRepositoryInterface::save](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/CatalogInventory/Api/StockItemRepositoryInterface.php#L25) |
 
-### Inventory Source Selection Algorithm API 
+### Inventory Source Selection Algorithm (SSA) API 
 
 All the services which reside under [Magento/InventorySourceSelectionApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api) namespace.
 
