@@ -60,7 +60,7 @@ All the services which reside under [Magento/InventorySourceSelectionApi/Api](ht
 | [GetSourceSelectionAlgorithmListInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/GetSourceSelectionAlgorithmListInterface.php) | Service to get the whole Source Selection Algorithm (SSA) list | - |
 | [SourceSelectionServiceInterface](https://github.com/magento-engcom/msi/blob/2.3-develop/app/code/Magento/InventorySourceSelectionApi/Api/SourceSelectionServiceInterface.php) | Service to run specified Source Selection Algorithm (SSA) based on provided Inventory Request object  | - |
 
-### Inventory Source Selection Algorithm API 
+### Inventory Export Aggregated Stock Data API 
 
 All the services which reside under [Magento/InventoryExportStockApi/Api](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryExportStockApi/Api) namespace.
 
