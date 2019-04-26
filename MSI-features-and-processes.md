@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 
 ***
@@ -130,9 +130,7 @@ Instead of immediately deducting or adding product inventory quantities, reserva
 
 ### Order reservations
 
-Reservations place holds on inventory quantities for the entire shopping process: adding products to cart, completing checkout, and managing refunds. For available inventory and stock, reservations enter against the aggregated inventory at the stock level. The reservations remain in place, counting against the salable quantity without deducting from the actual inventory quantity.
-
-The reservations are at the stock level, counting against quantities until the order is invoiced and shipped. When shipping the order, you can use the SSA recommendation or override to manually override the deductions per source. The reservations automatically deduct from the product quantity for the selected source(s).
+Reservations place holds on inventory quantities from the salable quantity when submitting an order. The reservations are at the stock level, counting against quantities until the order is invoiced and shipped, canceled, etc. When shippingf the order, you can use the SSA recommendations or manually enter quantity deductions per source. When shipped, the reservations are automatically cleared and the quantity deducted. The salable quantity recalculates for the stock with an updated quantity and any reservation amounts still in the system.
 
 The following diagram helps define the process of reservations during an order and through to shipment.
 
@@ -140,13 +138,27 @@ The following diagram helps define the process of reservations during an order a
 :--:
 *Reservations for an Order*
 
-In the example, a customer adds a product to a cart. Magento checks for available salable quantities for the products for that sales channel through the stock. If enough total inventory is available, a reservation saves that quantity temporarily for the order, deducting it from the salable quantity.
+A customer submits an order. Magento checks the current inventory salable quantity. If enough inventory is available at the stock level, a reservation enters placing a temporary hold for the product SKU (for that stock) and recalculates the salable quantity.
+
+After invoicing the order, you determine the product amounts to deduct and ship from our sources. The shipment is processed and sent from the source(s) to the customer. The quantities automatically deduct form the source inventory quantity and reservations clear (through an entered reservation compensation).
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-salable-qty.png)
 :--:
 *Reservations and Salable Quantity*
 
 As the order is invoiced, you determine the sources and inventory quantities to deduct and ship. The shipment continues from those sources, sent to the customer. The quantities automatically deduct from the source inventory quantity.
+
+### Updating reservations
+
+As changes complete in orders and product amounts, Magento automatically enters reservation compensations. You do not need to enter compensations through the Admin or code to update or clear these holds. Reservations are only affected by entered reservations to put a hold on a quantity or to clear a hold amount (compensating the reservations).
+
+Here is how they work:
+
+* **Submitted Order**: When an order submits for an amount of products, a reservation enters for that amount. For example, orderings 5 backpacks from a US website enters a reservation of -5 for that SKU and stock. The salable quantity is reduced by 5.
+* **Canceled Order**: When an order is canceled (all or partial), a compensation reservation enters to clear that amount. For example, canceling 3 backpackes enters a +3 reservation for that SKU and stock, clearing the hold. The salable quantity is increased by 3.
+* **Shipped Order**: When an order ships (all or partial), a compensation reservation enters to clear that amount. For example, shipping 2 backpacks enters a +2 reservation for that SKU and stock, clearing the hold. The product quantity is directly reduced by 2 for the shipment. The calculated salable quantity is also updated for the reduced stock amount, but no longer affected by the reservation.
+
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-reservations.png)
 
 ### Partial shipments
 
@@ -160,4 +172,4 @@ If a customer cancels their order prior to shipment, a new reservation is entere
 
 If a customer refunds and returns a shipped order, you normally enter a credit memo to handle the returns. You can also enter a credit memo to restore the inventory quantity. The credit memo generates a reservation for the refunded products and quantities back to the source that originally shipped the product.
 
-When the return is processed, the reservation converts into added inventory quantities.
+When the return is processed, the reservation clears and your product quantity is updated for that source.

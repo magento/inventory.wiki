@@ -19,7 +19,7 @@ The following information details the initial changes with MSI installed and how
 
 The MSI project includes features, enhancements, and APIs that replace existing Magento inventory management and add new features. As a result, in the final Magento Admin User Guide and DevDocs content will describe the project features as inventory management for single and multi source merchants. For this current guide, we still use the name MSI.
 
-When first installing or upgrading to v2.3.0-alpha and MSI features, the following initial changes occur:
+When first installing or upgrading to v2.3.x and MSI features, the following initial changes occur:
 
 * **Manage Stock** is set to Yes in Stores > Settings > Configuration > Catalog > Inventory. This enables all inventory management and MSI features in Magento.
 * A Default Source and Default Stock are added to the system. Do not disable or remove the defaults.

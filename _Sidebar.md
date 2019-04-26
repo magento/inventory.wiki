@@ -5,7 +5,7 @@
 3. [Known Issues in Order Lifecycle](https://github.com/magento-engcom/msi/wiki/Known-Issues)
 4. MSI User Guide
    * [2.3 LIVE User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-management.html)
-   * [MSI Release Notes and Installation](https://github.com/magento-engcom/msi/wiki/MSI-Release-Notes-and-Installation) 
+   * [MSI Release Notes and Installation](https://github.com/magento-engcom/msi/wiki/MSI-Release-Notes-and-Installation)
    * [Overview](https://github.com/magento-engcom/msi/wiki/Overview)
    * [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI)
    * [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes)
@@ -18,6 +18,7 @@
    * [MSI Import and Export Product Data](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data)
    * [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool)
    * [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management)
+   * [CLI reference](https://github.com/magento-engcom/msi/wiki/CLI-Reference)
    * [Reports and MSI](https://github.com/magento-engcom/msi/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento-engcom/msi/wiki/MSI-FAQs)
 5. DevDocs Documentation

@@ -35,11 +35,6 @@ MSI supports inventory and order management for all product types in Magento. Th
 | Bundle   | No | Default Source, Default Stock only | Supports SSA recommendations at shipping |
 | Grouped   | Yes | Default Source, Default Stock only | Supports SSA recommendations at shipping |
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Important notes on multi-sourcing product types:
-
-* In MSI Beta 1.0.0, Bundle and Grouped products do not support multi-sourcing. You must assign quantities and shipments through the Default Source and Default Stock.
-* In current development for Milestone 2, Grouped products are supported for multi-sourcing. Only Bundle products do not support multi-sourcing, requiring Default Source and Default Stock.
-
 For information creating products, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/catalog/product-create.html).
 
 ## Configure inventory defaults

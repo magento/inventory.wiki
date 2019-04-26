@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 ***
 
@@ -157,7 +157,7 @@ All entered information for all sources can be modified except the code. This va
 
 As your business grows and changes, you may need to update the GPS location, the point of contact, and physical address. MSI uses this information for current and planned features, and help you monitor and manage your locations.
 
-If editing the Default Source, you can update all configurations except the name and code. Single Source merchants should update and add information for their shipping location.
+If editing the Default Source, you can update all configurations except the code. Single Source merchants should update and add information for their shipping location.
 
 1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Sources**.
 
