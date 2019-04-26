@@ -73,7 +73,7 @@ Order 172:
 
 ### Create compensations command
 
-The `create-compensations` command creates compensation reservations using the returned list of inconsistencies. Depending on the issue, new reservations are created to either place or release a hold on salable quantity.
+The `create-compensations` command creates compensation reservations using the returned list of inconsistencies. Depending on the issue, new reservations are created to either place or release a hold on salable quantity. When these are generated, the metadata in the database indicates these are type `manual_compensation`.
 
 You can run both commands by piping `list-inconsistencies` and `create-compensations` to check and immediately create compensations. If not, you will need to provide the compensations using the format `<ORDER_INCREMENT_ID>:<SKU>:<QUANTITY>:<STOCK-ID>` such as `172:bike-123:+2.000000:1`.
 
