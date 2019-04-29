@@ -112,13 +112,13 @@ You can configure global settings for all inventory through the **Stores** > **C
         * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
     * For Inventory Management, **Automatically Return Credit Memo Item to Stock** is set to "No." When submitting a credit memo, you enter and select to return stock to sources.
 
-6. Expand the **Legacy stock alignment** section. For products assigned to the Default Stock, set **Run asynchronously** to "Yes" to increase performance of product saves. We recommend enabling this option for best performance.
+<!-- 6. Expand the **Legacy stock alignment** section. For products assigned to the Default Stock, set **Run asynchronously** to "Yes" to increase performance of product saves. We recommend enabling this option for best performance.
 
     To enable, you must configure an asynchronous queue manager in a command-line:
 
      ```bin/magento queue:consumer:start async.operations.all```
 
-    For more information, see Magento DevDocs [Start message queue consumers](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-queue.html).
+    For more information, see Magento DevDocs [Start message queue consumers](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-queue.html). -->
 
 7. Expand the **Admin bulk operations** section, and configure settings.
 
