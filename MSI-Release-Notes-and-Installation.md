@@ -146,6 +146,8 @@ Three new modules will be added as part of the upgrade. The modules support the 
 InventoryDistanceBasedSourceSelection
 InventoryDistanceBasedSourceSelectionAdminUi
 InventoryDistanceBasedSourceSelectionApi
+InventoryElasticsearch
+InventorySetupFixtureGenerator
 ```
 
 The following is the complete list of modules:
