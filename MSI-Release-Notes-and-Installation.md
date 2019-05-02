@@ -110,8 +110,6 @@ The following is the complete list of modules:
         'Magento_InventorySourceDeductionApi' => 1,
         'Magento_InventorySourceSelection' => 1,
         'Magento_InventorySourceSelectionApi' => 1,
-        'Magento_InventoryLegacySynchronization' => 1,
-        'Magento_InventoryLegacySynchronizationAdminUi' => 1,
 ```
 
 ### MSI 1.1.0
