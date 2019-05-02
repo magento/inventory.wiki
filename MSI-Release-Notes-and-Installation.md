@@ -29,9 +29,13 @@ See the following:
 
 **Module Release Date:** TBD
 
-**Magento Release:** Fully supported on Magento v2.3.2, 2.3.1, and 2.3.0.
+**Magento Release:** Fully supported on Magento v2.3.2, Compatible with 2.3.1 and 2.3.0 (additional installation steps required).
 
-**Module Version:** `inventory-composer-metapackage = 1.1.2`
+**Module Version:** `inventory-composer-metapackage = 1.1.2` (with `-beta` suffix during the early access stage)
+
+**Beta Installation:**
+* To install MSI `1.1.2-beta` on top of Magento 2.3.0 it's only required to change the required package version in composer, for example `"magento/inventory-composer-metapackage": "1.1.2-beta2"`.
+* Magento 2.3.1 release has more strict version constraint for Inventory package, so composer file must be adjusted with inline alias, overriding existing constraint. For example: `"magento/inventory-composer-metapackage": "1.1.2-beta2 as 1.1.1"`
 
 **Highlights**
 
