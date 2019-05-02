@@ -140,7 +140,7 @@ Multi Source merchants with a high number of sources can easily hover and view a
 
 **1.1.0 Module List**
 
-Three new modules will be added as part of the upgrade. The modules support the new Distance Priority algorithm.
+Five new modules will be added as part of the upgrade. Three modules to support the new Distance Priority algorithm, dedicated module for Elasticsearch support and module with Fixture generation for Performance Acceptance (PAT) build.
 
 ```
 InventoryDistanceBasedSourceSelection
