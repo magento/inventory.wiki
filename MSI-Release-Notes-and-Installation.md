@@ -58,7 +58,7 @@ composer update
 ```
 
 
-**Highlights**
+### Highlights
 
 * **Performance improvements for sources and SSA options** -  Sorting and selecting sources during shipment caused performance degredation for stocks with high numbers of sources. This release provides significant performance improvements to list and sort available sources when reviewing and selecting SSA options in shipments. <!-- https://github.com/magento-engcom/msi/pull/2056 https://github.com/magento-engcom/msi/pull/2090 -->
 <!-- * **Performance improvements for product operations** - Currently, when saving or deleting a product assigned to the Default Stock is saved, the system synchronizes data with the Legacy Catalog Inventory. These improvements dramatically increased the performance and reduced the time to save for synchronous updates. [Legacy stock alignment](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#configure-global-inventory-defaults) gives you the option to run saves asynchronously for further increase performance. Additional performance improvements include sorting sources when reviewing and selecting SSA options in shipments.  https://github.com/magento-engcom/msi/pull/2056 https://github.com/magento-engcom/msi/pull/2090 -->
