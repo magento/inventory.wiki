@@ -36,7 +36,30 @@ See the following:
 **Beta Installation:**
 * Composer minimum stability has to be changed to "beta" to support this pre-release. For example: `"minimum-stability": "beta"`.
 * To install MSI `1.1.2-beta` on top of Magento 2.3.0 it's only required to change the required package version in composer, for example `"magento/inventory-composer-metapackage": "1.1.2-beta2"`.
-* Magento 2.3.1 release has more strict version constraint for Inventory package, so composer file must be adjusted with inline alias, overriding existing constraint. For example: `"magento/inventory-composer-metapackage": "1.1.2-beta2 as 1.1.1"`.
+* Magento 2.3.1 release has more strict version constraint for Inventory package, so composer file must be adjusted with inline alias, overriding existing constraint. For example: `"magento/inventory-composer-metapackage": "1.1.2-beta2 as 1.1.1"`. 
+<details><summary>Example</summary>
+<p>
+
+#### Install 1.1.2-beta with 2.3.1
+
+```shell
+composer config minimum-stability beta
+composer config prefer-stable true
+composer require --no-update "magento/inventory-composer-metapackage:1.1.2-beta2 as 1.1.1"
+composer update
+```
+
+#### Install 1.1.2-beta with 2.3.0
+```shell
+composer config minimum-stability beta
+composer config prefer-stable true
+composer require --no-update "magento/inventory-composer-metapackage:1.1.2-beta2"
+composer update
+```
+
+</p>
+</details>
+
 
 **Highlights**
 
