@@ -19,11 +19,11 @@ See the following:
   * [Upgrading MSI](#upgrading-msi)
 * [MSI Release Notes](#msi-release-notes)
 
-  * [MSI 1.1.2](#msi-112-draft)
+  * [MSI 1.1.2 Beta](#msi-112-beta)
   * [MSI 1.1.0 & 1.1.1](#msi-110)
   * [MSI 1.0.3](#msi-103)
 
-### MSI 1.1.2 Draft
+### MSI 1.1.2 Beta
 
 **DRAFT:** The following information is draft documentation for this package release.
 
@@ -50,8 +50,6 @@ See the following:
 
 * **Simplified UI for Assigned Sources** - The Assigned Sources table in product pages has simplified content for easier updates and increased performance when displaying many sources. All sources list by source name (hover over for `source_code`).
 
-* **Magento B2B products support** - This release fully supports B2B products and features (including Quick Order). B2B merchants can fully use Single and Multi source features for Inventory Management, assigning products to default and custom sources and stocks. <!-- https://github.com/magento/partners-magento2ee/pull/18 https://github.com/magento-engcom/msi/issues/1828 -->
-
 * **Export Aggregated Stock Service** - We implemented a new export aggregated stock service (retaining reservations in the system) to support external Sales Channels like Amazon, eBay, Google Shopping ads, etc.  <!-- https://github.com/magento-engcom/msi/pull/2067 -->
 
 * Properly return `source_code` in the response for the `/rest/V1/shipments` REST endpoint. <!-- https://github.com/magento-engcom/msi/pull/2142 -->
@@ -68,7 +66,7 @@ The following is the complete list of modules:
         'Magento_Inventory' => 1,
         'Magento_InventoryAdminUi' => 1,
         'Magento_InventoryApi' => 1,
-        'Magento_GraphQl' => 1,
+        'Magento_InventoryGraphQl' => 1,
         'Magento_InventoryBundleProduct' => 1,
         'Magento_InventoryBundleProductAdminUi' => 1,
         'Magento_InventoryCache' => 1,
