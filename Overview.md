@@ -36,9 +36,7 @@ Inventory Management in 2.3 gives you the ability to:
 * Receive notifications for low available/salable inventory, out-of-stock, and backorders
 * Extend algorithms for customized source and order matching per sales channel
 * Integrate with 3rd party inventory systems, warehouses, and order management using MSI APIs
-* B2B support with MSI (Fully supported in [MSI 1.1.2](https://github.com/magento-engcom/msi/wiki/MSI-Release-Notes-and-Installation))
-
-     **MSI 1.0.3 to 1.1.1:** For B2B to work, those products must currently be associated to the Default Stock. Updates are in progress for a later release to resolve this issue and support custom stocks.
+* B2B support with MSI: For B2B to work, those products must currently be associated to the Default Stock. Updates are in progress for a later release to resolve this issue and support custom stocks.
 
 At the heart of Inventory Management and MSI are advanced algorithms and features to ensure smooth stock tracking and order fulfillment across your multiples sources and websites. With concurrent checkout, Magento tracks and reserves sales, preventing concurrent sales from overselling your available stock. The Source Selection Algorithm manages the reservation of stock, prioritizes the fulfillment across your sources using warehouse stock prior to store inventory, and finally deducts inventory for a source when creating a shipment. The SSA also generates recommendations for partial and full shipments sourced from one or more locations, removing the guesswork based on algorithms and source prioritization.
 
