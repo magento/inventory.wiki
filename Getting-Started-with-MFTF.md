@@ -1,5 +1,5 @@
 ### Documentation
-1. [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](http://devdocs.magento.com/guides/v2.2/magento-functional-testing-framework/release-2/getting-started.html)
+1. [Getting started with the Magento Functional Testing Framework | Magento 2 Developer Documentation](https://devdocs.magento.com/mftf/docs/getting-started.html)
 
 ***
 
