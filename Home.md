@@ -1,7 +1,5 @@
 Welcome to the Magento 2 **Multi-Source Inventory (MSI)** project documentation!
 
-First of all, check out **[ZenHub Board for Current Milestone](https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?milestones=MSI%20Part%20II%232018-10-22&activeFilters=milestones&repos=91593797)**
-
 Multi-Source Inventory (MSI) project is designed to enable stock management in multiple locations so that merchants can properly reflect their physical inventory in Magento without having to use extensions or customization.
 
 This project is driven by Magento 2 Community developers and all results of this project will be added to Magento 2 Community Edition
@@ -10,15 +8,13 @@ To Join The project send use the link http://tinyurl.com/engcom-slack to registe
 
 ## Scrum Process
 
-Find tasks and epics in progress at our ZenHub Board
-
-**ZenHub Board** https://app.zenhub.com/workspace/o/magento-engcom/msi/boards?milestones=MSI%20Part%20II%232018-08-31&repos=91593797
+Find tasks at our [Backlog Board](https://github.com/magento-engcom/msi/projects/2)
 
 We have weekly Community Stand-Ups: **each Friday at 16:00 UTC.**
 To join, please follow Zoom link - https://magento.zoom.us/j/355586473
 
 There are also Community Groomings to discuss user stories/evaluate tickets/sync up with PO: **each Tuesday at 16:00 UTC.**
-To join, please follow Zoom link - https://magento.zoom.us/j/355586473
+
 
 ## Roadmap
 
