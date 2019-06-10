@@ -130,7 +130,9 @@ Instead of immediately deducting or adding product inventory quantities, reserva
 
 ### Order reservations
 
-Reservations place holds on inventory quantities from the salable quantity when submitting an order. The reservations are at the stock level, counting against quantities until the order is invoiced and shipped, canceled, etc. When shippingf the order, you can use the SSA recommendations or manually enter quantity deductions per source. When shipped, the reservations are automatically cleared and the quantity deducted. The salable quantity recalculates for the stock with an updated quantity and any reservation amounts still in the system.
+Reservations place holds on inventory quantities, affecting the salable quantity when submitting an order. The reservations are at the stock level, against a SKU. The amount is deducted from the salable quantity without affecting the actual product quantity.  
+
+At the time of shipment, you select the source to deduct product quantities and fulfill the order. When shipping the order, you can use the SSA recommendations or manually enter quantity deductions per source. When shipped, the reservations are automatically cleared and the quantity deducted. The salable quantity recalculates for the stock with an updated quantity and any reservation amounts still in the system.
 
 The following diagram helps define the process of reservations during an order and through to shipment.
 
@@ -173,3 +175,9 @@ If a customer cancels their order prior to shipment, a new reservation is entere
 If a customer refunds and returns a shipped order, you normally enter a credit memo to handle the returns. You can also enter a credit memo to restore the inventory quantity. The credit memo generates a reservation for the refunded products and quantities back to the source that originally shipped the product.
 
 When the return is processed, the reservation clears and your product quantity is updated for that source.
+
+### Check your reservations
+
+At any time, you can check reservations for inconsistencies and resolve issues by creating or removing reservations. Use CLI commands available with MSI 1.1.2. 
+
+For a complete list and example of commands, see the CLI reference in the [wiki](https://github.com/magento-engcom/msi/wiki/CLI-Reference) or [DevDocs](https://devdocs.magento.com/guides/v2.3/inventory/inventory-cli-reference.html).
