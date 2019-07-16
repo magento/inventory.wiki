@@ -41,8 +41,8 @@ We can't just create desired Entity in the test fixture and specify ID for it, t
 
 In our example, we have Sources and Stocks entities.
 For those entities we have next fixtures:
-* [Fixture which creates Sources](https://github.com/magento-engcom/magento2/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/sources.php)
-* [Fixture which creates Stocks](https://github.com/magento-engcom/magento2/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/stocks.php)
+* [Fixture which creates Sources](https://github.com/magento/inventory/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/sources.php)
+* [Fixture which creates Stocks](https://github.com/magento/inventory/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/stocks.php)
 
 Now we want to make Many-to-Many linkage (assignments). To test different use-cases with `Source To Stock` assignment functionality.
 Because we don't have another valid method of refering entities which were created in dedicated fixtures as pre-condition. We end up with the following:
@@ -89,7 +89,7 @@ $assignSourcesToStock->execute([$sources[0]->getSourceId(), $sources[1]->getSour
 $assignSourcesToStock->execute([$sources[2]->getSourceId(), $sources[3]->getSourceId()], $stocks[1]->getStockId());
 ```
 
-[Source to Stock assignment](https://github.com/magento-engcom/magento2/blob/742c2876b4e7b22be2bc6af9bc21d135e8dcbba9/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php) - source code.
+[Source to Stock assignment](https://github.com/magento/inventory/blob/742c2876b4e7b22be2bc6af9bc21d135e8dcbba9/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php) - source code.
 
 Especially when we want to cover sophisticated use cases which involve a lot of preconditions to be done - we need to create a lot of Boilerplate code.
 
@@ -97,7 +97,7 @@ Especially when we want to cover sophisticated use cases which involve a lot of 
 
 We changed the default behavior of Resource Models responsible for entity persistence. Now we make an SQL query checking whether entity already exists in the database or not. And depending on that we build Insert or Update query.
 
-This is done in [`Trait`](https://github.com/magento-engcom/magento2/blob/e4b35937efbb109188cb3e7c853c92bc9cc4a978/app/code/Magento/Inventory/Model/ResourceModel/PredefinedId.php)
+This is done in [`Trait`](https://github.com/magento/inventory/blob/e4b35937efbb109188cb3e7c853c92bc9cc4a978/app/code/Magento/Inventory/Model/ResourceModel/PredefinedId.php)
 
 ```php
 namespace Magento\Inventory\Model\ResourceModel;
@@ -169,9 +169,9 @@ We need to overwrite default `saveNewObject` method to get rid of the unsetting 
         $this->getConnection()->insert($this->getMainTable(), $bind);
 ```
 
-This trait is being used by all the ResourceModels in the new Inventory module (for example, [Source Resoruce Model](https://github.com/magento-engcom/magento2/blob/e4b35937efbb109188cb3e7c853c92bc9cc4a978/app/code/Magento/Inventory/Model/ResourceModel/Source.php#L18-L23)).
+This trait is being used by all the ResourceModels in the new Inventory module (for example, [Source Resoruce Model](https://github.com/magento/inventory/blob/e4b35937efbb109188cb3e7c853c92bc9cc4a978/app/code/Magento/Inventory/Model/ResourceModel/Source.php#L18-L23)).
 
-After applying approach of Pre-Generated IDs, our code of Source to Stock assignments [shrunk to](https://github.com/magento-engcom/magento2/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php)
+After applying approach of Pre-Generated IDs, our code of Source to Stock assignments [shrunk to](https://github.com/magento/inventory/blob/a6e4d1a127b266d13a172608f58f03405189c700/app/code/Magento/InventoryApi/Test/_files/stock_source_link.php)
 
 ```php
 /** @var AssignSourcesToStockInterface $assignSourcesToStock */
@@ -180,4 +180,4 @@ $assignSourcesToStock->execute([1, 2], 1);
 $assignSourcesToStock->execute([3], 2);
 ```
 
-Just for this particular case (Source to Stock assignment) - *we got rid of [more than 300 lines of boilerplate code](https://github.com/magento-engcom/magento2/pull/79/commits/a6e4d1a127b266d13a172608f58f03405189c700)* in our  Integration tests using Pre-Generated IDs approach.
+Just for this particular case (Source to Stock assignment) - *we got rid of [more than 300 lines of boilerplate code](https://github.com/magento/inventory/pull/79/commits/a6e4d1a127b266d13a172608f58f03405189c700)* in our  Integration tests using Pre-Generated IDs approach.

@@ -27,7 +27,7 @@ Slide from the presentation given by Riccardo Tempesta ([@RicTempesta](https://t
 ## Web API in MSI
 
 The list of all possible Web APIs could be Found in **InventoryAPI** module 
-[/app/code/Magento/InventoryApi/etc/webapi.xml](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/etc/webapi.xml). It's important to underline, that because WebAPIs are entry-points for APIs belonging to Service Layer of the module, we put WebAPI configuration to the module which stores Inventory API (**InventoryAPI**), but not to the module which holds the implementation of these API (**Inventory**).
+[/app/code/Magento/InventoryApi/etc/webapi.xml](https://github.com/magento/inventory/blob/msi-web-api-source/app/code/Magento/InventoryApi/etc/webapi.xml). It's important to underline, that because WebAPIs are entry-points for APIs belonging to Service Layer of the module, we put WebAPI configuration to the module which stores Inventory API (**InventoryAPI**), but not to the module which holds the implementation of these API (**Inventory**).
 
 Our typical Repository methods are well-mapped for RESTful APIs
 ```
@@ -96,7 +96,7 @@ The Magento framework will then parse the URL, extract the arguments from the UR
 
 The Web API testing framework allows you to test Magento Web API from the client application point of view. The tests can be used with either REST or SOAP. See [How to Run the Tests](http://devdocs.magento.com/guides/v2.0/get-started/web-api-functional-testing.html) for more information.
 
-First of all, we've [provided a possibility](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/dev/tests/api-functional/phpunit.xml.dist#L19) to write Functional API tests in the scope of module to which they belong.
+First of all, we've [provided a possibility](https://github.com/magento/inventory/blob/msi-web-api-source/dev/tests/api-functional/phpunit.xml.dist#L19) to write Functional API tests in the scope of module to which they belong.
 Before that all the tests had to be located in the `dev/test/api-functional/testsuite`
 ```xml
     <testsuites>
@@ -115,7 +115,7 @@ Because API-Functional testing are tests which cover API, but not concrete imple
 The Web API functional testing framework depends on the integration testing framework and reuses most of the classes implemented there.
 In the Web API functional tests only, the custom annotation `@magentoApiDataFixture` is available for declaring fixtures. The difference of this annotation from `@magentoDataFixture` is that the fixture will be committed and accessible during HTTP requests made within the test body. The usage rules of `@magentoApiDataFixture` are the same as `@magentoDataFixture` usage rules.
 
-Here you can see that for [testing Stock Update operation](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/Api/StockRepository/UpdateTest.php#L22-L49) we use the fixture:
+Here you can see that for [testing Stock Update operation](https://github.com/magento/inventory/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/Api/StockRepository/UpdateTest.php#L22-L49) we use the fixture:
 `@magentoApiDataFixture ../../../../app/code/Magento/InventoryApi/Test/_files/stock/stock.php`
 ```php
 namespace Magento\InventoryApi\Test\Api\StockRepository;
@@ -165,7 +165,7 @@ class UpdateTest extends WebapiAbstract
     }
 ```
 
-Our fixture in this case is pretty simple. It creates a Stock which needs to be updated in the scope of Test Case (update test case). [app/code/Magento/InventoryApi/Test/_files/stock/stock.php](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/_files/stock/stock.php)
+Our fixture in this case is pretty simple. It creates a Stock which needs to be updated in the scope of Test Case (update test case). [app/code/Magento/InventoryApi/Test/_files/stock/stock.php](https://github.com/magento/inventory/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/_files/stock/stock.php)
 
 ```php
 use Magento\Framework\Api\DataObjectHelper;
@@ -196,7 +196,7 @@ $stockRepository->save($stock);
 It's recommended to reuse fixtures defined in the scope of Integrational tests, no need to have independent fixtures for WebAPI and Integration tests because they will look the same. Having reusable fixtures will help us follow the DRY (Don't Repeat Yourself) principle.
 To keep your test environment clean, clear all entities created in fixture files or within tests itself from the DB after test execution. This can be done either directly in tearDown or by a corresponding rollback for the fixture file. This file should be named the same as a fixture, but with `_rollback` suffix.
 
-For example, in our case we have [app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php](https://github.com/magento-engcom/magento2/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php) 
+For example, in our case we have [app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php](https://github.com/magento/inventory/blob/msi-web-api-source/app/code/Magento/InventoryApi/Test/_files/stock/stock_rollback.php) 
 
 ```php
 use Magento\Framework\Api\SearchCriteriaBuilder;

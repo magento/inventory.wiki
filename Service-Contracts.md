@@ -25,7 +25,7 @@ Usually typical repository provides next methods:
  public function getList(SearchCriteriaInterface $searchCriteria);`
 ```
 
-But that's not a strict rule, and the list of the methods _could be shorter_ if based on the business requirements particular entity doesn't have some of the operation(-s), for example, Source Repository ([Magento\InventoryApi\Api\SourceRepositoryInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/SourceRepositoryInterface.php)) does not have '**delete**' method, because there is no business operation as Soruce Removal, all we can do is to disable Source if we don't need it anymore.
+But that's not a strict rule, and the list of the methods _could be shorter_ if based on the business requirements particular entity doesn't have some of the operation(-s), for example, Source Repository ([Magento\InventoryApi\Api\SourceRepositoryInterface](https://github.com/magento/inventory/blob/develop/app/code/Magento/InventoryApi/Api/SourceRepositoryInterface.php)) does not have '**delete**' method, because there is no business operation as Soruce Removal, all we can do is to disable Source if we don't need it anymore.
 It's very important to notice here that list of the methods in Repository interface _could NOT be wider_ than methods mentioned above, as it's not recommended to add other methods with own semantic to the Repository interface, those methods recommended to put into some dedicated Services.
 
 In Magento 2 Repositories are considered as an implementation of [Facade pattern](https://en.wikipedia.org/wiki/Facade_pattern)
@@ -120,7 +120,7 @@ interface SourceItemRepositoryInterface
 SourceItem is a link model which represents the quantity of particular product (SKU) on particular Source (Source Id).
 The method save() is absent in SourceItemRepositoryInterface, due to different semantic as we provide an efficient API for Multiple Save operation instead. The operation of saving SourceItem would be heavily used at the time of each Import/Export and synchronization with external ERP and PIM systems take place. Thus, we need to save a lot of SourceItems given from the external system, if we would have the default operation of Single Entity save - that will lead to looping through the whole list of SourceItems being updated and performing this Repository::save operation one by one, which would produce performance degradation as result.
 
-To prevent the possible performance degradation during update/synchronization with external systems [Magento\InventoryApi\Api\SourceItemsSaveInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/SourceItemsSaveInterface.php) provided. 
+To prevent the possible performance degradation during update/synchronization with external systems [Magento\InventoryApi\Api\SourceItemsSaveInterface](https://github.com/magento/inventory/blob/develop/app/code/Magento/InventoryApi/Api/SourceItemsSaveInterface.php) provided. 
 
 ```php
 /**
@@ -153,7 +153,7 @@ Another interesting moment you can find in SourceItemRepository is the absence o
 
 ## Stock Repository and Domain services for Source to Stock assignment
 
-[Magento\InventoryApi\Api\StockRepositoryInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
+[Magento\InventoryApi\Api\StockRepositoryInterface](https://github.com/magento/inventory/blob/develop/app/code/Magento/InventoryApi/Api/StockRepositoryInterface.php) has a full typical list of methods
 ```php
 interface StockRepositoryInterface
 {
@@ -290,7 +290,7 @@ On MSI project we decided to segregate API (Application Programming Interfaces) 
 * Separate class-commands to which Repository proxies initial call (like, Get Save GetList Delete) could be
 considered as SPI - Interfaces that you should extend and implement to customize current behavior
 
-For example if you look at the implementation of [Magento\Inventory\Model\StockRepository](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
+For example if you look at the implementation of [Magento\Inventory\Model\StockRepository](https://github.com/magento/inventory/blob/develop/app/code/Magento/Inventory/Model/StockRepository.php) you would see that Repository constructor accepts a list of Commands for each of the operation it provides as a part of public interface. And just proxies execution to needed command when one called its public method.
 
 ```php
 class StockRepository implements StockRepositoryInterface
@@ -370,9 +370,9 @@ class StockRepository implements StockRepositoryInterface
 
 These Commands represent Module's SPI interfaces and stored under namespace 
 `Magento\Inventory\Model\Stock\Command\*`
-Please, pay attention that **SPIs are stored in [module Inventory](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/Inventory)**, but not in the [InventoryAPI](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/InventoryApi).
+Please, pay attention that **SPIs are stored in [module Inventory](https://github.com/magento/inventory/tree/develop/app/code/Magento/Inventory)**, but not in the [InventoryAPI](https://github.com/magento/inventory/tree/develop/app/code/Magento/InventoryApi).
 
-Here you can see SPI interfaces for Stock [Magento\Inventory\Model\Stock\Command\\*](https://github.com/magento-engcom/magento2/tree/develop/app/code/Magento/Inventory/Model/Stock/Command):
+Here you can see SPI interfaces for Stock [Magento\Inventory\Model\Stock\Command\\*](https://github.com/magento/inventory/tree/develop/app/code/Magento/Inventory/Model/Stock/Command):
 
 ```php
 /**
@@ -464,7 +464,7 @@ interface GetListInterface
 ```
 
 Commands' Implementation is pretty similar to what we used to see in the Repository
-For example, here you can see the listing of [Save command](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/Stock/Command/Save.php) for Stock
+For example, here you can see the listing of [Save command](https://github.com/magento/inventory/blob/develop/app/code/Magento/Inventory/Model/Stock/Command/Save.php) for Stock
 ```php
 /**
  * @inheritdoc

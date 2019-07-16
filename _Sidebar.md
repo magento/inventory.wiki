@@ -1,8 +1,8 @@
 ### MSI Documentation:
 
-0. [Technical Vision. Catalog Inventory](https://github.com/magento-engcom/magento2/wiki/Technical-Vision.-Catalog-Inventory)
+0. [Technical Vision. Catalog Inventory](https://github.com/magento/inventory/wiki/Technical-Vision.-Catalog-Inventory)
 1. [List of Inventory APIs and their legacy analogs](https://github.com/magento/inventory/wiki/Magento-MSI-APIs)
-2. [MSI Roadmap](https://github.com/magento-engcom/magento2/wiki/MSI-Roadmap)
+2. [MSI Roadmap](https://github.com/magento/inventory/wiki/MSI-Roadmap)
 3. [Known Issues in Order Lifecycle](https://github.com/magento/inventory/wiki/Known-Issues)
 4. MSI User Guide
    * [2.3 LIVE User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-management.html)
@@ -40,13 +40,13 @@
 
 6. User Stories
     * [Support of Store Pickup for MSI](https://github.com/magento/inventory/wiki/Support-of-Store-Pickup-for-Multi-Source-Inventory)
-    * [Product list assignment per Source](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source)
-    * [Source assignment per Product](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product)
+    * [Product list assignment per Source](https://github.com/magento/inventory/wiki/Product-list-assignment-per-Source)
+    * [Source assignment per Product](https://github.com/magento/inventory/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento/inventory/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento/inventory/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento/inventory/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
 7. User Scenarios:
-   * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento-engcom/magento2/wiki/Test-Scenarios)
+   * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento/inventory/wiki/Test-Scenarios)
    * [Inventory Options List](https://github.com/magento/inventory/wiki/Inventory-Options-List)
 8. Technical Designs:
     * [Module Structure in MSI](https://github.com/magento/inventory/wiki/Module-Structure-in-Magento-MSI)
@@ -54,18 +54,18 @@
     * [Source and Stock Item configuration Design and DB structure](https://github.com/magento/inventory/wiki/Inventory-configuration-Design-and-DB-structure)
     * [Stock and Source Configuration design](https://github.com/magento/inventory/wiki/Stock-and-Source-Configuration-design)
     * [Open Technical Questions](https://github.com/magento/inventory/wiki/Technical-Design.-Open-Questions)
-    * [Inconsistent saving of Stock Data](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
-    * [Source API](https://github.com/magento-engcom/magento2/wiki/%5BHLD%5D-Source-API)
-    * [Source WebAPI](https://github.com/magento-engcom/magento2/wiki/Source-WebAPI)
-    * [Sources to Sales Channels mapping](https://github.com/magento-engcom/magento2/wiki/Sources-to-Sales-Channels-Mapping)
-    * [Service Contracts MSI](https://github.com/magento-engcom/magento2/wiki/Service-Contracts)
+    * [Inconsistent saving of Stock Data](https://github.com/magento/inventory/wiki/%5BHLD%5D-Inconsistent-saving-of-Stock-Data)
+    * [Source API](https://github.com/magento/inventory/wiki/%5BHLD%5D-Source-API)
+    * [Source WebAPI](https://github.com/magento/inventory/wiki/Source-WebAPI)
+    * [Sources to Sales Channels mapping](https://github.com/magento/inventory/wiki/Sources-to-Sales-Channels-Mapping)
+    * [Service Contracts MSI](https://github.com/magento/inventory/wiki/Service-Contracts)
     * [Salable Quantity Calculation and Mechanism of Reservations](https://github.com/magento/inventory/wiki/Salable-Quantity-Calculation-and-Mechanism-of-Reservations)
-    * [StockItem indexation](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems)
-    * [Web API and How To cover them with Functional Testing](https://github.com/magento-engcom/magento2/wiki/How-to-create-Web-API-and-How-To-cover-them-with-Functional-Testing)
-    * [Source Selection Algorithms](https://github.com/magento-engcom/magento2/wiki/Source-Selection-Algorithms)
-    * [Validation of Domain Entities](https://github.com/magento-engcom/magento2/wiki/Validation-of-Domain-Entities-in-Magento)
-    * [PHP 7 Syntax usage for Magento contribution](https://github.com/magento-engcom/magento2/wiki/PHP-7-Syntax-usage-for-Magento-Contribution)
-    * [The first step towards pre generated IDs. And how this will improve your Integration tests](https://github.com/magento-engcom/magento2/wiki/The-first-step-towards-pre-generated-IDs.-And-how-this-will-improve-your-Integration-tests)
+    * [StockItem indexation](https://github.com/magento/inventory/wiki/New-Indexer-for-StockItems)
+    * [Web API and How To cover them with Functional Testing](https://github.com/magento/inventory/wiki/How-to-create-Web-API-and-How-To-cover-them-with-Functional-Testing)
+    * [Source Selection Algorithms](https://github.com/magento/inventory/wiki/Source-Selection-Algorithms)
+    * [Validation of Domain Entities](https://github.com/magento/inventory/wiki/Validation-of-Domain-Entities-in-Magento)
+    * [PHP 7 Syntax usage for Magento contribution](https://github.com/magento/inventory/wiki/PHP-7-Syntax-usage-for-Magento-Contribution)
+    * [The first step towards pre generated IDs. And how this will improve your Integration tests](https://github.com/magento/inventory/wiki/The-first-step-towards-pre-generated-IDs.-And-how-this-will-improve-your-Integration-tests)
     * [The Concept of Default Source and Domain Driven Design](https://github.com/magento/inventory/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design)
     * [Extension Point of Product Import/Export](https://github.com/magento/inventory/wiki/Extension-Point-of-Product-Import-Export)
     * [Source Selection Algorithm](https://github.com/magento/inventory/wiki/Source-Selection-Algorithm)
@@ -73,15 +73,15 @@
     * [Design Document for changing SerializerInterface](https://github.com/magento/inventory/wiki/Design-Document-for-changing-SerializerInterface)
     * [Stock Management for Order Cancelation](https://github.com/magento/inventory/wiki/Stock-Management-for-Order-Cancelation)
 9. Admin UI
-    * [Stock Management UI](https://github.com/magento-engcom/magento2/wiki/Stock-Management-UI)
-    * [Source Management](https://github.com/magento-engcom/magento2/wiki/Source-Management)
+    * [Stock Management UI](https://github.com/magento/inventory/wiki/Stock-Management-UI)
+    * [Source Management](https://github.com/magento/inventory/wiki/Source-Management)
 10. MFTF Extension Tests
     * [Description of Process to Follow](https://github.com/magento/inventory/wiki/MFTF-Process-and-Increase-of-Automated-Test-Coverage)
     * [Getting Started with MFTF](https://github.com/magento/inventory/wiki/Getting-Started-with-MFTF)
     * [Finding Test Cases to Automate](https://github.com/magento/inventory/wiki/Finding-Test-Cases-to-Automate)
-    * [Location of Your Tests](https://github.com/magento-engcom/magento2/wiki/Location-of-Your-Tests)
-    * [Running Tests](https://github.com/magento-engcom/magento2/wiki/Running-Tests)
-    * [Tips and Tricks](https://github.com/magento-engcom/magento2/wiki/Tips-and-Tricks)
+    * [Location of Your Tests](https://github.com/magento/inventory/wiki/Location-of-Your-Tests)
+    * [Running Tests](https://github.com/magento/inventory/wiki/Running-Tests)
+    * [Tips and Tricks](https://github.com/magento/inventory/wiki/Tips-and-Tricks)
 11. Weekly MSI Demos
     * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/playlist?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
 12. Tutorials

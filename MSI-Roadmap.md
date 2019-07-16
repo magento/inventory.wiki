@@ -23,17 +23,17 @@ See **MLS1** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/mage
 
 | Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
 | :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
-| ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento-engcom/magento2/pull/28) | | |
-| ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento-engcom/magento2/pull/26) | | |
-| ✅ | 3 | Manage multiple sources admin UI | [28](https://github.com/magento-engcom/magento2/pull/28), [37](https://github.com/magento-engcom/magento2/pull/37), [32](https://github.com/magento-engcom/magento2/pull/32)| | |
-| ✅ | 3 | Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests | [38](https://github.com/magento-engcom/magento2/pull/38), [36](https://github.com/magento-engcom/magento2/pull/36) | | |
-| ✅ | 1 | Read API. Stock interface and its management | [35](https://github.com/magento-engcom/magento2/pull/35) | | |
-| ✅ | 3 | [Source assignment per each product Admin UI](https://github.com/magento-engcom/magento2/wiki/Source-assignment-per-Product) | | | |
-| ✅ | 1 | Sources to Stock assignment API | [39](https://github.com/magento-engcom/magento2/pull/39) | | |
-| ✅ | 1 | Admin UI for Sources to Stock assignment | [39](https://github.com/magento-engcom/magento2/pull/39) | | |
-| ✅ | 1 | Cover with WEB API all existing scenarios for SourceItem and Source to Stock linkage | [53](https://github.com/magento-engcom/magento2/pull/53) | | |
-| ✅ | 3 | [New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems) | [49](https://github.com/magento-engcom/magento2/pull/49) | | |
-| ✅ | 10 | [Introduce Reservation API. Append only reservations](https://github.com/magento-engcom/magento2/wiki/Reservations) | [64](https://github.com/magento-engcom/magento2/pull/64) | | |
+| ✅ | 1 | Introduce new API for Source Management | [28](https://github.com/magento/inventory/pull/28) | | |
+| ✅ | 1 | Provide Web API for Source Management | [26](https://github.com/magento/inventory/pull/26) | | |
+| ✅ | 3 | Manage multiple sources admin UI | [28](https://github.com/magento/inventory/pull/28), [37](https://github.com/magento/inventory/pull/37), [32](https://github.com/magento/inventory/pull/32)| | |
+| ✅ | 3 | Introduce APIs for products assignment to sources. SourceItem interface and its Repository. Cover source item management scenarios with Web API tests | [38](https://github.com/magento/inventory/pull/38), [36](https://github.com/magento/inventory/pull/36) | | |
+| ✅ | 1 | Read API. Stock interface and its management | [35](https://github.com/magento/inventory/pull/35) | | |
+| ✅ | 3 | [Source assignment per each product Admin UI](https://github.com/magento/inventory/wiki/Source-assignment-per-Product) | | | |
+| ✅ | 1 | Sources to Stock assignment API | [39](https://github.com/magento/inventory/pull/39) | | |
+| ✅ | 1 | Admin UI for Sources to Stock assignment | [39](https://github.com/magento/inventory/pull/39) | | |
+| ✅ | 1 | Cover with WEB API all existing scenarios for SourceItem and Source to Stock linkage | [53](https://github.com/magento/inventory/pull/53) | | |
+| ✅ | 3 | [New indexing of Inventory and creating Virtual Aggregated Stock Items based on linkage rules](https://github.com/magento/inventory/wiki/New-Indexer-for-StockItems) | [49](https://github.com/magento/inventory/pull/49) | | |
+| ✅ | 10 | [Introduce Reservation API. Append only reservations](https://github.com/magento/inventory/wiki/Reservations) | [64](https://github.com/magento/inventory/pull/64) | | |
 | ✅ | 3 | [Implement runtime calculation of Stock Quantity taking into account the reservations happened](https://github.com/magento/inventory/wiki/Reservations#services-used-during-checkout) | [94](https://github.com/magento/inventory/pull/94) | | |
 | ✅ | 3 | [Implement Reservation Clean-Up](https://github.com/magento/inventory/wiki/Reservations#removal-of-processed-reservations) | [94](https://github.com/magento/inventory/pull/94) | | |
 | ✅ | 3 | [Default Source and Stock. Creation of Default Source and Stock for it. Including admin UI](https://github.com/magento/inventory/wiki/The-Concept-of-Default-Source-and-Domain-Driven-Design) | [113](https://github.com/magento/inventory/pull/113), [121](https://github.com/magento/inventory/pull/121), [118](https://github.com/magento/inventory/pull/118), [122](https://github.com/magento/inventory/pull/122), [126](https://github.com/magento/inventory/pull/126) | | |
@@ -128,7 +128,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
 * Eliminate EE functionality of ScalableInventory [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/400)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/400) **(S)** _(moved from MLS1)_
 * Configuration of the Shipping Options per source  **(M)** _(moved from MLS1)_
-* [Product assignment per each source Admin UI](https://github.com/magento-engcom/magento2/wiki/Product-list-assignment-per-Source) **(M)** **(Postponed)**
+* [Product assignment per each source Admin UI](https://github.com/magento/inventory/wiki/Product-list-assignment-per-Source) **(M)** **(Postponed)**
 * ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
 * Improve modularity of Inventory. Make it agnostic to Sales, Checkout, Quote.  **(M)**
 * Integrate Source Selection Algorithm to Checkout process  **(XL)**

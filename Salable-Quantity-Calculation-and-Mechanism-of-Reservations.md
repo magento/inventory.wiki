@@ -36,7 +36,7 @@ Let's assume customer comes to Default Website and wants to buy product SKU-1 in
 Magento needs to decide whether we can sell (do we have enough products to sell in stock), Quantity of SKU-1 on StockItem A is 55, _plus an aggregated quantity of all the reservations for product SKU-1 on Stock A._ In our case there are no reservations created, so the number is 0, 55 - 0 > 30, so we can proceed to checkout and place an order.
 
 At the time of order placement, the system is **agnostic to the fact from which physical sources the order would be fulfilled** and the qty of SKU-1 would be deducted afterwards, that's why we don't use SourceItem interfaces during this process (order placement).
-Also, we can't deduct Qty of StockItem A, because it's [read-only interface and represents index value](https://github.com/magento-engcom/magento2/wiki/New-Indexer-for-StockItems).
+Also, we can't deduct Qty of StockItem A, because it's [read-only interface and represents index value](https://github.com/magento/inventory/wiki/New-Indexer-for-StockItems).
 Thus, we create a Reservation for SKU-1 on Stock A in the amount of (-30) items. **Reservation creation is append-only operation**, so there are no checks and blocking operations (locks) needed.
 
 ### The currect state of the system after first order has been placed (but not yet processed):

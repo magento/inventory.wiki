@@ -190,7 +190,7 @@ Implementation of Save Command ([Magento\Inventory\Model\Source\Command\Save](ht
     }
 ```
 There are several things you can pay attention to:
-* Dedicated interface for Source Entity Validation - [Magento\Inventory\Model\Source\Validator\SourceValidatorInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/Source/Validator/SourceValidatorInterface.php). Each Entity has its own validation interface. For example, Stock has own validator - [StockValidatorInterface](https://github.com/magento-engcom/magento2/blob/develop/app/code/Magento/Inventory/Model/Stock/Validator/StockValidatorInterface.php).
+* Dedicated interface for Source Entity Validation - [Magento\Inventory\Model\Source\Validator\SourceValidatorInterface](https://github.com/magento/inventory/blob/develop/app/code/Magento/Inventory/Model/Source/Validator/SourceValidatorInterface.php). Each Entity has its own validation interface. For example, Stock has own validator - [StockValidatorInterface](https://github.com/magento/inventory/blob/develop/app/code/Magento/Inventory/Model/Stock/Validator/StockValidatorInterface.php).
 * Such implementation of `execute` command could be considered as an implementation of [Execute/CanExecute pattern](http://enterprisecraftsmanship.com/2016/09/13/validation-and-ddd/)
 * Validation service returns ValidationResult object which represents a result of all Validators checks over current entity.
 
