@@ -43,14 +43,14 @@ where:
 * Install a REST client. You can use any REST client to send calls to Magento. [Postman](https://www.getpostman.com/) is recommended.
 * Know how to construct a REST call in Magento. See [Construct a request](https://devdocs.magento.com/guides/v2.3/get-started/gs-web-api-request.html) for details.
 * [Generate a local API reference](https://devdocs.magento.com/guides/v2.3/rest/generate-local.html).
-* Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).  
+* Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento/inventory/wiki/Source-WebAPI).  
 <p align="center">
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Step-1.-Get-the-admin-token-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

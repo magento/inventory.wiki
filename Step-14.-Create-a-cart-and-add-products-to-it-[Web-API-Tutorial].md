@@ -20,22 +20,22 @@ cart_id=$(curl -X POST "$endpoint/test/V1/carts/mine" \
 ```
 
 ### Add items to the cart  
-This article shows how to add a simple product, a configurable product, a downloadable product and a virtual product to the cart. Magento MSI has no full support for bundle product and grouped product until these issues are not resolved: [#458](https://github.com/magento-engcom/msi/issues/458), [#459](https://github.com/magento-engcom/msi/issues/459)   
+This article shows how to add a simple product, a configurable product, a downloadable product and a virtual product to the cart. Magento MSI has no full support for bundle product and grouped product until these issues are not resolved: [#458](https://github.com/magento/inventory/issues/458), [#459](https://github.com/magento/inventory/issues/459)   
 There are also some known bugs with products of this type in Multi-Stock Mode when products are assigned to non-default stock.
 
-[Add a simple product to a cart](https://github.com/magento-engcom/msi/wiki/Add-a-simple-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
-[Add a configurable product to a cart](https://github.com/magento-engcom/msi/wiki/Add-a-configurable-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
-[Add a downloadable product to a cart](https://github.com/magento-engcom/msi/wiki/Add-a-downloadable-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
-[Add a virtual product to a cart](https://github.com/magento-engcom/msi/wiki/Add-a-virtual-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
+[Add a simple product to a cart](https://github.com/magento/inventory/wiki/Add-a-simple-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
+[Add a configurable product to a cart](https://github.com/magento/inventory/wiki/Add-a-configurable-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
+[Add a downloadable product to a cart](https://github.com/magento/inventory/wiki/Add-a-downloadable-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
+[Add a virtual product to a cart](https://github.com/magento/inventory/wiki/Add-a-virtual-product-to-a-cart-%5BWeb-API-Tutorial%5D)  
 
 
 <p align="center">
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-15.-Prepare-for-checkout-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Step-15.-Prepare-for-checkout-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

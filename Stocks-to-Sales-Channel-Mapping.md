@@ -18,7 +18,7 @@ A customer comes to Default website, the system resolves Stock assigned to the D
 
 ### All Story Tasks
 
-Label ["Sales Channels to Stocks mapping"](https://github.com/magento-engcom/msi/labels/Sales%20Channels%20to%20Stocks%20mapping)
+Label ["Sales Channels to Stocks mapping"](https://github.com/magento/inventory/labels/Sales%20Channels%20to%20Stocks%20mapping)
 
 
 

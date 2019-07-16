@@ -34,7 +34,7 @@ Based on the above it's decided to follow the practice of having always valid en
 
 For the sake of convenience, we've introduced two classes to the Framework (not merged into Mainline yet).
 
-**Validation Result** ([Magento\Framework\Validation\ValidationResult](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/lib/internal/Magento/Framework/Validation/ValidationResult.php)) - to provide an ability return more than one error which happened in the scope of Entity validation process. And `isValid()` method which helps to decide whether validation passed successfully. 
+**Validation Result** ([Magento\Framework\Validation\ValidationResult](https://github.com/magento/inventory/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/lib/internal/Magento/Framework/Validation/ValidationResult.php)) - to provide an ability return more than one error which happened in the scope of Entity validation process. And `isValid()` method which helps to decide whether validation passed successfully. 
 ```php
 <?php
 /**
@@ -79,7 +79,7 @@ class ValidationResult
 }
 
 ```
-Custom Exception Type ([Magento\Framework\Validation\ValidationException](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/lib/internal/Magento/Framework/Validation/ValidationException.php)) which could be thrown out of Service Contracts, providing an ability to return more than one error message to a client. For example, could be useful sending Form Data when more than 1 field not passing validation checks and that should be highlighted on the front-end.
+Custom Exception Type ([Magento\Framework\Validation\ValidationException](https://github.com/magento/inventory/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/lib/internal/Magento/Framework/Validation/ValidationException.php)) which could be thrown out of Service Contracts, providing an ability to return more than one error message to a client. For example, could be useful sending Form Data when more than 1 field not passing validation checks and that should be highlighted on the front-end.
 ```php
 <?php
 /**
@@ -154,7 +154,7 @@ interface SourceRepositoryInterface
      */
     public function save(SourceInterface $source);
 ```
-Implementation of Save Command ([Magento\Inventory\Model\Source\Command\Save](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/app/code/Magento/Inventory/Model/Source/Command/Save.php)) looks like 
+Implementation of Save Command ([Magento\Inventory\Model\Source\Command\Save](https://github.com/magento/inventory/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/app/code/Magento/Inventory/Model/Source/Command/Save.php)) looks like 
 ```php
     /**
      * @param SourceValidatorInterface $sourceValidator
@@ -328,7 +328,7 @@ class CarrierLinks implements SourceValidatorInterface
 
 If Controller has to handle validation results, for example, for highlighting form fields which need to be corrected.
 
-Next approach could be used ([Magento\Inventory\Controller\Adminhtml\Stock\Save](https://github.com/magento-engcom/msi/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/app/code/Magento/Inventory/Controller/Adminhtml/Stock/Save.php))
+Next approach could be used ([Magento\Inventory\Controller\Adminhtml\Stock\Save](https://github.com/magento/inventory/blob/bfbac373785396aa1d8c86e4847e2e2ef7b97590/app/code/Magento/Inventory/Controller/Adminhtml/Stock/Save.php))
 
 ```php
     /**

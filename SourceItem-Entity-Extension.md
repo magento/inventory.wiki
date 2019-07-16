@@ -29,7 +29,7 @@ What is preferable approach from your point of view:
 
 ## SourceItem entity representation
 
-First of all, let's look at the declaration of [SourceItemInterface](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventoryApi/Api/Data/SourceItemInterface.php):
+First of all, let's look at the declaration of [SourceItemInterface](https://github.com/magento/inventory/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventoryApi/Api/Data/SourceItemInterface.php):
 ```php
 namespace Magento\InventoryApi\Api\Data;
 
@@ -301,7 +301,7 @@ There, of course, could be other services introduced. For example, to calculate 
 
 Existing examples of Extension Attributes usages could be either found in Magento MSI codebase.
 For example, InventorySales module introduces Extension Attribute `sales_channels` injecting it to Stock entity. Doing this injection we introduce a linkage between Sales Channel (Magento Website) and Particulat Stock. 
-This is how the declaration looks like: [Magento/InventorySales/etc/extension_attributes.xml](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/etc/extension_attributes.xml)
+This is how the declaration looks like: [Magento/InventorySales/etc/extension_attributes.xml](https://github.com/magento/inventory/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/etc/extension_attributes.xml)
 
 ```xml
 <?xml version="1.0"?>
@@ -313,5 +313,5 @@ This is how the declaration looks like: [Magento/InventorySales/etc/extension_at
 ```
 
 Retrieval and persistence of this attribute implemented via 2 plugins:
-- Load Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\LoadSalesChannelsOnGetPlugin](https://github.com/magento-engcom/msi/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/LoadSalesChannelsOnGetPlugin.php))
-- Save Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\SaveSalesChannelsLinksPlugin](https://github.com/magento-engcom/msi/blob/4b500bc43805a66ccadea642d023bcad33bc54a0/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/SaveSalesChannelsLinksPlugin.php))
+- Load Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\LoadSalesChannelsOnGetPlugin](https://github.com/magento/inventory/blob/8f8a2df59e075ad0b30676c681707a354f77733a/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/LoadSalesChannelsOnGetPlugin.php))
+- Save Plugin ([\Magento\InventorySales\Plugin\InventoryApi\StockRepository\SaveSalesChannelsLinksPlugin](https://github.com/magento/inventory/blob/4b500bc43805a66ccadea642d023bcad33bc54a0/app/code/Magento/InventorySales/Plugin/InventoryApi/StockRepository/SaveSalesChannelsLinksPlugin.php))

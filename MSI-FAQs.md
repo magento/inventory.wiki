@@ -6,7 +6,7 @@ This section provides quick answers with links to additional content for MSI que
 
 For MSI 1.1.0 and earlier, we do not recommend using MSI import features or mass transfer options for bundled products. These products must be assigned to the Default Source and Default Stock, and not supported to custom source and stock. 
 
-We have stories in the [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadmap) to solve this issue and support bundled products for custom source and stock.
+We have stories in the [MSI Roadmap](https://github.com/magento/inventory/wiki/MSI-Roadmap) to solve this issue and support bundled products for custom source and stock.
 
 ### Q: What is the difference between `SourceItemIndexer` and `StockIndexer`?
 
@@ -20,14 +20,14 @@ In MSI, the indexation logic is a bit tricky because we have several scenarios w
 
 As of MSI 1.1.0 and earlier, MSI reuses the legacy inventory index (created by CatalogInventory module) for the Default Stock. We do so, because MSI index is not capable to calculate Salable Qty for Bundle products yet. That's why the Single Stock mode is Default stock wit only Default Source assigned to it. If we will assign more sources now to Default Stock - the legacy index would not be able to build aggregation then.
 
-We have stories in the [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadmap) to solve this tech debt:
+We have stories in the [MSI Roadmap](https://github.com/magento/inventory/wiki/MSI-Roadmap) to solve this tech debt:
 
 * Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support)
 * Make Default Source/Stock configurable on custom sources and stocks (has dependencies on Bundle and Grouped product support)
 
 ### Q: I want to use a drop shipper with freight calculations for sources, but it's picking up the wrong zip code (from shipping details)?
 
-Currently, MSI does not support freight calculations for sources. We may include support for drop shipment freight calculations at a later time. ([MSI Issue](https://github.com/magento-engcom/msi/issues/2048))
+Currently, MSI does not support freight calculations for sources. We may include support for drop shipment freight calculations at a later time. ([MSI Issue](https://github.com/magento/inventory/issues/2048))
 
 ### Q: I use online carriers (UPS, FedEx, etc) for shipping methods. What Zip code will it pull from for carriers? Does MSI support SSA at checkout?
 
@@ -47,7 +47,7 @@ Not a bug, but a feature! We have a business case for negative quantities. Drop 
 
 This functionality is also supported in core Magento.
 
-What about decimals? We support it on the stock level using the [Qty Uses Decimals](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#inventory-options). 
+What about decimals? We support it on the stock level using the [Qty Uses Decimals](https://github.com/magento/inventory/wiki/MSI-Global-Settings#inventory-options). 
 
 ### Q: Does the status (in/out of stock) matter for a Configurable Product parent? 
 
@@ -65,39 +65,39 @@ When you first install/upgrade, all of your products have the Default Source add
 
 MSI provides the aggregated salable quantities (or availability) and on-hand inventory quantities through the stock. It maps your websites as sales channels with sources (or locations). 
 
-To add your websites as Sales Channels to the Stock, see the Stock section of the [wiki](https://github.com/magento-engcom/msi/wiki/Create-Stock)/[user guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-stock.html)!
+To add your websites as Sales Channels to the Stock, see the Stock section of the [wiki](https://github.com/magento/inventory/wiki/Create-Stock)/[user guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-stock.html)!
 	
 ### Q: Does MSI support multi-shipping or multiple shipping addresses used for orders?
 
 Yes, MSI does support it. When a customer completes checkout using the option **Check Out with Multiple Addresses**, Magento automatically generates a separate order for each addresses selected. MSI handles these orders like all other orders. 
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) For more information on supported order types and how it works, see [Shipment and Order Management](https://github.com/magento-engcom/msi/wiki/Shipment-and-Order-Management).
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) For more information on supported order types and how it works, see [Shipment and Order Management](https://github.com/magento/inventory/wiki/Shipment-and-Order-Management).
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-multiship.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-multiship.png)
 
 ### Q: How do you keep from overselling with MSI?
 
 You have many options for maintaining stock and not overselling products in MSI. The entire system is built to ensure your staff, stocks, and customers always see the status of product inventory.
 
-[Concurrent Checkout](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#concurrent-checkout) works in the background to keep incoming orders from overwhelming your inventory. Keep reading for the basics!
+[Concurrent Checkout](https://github.com/magento/inventory/wiki/MSI-features-and-processes#concurrent-checkout) works in the background to keep incoming orders from overwhelming your inventory. Keep reading for the basics!
 
 **Inventory thresholds are important.** MSI leverages global and per product thresholds to keep from overselling: 
 
 * **Only X left Threshold** - Set the stock quantity to send a notification that the product stock is nearing out of stock. The system default is 0.
-* **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock. In MSI, if backorders is enabled, we recommend setting a negative value. This sets a maximum threshold for all orders. For details, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+* **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock. In MSI, if backorders is enabled, we recommend setting a negative value. This sets a maximum threshold for all orders. For details, see [Configure MSI backorders](https://github.com/magento/inventory/wiki/Configure-MSI-backorders).
 * **Notify for Quantity Below** - Typically, this option and value sets the stock quantity to send a notification of low stock for a product. In MSI, it also deducts from the Salable Quantity to ensure you do not oversell a product based on on-hand inventory. You can override this amount per product through Assigned Sources.
 
-MSI keeps you stocked through alerts, backorders, and updates to your aggregated product quantity (or salable quantity) for all sources on a stock. Customers can only purchase the Salable Quantity. To go below these thresholds, you must enable and configure [backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+MSI keeps you stocked through alerts, backorders, and updates to your aggregated product quantity (or salable quantity) for all sources on a stock. Customers can only purchase the Salable Quantity. To go below these thresholds, you must enable and configure [backorders](https://github.com/magento/inventory/wiki/Configure-MSI-backorders).
 
-Learn more about [product thresholds and settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) globally and per product.
+Learn more about [product thresholds and settings](https://github.com/magento/inventory/wiki/MSI-Global-Settings) globally and per product.
 
 **Reservations keep your physical stock current.** As checkout completes, MSI sets aside product quantities with reservations. These reserved amounts are deducted from the Salable Quantity of products. Think of your product inventory per Sales Channel/Stock like this:
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/salable-qty.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/salable-qty.png)
 
 When an order is processed and shipped, the reservation quantity is deducted from the product quantity per source you select. If you ship partial amounts, each shipment deducts that amount from your product quantity while the remaining reservations stay in place. 
 
-Learn more about [reservations](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#reservations).
+Learn more about [reservations](https://github.com/magento/inventory/wiki/MSI-features-and-processes#reservations).
 
 ### Q: I can't delete a source or change the code? What can I do?
 
@@ -107,10 +107,10 @@ If you need to manage a source, removing it from SSA calculations and MSI order 
 
 The code is vital for connecting the source to orders. This is a unique ID for the source and is disabled from editing.
 
-Learn more about [managing sources](https://github.com/magento-engcom/msi/wiki/Create-Sources#manage-sources).
+Learn more about [managing sources](https://github.com/magento/inventory/wiki/Create-Sources#manage-sources).
 
 ### Q: What happens to product source assignments when I import new products?
 
 When importing products to your Magento instance, they are automatically assigned to the Default Source. If you import products with a custom source assigned, the Default Source will still be added with a quantity of 0. 
 
-To update sources and quantities, use the [Import/Export feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data), [Mass Action Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
+To update sources and quantities, use the [Import/Export feature](https://github.com/magento/inventory/wiki/MSI-Import-and-Export-Product-Data), [Mass Action Tools](https://github.com/magento/inventory/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento/inventory/wiki/Assign-Inventory-and-Product-Notifications).

@@ -23,7 +23,7 @@
 Below is a rough overview of the key steps outlined in the Official MFTF Dev Docs tailored to Extension Developers and the MSI project.
 
 1. Clone MSI Repo: 
-        * `git clone https://github.com/magento-engcom/msi.git [PATH_TO_MAGENTO_MSI]`
+        * `git clone https://github.com/magento/inventory.git [PATH_TO_MAGENTO_MSI]`
 2. *CD* to the **acceptance** test directory of **msi**:
 	* `cd [PATH_TO_MAGENTO_MSI]/dev/tests/acceptance`
 4. Install the dependencies:

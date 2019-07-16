@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -14,7 +14,7 @@ You cannot add or update stocks using import-export features.
 * [Export specific source product data](#export-specific-source-product-data)
 * [Import product updates](#import-product-updates)
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When importing products to your Magento instance, they are automatically assigned to the Default Source. If you import products with a custom source assigned, the Default Source will still be added with a quantity of 0. To update sources and quantities, use these [import steps](#import-product-updates), [Mass Action Tools](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) When importing products to your Magento instance, they are automatically assigned to the Default Source. If you import products with a custom source assigned, the Default Source will still be added with a quantity of 0. To update sources and quantities, use these [import steps](#import-product-updates), [Mass Action Tools](https://github.com/magento/inventory/wiki/Mass-Action-Tool), and/or [directly through the product](https://github.com/magento/inventory/wiki/Assign-Inventory-and-Product-Notifications).
 
 For information on basic Magento Import-Export functionality, see the [Magento User Guide](https://docs.magento.com/m2/ee/user_guide/system/data-transfer.html).
 
@@ -29,7 +29,7 @@ The export-import file includes the following information according to source:
 
 Use this option to quickly update multiple products and assigned sources to update and correct any inaccuracies in inventory records rather than one at a time through the application interface. For a base file, export first and update as needed.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-import-export-data.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-import-export-data.png)
 :--:
 *Import-Export Data*
 
@@ -49,7 +49,7 @@ Multi Source merchants can add multiple rows per SKU to add sources and update q
 
 ### Mass Action Tool
 
-If you need to unassign multiple sources from products or transfer inventory between sources, we recommend using the [Mass Action Tool](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool). You cannot use the import-export options for mass removing sources.
+If you need to unassign multiple sources from products or transfer inventory between sources, we recommend using the [Mass Action Tool](https://github.com/magento/inventory/wiki/Mass-Action-Tool). You cannot use the import-export options for mass removing sources.
 
 ## Export all source product data
 
@@ -59,7 +59,7 @@ To export product data for all sources:
 
 2. From the **Entity Type** drop-down menu, select **Stock Sources**. The export only extracts data for products with a SKU.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-export-stock-sources.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-export-stock-sources.png)
     :--:
     *Export Stock Sources*
 
@@ -77,7 +77,7 @@ You can export product data for a specific source to update inventory amounts an
 
 4. For **source_code**, enter the code for the source in the filter field. You can find this code through the Source page. Do not select the Exclude checkbox as this option restricts all source data from exporting.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-export-filter-sources.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-export-filter-sources.png)
     :--:
     *Filter Sources*
 
@@ -97,7 +97,7 @@ This option fully imports all data from the CSV file. You can further [modify so
 
 4. Select the .csv file to import.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-import.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-import.png)
     :--:
     *Import Page*
 

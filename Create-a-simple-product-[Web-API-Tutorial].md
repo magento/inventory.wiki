@@ -118,7 +118,7 @@ backpacks_category_id="3"; simple_product_SKU="Simple Running Backpack"; test_we
 -d '{"product":{"sku":"'"$simple_product_SKU"'","name":"'"$simple_product_SKU"'","attribute_set_id":4,"price":70,"status":1,"visibility":4,"type_id":"simple","weight":0.8,"extension_attributes":{"website_ids":["'"$test_website_id"'"],"category_links":[{"position":0,"category_id":"'"$backpacks_category_id"'"}],"stock_item":{"qty":250,"is_in_stock":true,"is_qty_decimal":false}}}}' | json_pp
 ```
 
-![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi_admin_catalog_simple_product_on_non_default_stock.png)
+![Products Catalog](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi_admin_catalog_simple_product_on_non_default_stock.png)
 
 
 
@@ -126,9 +126,9 @@ backpacks_category_id="3"; simple_product_SKU="Simple Running Backpack"; test_we
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-9.-Create-a-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Step-9.-Create-a-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

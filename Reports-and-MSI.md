@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -10,8 +10,8 @@ This report includes updates for the following information:
 * Current quantity
 * Code for the source indicating the low stock amount
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-low-stock-report.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-low-stock-report.png)
 :--:
 *Low Stock Report*
 
-The notifications may fire when the product uses the global or an product specific setting. For more information, see [Modifying quantities and notifications in the Admin](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#modifying-quantities-and-notifications-in-the-admin).
+The notifications may fire when the product uses the global or an product specific setting. For more information, see [Modifying quantities and notifications in the Admin](https://github.com/magento/inventory/wiki/Assign-Inventory-and-Product-Notifications#modifying-quantities-and-notifications-in-the-admin).

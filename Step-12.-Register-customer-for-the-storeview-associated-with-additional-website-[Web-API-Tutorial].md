@@ -55,9 +55,9 @@ store_id=2 && website_id=2 && store_view_code="test" && curl -X POST $endpoint/$
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-11.-Assign-the-product-to-another-source-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Step-11.-Assign-the-product-to-another-source-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Step-13.-Get-the-customer-token-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

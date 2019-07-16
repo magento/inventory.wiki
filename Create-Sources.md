@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 ***
 
@@ -16,13 +16,13 @@ All stores begin with a Default Source that must remain enabled:
 * Bundle and Grouped products currently do not support multi-sourcing and must be assigned to Default Source and Default Stock.
 * You cannot edit the code, the unique ID for the source. You can update the address, GPS location, and point of contact information.
 
-For an overview of features, see [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes).
+For an overview of features, see [MSI features and processes](https://github.com/magento/inventory/wiki/MSI-features-and-processes).
 
 ## Sources and merchant types
 
 If you are a Single Source merchant, meaning you ship all products from one location, edit and use the Default Source. This source has all product inventories associated to the source by default, requiring only location details and configurations entered.
 
-When a Single Source merchant wants to expand with new locations, add custom sources for each new location. For details, see [Becoming a Multi Source merchant](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI#becoming-a-multi-source-merchant).
+When a Single Source merchant wants to expand with new locations, add custom sources for each new location. For details, see [Becoming a Multi Source merchant](https://github.com/magento/inventory/wiki/Get-Started-with-MSI#becoming-a-multi-source-merchant).
 
 If you are a Multi Source merchant, meaning you ship products from multiple locations, create new sources for each location. You can edit the Default Source or leave it alone.
 
@@ -30,16 +30,16 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
 1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Sources**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-sources.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-manage-sources.png)
     :----:
     *Manage Sources*
 
 2. In the upper-right corner, tap **Add New Source**.
 
-    <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source.png)
+    <!-- ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-new-source.png)
     :--:
     *New Source* -->
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stores-inventory-sources-new.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/stores-inventory-sources-new.png)
     :--:
     *New Source*
 
@@ -49,7 +49,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * (Required) Enter a unique **Code**. The code supports upper and lower case letters, numbers, dashes, and underscores. The code is a unique ID used when assigning to stock and exporting-importing data.
 
-       ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot change the code after initially saving the source.
+       ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) You cannot change the code after initially saving the source.
 
     * Select **Enable** if this source will fulfill orders as soon as products are assigned. The source must have assigned stock for one or more websites. The Default Source cannot be disabled.
 
@@ -59,7 +59,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
         You can use [Google Maps](https://support.google.com/maps/answer/18539?co=GENIE.Platform%3DDesktop&hl=en) to find the GPS coordinates. In Google Maps, enter the address in the Search box. Right-click the marker on the map and choose **What’s here?** The GPS coordinates appear in the details box below the street address.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-general.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-new-source-general.png)
     :--:
     *General*
 
@@ -73,7 +73,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * In the **Fax** field, enter the area code and phone number of the fax if available.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-contactinfo.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-new-source-contactinfo.png)
     :--:
     *Contact Info*
 
@@ -89,7 +89,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * (Required) In the **Postcode** field, enter the ZIP or postal code.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-source-address.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-new-source-address.png)
     :--:
     *Address Data*
 
@@ -103,7 +103,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
 
     * Set a **Notify for Quantity Below** amount for all products at the source level. To modify, clear the **Use Config Settings** checkbox and enter an amount.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-source-configuration.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-source-configuration.png)
     :--:
     *Source Configuration* -->
 
@@ -113,7 +113,7 @@ If you are a Multi Source merchant, meaning you ship products from multiple loca
     *  To save your work and return to the Manage Sources page, click the down arrow and choose **Save & Close**.
     *  To save your work on the current source record and enter a new source, choose **Save & New**.
 
-With your sources created, you can [create stocks](https://github.com/magento-engcom/msi/wiki/Create-Stock) and [assign inventory amounts](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications).
+With your sources created, you can [create stocks](https://github.com/magento/inventory/wiki/Create-Stock) and [assign inventory amounts](https://github.com/magento/inventory/wiki/Assign-Inventory-and-Product-Notifications).
 
 ## Manage sources
 
@@ -128,16 +128,16 @@ When disabled:
 * Stocks do not access inventory quantities from the source for aggregated inventory totals
 * Order shipments cannot be assigned to disabled locations.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You cannot disable the Default Source. You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
-<!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) We recommend completing orders active for your sources during this time. -->
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) You cannot disable the Default Source. You can enable sources at any time. MSI automatically continues using the source without additional changes needed.
+<!-- ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) We recommend completing orders active for your sources during this time. -->
 
 This option is helpful for the following situations:
 
-* **Adding a new store or warehouse**: As you open new storefronts or bring new warehouses and shipment locations online, add a source entry to set up product inventory using [import](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) and connect to potential [stocks](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#stock).
+* **Adding a new store or warehouse**: As you open new storefronts or bring new warehouses and shipment locations online, add a source entry to set up product inventory using [import](https://github.com/magento/inventory/wiki/MSI-Import-and-Export-Product-Data) and connect to potential [stocks](https://github.com/magento/inventory/wiki/MSI-features-and-processes#stock).
 * **Seasonal shipments**: Holidays can be an extremely busy time of the year. You may want to restrict shipping only from specific shipment locations such as warehouses to keep brick-and-mortar locations well stocked and focused on local shoppers. Or you may add new shipment locations for a limited time to handle higher rates of sales and incoming orders.
 * **Closing a location**: When closing a location for movement to new facilities or permanently, disable to stop new shipments from the location.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) The Default Source cannot be disabled.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) The Default Source cannot be disabled.
 
 To disable a source:
 

@@ -25,9 +25,9 @@ curl -X POST "$endpoint/test/V1/carts/mine/items" \
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-14.-Create-a-cart-and-add-products-to-it-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-15.-Prepare-for-checkout-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Step-14.-Create-a-cart-and-add-products-to-it-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Step-15.-Prepare-for-checkout-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

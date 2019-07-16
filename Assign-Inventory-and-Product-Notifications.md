@@ -1,23 +1,23 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 ***
 
 When first accessing Magento with MSI, all products and quantities are assigned to the Default Source. Single and Multi Source merchants can update sources, inventory quantities, and thresholds per supported product.
 
 * Single Source merchants can update product quantities for the Default Source; this is the total amount of products available for sale.
-* Multi Source merchants can assign multiple sources and quantities per product for each location (warehouses, stores, drop shippers, etc). We recommend having [Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) added prior to setting product inventory amounts.
+* Multi Source merchants can assign multiple sources and quantities per product for each location (warehouses, stores, drop shippers, etc). We recommend having [Sources](https://github.com/magento/inventory/wiki/Create-Sources) added prior to setting product inventory amounts.
 
 This page focuses on setting product quantities, settings, and notifications at the product level, one-by-one:
 
 1. Create or edit products. See the Magento User Guide for specifics on product creation. This guide focuses on inventory management.
 2. [Assign sources](#assigning-products-to-sources-in-the-admin) to the product.
 3. [Set quantities](#modifying-quantities-and-notifications-in-the-admin) per source.
-4. Optional. [Set configurations for the product.](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings) These settings override configurations at the source, stock, and global level.
+4. Optional. [Set configurations for the product.](https://github.com/magento/inventory/wiki/MSI-Global-Settings) These settings override configurations at the source, stock, and global level.
 
 For mass updates to select or all products, you have the following options:
 
-* [**Import and Export Tool**](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data) - Export a CSV of MSI product data, updating information per source and SKU, and importing to update.
-* [**Mass Action Tools**](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) - Bulk assign and unassign sources to products and transfer inventory through the Magento Admin. For now, you can manually [transfer product quantities between sources](#transferring-product-inventory-between-sources) or via APIs:
+* [**Import and Export Tool**](https://github.com/magento/inventory/wiki/MSI-Import-and-Export-Product-Data) - Export a CSV of MSI product data, updating information per source and SKU, and importing to update.
+* [**Mass Action Tools**](https://github.com/magento/inventory/wiki/Mass-Action-Tool) - Bulk assign and unassign sources to products and transfer inventory through the Magento Admin. For now, you can manually [transfer product quantities between sources](#transferring-product-inventory-between-sources) or via APIs:
   * [Manage source items](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-items.html)
   * [Perform bulk actions](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/bulk-inventory.html)
 
@@ -39,14 +39,14 @@ For information creating products, see the [Magento User Guide](https://docs.mag
 
 ## Configure inventory defaults
 
-All merchants can configure inventory settings at multiple levels: product > source > stock > global store site. For complete details on these settings, see [Global and Product Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings). The page includes configurations and settings at every level. For detailed information on backorders, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+All merchants can configure inventory settings at multiple levels: product > source > stock > global store site. For complete details on these settings, see [Global and Product Settings](https://github.com/magento/inventory/wiki/MSI-Global-Settings). The page includes configurations and settings at every level. For detailed information on backorders, see [Configure MSI backorders](https://github.com/magento/inventory/wiki/Configure-MSI-backorders).
 
 Prior to allocating inventory to sources, you may want to consider your threshold notification configurations. These amounts are deducted from the available quantity to provide the total salable quantity.
 
 The following configurations are available through the Magento Admin.
 
 * **Only X left Threshold** - Set the stock quantity to send a notification that the product stock is nearing out of stock. The system default is 0.
-* **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock. In MSI, if backorders is enabled, we recommend setting a negative value. This sets a maximum threshold for all orders. For details, see [Configure MSI backorders](https://github.com/magento-engcom/msi/wiki/Configure-MSI-backorders).
+* **Out-of-Stock Threshold** - Sets the stock quantity to consider a product as out of stock. In MSI, if backorders is enabled, we recommend setting a negative value. This sets a maximum threshold for all orders. For details, see [Configure MSI backorders](https://github.com/magento/inventory/wiki/Configure-MSI-backorders).
 * **Notify for Quantity Below** - Typically, this option and value sets the stock quantity to send a notification of low stock for a product. In MSI, it also deducts from the Salable Quantity to ensure you do not oversell a product based on on-hand inventory. You can override this amount per product through Assigned Sources.
 
 ## Assigning products to sources in the Admin
@@ -55,18 +55,18 @@ The following configurations are available through the Magento Admin.
 
 2. Select a product to edit. Scroll down the page to the **Sources** area. This section allows you to modify the source, update inventory quantities, and more.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently, only Simple, Configurable, Virtual, Downloadable, and Grouped products support multiple sources.  Bundle products can be created and managed with only the Default Source and Stock.
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) Currently, only Simple, Configurable, Virtual, Downloadable, and Grouped products support multiple sources.  Bundle products can be created and managed with only the Default Source and Stock.
 
-    <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-product-sources-before.png)
+    <!-- ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-product-sources-before.png)
     :--:
     *Assign Sources Grid of Edit Product Page*-->
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-product-sources-before.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-product-sources-before.png)
     :--:
     *Assign Sources Grid of Edit Product Page*
 
 3. To add a source, tap **Assign Sources**. The **Assign Sources** page displays.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-sources2.png)
     :--:
     *Assign Sources Page*
 
@@ -76,7 +76,7 @@ The following configurations are available through the Magento Admin.
 
 ## Modifying quantities and notifications in the Admin
 
-For mass options, see [**Mass Action Tools**](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool), APIs in DevDocs [per item](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-items.html) or [bulk](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/bulk-inventory.html), or [**Import and Export Tool**](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data).
+For mass options, see [**Mass Action Tools**](https://github.com/magento/inventory/wiki/Mass-Action-Tool), APIs in DevDocs [per item](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-items.html) or [bulk](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/bulk-inventory.html), or [**Import and Export Tool**](https://github.com/magento/inventory/wiki/MSI-Import-and-Export-Product-Data).
 
 To modify quantity and notifications per source for the product:
 
@@ -84,11 +84,11 @@ To modify quantity and notifications per source for the product:
 
 2. To change the available quantity of product per source, update the **Qty** field.
 
-    <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-advanced-inv.png)
+    <!-- ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-sources-advanced-inv.png)
     :--:
     *Quantity per Source* -->
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-product-quantities.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-product-quantities.png)
     :--:
     *Quantity per Source*
 
@@ -108,12 +108,12 @@ After updating amounts, each product displays the inventory quantity (total avai
 
 The following example assigns UK sources and quantities, aggregating for the UK Stock.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-qty-source.png)
 :--:
 *Quantity per Source and Salable Quantity*
 
 For merchants with high amounts of sources, hover over each Quanity per Source for each product to see a complete, scrollable list of sources and quantitites. Each row displays five sources, with a hover-over to see the full list.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source-hover.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-qty-source-hover.png)
 :--:
 *Hover to see all assigned Sources*

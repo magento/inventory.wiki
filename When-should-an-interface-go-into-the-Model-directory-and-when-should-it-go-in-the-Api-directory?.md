@@ -8,7 +8,7 @@ currently, we see the next 4 parts:
 - Admin Ui
 - Frontend UI
 ```
-Here you can read more about [Modularity Desirable State in Magento 2](https://github.com/magento-engcom/msi/wiki/Module-Structure-in-Magento-MSI).
+Here you can read more about [Modularity Desirable State in Magento 2](https://github.com/magento/inventory/wiki/Module-Structure-in-Magento-MSI).
 
 The main requirement we must to follow, applying this design concept is that 
 `All the modules should depend on the API module, while implementations could be easily swapped via di.xml`

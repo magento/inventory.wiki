@@ -66,18 +66,18 @@ curl -X POST "$endpoint/V1/inventory/source-selection-algorithm-result" \
 -d '{"inventoryRequest":{"stockId":0,"items":[{"sku":"Simple Product MSM 1","qty":12}]},"algorithmCode":"priority"}'
 ```
 
-[Create a shipment with Simple Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Simple-Product-%5BWeb-API-Tutorial%5D)  
-[Create a shipment with Configurable Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Configurable-Product-%5BWeb-API-Tutorial%5D)  
-[Create a shipment with Downloadable Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Downloadable-Product-%5BWeb-API-Tutorial%5D)  
-[Create a shipment with Virtual Product](https://github.com/magento-engcom/msi/wiki/Create-a-shipment-with-Virtual-Product-%5BWeb-API-Tutorial%5D)  
+[Create a shipment with Simple Product](https://github.com/magento/inventory/wiki/Create-a-shipment-with-Simple-Product-%5BWeb-API-Tutorial%5D)  
+[Create a shipment with Configurable Product](https://github.com/magento/inventory/wiki/Create-a-shipment-with-Configurable-Product-%5BWeb-API-Tutorial%5D)  
+[Create a shipment with Downloadable Product](https://github.com/magento/inventory/wiki/Create-a-shipment-with-Downloadable-Product-%5BWeb-API-Tutorial%5D)  
+[Create a shipment with Virtual Product](https://github.com/magento/inventory/wiki/Create-a-shipment-with-Virtual-Product-%5BWeb-API-Tutorial%5D)  
 
 <p align="center">
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Step-17.-Create-an-invoice-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Step-19.-Issue-a-partial-refund-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Step-17.-Create-an-invoice-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Step-19.-Issue-a-partial-refund-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 
 ***
@@ -6,7 +6,7 @@
 
 Multi Source Inventory (MSI) introduces new features to Magento Inventory Management to better support multiple sources, sales channels, and sources to clearly track available and salable quantities. These features scale and support Single Source and Multi Source merchants as their business changes.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-diagram.png)
 :--:
 *Multi Source Inventory Management in Magento*
 
@@ -21,7 +21,7 @@ A high-level look at the process:
 
 ## Sources
 
-[Sources](https://github.com/magento-engcom/msi/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and Inventory Management automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services.
+[Sources](https://github.com/magento/inventory/wiki/Create-Sources) are the physical locations where product inventory is managed and shipped for order fulfillment, or where services are available. These locations can include warehouses, brick-and-mortar stores, distribution centers, and drop shippers. You allocate inventory quantities to these sources, and Inventory Management automatically aggregates the total salable products for your stocks. You may have multiple sources in different geographic locations by country and continent, locations in a city, based on the type of inventory, even services.
 
 A source can have priority in the scope of stock in one warehouse, but not necessarily in all warehouses as the source can be re-used in different stocks. The number of stocks and sources adds to the complexity for determining the best warehouse or store to fulfill an order.
 
@@ -31,7 +31,7 @@ You start with a Default Source you can update but not disable. This source is u
 
 The following diagram helps define the Sources for a Bicycle Shop merchant, available to stocks and accessible by the SSA.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-sources.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-sources.png)
 :--:
 *Sources with Products in MSI*
 
@@ -46,7 +46,7 @@ These sources can be assigned to stocks, all quantities available to the SSA for
 
 ## Stock
 
-[Stock](https://github.com/magento-engcom/msi/wiki/Create-Stock) represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website.
+[Stock](https://github.com/magento/inventory/wiki/Create-Stock) represents a virtual, aggregated inventory of products for sources of your sales channels (currently these are websites). Depending on your site configuration, the stock may be assigned to one or more sales channels. Each sales channel can only have a single stock assigned to it, and a single stock can be assigned to multiple websites. Through the stock, you can modify the prioritization of sources used as orders come through a website.
 
 You start with a Default Stock you can update but not disable. This stock is used by Single Source Merchants and for product migration. You always need a default stock. <!-- default role will be available in Milestone2 -->
 
@@ -54,7 +54,7 @@ Sales Channels represent entities selling your inventory. MSI includes Magento s
 
 The following diagram helps define how a Stock works in relation to Sources and Sales Channels for a Bicycle Shop merchant.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-stock.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-stock.png)
 :--:
 *Relation of Sources and Sales Channels to Stocks*
 
@@ -74,7 +74,7 @@ MSI introduces a Salable Quantity displayed through the Product grid. The value 
 
 The amount also subtracts any reservations active for the stock. Reservations represent product quantities on-hold that are currently ordered but not shipped. This amount calculates a virtual total of all product inventory per stock.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-qty-source.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-qty-source.png)
 :--:
 *Example Salable Quantity per Stock*
 
@@ -136,7 +136,7 @@ At the time of shipment, you select the source to deduct product quantities and 
 
 The following diagram helps define the process of reservations during an order and through to shipment.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-process.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-process.png)
 :--:
 *Reservations for an Order*
 
@@ -144,7 +144,7 @@ A customer submits an order. Magento checks the current inventory salable quanti
 
 After invoicing the order, you determine the product amounts to deduct and ship from our sources. The shipment is processed and sent from the source(s) to the customer. The quantities automatically deduct form the source inventory quantity and reservations clear (through an entered reservation compensation).
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-salable-qty.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-salable-qty.png)
 :--:
 *Reservations and Salable Quantity*
 
@@ -160,7 +160,7 @@ Here is how they work:
 * **Canceled Order**: When an order is canceled (all or partial), a compensation reservation enters to clear that amount. For example, canceling 3 backpackes enters a +3 reservation for that SKU and stock, clearing the hold. The salable quantity is increased by 3.
 * **Shipped Order**: When an order ships (all or partial), a compensation reservation enters to clear that amount. For example, shipping 2 backpacks enters a +2 reservation for that SKU and stock, clearing the hold. The product quantity is directly reduced by 2 for the shipment. The calculated salable quantity is also updated for the reduced stock amount, but no longer affected by the reservation.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-reservations.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-reservations.png)
 
 ### Partial shipments
 
@@ -180,4 +180,4 @@ When the return is processed, the reservation clears and your product quantity i
 
 At any time, you can check reservations for inconsistencies and resolve issues by creating or removing reservations. Use CLI commands available with MSI 1.1.2. 
 
-For a complete list and example of commands, see the CLI reference in the [wiki](https://github.com/magento-engcom/msi/wiki/CLI-Reference) or [DevDocs](https://devdocs.magento.com/guides/v2.3/inventory/inventory-cli-reference.html).
+For a complete list and example of commands, see the CLI reference in the [wiki](https://github.com/magento/inventory/wiki/CLI-Reference) or [DevDocs](https://devdocs.magento.com/guides/v2.3/inventory/inventory-cli-reference.html).

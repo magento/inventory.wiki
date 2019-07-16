@@ -23,13 +23,13 @@ Applying [SRP](https://en.wikipedia.org/wiki/Single_responsibility_principle) to
 
 So, instead of having 1 module covering some business domain, we create 4 modules each one responsible for a dedicated layer of the system to provide high granularity for customizations.
 
-_Here you can see [MSI modules](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento) created following this principle_
+_Here you can see [MSI modules](https://github.com/magento/inventory/tree/2.3-develop/app/code/Magento) created following this principle_
 ![MSI Modules Structure](https://i.imgur.com/bP16bMh.png)
 
 Such approach implies additional limitations to code inside the modules:
 * All the modules should depend on the API module, while implementations could be easily swapped via `di.xml`
-* API modules are allowed to contain `Web API tests` inside, as these tests cover APIs endpoints  agnostically to the implementation details. Example of [InventoryApi\Tests\Api\\*](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryApi/Test/Api)
-* Only UI modules are allowed to contain `MFTF tests` inside, as these tests cover interraction of user with UI of the system. Example of [InventoryCatalogAdminUi\Test\Mftf\\*](https://github.com/magento-engcom/msi/tree/2.3-develop/app/code/Magento/InventoryCatalogAdminUi/Test/Mftf)
+* API modules are allowed to contain `Web API tests` inside, as these tests cover APIs endpoints  agnostically to the implementation details. Example of [InventoryApi\Tests\Api\\*](https://github.com/magento/inventory/tree/2.3-develop/app/code/Magento/InventoryApi/Test/Api)
+* Only UI modules are allowed to contain `MFTF tests` inside, as these tests cover interraction of user with UI of the system. Example of [InventoryCatalogAdminUi\Test\Mftf\\*](https://github.com/magento/inventory/tree/2.3-develop/app/code/Magento/InventoryCatalogAdminUi/Test/Mftf)
 
 # MSI modules structure
 

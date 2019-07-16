@@ -11,7 +11,7 @@ Source Name is not a good choice for that because even now, we use `"Default Sou
 That doesn’t look like identifier, but just something meaningful to read.
 From this perspective - adding additional unique field `" Source Code"` could be an option for us.
 Moreover, in Product Import story @globalmark  specified 
-[https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source](https://github.com/magento-engcom/msi/wiki/Update-Product-import-export-to-include-inventory-source)
+[https://github.com/magento/inventory/wiki/Update-Product-import-export-to-include-inventory-source](https://github.com/magento/inventory/wiki/Update-Product-import-export-to-include-inventory-source)
 
 ![](https://i.imgur.com/jjoyQDB.png)
 `default=123|source2=150` as a possible field for Qty
@@ -23,4 +23,4 @@ So that, if we use Source Code in one, we need to use the same identity in anoth
 
 ## Story Tickets
 
-Filter for all the story tickets has label: [SourceCode](https://github.com/magento-engcom/msi/labels/SourceCode)
+Filter for all the story tickets has label: [SourceCode](https://github.com/magento/inventory/labels/SourceCode)

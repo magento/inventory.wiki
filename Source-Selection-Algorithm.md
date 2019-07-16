@@ -15,7 +15,7 @@ Based on results provided by SSA, Magento makes a deduction for each Source Item
 ## Decoupling SSA from Order object
 
 Minimal Viable Product (MVP) of MSI will provide Source Deduction at the time when Order has already been placed and Merchant creates Shipping for the given Order. 
-That's why current implementation is dealing with Order object from which all needed data is retrieved - [ShippingAlgorithmInterface](https://github.com/magento-engcom/msi/blob/4d7772f8c64160d89db27c019741538646d810f7/app/code/Magento/InventoryShipping/Model/ShippingAlgorithmInterface.php).
+That's why current implementation is dealing with Order object from which all needed data is retrieved - [ShippingAlgorithmInterface](https://github.com/magento/inventory/blob/4d7772f8c64160d89db27c019741538646d810f7/app/code/Magento/InventoryShipping/Model/ShippingAlgorithmInterface.php).
 ```php
 namespace Magento\InventoryShipping\Model;
 

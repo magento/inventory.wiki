@@ -156,7 +156,7 @@ curl -X POST "$endpoint/all/V1/products/attributes" \
 ```
 
 ## Assign attribute to an attribute set
-The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes? Read about [Data preparation before assigning attribute to an attribute set](https://github.com/magento-engcom/msi/wiki/Data-preparation-before-assigning-attribute-to-an-attribute-set-%5BWeb-API-Tutorial%5D)
+The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes? Read about [Data preparation before assigning attribute to an attribute set](https://github.com/magento/inventory/wiki/Data-preparation-before-assigning-attribute-to-an-attribute-set-%5BWeb-API-Tutorial%5D)
 
 
 **Endpoint**  
@@ -196,7 +196,7 @@ curl -X POST "$endpoint/all/V1/products/attributes" \
  -d '{"attribute":{"attribute_code":"activity","default_frontend_label":"Activity","default_value":"","entity_type_id":"4","frontend_input":"multiselect","is_filterable":true,"is_filterable_in_grid":false,"is_filterable_in_search":false,"is_required":false,"is_searchable":"0","is_visible_in_advanced_search":"0","is_visible_on_front":"1","options":[{"label":"Running","value":"Running"},{"label":"Warmup","value":"Warmup"},{"label":"Yoga","value":"Yoga"},{"label":"Gym","value":"Gym"},{"label":"Cycling","value":"Cycling"},{"label":"Athletic","value":"Athletic"},{"label":"Sports","value":"Sports"},{"label":"Hiking","value":"Hiking"}],"scope":"global","used_in_product_listing":"0"}}' | json_pp
 ```
 ## Assign attribute to an attribute set
-The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes? Read about [Data preparation before assigning attribute to an attribute set](https://github.com/magento-engcom/msi/wiki/Data-preparation-before-assigning-attribute-to-an-attribute-set-%5BWeb-API-Tutorial%5D)
+The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes? Read about [Data preparation before assigning attribute to an attribute set](https://github.com/magento/inventory/wiki/Data-preparation-before-assigning-attribute-to-an-attribute-set-%5BWeb-API-Tutorial%5D)
 
 **Endpoint**  
 `POST /V1/products/attribute-sets/attributes`
@@ -329,9 +329,9 @@ curl -X POST "$endpoint/test/V1/products" -H "Content-Type: application/json" -H
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Create-a-virtual-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

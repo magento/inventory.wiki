@@ -9,7 +9,7 @@
 ## CQRS in Source and Stock APIs for Configuration 
 
 The main technical concept we follow in MSI architecture is to segregate Command and Query APIs. 
-In our case, the role of Query APIs play StockItem related interfaces and services as the StockItem entity is an aggregated indexed data among the physical locations (Sources)plus additional business rules on top of it, so that StockItem data is calculated based on the raw data we have on Source level. A customer working with front-end does not update StockItem data directly, he just exposes commands which would be processed by the system later (the role of such commands play [Reservation mechanism](https://github.com/magento-engcom/msi/wiki/Reservations)).
+In our case, the role of Query APIs play StockItem related interfaces and services as the StockItem entity is an aggregated indexed data among the physical locations (Sources)plus additional business rules on top of it, so that StockItem data is calculated based on the raw data we have on Source level. A customer working with front-end does not update StockItem data directly, he just exposes commands which would be processed by the system later (the role of such commands play [Reservation mechanism](https://github.com/magento/inventory/wiki/Reservations)).
 This concept has been used for Quantity and Salability status calculation, that's why Magento front-end which works only with Stock Services (i.e. `IsProductSalableInterface`, `IsProductSalableForRequestedQtyInterface`, `GetProductSalableQtyInterface`) is agnostic to the fact whether Magento is Single or Multi-Source under the hood, and the number of sources from which given Stock consists of don't affect the system performance, as the reservation we place at the time of Checkout created on the level of Stock.
 In contrary to this, an Admin workin in Magento Admin panel updates data on the level of SourceItem which would lead to re-building the StockItem data index. 
 You can get more details about this concept from [CQRS and EventSourcing webinar] video recording (https://www.youtube.com/watch?v=K1jLOiIXL2M).
@@ -23,10 +23,10 @@ Here is a list of all Stock/Source configuration options.
 You can modify global and product specific inventory options through the following locations in the Magento Admin:
 
 * Inventory page in the **Stores** > **Configuration** settings 
-* **Sources** section > [**Assigned Sources**](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#assigning-products-to-sources-in-the-admin) grid when editing a product in **Catalog** > **Products**
+* **Sources** section > [**Assigned Sources**](https://github.com/magento/inventory/wiki/Assign-Inventory-and-Product-Notifications#assigning-products-to-sources-in-the-admin) grid when editing a product in **Catalog** > **Products**
 * **Advanced Inventory** page when editing a product
 
-Refer to the [Inventory Options table](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#inventory-options) for information on all product options and configurations details.
+Refer to the [Inventory Options table](https://github.com/magento/inventory/wiki/MSI-Global-Settings#inventory-options) for information on all product options and configurations details.
 
 ## Programming Interface Query API
 

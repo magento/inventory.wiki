@@ -4,7 +4,7 @@
 2. HipTest scenarios should be extended for components with business cases which are not covered at the moment (this is the most challenging part).
 3. All test cases in HipTest must be triaged by the Product Owner and the corresponding label which describes priority (S0/S1/S2/S3) should be assigned to them.
 4. All the test cases which have S0/S1 label assigned is a matter of automation with MFTF.
-5. For all the S0/S1 scenarios a corresponding GitHub issue should be created. All these issues should have ["MFTF (Functional Test Coverage)"](https://github.com/magento-engcom/msi/labels/MFTF%20%28Functional%20Test%20Coverage%29) label assigned on GitHub.
+5. For all the S0/S1 scenarios a corresponding GitHub issue should be created. All these issues should have ["MFTF (Functional Test Coverage)"](https://github.com/magento/inventory/labels/MFTF%20%28Functional%20Test%20Coverage%29) label assigned on GitHub.
 6. Both HipTest scenario and a GitHub issue are interlinked so that HipTest scenario has a reference to GitHub issue and vice versa.
 7. One GitHub issue corresponds to *one and only* HipTest scenario, so the relationship between HipTest and GitHub issues is **1-to-1**.
 
@@ -26,7 +26,7 @@ The Scenario on HipTest has linkage to GitHub as well
 
 It happened that some Folder IDs on HipTest have changed and that lead to the URLs pointing to HipTest scenarios got broken.
 
-For example, let's look at the GitHub issue number: https://github.com/magento-engcom/msi/issues/1360
+For example, let's look at the GitHub issue number: https://github.com/magento/inventory/issues/1360
 It refers to HipTest scenario: https://app.hiptest.com/projects/69435/test-plan/folders/432042/scenarios/1446632 (following this URL client currently given an error **400**).
 ## What should be done to find matching test scenario:
 1. Copy name of the Issue on Github. In this case: "Order with Virtual product on Single stock mode canceled from Admin"

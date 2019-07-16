@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -16,7 +16,7 @@ All stores start with a Default Stock that must be enabled:
 
 For Multi Source merchants, create and configure stocks as needed to best fit your stores and order fulfillment. When you assign new stock to a sales channel, any pre-existing stock in that sales channel becomes unassigned.
 
-For an overview of features, see [MSI features and processes](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes).
+For an overview of features, see [MSI features and processes](https://github.com/magento/inventory/wiki/MSI-features-and-processes).
 
 ## Stocks and Merchant Types
 
@@ -28,16 +28,16 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
 1. On the Admin sidebar, tap **Stores**. Then under Inventory, choose **Stocks**.
 
-   ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-manage-stock.png)
+   ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-manage-stock.png)
    :--:
    *Stock Page*
 
 2. In the upper-right corner, tap **Add New Stock**.
 
-   <!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-new-stock.png)
+   <!-- ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-new-stock.png)
    :--:
    *New Stock Page* -->
-   ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/stores-inventory-stock-new.png)
+   ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/stores-inventory-stock-new.png)
    :--:
    *New Stock Page*
 
@@ -48,7 +48,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
     * If you select a website or sales channel assigned to another stock, it will be unassigned from that stock to this one.
     * Any Sales Channels not assigned to a custom stock are assigned to the Default Stock.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-sales-channels.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-sales-channels.png)
     :--:
     *Assign Sales Channel*
 
@@ -56,9 +56,9 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
 6. On the **Assign Sources** page, click the checkboxes for the sources you want to apply to the new stock. Click **Done** to add.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when aggregating virtual quantities and determining shipments.
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) You can assign enabled and disabled sources to your stocks. If disabled, the source is skipped by the SSA when aggregating virtual quantities and determining shipments.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-sources2.png)
     :--:
     *Assign Sources*
 
@@ -66,7 +66,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
     The topmost source has top priority for inventory and fulfillment. Drag-and-drop to modify the source priority.
 
-<!-- 7. Under **Configuration**, set optional configurations for the stock. These settings affect all assigned sources and corresponding products. The following are notable settings. For a description of configurations, see [Global and Product  Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings).
+<!-- 7. Under **Configuration**, set optional configurations for the stock. These settings affect all assigned sources and corresponding products. The following are notable settings. For a description of configurations, see [Global and Product  Settings](https://github.com/magento/inventory/wiki/MSI-Global-Settings).
 
     * To use Magento inventory management, ensure **Manage Stock** is set to Yes.
 
@@ -77,7 +77,7 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 
     * For the **Notify for Quantity Below**, clear the **Use system value** checkbox and enter a product amount for sending a notification of low stock for products. This amount is subtracted from the Salable Quantity if Backorders is disabled.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-stock-configuration.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-stock-configuration.png)
     :--:
     *Stock Configuration* -->
 
@@ -90,17 +90,17 @@ If you are a Multi Source merchant, meaning you have one or more sales channels 
 ## Assigned Sources and Priorities
 After adding sources to the stock, arrange those sources from top-to-bottom in priority for fulfilling orders. The Source Selection Algorithm (SSA) provides an algorithm Priority using this order when determining shipment and inventory deductions.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) The source priority on stocks does not influence [assigned sources](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications) when editing product inventories.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) The source priority on stocks does not influence [assigned sources](https://github.com/magento/inventory/wiki/Assign-Inventory-and-Product-Notifications) when editing product inventories.
 
 In this example, the UK Stock has sources assigned out of order for a store and two warehouses in London and a warehouse in Berlin.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-sources-drag-n-drop.png)
 :--:
 *Initial Sources Added to the Stock*
 
 The merchant prefers to have shipments prioritized from the larger Berlin warehouse, then the London warehouse, the London overflow location, and finally the storefront in London. To reorder, the entries are dragged and dropped in order.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-drag-n-drop2.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-sources-drag-n-drop2.png)
 :--:
 *Updated Source Priority for the Stock*
 
@@ -108,7 +108,7 @@ The merchant prefers to have shipments prioritized from the larger Berlin wareho
 
 Stock may be deleted and modified as needed in Magento. Stocks may not be disabled, but any sales channels and sources can be reassigned as needed.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) When modifying or removing stocks, we strongly recommend processing orders and shipments that may depend on specific sources.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) When modifying or removing stocks, we strongly recommend processing orders and shipments that may depend on specific sources.
 
 ### Delete stock
 
@@ -120,13 +120,13 @@ Stock may be deleted and modified as needed in Magento. Stocks may not be disabl
 
 3. From the **Actions** drop-down menu, select **Delete**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-stock-delete1.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-stock-delete1.png)
     :--:
     *Select and delete stock*
 
 4. A verification displays. Tap **OK**. The stock is deleted and any assigned sales channels are unmapped.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-stock-delete2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-stock-delete2.png)
     :--:
     *Verify deletion*
 
@@ -146,4 +146,4 @@ If you unassign a sales channel without adding it to another custom stock, it wi
 
 3. To add or remove sales channels, only select the Sales Channels you want associated with this stock.
 
-4. To add a source, tap **Assign Source** and select one or more sources. To remove a source, tap ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-delete-icon.png).
+4. To add a source, tap **Assign Source** and select one or more sources. To remove a source, tap ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-delete-icon.png).

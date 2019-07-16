@@ -3,7 +3,7 @@
 `GET http://<host>/rest/all/V1/products/attribute-sets/groups/list?searchCriteria[filterGroups][0][filters][0][field]=attribute_set_id&searchCriteria[filterGroups][0][filters][0][value]=9&searchCriteria[filterGroups][0][filters][0][conditionType]=eq&searchCriteria[filterGroups][0][filters][1][field]=attribute_group_name&searchCriteria[filterGroups][0][filters][1][value]=Product Details&searchCriteria[filterGroups][0][filters][1][conditionType]=eq&searchCriteria[pageSize]=1&searchCriteria[currentPage]=1`
 
 Here is how the request looks like in Postman  
-![Example in Postman](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/postman-searchcriteria-for-attributegroupid.png)
+![Example in Postman](https://raw.githubusercontent.com/wiki/magento/inventory/images/postman-searchcriteria-for-attributegroupid.png)
 
 **Response**  
 Magento returns the item with `attribute_group_id` by given `attribute_group_name` and `attribute_set_id`

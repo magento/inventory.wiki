@@ -97,4 +97,4 @@ Shipping page:
 
 ## GitHub Tickets
 
-Label to find all In-Store Pickup related tickets - [Store Pickup](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A%22Store+Pickup%22)
+Label to find all In-Store Pickup related tickets - [Store Pickup](https://github.com/magento/inventory/issues?q=is%3Aissue+is%3Aopen+label%3A%22Store+Pickup%22)

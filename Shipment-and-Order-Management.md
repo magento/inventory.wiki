@@ -1,8 +1,8 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 ***
 
-MSI supports order management through Magento to update inventory for invoices, shipments, refunds, and cancellations. The following information details how to use the [Source Selection Algorithm](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes#source-selection-algorithm)(SSA) for shipment recommendations and processes for managing and shipping your orders.
+MSI supports order management through Magento to update inventory for invoices, shipments, refunds, and cancellations. The following information details how to use the [Source Selection Algorithm](https://github.com/magento/inventory/wiki/MSI-features-and-processes#source-selection-algorithm)(SSA) for shipment recommendations and processes for managing and shipping your orders.
 
 - [MSI supported orders](#msi-supported-orders)
 - [Order and Credit Memo Status and Reservations](#order-and-credit-memo-status-and-reservations)
@@ -21,7 +21,7 @@ MSI supports single orders and multiaddress orders without additional configurat
 
 For [multiaddress orders](https://docs.magento.com/m2/ee/user_guide/shipping/shipping-multiaddress.html), a series of single orders are generated in Magento grouped according to the multiple destination addresses. During checkout, customers select each set of products associated per address during checkout generates as single orders according to the destination address. Each order includes the products associated per address.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-multiship.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-multiship.png)
 :--:
 *Multi Address Shipping - MultiShipping*
 
@@ -39,13 +39,13 @@ These reservations always add to your salable quantity, with  positive or negati
 
 Simple orders begin with a shopping cart, continue to payment, and end with a satisfied delivery. In these orders, Inventory Management easily processes reservations against the availability (or salable quantity) in the cart and checkout, and deducts fro the on-hand inventory at shipment.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-simple-order.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-simple-order.png)
 :--:
 *Process for a Simple Order*
 
 A more complicated order may have partial cancellations, partial shipments, and refunds. In these situations, reservations affect the available inventory to add quantities for cancellations and refunds and decrease quantities when ordered and shipped.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-complicated-order.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-complicated-order.png)
 :--:
 *Process for a Complicated Order*
 
@@ -75,7 +75,7 @@ Jenny Sanders orders bikes and clothing for her family vacation and fun. She see
 
 She buys two great park bikes for her daughters, a BMX bike for her son, a nice mountain bike for herself, and a modern German cross-country bike for her husband. The store had a sale on cute shirts, so she bought some for the whole family to match. See the list of vacation purchases below, the matching SKUs, and the reservations entered against the stock salable quantities.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-order1.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-order1.png)
 :--:
 *Example order from Biking Adventures*
 
@@ -87,18 +87,18 @@ But her husband didn't quite fit in the shirt. Jenny requests a refund and sends
 * **Canceled products**: By canceling stock, Magento removes the reservation for that product. Reservation compensation entered to the stock Salable Quantity to add back quantities for the partial cancellation of two shirts. This does not affect the inventory quantity at the source level.
 * **Credit Memo/Refunded product**: By returning stock, we need to add back to our quantities. When issuing the credit memo, we select to return to stock. Magento adds back inventory quantity to the shipped source for the product. Reservation compensations enter to the stock Salable quantity to increase available stock.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-diagram-order2.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-diagram-order2.png)
 :--:
 *Example Reservation and Inventory updates*
 
 <!-- ## SSA at Checkout
-SSA uses the priority of sources [configured per stock](https://github.com/magento-engcom/msi/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
+SSA uses the priority of sources [configured per stock](https://github.com/magento/inventory/wiki/Create-Stock). These priorities apply through SSA to all orders, regardless if a customer completes checkout through your website or your staff enters an order through the Magento Admin.
 
 After adding a quantity of products to cart and completing checkout, the SSA runs using the priorities set in stocks. The algorithm works through the priority of sources, verifying the availability of Salable Quantity, option of backorders per product and source if positive quantities not available, and further configurations.
 
 Customers never see or interact with the SSA as it runs completely in the background, automatically updating quantity amounts and setting shipment options. The priority of the sources is set by their top-to-bottom order.  The higher the source in the list, the higher its priority of use. The following image details the source priority for a stock assigned to a UK website sales channel.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-sources-after.png) -->
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-sources-after.png) -->
 
 ## SSA at Shipment
 
@@ -123,7 +123,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 2. Tap the **View** link for an active order.
 3. Tap **Ship** on the upper menu bar. The ordered products, quantities, sources, and SSA options display.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-ssa-ship.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-ssa-ship.png)
     :--:
     *Source Selection Shipment in an Order*
 
@@ -132,9 +132,9 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
     * Source Priority: Recommends shipments from sources according to the orders of sources assigned to the stock.
     * Distance Priority: Recommends shipments from sources closest to the shipping address based on physical distance or shortest time to deliver.
 
-       ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important Distance Priority:** If routes and data does not return for the selected **Computation mode** (driving, bicycling, or walking) for a shipment, the SSA defaults to using the Source Priority.
+       ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) **Important Distance Priority:** If routes and data does not return for the selected **Computation mode** (driving, bicycling, or walking) for a shipment, the SSA defaults to using the Source Priority.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/inventory-shipping-ssa.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/inventory-shipping-ssa.png)
     :--:
     *Source Selection Algorithm list*
 
@@ -144,7 +144,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 
 7. Tap **Proceed to Shipment**. Review and complete shipment. The Inventory section displays the source, products shipping, total ordered quantity, and quantity to ship.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-order-example2.png)
     :--:
     *MSI Shipping Inventory information*
 
@@ -152,7 +152,7 @@ When you rerun SSA, it checks the current quantities per source, weighing the be
 
 If not enough products are available from one source, you will need to repeat this process to ship additional products per source. As you enter additional shipments, the information includes the current total shipped.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example1.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-order-example1.png)
 :--:
 *MSI Shipping Inventory information for multiple shipments*
 
@@ -168,7 +168,7 @@ When selected, the **Source Selection** page displays options for selecting a so
 2. Tap the **View** link for an active order (or your test order).
 3. Tap **Ship** on the upper menu bar. The ordered products, quantities, sources, and SSA options display.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-ssa-ship.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-ssa-ship.png)
     :--:
     *Source Selection Shipment in an Order*
 
@@ -176,7 +176,7 @@ When selected, the **Source Selection** page displays options for selecting a so
 
     For this example, the Texas Warehouse is selected with 20 entered. To keep an on-hand quantity, this could be changed to 10 and another warehouse selected to fulfill the order.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-ssa-ship-source.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-ssa-ship-source.png)
     :--:
     *Quantities Selected per Source*
 
@@ -184,7 +184,7 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 6. Review and complete shipment. The Inventory section displays the source, products shipping, total ordered quantity, and quantity to ship.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-order-example2.png)
     :--:
     *MSI Shipping Inventory information*
 
@@ -192,7 +192,7 @@ When selected, the **Source Selection** page displays options for selecting a so
 
 If not enough products are available from one source, you will need to repeat this process to ship additional products per source. As you enter additional shipments, the information includes the current total shipped.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-order-example1.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-order-example1.png)
 :--:
 *MSI Shipping Inventory information for multiple shipments*
 
@@ -214,7 +214,7 @@ After the order is refunded, enter another credit memo to return the product qua
 
 5. Complete the credit memo. You can verify the update in stock through the product page.
 
-<!-- ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-refund-stock.png)
+<!-- ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-refund-stock.png)
 :--:
 *Credit Memo for Returning Stock* -->
 

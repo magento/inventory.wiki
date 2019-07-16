@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/icon-doc.png) 2.3 MSI User Guide - LIVE - See the following links for the MSI Inventory Management content in the Magneto Admin User Guides:
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/icon-doc.png) 2.3 MSI User Guide - LIVE - See the following links for the MSI Inventory Management content in the Magneto Admin User Guides:
 
 * [Magento Open Source](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-management.html)
 * [Magento Commerce](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-management.html)
@@ -9,11 +9,11 @@
 
 ***
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) In-Development User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) In-Development User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project.
 
 ***
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Learn more about installing and upgrading MSI. See [MSI Release Notes and Installation](https://github.com/magento-engcom/msi/wiki/MSI-Release-Notes-and-Installation) for installation, upgrade, disable, and release notes information.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) Learn more about installing and upgrading MSI. See [MSI Release Notes and Installation](https://github.com/magento/inventory/wiki/MSI-Release-Notes-and-Installation) for installation, upgrade, disable, and release notes information.
 
 ***
 
@@ -25,7 +25,7 @@ Inventory Management in 2.3 gives you the ability to:
 
 * Support single sourcing and multi-sourcing of products
 
-     **Note:** Multi-sourcing supported for [all products](https://github.com/magento-engcom/msi/wiki/Assign-Inventory-and-Product-Notifications#magento-product-types) except bundle.
+     **Note:** Multi-sourcing supported for [all products](https://github.com/magento/inventory/wiki/Assign-Inventory-and-Product-Notifications#magento-product-types) except bundle.
 * Create sources with specific locations (like warehouses and storefronts) and available shipping options
 * Create stock to aggregate a virtual inventory from all or some sources
 * Associate stock to sales channels (websites and extended options) with prioritized sources
@@ -44,9 +44,9 @@ This guide introduces these concepts, examines the algorithms, and details steps
 
 ## Understanding MSI features
 
-For a detailed view into Inventory Management and MSI features and processes, see [**MSI features and processes**](https://github.com/magento-engcom/msi/wiki/MSI-features-and-processes). The following diagram and terms provide a quick introduction.
+For a detailed view into Inventory Management and MSI features and processes, see [**MSI features and processes**](https://github.com/magento/inventory/wiki/MSI-features-and-processes). The following diagram and terms provide a quick introduction.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-diagram.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-diagram.png)
 :--:
 *Multi Source Inventory Management in Magento*
 
@@ -68,11 +68,11 @@ For a detailed view into Inventory Management and MSI features and processes, se
 
 ### Bulk Editing Product Inventory
 
-For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. Inventory Management supports assigning inventory amounts using the Mass Action Transfer utility, [Export - Import features](https://github.com/magento-engcom/msi/wiki/Using-MSI-with-Products) using `.csv` files, and APIs for mass management.
+For large catalogs, assigning inventory per source through the Magento Admin may be overwhelming. Inventory Management supports assigning inventory amounts using the Mass Action Transfer utility, [Export - Import features](https://github.com/magento/inventory/wiki/Using-MSI-with-Products) using `.csv` files, and APIs for mass management.
 
 MSI has an advanced inventory Export - Import mechanism to export and import data from different sources independently, without affecting other existing data. For example, if you have sources in Los Angeles, Austin, and New York, you can export or import data for the Austin warehouse without affecting other sources.
 
-[Mass actions](https://github.com/magento-engcom/msi/wiki/Mass-Action-Tool) also support bulk operations to assign sources, unassign sources, and mass transfer all inventory between sources.
+[Mass actions](https://github.com/magento/inventory/wiki/Mass-Action-Tool) also support bulk operations to assign sources, unassign sources, and mass transfer all inventory between sources.
 
 For API information, see [APIs and DevDocs content](#apis-and-devdocs-content).
 
@@ -80,7 +80,7 @@ For API information, see [APIs and DevDocs content](#apis-and-devdocs-content).
 
 MSI adds user role resources (ACLs) for allowing or restricting Admin user actions for sources and stocks. Find these roles under **Stores** > **Inventory** when editing custom roles per user account.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-acl.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-acl.png)
 :--:
 *New Inventory Management User Role Resources - ACLs*
 
@@ -97,8 +97,8 @@ MSI provides APIs for moving stock, creating reports, synchronizing with externa
 
 ## Install and Upgrade MSI
 
-See [MSI Release Notes and Installation](https://github.com/magento-engcom/msi/wiki/MSI-Release-Notes-and-Installation) for installation, upgrade, disable, and release notes information.
+See [MSI Release Notes and Installation](https://github.com/magento/inventory/wiki/MSI-Release-Notes-and-Installation) for installation, upgrade, disable, and release notes information.
 
 ## Get Started with MSI
 
-With MSI installed, you can get started with Inventory Management! See [Get Started with MSI](https://github.com/magento-engcom/msi/wiki/Get-Started-with-MSI) for initial changes, migration, and recommended steps for Single and Multi Source merchants.
+With MSI installed, you can get started with Inventory Management! See [Get Started with MSI](https://github.com/magento/inventory/wiki/Get-Started-with-MSI) for initial changes, migration, and recommended steps for Single and Multi Source merchants.

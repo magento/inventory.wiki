@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 
 ***
@@ -22,7 +22,7 @@ When run, the algorithm:
 * Continues down the list until the order shipment is filled
 * Skips disabled sources if found in the list
 
-To configure, assign and order sources to a custom stock. See [Assigned Sources and Priorities](https://github.com/magento-engcom/msi/wiki/Create-Stock#assigned-sources-and-priorities).
+To configure, assign and order sources to a custom stock. See [Assigned Sources and Priorities](https://github.com/magento/inventory/wiki/Create-Stock#assigned-sources-and-priorities).
 
 ## Distance Priority Algorithm
 
@@ -56,13 +56,13 @@ You do not need a Google account to get started. The process includes Google acc
    1. Open your project.
    1. Expand the menu and click **APIS & Services > Library**.
     
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/google-key2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/google-key2.png)
     :--:
     *Google API Services*
 
    1. Search for [Geocoding API](https://developers.google.com/maps/documentation/geocoding/intro) and [Distance Matrix API](https://developers.google.com/maps/documentation/distance-matrix/intro). Select and enable each service.
    
-     ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/google-key3.png)
+     ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/google-key3.png)
      :--:
      *Google API Key Copy*
 
@@ -72,13 +72,13 @@ You do not need a Google account to get started. The process includes Google acc
 1. In the panel on the left under Catalog, choose **Inventory**.
 1. Expand the **Distance Provider for Distance Based SSA** section, and set **Provider** to "Google MAP".
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/google1.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/google1.png)
      :--:
      *Google MAP Provider*
 
 1. Expand the Google Distance Provider, and configure the settings:
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/google2.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/google2.png)
      :--:
      *Google MAP Configurations*
 
@@ -97,7 +97,7 @@ You do not need a Google account to get started. The process includes Google acc
 
 1. When complete, tap **Save Config**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** If routes and data does not return for the selected **Computation mode** (driving, bicycling, or walking) for a shipment, the SSA defaults to using the Source Priority.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) **Important:** If routes and data does not return for the selected **Computation mode** (driving, bicycling, or walking) for a shipment, the SSA defaults to using the Source Priority.
 
 ### Configure Offline Calculation
 

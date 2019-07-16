@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -10,10 +10,10 @@ You can use the use the Mass Action Tools to make quick updates across multiple 
 * [Transfer Inventory](#transfer-inventory-to-source) - Move all quantities of products from one source to another for Multi Source merchants.
 * [Unassign product sources](#unassign-product-sources) - Remove sources from the products. Any inventory quantity assigned to that source is no longer available.
 
-These bulk actions run asynchronously by default. For details, see [MSI Global Settings](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#configure-global-inventory-defaults).
+These bulk actions run asynchronously by default. For details, see [MSI Global Settings](https://github.com/magento/inventory/wiki/MSI-Global-Settings#configure-global-inventory-defaults).
 
 ## Important: Default Source and Default Stock
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) Currently in the MSI Minimal Viable Product (MVP) release, there are limitations for Default Source and Default Stock to remember when using mass actions. The following information provides merchant and technical details.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) Currently in the MSI Minimal Viable Product (MVP) release, there are limitations for Default Source and Default Stock to remember when using mass actions. The following information provides merchant and technical details.
 
 * The MSI MVP release does not have Bundle products support. MSI supports this product type only when assigned to Default Source/Default Stock (which are pre-created by the system at the time of MSI installation). In future MSI releases, we will expand support for composite products.
 * You **cannot** unassign Default Source from Default Stock.
@@ -41,7 +41,7 @@ These bulk actions run asynchronously by default. For details, see [MSI Global S
 
 Use the Assign Sources tool to add one or more sources to your products. The tool helps when creating and assigning custom sources to your Default Stock or custom stocks and preparing new locations and inventory.
 
-After adding new custom sources, you can add inventory quantities per product or for multiple products through the Admin, using the [import feature](https://github.com/magento-engcom/msi/wiki/MSI-Import-and-Export-Product-Data), and using APIs (doc link coming soon).
+After adding new custom sources, you can add inventory quantities per product or for multiple products through the Admin, using the [import feature](https://github.com/magento/inventory/wiki/MSI-Import-and-Export-Product-Data), and using APIs (doc link coming soon).
 
 1. On the Admin sidebar, tap **Catalog**. Then choose **Products**.
 
@@ -49,7 +49,7 @@ After adding new custom sources, you can add inventory quantities per product or
 
 3. Tap the **Actions** drop-down menu, and choose **Assign Sources**. Tap **OK** to verify.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-select.gif)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-select.gif)
     :--:
     *Select products and assign sources*
 
@@ -57,7 +57,7 @@ After adding new custom sources, you can add inventory quantities per product or
 
 5. Tap **Assign Sources**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-assign-bulk.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-assign-bulk.png)
     :--:
     *Add sources to selected products*
 
@@ -73,7 +73,7 @@ This option allows you to select one or more products, the origin source to tran
 * If a product does not have that source, it is skipped.
 * All product inventory for the source is moved. You cannot transfer a partial quantity.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **IMPORTANT**: If the origin and destination sources are in different stocks, this will affect the aggregated Salable Quantity and reservations for in-progress orders.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) **IMPORTANT**: If the origin and destination sources are in different stocks, this will affect the aggregated Salable Quantity and reservations for in-progress orders.
 
 You have an option to also unassign the source when transferring inventory quantities.
 
@@ -85,7 +85,7 @@ To transfer inventory:
 
 3. Tap the **Actions** drop-down menu, and choose **Transfer Inventory to Source**. Tap **OK** to verify.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-transfer-selection.gif)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-transfer-selection.gif)
     :--:
     *Select products to transfer inventory*
 
@@ -95,7 +95,7 @@ To transfer inventory:
 
 6. To remove the source from the products, select the optional checkbox **Unassign from origin source after transfer**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-transfer-bulk.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-transfer-bulk.png)
     :--:
     *Select sources to transfer inventory*
 
@@ -105,7 +105,7 @@ To transfer inventory:
 
 When unassigning a source from a product, you are indicating the product will no longer be stocked at that location. This process will completely clear all inventory data for source currently assigned to the product. If you need to move the existing inventory to a new location, consider using the [Transfer inventory](#transfer-inventory) option.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** When you unassign a source from a product, all source data including inventory amounts is removed from that product. This can affect salable quantities and reservations for unprocessed orders. After checkout and before shipment, all product quantities in the order have associated reservations. If you unassign a source, you can cause issues with reservations and processing orders.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) **Important:** When you unassign a source from a product, all source data including inventory amounts is removed from that product. This can affect salable quantities and reservations for unprocessed orders. After checkout and before shipment, all product quantities in the order have associated reservations. If you unassign a source, you can cause issues with reservations and processing orders.
 
 We strongly recommend completing all orders and shipments for those products prior to removing the source.
 
@@ -115,7 +115,7 @@ We strongly recommend completing all orders and shipments for those products pri
 
 3. Tap the **Actions** drop-down menu, and choose **Unassign Inventory Source**. Tap **OK** to verify.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-unassign-select.gif)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-unassign-select.gif)
     :--:
     *Select products and assign sources*
 
@@ -125,6 +125,6 @@ We strongly recommend completing all orders and shipments for those products pri
 
 6. To complete, click **Unassign Sources**.
 
-    ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-unassign-bulk.png)
+    ![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-unassign-bulk.png)
     :--:
     *Remove sources from selected products*

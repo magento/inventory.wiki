@@ -8,7 +8,7 @@ To Join The project send use the link http://tinyurl.com/engcom-slack to registe
 
 ## Scrum Process
 
-Find tasks at our [Backlog Board](https://github.com/magento-engcom/msi/projects/2)
+Find tasks at our [Backlog Board](https://github.com/magento/inventory/projects/2)
 
 We have weekly Community Stand-Ups: **each Friday at 16:00 UTC.**
 To join, please follow Zoom link - https://magento.zoom.us/j/355586473
@@ -18,11 +18,11 @@ There are also Community Groomings to discuss user stories/evaluate tickets/sync
 
 ## Roadmap
 
-Please check [MSI Roadmap](https://github.com/magento-engcom/msi/wiki/MSI-Roadmap) to understand the scope of MSI project
+Please check [MSI Roadmap](https://github.com/magento/inventory/wiki/MSI-Roadmap) to understand the scope of MSI project
 
 ## Repository
 
-**Checkout this repository to get the code**: https://github.com/magento-engcom/msi
+**Checkout this repository to get the code**: https://github.com/magento/inventory
 
 ## Additional Information & Press
 

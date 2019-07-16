@@ -415,6 +415,6 @@ It doesn't matter how fast (read how slow) is above query because it's executed 
 
 ## Tasks on GitHub
 
-GitHub Issues related to quantity Calculation labeled with ["Wrong QTY Calculation"](https://github.com/magento-engcom/msi/issues?q=is%3Aissue+is%3Aopen+label%3A%22Wrong+QTY+Calculation%22) label.
+GitHub Issues related to quantity Calculation labeled with ["Wrong QTY Calculation"](https://github.com/magento/inventory/issues?q=is%3Aissue+is%3Aopen+label%3A%22Wrong+QTY+Calculation%22) label.
  
 Thus, you can find all the tickets related to this topic following the Label above.

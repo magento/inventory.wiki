@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) DEVELOP User Guide - This guide provides MSI Develop Branch/Active Development merchant information on Magento Multi Source Inventory (MSI) features and project. 
 
 ***
 
@@ -19,7 +19,7 @@ We recommend configuring specific thresholds and settings to best support backor
 
 For **Out-of-Stock Threshold**, use a negative value for this threshold if you enable backorders to set the maximum amount of products that can be backordered before the product is truly considered out of stock. This amount adds to the salable quantity. The value set at the product level overrides any value set at the other levels.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/info.png) **Important:** If backorders is enabled at some level of configurations, we recommend a negative value for **Out-of-Stock Threshold**. If the value is positive due to [configuration fall back and dependencies](https://github.com/magento-engcom/msi/wiki/MSI-Global-Settings#configuration-fall-back), the value is ignored and treated as 0.
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/info.png) **Important:** If backorders is enabled at some level of configurations, we recommend a negative value for **Out-of-Stock Threshold**. If the value is positive due to [configuration fall back and dependencies](https://github.com/magento/inventory/wiki/MSI-Global-Settings#configuration-fall-back), the value is ignored and treated as 0.
 
 The following is an example:
 
@@ -30,17 +30,17 @@ The following is an example:
 
 The Salable Quantity for this product is 75 (25 - (-50)).
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-before.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-backorders-before.png)
 :--:
 *Example Salable Quantity before backorders enabled*
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-after.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-backorders-after.png)
 :--:
 *Example Salable Quantity after backorders enabled*
 
 When customers purchase over 25 products, new orders enter as backorders. As the product's salable quantity reduces to 5 (70 items have been sold), the product page will display a message "Only 5 left" on front-end. When the salable quantity reaches 0, the product displays as Out of Stock in the storefront.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-storefront-xleft.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-storefront-xleft.png)
 :--:
 *Remaining X products*
 
@@ -75,7 +75,7 @@ To enable backorders globally for all inventory in your store:
 
 6. Tap **Save Config**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-global.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-backorders-global.png)
 :--:
 *Backorders Global Setting Enabled*
 
@@ -100,7 +100,7 @@ To configure backorders at the source level:
     * Backorders _disabled_: Enter a positive amount over 0. For example, enter 2 to send a notification when the quantity reaches 2 or below, requiring additional stock to continue sales.
     * Backorders _enabled_: Enter a negative number below 0 or 0. For example, enter -50 to allow orders up to this amount. The amount is added to the Salable Quantity. A value of 0 allows infinite inventory.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-source-configuration.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-source-configuration.png)
 :--:
 *Backorders Global Setting Enabled*
 
@@ -130,6 +130,6 @@ To enable backorders per product:
 
 6. Tap **Done**, then tap **Save**.
 
-![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi-backorders-product.png)
+![](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi-backorders-product.png)
 :--:
 *Backorders on Product Setting Enabled and Out-of-Stock set to -50*

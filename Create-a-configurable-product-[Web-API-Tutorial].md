@@ -137,7 +137,7 @@ curl -X POST "$endpoint/all/V1/products/attributes" \
 ```
 
 ## Assign attribute to an attribute set
-The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes? Read about [Data preparation before assigning attribute to an attribute set](https://github.com/magento-engcom/msi/wiki/Data-preparation-before-assigning-attribute-to-an-attribute-set-%5BWeb-API-Tutorial%5D)
+The `attributeSetId`, `attributeGroupId`, `attributeCode`, `sortOrder` attributes are required. The value for `attributeSetId` you have already obtained in [Create an attribute set for configurations](#create-an-attribute-set-for-configurations) step. What about other attributes? Read about [Data preparation before assigning attribute to an attribute set](https://github.com/magento/inventory/wiki/Data-preparation-before-assigning-attribute-to-an-attribute-set-%5BWeb-API-Tutorial%5D)
 
 
 **Endpoint**  
@@ -377,16 +377,16 @@ productSKUURLencoded=$(echo "$configurable_product_SKU" | sed 's/ /%20/g') && cu
 -d '{"option":{"attribute_id":"135","label":"Size","position":0,"is_use_default":false,"values":[{"value_index":4},{"value_index":5},{"value_index":6},{"value_index":7},{"value_index":8}]}}'
 ```
 
-![Products Catalog](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/msi_admin_catalog_configurable_product_on_non_default_stock.png)
+![Products Catalog](https://raw.githubusercontent.com/wiki/magento/inventory/images/msi_admin_catalog_configurable_product_on_non_default_stock.png)
 
 
 <p>
     <table width="100%">
         <tbody>
             <tr>
-                <td width="1000px" align="left"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
-                <td width="1000px" align="center"><a href="https://github.com/magento-engcom/msi/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
-                <td width="1000px" align="right"><a href="https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
+                <td width="1000px" align="left"><a href="https://github.com/magento/inventory/wiki/Create-a-simple-product-%5BWeb-API-Tutorial%5D">:arrow_backward: Previous Step</a></td>
+                <td width="1000px" align="center"><a href="https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D">:book: Table of Contents</a></td>
+                <td width="1000px" align="right"><a href="https://github.com/magento/inventory/wiki/Create-a-downloadable-product-%5BWeb-API-Tutorial%5D">Next Step :arrow_forward:</a></td>
             </tr>
         </tbody>
     </table>

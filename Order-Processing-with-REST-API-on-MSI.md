@@ -43,7 +43,7 @@ where:
 * Install a REST client. You can use any REST client to send calls to Magento. [Postman](https://www.getpostman.com/) is recommended.
 * Know how to construct a REST call in Magento. See [Construct a request](https://devdocs.magento.com/guides/v2.3/get-started/gs-web-api-request.html) for details.
 * [Generate a local API reference](https://devdocs.magento.com/guides/v2.3/rest/generate-local.html).
-* Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento-engcom/msi/wiki/Source-WebAPI).
+* Find the [Magento MSI WebAPI wiki on Github](https://github.com/magento/inventory/wiki/Source-WebAPI).
 ## Step 1. Get the admin token
 Most REST calls to Magento require an authorization token. The token allows Magento to verify that the caller is authorized to access a system resource. To get a token, you must specify the user’s username and password in the payload.
 
@@ -129,7 +129,7 @@ source_code_2="txspeqs" && curl -X POST "$endpoint/V1/inventory/sources" \
  -H "Authorization: Bearer $admin_token" \
  -d '{"source":{"source_code":"'"$source_code_2"'","name":"Texas Sport Equipment Source #017","email":"sales@company.com","contact_name":"Ethan Carter","enabled":true,"description":" Source #17","latitude":29.762778,"longitude":-95.383056,"country_id":"US","region_id":57,"region":"Texas","city":"Houston","postcode":"77010","phone":"(555) 555-5555"}}'
 ```
-You can also [Create a Source](https://github.com/magento-engcom/msi/wiki/Create-Sources) from Admin.
+You can also [Create a Source](https://github.com/magento/inventory/wiki/Create-Sources) from Admin.
 ### Create additional Stock
 
 **Endpoint**  
@@ -372,19 +372,19 @@ curl -X POST "$endpoint/default/V1/carts/mine" \
 
 ## Step 6. Add items to the cart
 This article shows how to add a simple product, a configurable product, a downloadable product and a virtual product to the cart. Magento MSI has no full support for bundle product and grouped product until these issues are not resolved:  
-[#458](https://github.com/magento-engcom/msi/issues/458)  
-[#459](https://github.com/magento-engcom/msi/issues/459)   
+[#458](https://github.com/magento/inventory/issues/458)  
+[#459](https://github.com/magento/inventory/issues/459)   
 There are also some known bugs with products of this type in Multi-Stock Mode when products are assigned to non-default stock.
 ### Add a simple product to a cart
-To add a simple product to a cart, you must provide `SKU`, the `quantity`, and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a simple product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-simple-product-with-REST-API-on-MSI). The following example adds a `Simple Product MSM 1` to the cart.
+To add a simple product to a cart, you must provide `SKU`, the `quantity`, and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a simple product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-simple-product-with-REST-API-on-MSI). The following example adds a `Simple Product MSM 1` to the cart.
 
 ### Add a configurable product to a cart
-To add a configurable product to a cart, you must provide `SKU`, the `quantity`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a configurable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-configurable-product-with-REST-API-on-MSI). The following example adds a `Configurable Product MSM 1` to the cart.
+To add a configurable product to a cart, you must provide `SKU`, the `quantity`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a configurable product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-configurable-product-with-REST-API-on-MSI). The following example adds a `Configurable Product MSM 1` to the cart.
 
 ### Add a downloadable product to a cart
-To add a downloadable product to a cart, you must provide `SKU`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a downloadable product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-downloadable-product-with-REST-API-on-MSI). The following example adds a `Downloadable Product MSM 1` to the cart.
+To add a downloadable product to a cart, you must provide `SKU`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a downloadable product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-downloadable-product-with-REST-API-on-MSI). The following example adds a `Downloadable Product MSM 1` to the cart.
 
 ### Add a virtual product to a cart
-To add a virtual product to a cart, you must provide `SKU`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a virtual product with REST API on MSI](https://github.com/magento-engcom/msi/wiki/Create-a-virtual-product-with-REST-API-on-MSI). The following example adds a `Virtual Product MSM 1` to the cart.
+To add a virtual product to a cart, you must provide `SKU`, ..., and the `quote ID`, which was generated when the cart was created. But first, you need to have the product in the inventory. If you already have one then copy and modify payload to fulfil the requirements otherwise we assume that you followed these instructions to [Create a virtual product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-virtual-product-with-REST-API-on-MSI). The following example adds a `Virtual Product MSM 1` to the cart.
 
 
