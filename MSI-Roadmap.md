@@ -90,9 +90,9 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | :-------------: | :-------------: | :------------- | ---------| ---------|
 | ✅ | **M** | Full support of Multi-Sourcing in B2B edition  | | |
 | ✅ | **M** | Full support of Multi-Sourcing for Elasticsearch adapter  | | |
-|  | **XL** | Add Support of Multi-Sourcing for Bundle product | | | 
+| ✅ | **XL** | Add Support of Multi-Sourcing for Bundle product | | | 
 | ✅ | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) | [1866](https://github.com/magento/inventory/pull/1866) | |
-|  | **XL** | MFTF Test Coverage of S0/S1 scenarious | | |
+| 🔃| **XL** | MFTF Test Coverage of S0/S1 scenarios | | [Filter By Label](https://github.com/magento/inventory/issues?q=is%3Apr+is%3Aopen+label%3A%22MFTF+%28Functional+Test+Coverage%29%22) |
 |  | **XL** | Store pickup support for Multi-Source Inventory | | |
 | ✅ | **L** | Performance Improvements | [1937](https://github.com/magento/inventory/pull/1937) | |
 | ✅ | **L** | CLI tools for fixing corrupted reservations which affect Salable Quantity calculation | | |
