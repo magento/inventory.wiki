@@ -84,14 +84,12 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅| **L** | Prepare MSI for 2.3 Magento Release |  | |
 
 ###### MLS3
-## Milestone 3: New Inventory Configuration, Full B2B support, Elasticsearch support, Distance Based Algorithm
+## Milestone 3: Full B2B support, Elasticsearch support, Distance Based Algorithm
 
 | Status | Estimate | Story | PR(s) | Open Tickets |
 | :-------------: | :-------------: | :------------- | ---------| ---------|
-|  | **L** | Source Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
-|  | **XL** | Stock Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
-|  | **M** | Full support of Multi-Sourcing in B2B edition  | | |
-|  ✅ | **M** | Full support of Multi-Sourcing for Elasticsearch adapter  | | |
+| ✅ | **M** | Full support of Multi-Sourcing in B2B edition  | | |
+| ✅ | **M** | Full support of Multi-Sourcing for Elasticsearch adapter  | | |
 |  | **XL** | Add Support of Multi-Sourcing for Bundle product | | | 
 | ✅ | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) | [1866](https://github.com/magento/inventory/pull/1866) | |
 |  | **XL** | MFTF Test Coverage of S0/S1 scenarious | | |
@@ -100,7 +98,6 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | **L** | CLI tools for fixing corrupted reservations which affect Salable Quantity calculation | | |
 | ✅ | **S** | MSI + Product GraphQL API integration |  | |
 | ✅ | **M** | Export aggregated stock data (Salable quantities and Stock status) |  | |
-|  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | |
 
 ###### MLS4
 ## Product Backlog (Further Milestones)
@@ -109,6 +106,9 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
 | Status | Estimate | Story | PR(s) | Open Tickets |
 | :-------------: | :-------------: | :------------- | ---------| ---------|
+|  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | |
+|  | **L** | Source Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
+|  | **XL** | Stock Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
 |  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | |
 |  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) | | |
 |  | **M** | Reservation on the level of Source | | |
