@@ -73,59 +73,52 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
 ###### MLS2
 ## Milestone 2: Preparation for 2.3.0 Magento release, Group product type support, Mass Inventory re-assignment. Stabilization. 13th of July, 2018 - 16th of November, 2018. 
-![100% Complete](http://progressed.io/bar/100?title=MVP%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
-See **MLS2** [Burndown report on ZenHub](https://app.zenhub.com/workspace/o/magento/inventory/reports?report=burndown&milestoneId=2527851) **(COMPLETE)**
-
-| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
-| :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
-| ✅ | **L** | Add Support of Multi-Sourcing for Grouped product |  | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/1488)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1488) |
-| ✅ | **L** | Mass Inventory action (re-assign Source Items from/to different sources) |  | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/863)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/863) |
-| ✅| **S** | Support Negative Threshold for Backorder functionality |  | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/1370)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1370) |
-| ✅| **L** | Prepare MSI for 2.3 Magento Release |  | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/1493)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1493) |
-
+| Status | Estimate | Story | PR(s) | Open Tickets |
+| :-------------: | :-------------: | :------------- | ---------| ---------|
+| ✅ | **L** | Add Support of Multi-Sourcing for Grouped product |  | |
+| ✅ | **L** | Mass Inventory action (re-assign Source Items from/to different sources) |  | |
+| ✅| **S** | Support Negative Threshold for Backorder functionality |  | |
+| ✅| **L** | Prepare MSI for 2.3 Magento Release |  | |
 
 ###### MLS3
 ## Milestone 3: New Inventory Configuration, Full B2B support, Elasticsearch support, Distance Based Algorithm
-![57% Complete](http://progressed.io/bar/57?title=MLS3%20Progress)
 
-| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
-| :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
-|  | **L** | Source Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/1491)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1491) |
-|  | **XL** | Stock Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/1486)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1486) |
-|  | **M** | Full support of Multi-Sourcing in B2B edition  | | |  |
-|  ✅ | **M** | Full support of Multi-Sourcing for Elasticsearch adapter  | | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/1890)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1890) |
-|  | **XL** | Add Support of Multi-Sourcing for Bundle product | | |  |
-| ✅ | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) | [1866](https://github.com/magento/inventory/pull/1866) | | [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/1991)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/1991)|
-|  | **XL** | MFTF Test Coverage of S0/S1 scenarious  | | |  |
-|  | **XL** | Store pickup support for Multi-Source Inventory |  | | |
-| ✅ | **L** | Performance Improvements | [1937](https://github.com/magento/inventory/pull/1937) |  | |
-| ✅ | **L** | CLI tools for fixing corrupted reservations which affect Salable Quantity calculation |  |
-| ✅ | **S** | MSI + Product GraphQL API integration |  | | |
-| ✅ | **M** | Export aggregated stock data (Salable quantities and Stock status) |  | | |
-|  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | | |
+| Status | Estimate | Story | PR(s) | Open Tickets |
+| :-------------: | :-------------: | :------------- | ---------| ---------|
+|  | **L** | Source Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
+|  | **XL** | Stock Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
+|  | **M** | Full support of Multi-Sourcing in B2B edition  | | |
+|  ✅ | **M** | Full support of Multi-Sourcing for Elasticsearch adapter  | | |
+|  | **XL** | Add Support of Multi-Sourcing for Bundle product | | | 
+| ✅ | **L** | “Minimal delivery cost” Algorithm (Geo Positioning Based source selection) (Using ZIP addresses open database) | [1866](https://github.com/magento/inventory/pull/1866) | |
+|  | **XL** | MFTF Test Coverage of S0/S1 scenarious | | |
+|  | **XL** | Store pickup support for Multi-Source Inventory | | |
+| ✅ | **L** | Performance Improvements | [1937](https://github.com/magento/inventory/pull/1937) | |
+| ✅ | **L** | CLI tools for fixing corrupted reservations which affect Salable Quantity calculation | | |
+| ✅ | **S** | MSI + Product GraphQL API integration |  | |
+| ✅ | **M** | Export aggregated stock data (Salable quantities and Stock status) |  | |
+|  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | |
 
 ###### MLS4
 ## Product Backlog (Further Milestones)
-![0% Complete](http://progressed.io/bar/0?title=MLS4%20Progress)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
 
-| Status | Estimate | Story | PR(s) | Open Tickets | Zenhub Epic | 
-| :-------------: | :-------------: | :------------- | ---------| ---------| ---------| 
-|  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | | |
-|  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) |  | | |
-|  | **M** | Reservation on the level of Source |  | | |
-|  | **M** | Stock Reservation by time (Shopping Cart reservation by time) |  | | |
-|  | **M** | Performance improvements, cover MSI with PAT scenarious |  | | |
-|  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support)  | | |  |
+| Status | Estimate | Story | PR(s) | Open Tickets |
+| :-------------: | :-------------: | :------------- | ---------| ---------|
+|  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | |
+|  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) | | |
+|  | **M** | Reservation on the level of Source | | |
+|  | **M** | Stock Reservation by time (Shopping Cart reservation by time) | | |
+|  | **M** | Performance improvements, cover MSI with PAT scenarious | | |
+|  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support) | | |
 
 
-* Eliminate EE functionality of ScalableInventory [Epic](https://app.zenhub.com/workspace/o/magento/inventory/issues/400)![Progress](https://l6znmltsgj.execute-api.us-east-1.amazonaws.com/Prod/progress/width/50/repository/91593797/epic/400) **(S)** _(moved from MLS1)_
-* Configuration of the Shipping Options per source  **(M)** _(moved from MLS1)_
+* Eliminate EE functionality of ScalableInventory **(S)** _(moved from MLS1)_
+* Configuration of the Shipping Options per source **(M)** _(moved from MLS1)_
 * [Product assignment per each source Admin UI](https://github.com/magento/inventory/wiki/Product-list-assignment-per-Source) **(M)** **(Postponed)**
-* ~~Delivery Time Information~~ **(REMOVED FROM SCOPE)** **(M)**
 * Improve modularity of Inventory. Make it agnostic to Sales, Checkout, Quote.  **(M)**
 * Integrate Source Selection Algorithm to Checkout process  **(XL)**
