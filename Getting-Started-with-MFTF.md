@@ -34,7 +34,7 @@ Below is a rough overview of the key steps outlined in the Official MFTF Dev Doc
 7. Fill in the minimal necessary details:
    ```sh
    #Magento Base url. It should include `index.php/` if rewrites rules are not enabled.
-   MAGENTO_BASE_URL=http://mageto.url/
+   MAGENTO_BASE_URL=http://magento.url/
 
    #Magento backend route name
    MAGENTO_BACKEND_NAME=admin
