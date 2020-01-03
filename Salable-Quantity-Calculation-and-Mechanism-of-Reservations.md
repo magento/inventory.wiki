@@ -402,11 +402,11 @@ Launching a script periodically we could find such pairs and remove them from th
 select 
    GROUP_CONCAT(reservation_id)
 from 
-   Reservations as r
+   inventory_reservation as r
 group by
    stock_id, sku
 having
-    SUM(qty) = 0
+    SUM(quantity) = 0
 ```
 After executing this query we will get all the reservations to be deleted.
  
