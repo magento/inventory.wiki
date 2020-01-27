@@ -1,10 +1,11 @@
 ### MSI Documentation:
 
 0. [Technical Vision. Catalog Inventory](https://github.com/magento/inventory/wiki/Technical-Vision.-Catalog-Inventory)
-1. [List of Inventory APIs and their legacy analogs](https://github.com/magento/inventory/wiki/Magento-MSI-APIs)
-2. [MSI Roadmap](https://github.com/magento/inventory/wiki/MSI-Roadmap)
-3. [Known Issues in Order Lifecycle](https://github.com/magento/inventory/wiki/Known-Issues)
-4. MSI User Guide
+1. [Installation Guide](https://github.com/magento/inventory/wiki/Metapackage-Installation-Guide)
+2. [List of Inventory APIs and their legacy analogs](https://github.com/magento/inventory/wiki/Magento-MSI-APIs)
+3. [MSI Roadmap](https://github.com/magento/inventory/wiki/MSI-Roadmap)
+4. [Known Issues in Order Lifecycle](https://github.com/magento/inventory/wiki/Known-Issues)
+5. MSI User Guide
    * [2.3 LIVE User Guide](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-management.html)
    * [MSI Release Notes and Installation](https://github.com/magento/inventory/wiki/MSI-Release-Notes-and-Installation)
    * [Overview](https://github.com/magento/inventory/wiki/Overview)
@@ -22,7 +23,7 @@
    * [CLI reference](https://github.com/magento/inventory/wiki/CLI-Reference)
    * [Reports and MSI](https://github.com/magento/inventory/wiki/Reports-and-MSI)
    * [MSI FAQs](https://github.com/magento/inventory/wiki/MSI-FAQs)
-5. DevDocs Documentation
+6. DevDocs Documentation
    * [Manage Inventory Management Modules](https://devdocs.magento.com/guides/v2.3/comp-mgr/install-extensions/inventory-management-installation.html) (install/upgrade info)
    * [Inventory Management](https://devdocs.magento.com/guides/v2.3/inventory/index.html)
    * [Reservations](https://devdocs.magento.com/guides/v2.3/inventory/reservations.html)
@@ -37,18 +38,17 @@
    * [Manage Low-Quantity Notifications](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-low-quantity.html)
    * [Check salable quantities](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/check-salable-quantity.html)
    * [Manage source selection algorithms](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-source-selection.html)
-
-6. User Stories
+7. User Stories
     * [Support of Store Pickup for MSI](https://github.com/magento/inventory/wiki/Support-of-Store-Pickup-for-Multi-Source-Inventory)
     * [Product list assignment per Source](https://github.com/magento/inventory/wiki/Product-list-assignment-per-Source)
     * [Source assignment per Product](https://github.com/magento/inventory/wiki/Source-assignment-per-Product)
     * [Stocks to Sales Channel Mapping](https://github.com/magento/inventory/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento/inventory/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento/inventory/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
-7. User Scenarios:
+8. User Scenarios:
    * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento/inventory/wiki/Test-Scenarios)
    * [Inventory Options List](https://github.com/magento/inventory/wiki/Inventory-Options-List)
-8. Technical Designs:
+9. Technical Designs:
     * [Module Structure in MSI](https://github.com/magento/inventory/wiki/Module-Structure-in-Magento-MSI)
     * [When should an interface go into the Model directory and when should it go in the Api directory?](https://github.com/magento/inventory/wiki/When-should-an-interface-go-into-the-Model-directory-and-when-should-it-go-in-the-Api-directory%3F)
     * [Source and Stock Item configuration Design and DB structure](https://github.com/magento/inventory/wiki/Inventory-configuration-Design-and-DB-structure)
@@ -72,19 +72,19 @@
     * [SourceItem Entity Extension](https://github.com/magento/inventory/wiki/SourceItem-Entity-Extension)
     * [Design Document for changing SerializerInterface](https://github.com/magento/inventory/wiki/Design-Document-for-changing-SerializerInterface)
     * [Stock Management for Order Cancelation](https://github.com/magento/inventory/wiki/Stock-Management-for-Order-Cancelation)
-9. Admin UI
+10. Admin UI
     * [Stock Management UI](https://github.com/magento/inventory/wiki/Stock-Management-UI)
     * [Source Management](https://github.com/magento/inventory/wiki/Source-Management)
-10. MFTF Extension Tests
+11. MFTF Extension Tests
     * [Description of Process to Follow](https://github.com/magento/inventory/wiki/MFTF-Process-and-Increase-of-Automated-Test-Coverage)
     * [Getting Started with MFTF](https://github.com/magento/inventory/wiki/Getting-Started-with-MFTF)
     * [Finding Test Cases to Automate](https://github.com/magento/inventory/wiki/Finding-Test-Cases-to-Automate)
     * [Location of Your Tests](https://github.com/magento/inventory/wiki/Location-of-Your-Tests)
     * [Running Tests](https://github.com/magento/inventory/wiki/Running-Tests)
     * [Tips and Tricks](https://github.com/magento/inventory/wiki/Tips-and-Tricks)
-11. Weekly MSI Demos
+12. Weekly MSI Demos
     * [Recordings of all Magento MSI weekly presentations on YouTube](https://www.youtube.com/playlist?list=PLrQ5FBCRsEbWKK6U_3Awe7X-nG7KY0WPW)
-12. Tutorials
+13. Tutorials
     * [Web Api Tutorial](https://github.com/magento/inventory/wiki/Contents-%5BWeb-API-Tutorial%5D)
     * [Create a simple product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-simple-product-%5BWeb-API-Tutorial%5D)
     * [Create a configurable product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-configurable-product-%5BWeb-API-Tutorial%5D)
