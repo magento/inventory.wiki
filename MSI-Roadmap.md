@@ -109,7 +109,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) | | |
 |  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support) | | |
 |  | **M** | Performance improvements, cover MSI with PAT scenarious | | |
-|  | **M** | Assign Source Selector for Processing of Returns/Credit Memo | | |
+|  | **M** | [Assign Source Selector for Processing of Returns/Credit Memo](https://github.com/magento/inventory/wiki/Assign-Source-Selector-for-Processing-of-Returns-Credit-Memo) | | |
 
 
 ## Product Backlog (Further Milestones)
