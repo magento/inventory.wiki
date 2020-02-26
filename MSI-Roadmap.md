@@ -99,7 +99,17 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | ✅ | **S** | MSI + Product GraphQL API integration |  | |
 | ✅ | **M** | Export aggregated stock data (Salable quantities and Stock status) |  | |
 
+
 ###### MLS4
+## Milestone 4: Remove dependencies to CatalogInventory module 
+
+| Status | Estimate | Story | PR(s) | Open Tickets |
+| :-------------: | :-------------: | :------------- | ---------| ---------|
+|  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | |
+|  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) | | |
+|  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support) | | |
+|  | **M** | Performance improvements, cover MSI with PAT scenarious | | |
+
 ## Product Backlog (Further Milestones)
 
 _Story Size Estimation: S=1, M=3, L=10, XL=20_
@@ -107,14 +117,11 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 | Status | Estimate | Story | PR(s) | Open Tickets |
 | :-------------: | :-------------: | :------------- | ---------| ---------|
 |  | **S** | Add ability to specify that Source has some type (aka Dropshipper) to apply it for source selection |  | |
-|  | **L** | Source Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
 |  | **XL** | Stock Item Configuration API | [1553](https://github.com/magento/inventory/pull/1553) | |
-|  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | |
-|  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) | | |
 |  | **M** | Reservation on the level of Source | | |
 |  | **M** | Stock Reservation by time (Shopping Cart reservation by time) | | |
-|  | **M** | Performance improvements, cover MSI with PAT scenarious | | |
-|  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support) | | |
+
+
 
 
 * Eliminate EE functionality of ScalableInventory **(S)** _(moved from MLS1)_
