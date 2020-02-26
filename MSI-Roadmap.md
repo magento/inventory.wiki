@@ -108,7 +108,7 @@ _Story Size Estimation: S=1, M=3, L=10, XL=20_
 |  | **M** | Add an ability to assign additional sources to Default Stock (has dependencies on Bundle and Grouped product support) |  | |
 |  | **M** | Make Default Source/Stock switchable (has dependencies on Bundle and Grouped product support) | | |
 |  | **M** | Drop existing CatalogInventory index and fully substitute it with new one provided by MSI (has dependencies on Bundle and Grouped product support) | | |
-|  | **M** | Performance improvements, cover MSI with PAT scenarious | | |
+|  | **M** | [Performance improvements, cover MSI with PAT scenarious](https://github.com/magento/inventory/wiki/Performance-tests-scenario-for-Inventory) | | |
 |  | **M** | [Assign Source Selector for Processing of Returns/Credit Memo](https://github.com/magento/inventory/wiki/Assign-Source-Selector-for-Processing-of-Returns-Credit-Memo) | | |
 
 
