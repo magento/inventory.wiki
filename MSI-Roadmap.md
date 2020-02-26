@@ -10,7 +10,7 @@ There are 3 Milestones where we started investigation/design/coding:
 * [Milestone 1, Minimal Viable Product](#mls1)
 * [Milestone 2, Preparation for 2.3.0 Magento Release](#mls2)
 * [Milestone 3, New Inventory Configuration, B2B, Elasticsearch](#mls3)
-* [Milestone 4, Rest of Product Backlog](#mls4)
+* [Milestone 4, Remove dependencies to CatalogInventory module](#mls4)
 
 
 ###### MLS1
