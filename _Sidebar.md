@@ -45,6 +45,7 @@
     * [Stocks to Sales Channel Mapping](https://github.com/magento/inventory/wiki/Stocks-to-Sales-Channel-Mapping)
     * [Adapt Product Import/Export to support multi Sourcing](https://github.com/magento/inventory/wiki/Update-Product-import-export-to-include-inventory-source)
     * [Introduce SourceCode attribute for Source and SourceItem entities](https://github.com/magento/inventory/wiki/Introduce-SourceCode-attribute-for-Source-and-SourceItem-entities)
+    * [Assign Source Selector for Processing of Returns Credit Memo](https://github.com/magento/inventory/wiki/Assign-Source-Selector-for-Processing-of-Returns-Credit-Memo)
 8. User Scenarios:
    * [MSI S0-S1 User Scenarios and Test Plans](https://github.com/magento/inventory/wiki/Test-Scenarios)
    * [Inventory Options List](https://github.com/magento/inventory/wiki/Inventory-Options-List)
