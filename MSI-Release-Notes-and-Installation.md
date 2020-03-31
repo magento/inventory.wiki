@@ -17,11 +17,8 @@ See the following:
 
   * [Disabling MSI](#disabling-msi)
   * [Upgrading MSI](#upgrading-msi)
-* [MSI Release Notes](#msi-release-notes)
+* [MSI Release Notes](https://devdocs.magento.com/guides/v2.3/inventory/release-notes.html)
 
-  * [MSI 1.1.2 Beta](#msi-112-beta)
-  * [MSI 1.1.0 & 1.1.1](#msi-110)
-  * [MSI 1.0.3](#msi-103)
 
 ### MSI 1.1.2 Beta
 
