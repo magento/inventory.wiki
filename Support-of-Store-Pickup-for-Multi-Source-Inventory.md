@@ -3,7 +3,7 @@
 * [How does Store Pickup work from a Merchant point of view](#How-does-Store-Pickup-work-from-a-Merchant-point-of-view)
 * [Grooming meeting notes](#Grooming-meeting-notes)
 * [Race condition between orders](#Race-condition-between-orders)
-* [Video of Store Pickup Grooming](#Video-of-Store-Pickup-Grooming)
+* [Video resources](#video-resources)
 * [UI mockups](#UI-Mockups)
 * [GitHub tickets](#github-tickets)
 
@@ -79,10 +79,29 @@ To prevent this situation it's proposed to apply a rule that Store Pickup orders
 - Source B: 4
 - Source C: 1
 
-## Video of Store Pickup Grooming
+## Video resources
 
 * [Magento MSI Open Grooming. December 12, 2018 Store Pickup support for MSI](https://www.youtube.com/watch?v=S23tExfo4Mk)
 * [Magento MSI Open Grooming. March 21, 2019 Store Pickup support for MSI](https://www.youtube.com/watch?v=6GXMQGEpVg0)
+* [Magento MSI Open Demo. March 22, 2019](https://www.youtube.com/watch?v=f4m92oKLlGs)
+     - [2:00](https://youtu.be/f4m92oKLlGs?t=120) - presentation of [#2030: Add an ability to Mark Orders placed with Store Pickup](https://github.com/magento/inventory/issues/2030)
+     - [28:06](https://youtu.be/f4m92oKLlGs?t=1686) - Brief summary of March 21 Grooming session
+* [Magento MSI Open Demo. April 13, 2019](https://www.youtube.com/watch?v=T83mAuZbgP8)
+     - [47:20](https://youtu.be/T83mAuZbgP8?t=2840) - presentation & discussion of [#2034: Add "Ready for Pickup" button on the Order page in Admin Panel which notifies Customer that Order could be picked up](https://github.com/magento/inventory/issues/2034)
+* [Magento MSI Open Demo. May 24, 2019](https://www.youtube.com/watch?v=U8Ealhtn92Y)
+     - [5:30](https://youtu.be/U8Ealhtn92Y?t=330)
+        - presentation of [Store pickup orders race condition: reserve source items QTY #2032](https://github.com/magento/inventory/issues/2032)
+        - presentation of [Source Entity expansion with Pickup Location attributes #2182](https://github.com/magento/inventory/issues/2182)
+* [Magento MSI Open Demo. June 7, 2019](https://youtu.be/QTASdKWtY3E)
+     - [4:00](https://youtu.be/QTASdKWtY3E?t=240) - presentation of [Shipping / Pick In Store switcher on Checkout #2227](https://github.com/magento/inventory/issues/2227)
+* **[MageCONF 2019 - Oleksandr Kravchuk& Maksym Novik: The story of one contribution: In-Store Pickup](https://www.youtube.com/watch?v=3JfvNhhHgi0)**     
+* **[MSI In-Store Pickup Demo, 7 Feb 2020](https://www.youtube.com/watch?v=-na0X-357Dk)**
+    - General In-Store Pickup overview  
+* [MSI Bundle Product Support & In-Store Pickup, 20 Mar 2020](https://www.youtube.com/watch?v=_AGJXAscWhw)
+     - **[16:00](https://youtu.be/_AGJXAscWhw?t=960) - feature presentation:**
+        - [On checkout flow show sources where all cart products are available for pickup #2834](https://github.com/magento/inventory/issues/2834)
+        - [Hide store pickup during order submissions if one of the products is not available for pickup #2826](https://github.com/magento/inventory/issues/2826)
+        - [Hide store pickup on the Checkout if one of the products in cart is not available for pickup #2825](https://github.com/magento/inventory/issues/2825)     
 
 ## UI Mockups
 
