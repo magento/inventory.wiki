@@ -4,6 +4,7 @@
 * [Grooming meeting notes](#Grooming-meeting-notes)
 * [Race condition between orders](#Race-condition-between-orders)
 * [Video resources](#video-resources)
+* [Reading resources](#reading-resources)
 * [UI mockups](#UI-Mockups)
 * [GitHub tickets](#github-tickets)
 
@@ -102,6 +103,9 @@ To prevent this situation it's proposed to apply a rule that Store Pickup orders
         - [On checkout flow show sources where all cart products are available for pickup #2834](https://github.com/magento/inventory/issues/2834)
         - [Hide store pickup during order submissions if one of the products is not available for pickup #2826](https://github.com/magento/inventory/issues/2826)
         - [Hide store pickup on the Checkout if one of the products in cart is not available for pickup #2825](https://github.com/magento/inventory/issues/2825)     
+
+## Reading resources
+* [Magento 2 In-Store Pickup](https://medium.com/@swnsma/magento-2-in-store-pickup-82b8f69676db), May 2019, by [Oleksandr Kravchuk](https://github.com/swnsma)
 
 ## UI Mockups
 
