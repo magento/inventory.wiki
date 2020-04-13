@@ -76,3 +76,32 @@ First of all, proceed with steps 1-6 described in the [Order Processing with RES
 
 ## Place order using In-Store Pickup delivery method with GraphQL
 **TODO**
+
+## Mark Order as Ready for Pickup
+Send an email to the customer that order is ready to be picked up, and create a shipment.
+
+**Endpoint**  
+`POST http://<host>/rest/all/V1/order/notify-orders-are-ready-for-pickup`
+
+**Headers**  
+`Content-Type application/json`  
+`Authorization: Bearer <admin_token>`
+
+**Payload**  
+```
+{
+  "orderIds": [
+    81
+  ]
+}
+```
+
+**Response**  
+
+Magento returns an array with success status and array of error messages for each failed order.   
+```
+{
+  "successful": true,
+  "failed": []
+}
+```
