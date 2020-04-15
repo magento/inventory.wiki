@@ -25,7 +25,7 @@ To provide the ability to develop the project locally we introduced a developmen
     git clone git@github.com:magento/inventory.git ext/magento/inventory
     ```
 
-3.  Update Composer settings for the project to allow a better development workflow:
+4.  Update Composer settings for the project to allow a better development workflow:
     * `minimum-stability` for packages is updated to `dev` value. This allows installation of development modules:
 
             composer config minimum-stability dev
