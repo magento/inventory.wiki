@@ -2,65 +2,63 @@
 
 ## InventoryInStorePickup service contracts
 
-### `InventoryInStorePickup` interfaces
-* `GetPickupLocationsInterface` - a service to retrieve a list of Pickup Locations, filtered by multiple criteria. The service is exposed as webapi.
-* `SearchRequestInterface` - data transfer object, container for `AreaInterface`, `FiltersInterface`, scope type and code criterias together with pagination and sorting. Can be extended with `SearchRequestExtensionInterface`.
-* `SearchResultInterface` - data transfer object, contains `SearchRequestInterface`, collection of `PickupLocationInterface` and total count.
-* `PickupLocationInterface` - data transfer object, contains pickup location data (code, name, email, fax, contact name, description, latitude, longitude, country, region, city, street, postcode, phone). Can be extended with `PickupLocationExtensionInterface`.
-* `AreaInterface` - data transfer object, contains radius and search term for distance search.
-* `FiltersInterface` - data transfer object, container for `FilterInterface` which can be used to apply filter by different fields (country, postcode, region, city, street).
-* `FilterInterface` - data transfer object, provide filter description: value and condition type.
-* `ProductInfoInterface` - data transfer object, provide product information which can be used for filtration. It can be extended with `ProductInfoExtensionInterface`.
-* `SearchRequestBuilderInterface` - facade which aggregate multiple setters for creation of `SearchRequestInterface`
-* `SearchCriteriaResolverInterface` - service which is used to interpret `SearchRequestInterface` into framework Search Criteria.
-* `BuilderPartsResolverInterface` - part resolver interface, which provide possibility to interpret `PickupLocationInterface` certain part into framework Search Criteria arguments.
-* `GetPickupLocationInterface` - sugar service to retrieve single `PickupLocationInterface` by code, sales channel code and type.
-* `ExtractorInterface` - service which is used as post-processor for `SourceInterface` collection, before it will be mapped to `PickupLocationInterface` collection.
-* `StrategyInterface` - strategy interface, which can be applied during extraction process.
-* `ParserInterface` - parser, which can be used to parse Search Term into the data for `AddressInterface`.
-* `PreProcessorInterface` - pre-processor interface, which can be used to pre-process certain field which was taken from `SourceInterface` before it will be passed into `PickupLocationInterface`.
+### API interfaces
+* [GetPickupLocationsInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/GetPickupLocationsInterface.php) - a service to retrieve a list of Pickup Locations, filtered by multiple criteria. The service is exposed as webapi.
+* [SearchRequestInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequestInterface.php) - data transfer object, container for [AreaInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequest/AreaInterface.php), [FiltersInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequest/FiltersInterface.php), scope type and code criterias together with pagination and sorting. Can be extended with `SearchRequestExtensionInterface`.
+* [SearchResultInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchResultInterface.php) - data transfer object, contains [SearchRequestInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequestInterface.php), collection of [PickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/PickupLocationInterface.php) and total count.
+* [PickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/PickupLocationInterface.php) - data transfer object, contains pickup location data (code, name, email, fax, contact name, description, latitude, longitude, country, region, city, street, postcode, phone). Can be extended with `PickupLocationExtensionInterface`.
+* [AreaInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequest/AreaInterface.php) - data transfer object, contains radius and search term for distance search.
+* [FiltersInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequest/FiltersInterface.php) - data transfer object, container for [FilterInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequest/FilterInterface.php) which can be used to apply filter by different fields (country, postcode, region, city and street).
+* [FilterInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequest/FilterInterface.php) - data transfer object, provides filter description: value and condition type.
+* [ProductInfoInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequest/ProductInfoInterface.php) - data transfer object, provide product information which can be used for filtration. It can be extended with `ProductInfoExtensionInterface`.
+* [SearchRequestBuilderInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchRequestBuilderInterface.php) - facade which aggregate multiple setters for creation of [SearchRequestInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequestInterface.php).
+* [SearchCriteriaResolverInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchCriteriaResolverInterface.php) - service which is used to interpret [SearchRequestInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/SearchRequestInterface.php) into framework Search Criteria.
+* [ResolverInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupApi/Model/SearchCriteria/ResolverInterface.php) - part resolver interface, which provide possibility to interpret [PickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/PickupLocationInterface.php) certain part into framework Search Criteria arguments.
+* [GetPickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/GetPickupLocationInterface.php) - sugar service to retrieve single [PickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/PickupLocationInterface.php) by code, sales channel code and type.
+* [ExtractorInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchResult/ExtractorInterface.php) - service which is used as post-processor for [SourceInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryApi/Api/Data/SourceInterface.php) collection, before it will be mapped to [PickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/PickupLocationInterface.php) collection.
+* [StrategyInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchResult/StrategyInterface.php) - strategy interface, which can be applied during extraction process.
+* [ParserInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchRequest/Area/SearchTerm/ParserInterface.php) - parser, which can be used to parse Search Term into the data for [AddressInterface](https://github.com/magento/inventory/blob/1.2-develop/InventorySourceSelectionApi/Api/Data/AddressInterface.php).
+* [PreProcessorInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/Mapper/PreProcessorInterface.php) - pre-processor interface, which can be used to pre-process certain field which was taken from [SourceInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryApi/Api/Data/SourceInterface.php) before it will be passed into [PickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/PickupLocationInterface.php).
 
-### `InventoryInStorePickup` classes
-* `SearchCriteriaResolverChain` - implements `SearchCriteriaResolverInterface`, contains and invoke different `BuilderPartsResolverInterface`.
-* `Mapper` - service used to map `SourceInterface` into `PickupLocationInterface`
-* `Extractor` - implements `ExtractorInterface`, contains multiple `StrategyInterface` and invoke those which meet the criteria.
-* `Pipeline` - contains multiple `ParserInterface` and invoke them to parse search term into data for `AddressInterface`.
-* `DelimiterConfig` - provides value of delimiter from configurations for Search Term.
-* `SearchCriteriaBuilderDecorator` - provides service contract decoration for framework `SearchCriteriaBuilder`.
+### API classes
+* [SearchCriteriaResolverChain](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchCriteriaResolverChain.php) - implements [SearchCriteriaResolverInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchCriteriaResolverInterface.php), contains and invoke different [ResolverInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupApi/Model/SearchCriteria/ResolverInterface.php).
+* [Mapper](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/Mapper.php) - service used to map [SourceInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryApi/Api/Data/SourceInterface.php) into [PickupLocationInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Api/Data/PickupLocationInterface.php).
+* [Extractor](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchResult/Extractor.php) - implements [ExtractorInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchResult/ExtractorInterface.php), contains multiple [StrategyInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchResult/StrategyInterface.php) and invoke those which meet the criteria.
+* [Pipeline](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchRequest/Area/Pipeline.php) - contains multiple [ParserInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchRequest/Area/SearchTerm/ParserInterface.php) and invoke them to parse search term into data for [AddressInterface](https://github.com/magento/inventory/blob/1.2-develop/InventorySourceSelectionApi/Api/Data/AddressInterface.php).
+* [DelimiterConfig](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchRequest/Area/SearchTerm/DelimiterConfig.php) - provides value of delimiter from configurations for Search Term.
+* [SearchCriteriaBuilderDecorator](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupApi/Model/SearchCriteria/SearchCriteriaBuilderDecorator.php) - provides service contract decoration for framework [SearchCriteriaBuilder](https://github.com/magento/magento2/blob/2.4-develop/lib/internal/Magento/Framework/Api/SearchCriteriaBuilder.php).
 
-### `InventoryInStorePickup` GraphQl schema
-* `pickupLocations` query - describe query for retrieval of `PickupLocations`.
-* `AreaInput` input - parameters for distance-based search.
-* `PickupLocationFilterInput` input - parameters for filter search.
-* `PickupLocationSortInput` input - parameters for sorting.
-* `PickupLocations` type - collection of `PickupLocation`, contains items, page information and total count.
-* `PickupLocation` type - describe Pickup Location data.
+### GraphQl schema
+* [pickupLocations](https://github.com/magento/inventory/blob/84c311c8bee8c021e470cce70e18ba4d8517448f/InventoryInStorePickupGraphQl/etc/schema.graphqls#L5) query - describe query for retrieval of [PickupLocations](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupGraphQl/etc/schema.graphqls#L53) type - collection of [PickupLocation](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupGraphQl/etc/schema.graphqls#L59).
+* [AreaInput](https://github.com/magento/inventory/blob/84c311c8bee8c021e470cce70e18ba4d8517448f/InventoryInStorePickupGraphQl/etc/schema.graphqls#L15) input - parameters for distance-based search.
+* [PickupLocationFilterInput](https://github.com/magento/inventory/blob/84c311c8bee8c021e470cce70e18ba4d8517448f/InventoryInStorePickupGraphQl/etc/schema.graphqls#L23) input - parameters for filter search.
+* [PickupLocationSortInput](https://github.com/magento/inventory/blob/84c311c8bee8c021e470cce70e18ba4d8517448f/InventoryInStorePickupGraphQl/etc/schema.graphqls#L34) input - parameters for sorting.
+* [PickupLocations](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupGraphQl/etc/schema.graphqls#L53) type - collection of [PickupLocation](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupGraphQl/etc/schema.graphqls#L59), contains items, page information and total count.
+* [PickupLocation](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupGraphQl/etc/schema.graphqls#L59) type - describe Pickup Location data.
 
 ## InventoryInStorePickupShipping service contracts
 
-### `InventoryInStorePickupShipping` interfaces
-* `ShippingPriceRequestInterface` - data transfer object, contains information which will be used to determine shipping price.
-* `IsInStorePickupDeliveryCartInterface` - sugar service to check if cart uses In-Store Pickup delivery method.
-* `RequestValidatorInterface` - service to validate if In-Store Pickup delivery method can be used for current `RateRequest`.
-* `GetFreePackagesInterface` - service to get number of free packages, used in current `RateRequest`.
-* `GetShippingPriceInterface` - service to provide price for In-Store Pickup delivery.
-* `GetShippingPriceRequestInterface` - creates instance of `ShippingPriceRequestInterface`
+### API interfaces
+* [IsInStorePickupDeliveryCartInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/IsInStorePickupDeliveryCartInterface.php) - sugar service to check if cart uses In-Store Pickup delivery method.
+* [IsInStorePickupDeliveryAvailableForCartInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/IsInStorePickupDeliveryAvailableForCartInterface.php) - service to check if In-Store Pickup delivery method can be applied for the cart.
+* [RequestValidatorInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/Carrier/Validation/RequestValidatorInterface.php) - service to validate if In-Store Pickup delivery method can be used for current `RateRequest`.
+* [GetShippingPriceInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/Carrier/Command/GetShippingPriceInterface.php) - service to provide price for In-Store Pickup delivery, based on [RateRequest](https://github.com/magento/magento2/blob/2.4-develop/app/code/Magento/Quote/Model/Quote/Address/RateRequest.php).
 
-### `InventoryInStorePickupShipping` classes
-* `RequestValidatorChain` - implements `RequestValidatorInterface`, contains different `RequestValidatorInterface` validators to check if cart uses In-Store Pickup delivery method.
-* `GetCarrierTitle` - provides In-Store Pickup delivery method title from configuration.
-* `InStorePickup` - delivery method model.
+### API classes
+* [InStorePickup](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/Carrier/InStorePickup.php) - delivery method model.
+* [RequestValidatorChain](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/Carrier/Validation/RequestValidatorChain.php) - implements [RequestValidatorInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/Carrier/Validation/RequestValidatorInterface.php), contains different [RequestValidatorInterface](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/Carrier/Validation/RequestValidatorInterface.php) validators to check if cart uses In-Store Pickup delivery method.
+* [GetCarrierTitle](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupShippingApi/Model/Carrier/GetCarrierTitle.php) - provides In-Store Pickup delivery method title from configuration.
 
 ## InventoryInStorePickupQuote service contracts
 
-### `InventoryInStorePickupQuote` GraphQl schema
-* `ShippingAddressInput` input - extended with `pickup_location_code` - provides possibility to pass Pickup Location code which will be used for delivery.
-* `ShippingCartAddress` type - extended with `pickup_location_code` - provides information about applied Pickup Location code.
+### GraphQl schema
+* [ShippingAddressInput](https://github.com/magento/magento2/blob/bda0636e42cccf6972aeef9d3b51805328c1b5bb/app/code/Magento/QuoteGraphQl/etc/schema.graphqls#L87) input - extended with [pickup_location_code](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupQuoteGraphQl/etc/schema.graphqls#L5) - provides possibility to pass Pickup Location code which will be used for delivery.
+* [ShippingCartAddress](https://github.com/magento/magento2/blob/2.4-develop/app/code/Magento/QuoteGraphQl/etc/schema.graphqls#L223) type - extended with [pickup_location_code](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupQuoteGraphQl/etc/schema.graphqls#L9) - provides information about applied Pickup Location code.
 
 ## InventoryInStorePickupSales service contracts
 
-### `InventoryInStorePickupSales` interfaces
-* `NotifyOrdersAreReadyForPickupInterface` - sends email about that orders are ready for pickup. It executes release of reserved products quantity, stock deduction and 'fake' shipment creation for each order.
-* `ResultInterface` - data transfer object, provides result of `NotifyOrdersAreReadyForPickupInterface` execution. It contains status and error messages in case of failure.
-* `IsOrderReadyForPickupInterface` - service to provide check if order is ready for pickup.
-* `IsStorePickupOrderInterface` - provides information if order was placed with usage of In-Store Pickup delivery.
+### API interfaces
+* [NotifyOrdersAreReadyForPickupInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupSalesApi/Api/NotifyOrdersAreReadyForPickupInterface.php) - sends email about that orders are ready for pickup. It executes release of reserved products quantity, stock deduction and 'fake' shipment creation for each order.
+* [ResultInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupSalesApi/Api/Data/ResultInterface.php) - data transfer object, provides result of [NotifyOrdersAreReadyForPickupInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupSalesApi/Api/NotifyOrdersAreReadyForPickupInterface.php) execution. It contains status and error messages in case of failure.
+* [IsOrderReadyForPickupInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupSalesApi/Model/IsOrderReadyForPickupInterface.php) - service to provide check if order is ready for pickup.
+* [IsStorePickupOrderInterface](https://github.com/magento/inventory/blob/1.2-develop/InventoryInStorePickupSalesApi/Model/IsStorePickupOrderInterface.php) - provides information if order was placed with usage of In-Store Pickup delivery.
