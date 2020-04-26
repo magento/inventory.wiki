@@ -16,7 +16,7 @@ Go to `Stores > Configuration > Sales > Delivery Methods` and enable In-Store De
 |---|:---:|---:|
 |In-Store Delivery|in_store|No|
 
-Next, configure [Distance Priority](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-distance-priority.html) algorithm provider - it is used for searching pickup locations by radius.
+Next, configure [Distance Priority](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-configure-distance-priority.html) algorithm provider - it is used for filtering pickup locations by distance radius.
 
 ### Create a Pickup Location
 
@@ -63,16 +63,148 @@ Magento returns an empty array.
 `[]`
 
 ## Search Pickup Locations
-**TODO**
+`inventoryInStorePickupApiGetPickupLocationsV1` API is responsible for searching Pickup Locations.
+It has a wide variety of request parameters making it quite flexible:
+
+- `area` (optional): for searching locations by area defined by a distance radius from the customer address
+  - `radius` (required): search radius in KM, integer value.
+  - `searchTerm` (required): search term string
+- `filters` (optional) - a set of Pickup Location fields filters. Similar to regular Magento repository's `filterGroups` field.
+There are filters by:   
+  - `country` (optional)
+  - `postcode` (optional)
+  - `region` (optional)
+  - `city` (optional)
+  - `street` (optional)
+  - `name` (optional)
+  - `pickupLocationCode` (optional)
+- `pageSize` (optional) - analog of Magento repository's `pageSize`
+- `currentPage` (optional) - analog of Magento repository's `currentPage`
+- `scopeType` (optional) - Sales Channel Type. Default value is `website`
+- `scopeCode` (required) - Sales Channel code. The only one required parameter.
+- `sort` (optional) - analog of Magento repository's `sort`
+- `extensionAttributes` (optional)
+  - `productsInfo` - list of products which that be assigned to each pickup location. Locations without all the products assigned will be filtered out.
+    - [0] - single product info node
+      - `sku` (required) - product SKU
+      - `extensionAttributes` - extension point for future customizations
+
+**Endpoint**  
+`GET http://<host>/rest/all/V1/inventory/in-store-pickup/pickup-locations/`
+
+**Payload**
+
+```
+searchRequest[area][radius]: 1500
+searchRequest[area][searchTerm]: Austin
+searchRequest[scopeCode]: base
+searchRequest[extensionAttributes][productsInfo][0][sku]: SKU1
+```
+
+**Response**
+Magento returns Pickup Locations list, search request given and total results count.
+
+```json
+{
+  "items": [
+    {
+      "pickup_location_code": "txspeqs",
+      "name": "Sport Equipment Store",
+      "email": "sales@company.com",
+      "contact_name": "Ethan Carter",
+      "description": "Sport Equipment Store description",
+      "latitude": 29.7543,
+      "longitude": -95.3609,
+      "country_id": "US",
+      "region_id": 57,
+      "region": "Texas",
+      "city": "Houston",
+      "street": "4631 Airport Blvd #125",
+      "postcode": "77010",
+      "phone": "(555) 555-5555"
+    }
+  ],
+  "search_request": {
+    "area": {
+      "radius": 1500,
+      "search_term": "Austin"
+    },
+    "current_page": 1,
+    "scope_type": "website",
+    "scope_code": "base",
+    "extension_attributes": {
+      "products_info": [
+        {
+          "sku": "SKU1"
+        }
+      ]
+    }
+  },
+  "total_count": 1
+}
+``` 
 
 ## Search Pickup Locations using GraphQL
 **TODO**
 
 ## Place order using In-Store Pickup delivery method
 
-First of all, proceed with steps 1-6 described in the [Order Processing with REST API on MSI tutorial](https://github.com/magento/inventory/wiki/Order-Processing-with-REST-API-on-MSI). 
+First of all, [Configure In-Store Pickup delivery](#configure-in-store-pickup-delivery), [Create a Pickup Location](#create-a-pickup-location) and
+ proceed with steps 1-8 (except setting delivery method) described in the [Order Processing with Inventory Management tutorial](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/).
 
-**TODO**
+[Find a pickup location suitable for placing the order with.](#search-pickup-locations) 
+For example, let it be 'Sport Equipment Store' with code `txspeqs`.
+
+Set In-Store Pickup Delivery method, and the pickup location code.
+
+**Endpoint**
+ 
+`POST <host>/rest/us/V1/carts/mine/shipping-information` ([see step 8](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/prepare-for-checkout.html))
+
+**Payload**
+```json
+{
+    "addressInformation": {
+        "shipping_address": {
+            "countryId": "US",
+            "regionId": 57,
+            "regionCode": "TX",
+            "region": "Texas",
+            "street": [
+                "4631 Airport Blvd #125"
+            ],
+            "telephone": "(555) 555-5555",
+            "postcode": "77010",
+            "city": "Houston",
+            "firstname": "Sport Equipment Store",
+            "lastname": "Store",
+            "saveInAddressBook": 0,
+            "extension_attributes": {
+                "pickup_location_code": "txspeqs"
+            }
+        },
+        "billing_address": {
+            "region": "New York",
+            "region_id": 43,
+            "region_code": "NY",
+            "country_id": "US",
+            "street": [
+                "123 Oak Ave"
+            ],
+            "postcode": "10577",
+            "city": "Purchase",
+            "firstname": "Jane",
+            "lastname": "Doe",
+            "email": "jdoe@example.com",
+            "telephone": "512-555-1111"
+        },
+        "shipping_method_code": "pickup",
+        "shipping_carrier_code": "in_store",
+        "extension_attributes": {}
+    }
+}
+```
+The rest of the steps are the same as for [regular order placing & processing](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/create-order.html). 
 
 ## Place order using In-Store Pickup delivery method with GraphQL
 **TODO**
