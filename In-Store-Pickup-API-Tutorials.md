@@ -22,7 +22,7 @@ Next, configure [Distance Priority](https://docs.magento.com/m2/ce/user_guide/ca
 
 The `name`, `source_code`, `country_id`, and `postcode` attributes are required for a Source creation.
 
-`city`, `street` and `phone` are required for Pickup Location additionally.
+`city`, `street`, and `phone` are required for Pickup Location additionally.
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/inventory/sources`
@@ -84,7 +84,7 @@ There are filters by:
 - `scopeCode` (required) - Sales Channel code. The only one required parameter.
 - `sort` (optional) - analog of Magento repository's `sort`
 - `extensionAttributes` (optional)
-  - `productsInfo` - list of products which that be assigned to each pickup location. Locations without all the products assigned will be filtered out.
+  - `productsInfo` - list of products that be assigned to each pickup location. Locations without all the products assigned will be filtered out.
     - [0] - single product info node
       - `sku` (required) - product SKU
       - `extensionAttributes` - extension point for future customizations
@@ -147,7 +147,7 @@ Magento returns Pickup Locations list, search request given and total results co
 ## Search Pickup Locations using GraphQL
 **TODO**
 
-## Place order using In-Store Pickup delivery method
+## Place order using the In-Store Pickup delivery method
 
 First of all, [Configure In-Store Pickup delivery](#configure-in-store-pickup-delivery), [Create a Pickup Location](#create-a-pickup-location) and
  proceed with steps 1-8 (except setting delivery method) described in the [Order Processing with Inventory Management tutorial](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/).
@@ -155,7 +155,7 @@ First of all, [Configure In-Store Pickup delivery](#configure-in-store-pickup-de
 [Find a pickup location suitable for placing the order with.](#search-pickup-locations) 
 For example, let it be 'Sport Equipment Store' with code `txspeqs`.
 
-Set In-Store Pickup Delivery method, and the pickup location code.
+Set the In-Store Pickup Delivery method, and the pickup location code.
 
 **Endpoint**
  
@@ -210,7 +210,7 @@ The rest of the steps are the same as for [regular order placing & processing](h
 **TODO**
 
 ## Mark Order as Ready for Pickup
-Send an email to the customer that order is ready to be picked up, and create a shipment.
+Send an email to the customer that the order is ready to be picked up and create a shipment.
 
 **Endpoint**  
 `POST http://<host>/rest/all/V1/order/notify-orders-are-ready-for-pickup`
@@ -230,7 +230,7 @@ Send an email to the customer that order is ready to be picked up, and create a 
 
 **Response**  
 
-Magento returns an array with success status and array of error messages for each failed order.   
+Magento returns an array with success status and an array of error messages for each failed order.   
 ```
 {
   "successful": true,
