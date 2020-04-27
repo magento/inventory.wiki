@@ -145,7 +145,76 @@ Magento returns Pickup Locations list, search request given and total results co
 ``` 
 
 ## Search Pickup Locations using GraphQL
-**TODO**
+Magento GraphQl schema was extended to support the search of Pickup Locations on frontend application.
+To do so, you can use the `pickupLocations` query type. [Schema of the query](https://github.com/magento/inventory/blob/1.2.0-develop/InventoryInStorePickupGraphQl/etc/schema.graphqls) supports the most number of filters as an API endpoint.
+**Currently, search by SKU assignment is not supported in GraphQl.**
+
+**Payload**
+```
+{
+  pickupLocations(
+    distance:{
+      radius: 1500
+      search_term: "Austin:US"
+    }
+    pageSize: 1
+    currentPage: 1
+    sort: {distance: ASC}
+  ) {
+    items {
+      pickup_location_code
+      name
+      email
+      fax
+      description
+      latitude
+      longitude
+      country_id
+      region_id
+      region
+      city
+      street
+      postcode
+      phone
+    },
+    total_count
+    page_info {
+      page_size
+      current_page
+      total_pages
+    }
+  }
+}
+```
+**Response**
+```json
+"pickupLocations": {
+    "items": [
+      {
+        "pickup_location_code": "txspeqs",
+        "name": "Sport Equipment Store",
+        "email": "sales@company.com",
+        "contact_name": "Ethan Carter",
+        "description": "Sport Equipment Store description",
+        "latitude": 29.7543,
+        "longitude": -95.3609,
+        "country_id": "US",
+        "region_id": 57,
+        "region": "Texas",
+        "city": "Houston",
+        "street": "4631 Airport Blvd #125",
+        "postcode": "77010",
+        "phone": "(555) 555-5555"
+      }
+    ],
+    "total_count": 1,
+    "page_info": {
+        "page_size": 1,
+        "current_page": 1,
+        "total_pages": 1
+    }
+}
+```
 
 ## Place order using the In-Store Pickup delivery method
 
