@@ -276,7 +276,102 @@ Set the In-Store Pickup Delivery method, and the pickup location code.
 The rest of the steps are the same as for [regular order placing & processing](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/create-order.html). 
 
 ## Place order using In-Store Pickup delivery method with GraphQL
-**TODO**
+Generally, steps almost the same as how to place In-Store Pickup order: you need to have [pickup locations](#create-a-pickup-location) and [configured In-Store Pickup delivery method](#configure-in-store-pickup-delivery).
+To pass initial steps, you can follow the [GraphQl Checkout Tutorial](https://devdocs.magento.com/guides/v2.3/graphql/tutorials/checkout/).
+The only difference is in [Step #4](https://devdocs.magento.com/guides/v2.3/graphql/tutorials/checkout/checkout-shipping-address.html). In-Store Pickup method extends schema of `ShippingAddressInput` and provide possibility to pass pickup location code together with address data.
+
+**GraphQl Schema** 
+```
+input ShippingAddressInput {
+    customer_address_id: Int
+    address: CartAddressInput
+    customer_notes: String
+    pickup_location_code: String
+}
+```
+
+** Payload **
+```
+mutation {
+  setShippingAddressesOnCart(
+    input: {
+      cart_id: "{ CART_ID }"
+      shipping_addresses: [
+        {
+          address: {
+            firstname: "John"
+            lastname: "Doe"
+            company: "Company Name"
+            street: ["320 N Crescent Dr", "Beverly Hills"]
+            city: "Los Angeles"
+            region: "CA"
+            postcode: "90210"
+            country_code: "US"
+            telephone: "123-456-0000"
+            save_in_address_book: false
+          },
+          pickup_location_code: "txspeqs"
+        }
+      ]
+    }
+  ) {
+    cart {
+      shipping_addresses {
+        firstname
+        lastname
+        company
+        street
+        city
+        region {
+          code
+          label
+        }
+        postcode
+        telephone
+        country {
+          code
+          label
+        }
+      },
+      pickup_location_code
+    }
+  }
+}
+```
+**Response**
+Postcode, street, city, region, and country will be replaced in shipping address with pickup location address. The pickup location code will be displayed in the response.
+```json
+{
+  "data": {
+    "setShippingAddressesOnCart": {
+      "cart": {
+        "shipping_addresses": [
+          {
+            "firstname": "John",
+            "lastname": "Doe",
+            "company": "Company Name",
+            "street": [
+              "4631 Airport Blvd #125"
+            ],
+            "city": "Houston",
+            "region": {
+              "code": "TX",
+              "label": "Texas"
+            },
+            "postcode": "77010",
+            "telephone": "123-456-0000",
+            "country": {
+              "code": "US",
+              "label": "US"
+            },
+            "pickup_location_code": "txspeqs"
+          }
+        ]
+      }
+    }
+  }
+}
+```
 
 ## Mark Order as Ready for Pickup
 Send an email to the customer that the order is ready to be picked up and create a shipment.
