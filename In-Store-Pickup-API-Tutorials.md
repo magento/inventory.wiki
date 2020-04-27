@@ -93,7 +93,6 @@ There are filters by:
 `GET http://<host>/rest/all/V1/inventory/in-store-pickup/pickup-locations/`
 
 **Payload**
-
 ```
 searchRequest[area][radius]: 1500
 searchRequest[area][searchTerm]: Austin
@@ -186,6 +185,7 @@ To do so, you can use the `pickupLocations` query type. [Schema of the query](ht
   }
 }
 ```
+
 **Response**
 ```json
 "pickupLocations": {
@@ -290,7 +290,7 @@ input ShippingAddressInput {
 }
 ```
 
-** Payload **
+**Payload**
 ```
 mutation {
   setShippingAddressesOnCart(
