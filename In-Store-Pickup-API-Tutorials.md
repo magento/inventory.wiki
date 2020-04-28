@@ -158,7 +158,7 @@ To do so, you can use the `pickupLocations` query type. [Schema of the query](ht
     }
     pageSize: 1
     currentPage: 1
-    sort: {area: ASC}
+    sort: {distance: ASC}
   ) {
     items {
       pickup_location_code
