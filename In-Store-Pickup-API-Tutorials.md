@@ -335,9 +335,9 @@ mutation {
         country {
           code
           label
-        }
-      },
-      pickup_location_code
+        },
+        pickup_location_code
+      }
     }
   }
 }
