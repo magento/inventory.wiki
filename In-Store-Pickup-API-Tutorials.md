@@ -7,7 +7,7 @@
 * [Place order using In-Store Pickup delivery method with GraphQL](#place-order-using-in-store-pickup-delivery-method-with-graphql)
 
 ## In-Store Pickup API Tutorials
-
+[Also, see In-Store Pickup API references](https://github.com/magento/inventory/wiki/Api-references)
 ### Configure In-Store Pickup delivery
 
 Go to `Stores > Configuration > Sales > Delivery Methods` and enable In-Store Delivery.
