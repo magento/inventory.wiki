@@ -92,3 +92,4 @@
     * [Create a downloadable product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-downloadable-product-%5BWeb-API-Tutorial%5D)
     * [Create a virtual product with REST API on MSI](https://github.com/magento/inventory/wiki/Create-a-virtual-product-%5BWeb-API-Tutorial%5D)
     * [Order Processing with REST API on MSI](https://github.com/magento/inventory/wiki/Order-Processing-with-REST-API-on-MSI)
+    * [In-Store Pickup API Tutorials](https://github.com/magento/inventory/wiki/In-Store-Pickup-API-Tutorials)
