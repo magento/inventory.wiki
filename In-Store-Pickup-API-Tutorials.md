@@ -152,7 +152,7 @@ To do so, you can use the `pickupLocations` query type. [Schema of the query](ht
 ```
 {
   pickupLocations(
-    distance:{
+    area:{
       radius: 1500
       search_term: "Austin:US"
     }
@@ -188,31 +188,35 @@ To do so, you can use the `pickupLocations` query type. [Schema of the query](ht
 
 **Response**
 ```json
-"pickupLocations": {
-    "items": [
-      {
-        "pickup_location_code": "txspeqs",
-        "name": "Sport Equipment Store",
-        "email": "sales@company.com",
-        "contact_name": "Ethan Carter",
-        "description": "Sport Equipment Store description",
-        "latitude": 29.7543,
-        "longitude": -95.3609,
-        "country_id": "US",
-        "region_id": 57,
-        "region": "Texas",
-        "city": "Houston",
-        "street": "4631 Airport Blvd #125",
-        "postcode": "77010",
-        "phone": "(555) 555-5555"
-      }
-    ],
-    "total_count": 1,
-    "page_info": {
+{
+  "data": {
+    "pickupLocations": {
+      "items": [
+        {
+          "pickup_location_code": "txspeqs",
+          "name": "Sport Equipment Store",
+          "email": "sales@company.com",
+          "fax": null,
+          "description": "Sport Equipment Store description",
+          "latitude": 29.7543,
+          "longitude": -95.3609,
+          "country_id": "US",
+          "region_id": 57,
+          "region": "Texas",
+          "city": "Houston",
+          "street": "4631 Airport Blvd #125",
+          "postcode": "77010",
+          "phone": "(555) 555-5555"
+        }
+      ],
+      "total_count": 1,
+      "page_info": {
         "page_size": 1,
         "current_page": 1,
         "total_pages": 1
+      }
     }
+  }
 }
 ```
 
