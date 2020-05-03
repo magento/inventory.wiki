@@ -1,5 +1,7 @@
 # API references for In-Store Pickup
 
+For more information, you can also check the [In-Store Pickup API usage tutorial](https://github.com/magento/inventory/wiki/In-Store-Pickup-API-Tutorials).
+
 ## InventoryInStorePickup service contracts
 
 ### API interfaces
