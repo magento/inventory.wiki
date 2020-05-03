@@ -29,6 +29,7 @@
    * [Reservations](https://devdocs.magento.com/guides/v2.3/inventory/reservations.html)
    * [Inventory CLI reference](https://devdocs.magento.com/guides/v2.3/inventory/inventory-cli-reference.html)
    * [Inventory API reference](https://devdocs.magento.com/guides/v2.3/inventory/inventory-api-reference.html)
+   * [Inventory In-Store Pickup API reference](https://github.com/magento/inventory/wiki/Api-references)
    * [Order Processing with Inventory Management](https://devdocs.magento.com/guides/v2.3/rest/tutorials/inventory/index.html)
    * [Managing sources](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-sources.html)
    * [Managing stocks](https://devdocs.magento.com/guides/v2.3/rest/modules/inventory/manage-stocks.html)
