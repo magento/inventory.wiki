@@ -36,7 +36,7 @@ To provide the ability to develop the project locally we introduced a developmen
 
             composer config repositories.ext path "./ext/*/*/*"
 
-5.  Finally, install the `inventory-composer-metapackage-dev` metapackage:
+5.  Finally, install the `inventory-metapackage` metapackage:
 
     ```bash
     composer require magento/inventory-metapackage
