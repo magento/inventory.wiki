@@ -39,7 +39,7 @@ To provide the ability to develop the project locally we introduced a developmen
 5.  Finally, install the `inventory-composer-metapackage-dev` metapackage:
 
     ```bash
-    composer require magento/inventory-composer-metapackage-dev
+    composer require magento/inventory-metapackage
     ```
 
 At this point, all of the `inventory-composer-metapackage-dev` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
