@@ -42,7 +42,7 @@ To provide the ability to develop the project locally we introduced a developmen
     composer require magento/inventory-metapackage
     ```
 
-At this point, all of the `inventory-composer-metapackage-dev` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
+At this point, all of the `inventory-metapackage` modules are symlinked inside the `vendor` directory, which allows both running a Magento installation with additional modules as well as doing development using the standard git workflow.
 
 You may need to ensure that there are no `Magento_Inventory*` modules are listed as disabled when you run `bin/magento module:status`. If they are, [follow the docs on how to enable modules](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/build/enable-module.html).
 
