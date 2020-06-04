@@ -6,7 +6,7 @@ To provide the ability to develop the project locally we introduced a developmen
 
 ## Installation as a composer package
 
-1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the `2.3-develop` branch. You may also check out and use any `2.3` release tags.
+1.  Clone the [`magento2` git repository](https://github.com/magento/magento2) and check out the latest develop branch, e.g. `2.4-develop`. You may also check out and use any `2.4` release tags (or `2.3` if you are intended to work with Inventory `1.1`).
 
     ```bash
     git clone git@github.com:magento/magento2.git .
