@@ -35,8 +35,8 @@ To provide the ability to develop the project locally we introduced a developmen
     * Next we configure Composer so that it knows where to find new modules. The following command will configure any extension code inside the `ext` directory to be treated as a package and symlinked to the `vendor` directory:
 
             composer config repositories.ext path "./ext/*/*/*"
-
-5.  Finally, install the `inventory-metapackage` metapackage:
+5. Remove or comment the line `"magento/inventory-composer-installer": "1.1.0"` in `_metapackage/composer.json` file since the package is required for composer based installation only (temporary workaround, have to be fixed soon).
+6.  Finally, install the `inventory-metapackage` metapackage:
 
     ```bash
     composer require magento/inventory-metapackage
